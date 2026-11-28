@@ -8,6 +8,7 @@ import type { Dataset, Profile } from "../core/types.ts";
 import { DEFAULT_COMFORT } from "../core/criteria.ts";
 import { climateChart as sharedChart } from "../ui/climate-chart.ts";
 import { html, raw, type Raw } from "../ui/dom.ts";
+import { FILM, filmLength } from "../ui/film.ts";
 import { money, num } from "../ui/format.ts";
 import { creditsFor, manifestOf, PARTS, type ManifestEntry } from "../registry/licences.ts";
 import { communityForm } from "../community/view.ts";
@@ -114,6 +115,7 @@ export function siteFooter(site: Site, root: string, o: { addFigures?: string; c
   const groups: [string, Raw[]][] = [
     ["Borgo", [
       html`<a href="${root || "./"}">Compare your cities</a>`,
+      html`<a href="${root}film/">Watch the film (${filmLength()})</a>`,
       html`<a href="${root}cities/">All cities</a>`,
       html`<a href="${root}compare/">All comparisons</a>`,
       html`<a href="${root}sources/">Sources and method</a>`,
@@ -716,6 +718,33 @@ export function privacyPage(site: Site): Page {
     body,
     markdown: ["# Privacy", "", "Borgo keeps nothing about you. It needs no account, and what you tell it stays in your browser.", "", ...items.flatMap(([h, p]) => [`## ${h}`, "", h === "Questions" ? `Ask on GitHub: ${REPO}/issues/new` : p, ""])].join("\n"),
     jsonld: [{ "@context": "https://schema.org", "@type": "WebPage", "@id": abs(site, path), url: abs(site, path), name: "Privacy", isPartOf: { "@id": `${site.origin}/#website` } }],
+  };
+}
+
+/** The launch film, on a page of its own: the address to share, and a video search engines can index. */
+export function filmPage(site: Site): Page {
+  const path = "/film/";
+  const len = filmLength();
+  const lede = "What Borgo does, shown on the live site: your priorities, your take-home pay, every figure's source, your own idea of a nice day, the map, and the same answers in your chat.";
+  const body = html`<article class="doc static-doc film-doc">
+    <h1>Borgo in ${len}</h1>
+    <p class="lede">${lede}</p>
+    <video class="film-video" controls preload="metadata" playsinline poster="../${FILM.poster}" width="1920" height="1080"><source src="../${FILM.src}" type="video/mp4"></video>
+    <p><a class="pill-btn" href="../">Compare your cities</a> or <a href="../docs/agents.md">ask Borgo in your chat</a>.</p>
+    <p class="hint">Music: <a href="${FILM.music.url}" rel="noopener">“${FILM.music.title}” by ${FILM.music.artist}</a>, <a href="${FILM.music.licence}" rel="license">CC BY 4.0</a>. Filmed on the live site.</p>
+  </article>`;
+  return {
+    path,
+    title: `Watch the film: Borgo in ${len} | ${site.name}`,
+    description: clip(`Borgo in ${len}: rank cities on what you value, see take-home pay and every figure's source, set your own nice day, and ask the same in your chat.`),
+    section: null,
+    body,
+    markdown: [`# Borgo in ${len}`, "", lede, "", `Video: ${abs(site, `/${FILM.src}`)}`, "", `Music: "${FILM.music.title}" by ${FILM.music.artist}, CC BY 4.0 (${FILM.music.url}).`, ""].join("\n"),
+    jsonld: [{
+      "@context": "https://schema.org", "@type": "VideoObject", "@id": `${abs(site, path)}#film`, name: `Borgo in ${len}`, description: lede,
+      thumbnailUrl: abs(site, `/${FILM.poster}`), contentUrl: abs(site, `/${FILM.src}`), embedUrl: abs(site, path), uploadDate: FILM.published,
+      duration: `PT${Math.floor(FILM.seconds / 60)}M${FILM.seconds % 60}S`, publisher: site.creator, isPartOf: { "@id": `${site.origin}/#website` },
+    }],
   };
 }
 
