@@ -1,6 +1,6 @@
 /** The launch film: one home for its length and files, shared by the in-app dialog, the /film/ page and the README. */
 export const FILM = {
-  seconds: 81,
+  seconds: 97,
   src: "media/borgo-film.mp4",
   poster: "media/borgo-film-poster.jpg",
   published: "2026-11-28",
