@@ -173,3 +173,10 @@ test("ranking: a real zero remains a figure, consensus keeps all source ids, and
 test("ranking: malformed measures fail clearly rather than silently changing the question", () => {
   for (const args of [{ metric: "invented" }, { criterion: "invented" }, { metric: "rent_1bed", criterion: "nice_days" }, { metric: "nice_bins_air", aggregate: "sum" as const }, { metric: "rent_1bed", month: 1 }, { criterion: "nice_days", month: 13 }, { criterion: "nice_days", comfort: { min: 30, max: 10 } }]) assert.throws(() => rankCities(data, args));
 });
+
+test("ranking: a priority line asked for as a metric answers as that criterion (an assistant's first guess)", () => {
+  const asMetric = rankCities(data, { metric: "nice_days", aggregate: "sum", order: "desc", cities: ids } as never);
+  const asCriterion = rankCities(data, { criterion: "nice_days", aggregate: "sum", order: "desc", cities: ids });
+  assert.deepEqual(asMetric.rows.map((r) => [r.id, r.value]), asCriterion.rows.map((r) => [r.id, r.value]));
+  assert.throws(() => rankCities(data, { metric: "no_such_line", cities: ids }), /Unknown metric/);
+});

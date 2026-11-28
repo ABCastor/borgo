@@ -55,6 +55,14 @@ const UNITS: Record<string, string> = {
 
 /** Missing array reductions are errors, not silent choices between annual totals and monthly means. */
 export function rankCities(data: Dataset, args: RankArgs) {
+  // A priority line asked for as a metric ("metric: nice_days", the guess an assistant makes first) is read as the
+  // criterion it names, so the first call answers instead of failing.
+  const asCriterion = <M extends Measure>(m: M): M =>
+    m.metric && !data.metrics[m.metric] && !m.criterion && (m.metric === "after_tax_rent" || CRITERIA.some((c) => c.id === m.metric))
+      ? { ...m, metric: undefined, criterion: m.metric }
+      : m;
+  args = asCriterion(args);
+  if (args.filters?.ranges) args = { ...args, filters: { ...args.filters, ranges: args.filters.ranges.map(asCriterion) } };
   if ([!!args.metric, !!args.criterion, !!args.score].filter(Boolean).length !== 1) throw new Error("Choose exactly one of metric, criterion or score.");
   const validate = (m: Measure) => {
     if (!!m.metric === !!m.criterion) throw new Error("Choose exactly one metric or criterion per measure.");
