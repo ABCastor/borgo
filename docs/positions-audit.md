@@ -68,7 +68,7 @@ Steps: 0 same-sex relations a crime; 1 legal, no union in national law; 2 civil 
 | ES | 3 | Ley 13/2005, BOE | Checked |
 | CA | 3 | Civil Marriage Act s. 2 | Checked |
 | SG | 1 | Women's Charter s. 12 (same-sex marriage void); Constitution Art. 156; Penal Code s. 377A shown as repealed | Checked |
-| JP | 1 | No official text read; the note keeps only that national law offers no union and that municipal partnership certificates are not one | Not verifiable |
+| JP | 1 | No official text read that settles it; the note keeps only that national law offers no union and that municipal partnership certificates are not one (30 Nov 2026: Civil Code art. 750 names husband or wife, but a second review held that the code alone cannot show no other national statute creates a union) | Not verifiable |
 | AE | — | Federal Decree-Law 31/2021 not readable from an official source | Removed: no figure |
 | FI | 3 | [Avioliittolaki 1 §](https://www.finlex.fi/fi/laki/ajantasa/1929/19290234), as amended by 156/2015, in force 1 Mar 2017; read 7 Nov 2026 | Checked |
 | DK | 3 | [Lov nr. 532 af 12. juni 2012](https://www.retsinformation.dk/eli/lta/2012/532), in force 15 Jun 2012; current consolidated act LBK nr. 663 af 1. juli 2026, § 1; read 10 Nov 2026 | Checked |
@@ -78,7 +78,8 @@ Steps: 0 same-sex relations a crime; 1 legal, no union in national law; 2 civil 
 | NL | 3 | [Burgerlijk Wetboek Boek 1 art. 30(1)](https://wetten.overheid.nl/BWBR0002656/) "twee personen van verschillend of van gelijk geslacht"; in force 1 Apr 2001 ([Stb. 2001, 9](https://zoek.officielebekendmakingen.nl/stb-2001-9.html), [Stb. 2001, 145](https://zoek.officielebekendmakingen.nl/stb-2001-145.html)); read 16 Nov 2026 | Checked |
 | PT | 3 | Lei n.º 9/2010; [Código Civil art. 1577.º](https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?artigo_id=775A1577&nid=775&tabela=leis&pagina=1&ficha=1&so_miolo=&nversao=) on the Procuradoria-Geral Regional de Lisboa register: "Casamento é o contrato celebrado entre duas pessoas", amended by Lei n.º 9/2010 (Diário da República needs JavaScript); read 23 Nov 2026 | Checked |
 | US | 3 | [Obergefell v. Hodges, 576 U.S. 644](https://tile.loc.gov/storage-services/service/ll/usrep/usrep576/usrep576644/usrep576644.pdf), US Reports at the Library of Congress: "The Fourteenth Amendment requires a State to license a marriage between two people of the same sex"; [Pub. L. 117-228](https://www.govinfo.gov/content/pkg/PLAW-117publ228/html/PLAW-117publ228.htm) s. 4-5 (the supremecourt.gov slip opinion returns 404); read 23 Nov 2026 | Checked |
-| IT, GR, NZ | 3 (IT 2) | Official pages blocked, need JavaScript or were not found (16 Nov 2026: Legge 76/2016 art. 1 shows the civil union but no text read states that marriage stays closed to same-sex couples; 23 Nov 2026: NZ legislation answers a bot challenge, Govt.nz states only civil unions "regardless of gender") | Not verifiable |
+| IT | 2 | [Legge 76/2016](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:2016-05-20;76), text in force from 25 Apr 2024: art. 1 c. 2 civil union for two people of the same sex; c. 27 when a spouse's legal sex is corrected and the spouses wish not to dissolve the marriage, a civil union is automatically established, so marriage stays closed; read 30 Nov 2026 | Checked |
+| GR, NZ | 3 | Official pages blocked or not found (23 Nov 2026: NZ legislation answers a bot challenge, Govt.nz states only civil unions "regardless of gender") | Not verifiable |
 
 ## Politics
 

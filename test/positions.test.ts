@@ -219,7 +219,6 @@ test("stale-fact round of 16 Nov 2026: France and the Netherlands marriage match
   assert.match(COUPLES.FR!.law, /Loi n° 2013-404 du 17 mai 2013/);
   assert.match(COUPLES.FR!.url!, /service-public\.gouv\.fr\/particuliers\/vosdroits\/F930$/);
   assert.match(COUPLES.NL!.law, /art\. 30\(1\), since 1 April 2001/);
-  assert.equal(COUPLES.IT!.checked, undefined, "Italy stays unchecked: no text read says marriage stays closed to same-sex couples");
 });
 
 test("stale-fact round of 23 Nov 2026: Portugal and United States marriage match the words of their official texts", () => {
@@ -239,6 +238,21 @@ test("stale-fact round of 23 Nov 2026: Portugal and United States marriage match
   assert.match(COUPLES.US!.law, /576 U\.S\. 644 \(2015\); Respect for Marriage Act 2022 \(Pub\. L\. 117-228\)/);
   assert.match(COUPLES.US!.url!, /^https:\/\/tile\.loc\.gov\/.*usrep576644\.pdf$/);
   for (const k of ["GR", "NZ"] as const) assert.equal(COUPLES[k]!.checked, undefined, `${k} stays unchecked: its official text could not be read`);
+});
+
+test("stale-fact round of 30 Nov 2026: Italy's civil union matches the words of its official text", () => {
+  // https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:2016-05-20;76 (text in force from 25-4-2024), art. 1, comma 2:
+  // "Due persone maggiorenni dello stesso sesso costituiscono un'unione civile mediante dichiarazione di fronte all'ufficiale di stato
+  // civile"; comma 27: when one spouse's legal sex is corrected and the spouses have expressed the wish not to dissolve the marriage or
+  // end its civil effects, "consegue l'automatica instaurazione dell'unione civile tra persone dello stesso sesso": the marriage gives
+  // way to a civil union, so marriage itself stays closed to two people of the same sex.
+  assert.equal(COUPLES.IT!.standing, 2);
+  assert.match(COUPLES.IT!.law, /^Civil unions: Legge 20 maggio 2016, n\. 76/);
+  assert.equal(COUPLES.IT!.checked, "2026-11-30");
+  // Japan stays unchecked: the Civil Code alone does not show that no other national statute creates a union (second review, 30 Nov 2026).
+  assert.equal(COUPLES.JP!.checked, undefined);
+  for (const k of ["GR", "NZ"] as const) assert.equal(COUPLES[k]!.checked, undefined, `${k} stays unchecked: its official text could not be read`);
+  for (const k of ["GR", "US-IL", "US-MA"] as const) assert.equal(ABORTION[k]!.checked, undefined, `${k} stays unchecked: its official text could not be read`);
 });
 
 test("cli and mcp take stances", async () => {

@@ -36,6 +36,8 @@ const T = "2026-11-10";
 const U = "2026-11-16";
 /** The date the entries marked `checked: W` were read in the source linked. */
 const W = "2026-11-23";
+/** The date the entries marked `checked: X` were read in the source linked. */
+const X = "2026-11-30";
 
 export const ABORTION: Record<string, LawFact<AbortionLevel>> = {
   IT: { level: 4, text: "in the first 90 days when the woman states that continuing would seriously endanger her physical or mental health, given her health, economic, social or family circumstances, how conception occurred, or a fetal anomaly", law: "Legge 22 maggio 1978, n. 194, art. 4", url: "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1978-05-22;194~art4", checked: C },
@@ -80,7 +82,7 @@ export type CouplesLevel = 0 | 1 | 2 | 3;
 
 /** How the law lets a same-sex couple form a union: `law` names it, `note` adds what the step alone does not say. */
 export const COUPLES: Record<Iso2, { standing: CouplesLevel; law: string; url?: string; checked?: string; reviewBy?: string; note?: string }> = {
-  IT: { standing: 2, law: "Civil unions: Legge 20 maggio 2016, n. 76 (Cirinnà)", url: "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:2016-05-20;76" },
+  IT: { standing: 2, law: "Civil unions: Legge 20 maggio 2016, n. 76 (Cirinnà)", url: "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:2016-05-20;76", checked: X },
   GB: { standing: 3, law: "Marriage: Marriage (Same Sex Couples) Act 2013; Marriage and Civil Partnership (Scotland) Act 2014; Northern Ireland from 13 January 2020 (S.I. 2019/1514, reg. 3)", url: "https://www.legislation.gov.uk/ukpga/2013/30/section/1", checked: C },
   IE: { standing: 3, law: "Marriage: Constitution, Art. 41.4 (34th Amendment, 2015)", url: "https://www.irishstatutebook.ie/eli/cons/en/html", checked: C },
   FR: { standing: 3, law: "Marriage: Loi n° 2013-404 du 17 mai 2013", url: "https://www.service-public.gouv.fr/particuliers/vosdroits/F930", checked: U },
