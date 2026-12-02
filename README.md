@@ -162,3 +162,5 @@ Anyone can add what they pay and earn where they live, without an account: rent,
 Code under the [Apache License 2.0](LICENSE). Compiled data under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), with each source's own licence kept beside its figures. Fonts under the SIL Open Font License, with their licence files in `public/fonts/`. The Map follows the spirit of Nick Winans' [Where to Live](https://github.com/Nicell/where-to-live) map of pleasant days in the US (MIT); no code is copied from it.
 
 <p><a href="https://abcastor.com"><img src="docs/castor-footer.svg" width="350" alt="Chip, the Castor beaver, Castor, we give a dam"></a></p>
+
+<p><a href="https://emanuelegrusso.com"><img src="docs/credit/by-ema.svg" alt="By Emanuele Russo"></a></p>
