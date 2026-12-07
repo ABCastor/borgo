@@ -462,12 +462,12 @@
       {
         "metric": "abortion_law",
         "value": 4,
-        "period": "2026",
+        "period": "2026-12-07",
         "level": "country",
         "source": "abortion-law",
-        "retrieved": "2026-11-09",
-        "url": "https://www.kodiko.gr/nomologia/document_navigation/146879/nomos-1609-1986",
-        "note": "On request to 12 weeks (Νόμος 1609/1986, άρθρο 304 Ποινικού Κώδικα; stated from the law cited)"
+        "retrieved": "2026-12-07",
+        "url": "https://api.et.gr/apiLAW/1/2019/4619/pdf",
+        "note": "On request before 12 weeks (Ποινικός Κώδικας, Νόμος 4619/2019, άρθρο 304(4)(a); checked against the source linked on 2026-12-07)"
       }
     ],
     "tallinn-ee": [

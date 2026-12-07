@@ -1,6 +1,6 @@
 {
-  "version": "2026-11-30",
-  "builtAt": "2026-11-30T06:52:29.055Z",
+  "version": "2026-12-07",
+  "builtAt": "2026-12-07T07:00:11.340Z",
   "cities": [
     {
       "id": "turin-it",
@@ -103006,12 +103006,12 @@
       {
         "metric": "abortion_law",
         "value": 4,
-        "period": "2026",
+        "period": "2026-12-07",
         "level": "country",
         "source": "abortion-law",
-        "retrieved": "2026-11-09",
-        "url": "https://www.kodiko.gr/nomologia/document_navigation/146879/nomos-1609-1986",
-        "note": "On request to 12 weeks (Νόμος 1609/1986, άρθρο 304 Ποινικού Κώδικα; stated from the law cited)"
+        "retrieved": "2026-12-07",
+        "url": "https://api.et.gr/apiLAW/1/2019/4619/pdf",
+        "note": "On request before 12 weeks (Ποινικός Κώδικας, Νόμος 4619/2019, άρθρο 304(4)(a); checked against the source linked on 2026-12-07)"
       },
       {
         "metric": "english_official",
@@ -103037,8 +103037,9 @@
         "period": "2026",
         "level": "country",
         "source": "couples-law",
-        "retrieved": "2026-11-05",
-        "note": "Marriage: Law 5089/2024 (stated from the law cited)"
+        "retrieved": "2026-12-07",
+        "url": "https://api.et.gr/apiLAW/1/2024/5089/pdf",
+        "note": "Marriage: Civil Code art. 1350(1), as amended by Law 5089/2024, art. 3 (checked against the source linked on 2026-12-07)"
       },
       {
         "metric": "degree_share",
@@ -151473,7 +151474,7 @@
     }
   ],
   "manifest": {
-    "builtAt": "2026-11-30T06:52:29.055Z",
+    "builtAt": "2026-12-07T07:00:11.340Z",
     "parts": [
       {
         "id": "open",
@@ -151553,7 +151554,7 @@
         ],
         "retrieved": [
           "2026-11-09",
-          "2026-11-09"
+          "2026-12-07"
         ],
         "provides": []
       },
@@ -151876,7 +151877,7 @@
         ],
         "retrieved": [
           "2026-11-05",
-          "2026-11-30"
+          "2026-12-07"
         ],
         "provides": []
       },

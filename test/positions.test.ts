@@ -237,7 +237,7 @@ test("stale-fact round of 23 Nov 2026: Portugal and United States marriage match
   assert.match(COUPLES.PT!.url!, /^https:\/\/www\.pgdlisboa\.pt\/leis\/.*artigo_id=775A1577/);
   assert.match(COUPLES.US!.law, /576 U\.S\. 644 \(2015\); Respect for Marriage Act 2022 \(Pub\. L\. 117-228\)/);
   assert.match(COUPLES.US!.url!, /^https:\/\/tile\.loc\.gov\/.*usrep576644\.pdf$/);
-  for (const k of ["GR", "NZ"] as const) assert.equal(COUPLES[k]!.checked, undefined, `${k} stays unchecked: its official text could not be read`);
+  // Greece and New Zealand were subsequently checked on 7 Dec (regression below).
 });
 
 test("stale-fact round of 30 Nov 2026: Italy's civil union matches the words of its official text", () => {
@@ -251,8 +251,37 @@ test("stale-fact round of 30 Nov 2026: Italy's civil union matches the words of 
   assert.equal(COUPLES.IT!.checked, "2026-11-30");
   // Japan stays unchecked: the Civil Code alone does not show that no other national statute creates a union (second review, 30 Nov 2026).
   assert.equal(COUPLES.JP!.checked, undefined);
-  for (const k of ["GR", "NZ"] as const) assert.equal(COUPLES[k]!.checked, undefined, `${k} stays unchecked: its official text could not be read`);
-  for (const k of ["GR", "US-IL", "US-MA"] as const) assert.equal(ABORTION[k]!.checked, undefined, `${k} stays unchecked: its official text could not be read`);
+  for (const k of ["US-IL", "US-MA"] as const) assert.equal(ABORTION[k]!.checked, undefined, `${k} stays unchecked: its official text could not be read`);
+});
+
+test("stale-fact round of 7 Dec 2026: Greek and New Zealand statutes reach the fetched observations", async () => {
+  // https://api.et.gr/apiLAW/1/2019/4619/pdf, art. 304(4)(a):
+  // "Δεν έχουν συμπληρωθεί δώδεκα εβδομάδες εγκυμοσύνης." (12 weeks have not been completed.)
+  assert.equal(ABORTION.GR!.level, 4);
+  assert.equal(ABORTION.GR!.text, "on request before 12 weeks");
+  assert.equal(ABORTION.GR!.checked, "2026-12-07");
+  assert.equal(ABORTION.GR!.url, "https://api.et.gr/apiLAW/1/2019/4619/pdf");
+  const reviewCtx = makeCtx({ runtime: "node", fetch: () => Promise.reject(new Error("no network in this test")), now: () => new Date("2026-12-07T10:00:00Z") });
+  const [abortion] = await abortionLaw.fetch(place("GR"), reviewCtx);
+  assert.equal(abortion!.value, 4);
+  assert.match(abortion!.note!, /before 12 weeks/);
+  assert.match(abortion!.note!, /checked against the source linked on 2026-12-07/);
+  // https://api.et.gr/apiLAW/1/2024/5089/pdf, art. 3 amends Civil Code art. 1350(1):
+  // "Ο γάμος συνάπτεται μεταξύ δύο προσώπων διαφορετικού ή ίδιου φύλου."
+  // https://www.legislation.govt.nz/act/public/1955/92/en/latest/#DLM292034, s. 2(1):
+  // "marriage means the union of 2 people, regardless of their sex, sexual orientation, or gender identity".
+  for (const [country, url] of [
+    ["GR", "https://api.et.gr/apiLAW/1/2024/5089/pdf"],
+    ["NZ", "https://www.legislation.govt.nz/act/public/1955/92/en/latest/#DLM292034"],
+  ]) {
+    assert.equal(COUPLES[country!]!.standing, 3);
+    assert.equal(COUPLES[country!]!.checked, "2026-12-07");
+    assert.equal(COUPLES[country!]!.url, url);
+    const [marriage] = await couplesLaw.fetch(place(country!), reviewCtx);
+    assert.equal(marriage!.value, 3);
+    assert.match(marriage!.note!, /checked against the source linked on 2026-12-07/);
+    assert.match(marriage!.note!, /Marriage:/);
+  }
 });
 
 test("cli and mcp take stances", async () => {

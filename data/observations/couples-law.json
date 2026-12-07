@@ -465,8 +465,9 @@
         "period": "2026",
         "level": "country",
         "source": "couples-law",
-        "retrieved": "2026-11-05",
-        "note": "Marriage: Law 5089/2024 (stated from the law cited)"
+        "retrieved": "2026-12-07",
+        "url": "https://api.et.gr/apiLAW/1/2024/5089/pdf",
+        "note": "Marriage: Civil Code art. 1350(1), as amended by Law 5089/2024, art. 3 (checked against the source linked on 2026-12-07)"
       }
     ],
     "tallinn-ee": [
