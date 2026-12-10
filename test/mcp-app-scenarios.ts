@@ -255,7 +255,7 @@ export const SCENARIOS: Scenario[] = [
       assert.ok((await text(f.locator(".vsrc"))).startsWith("Source: Open-Meteo"));
       assert.equal(await f.locator(".vrows .mr-cite").count(), 0, "no source under each row");
       assert.equal(await f.locator(".vsub").count(), 1);
-      assert.equal(await text(f.locator(".vsub")), `Top 5 of ${result.structuredContent.coverage.matched} known cities · highest first`);
+      assert.equal(await text(f.locator(".vsub")), `Top 5 of ${result.structuredContent.coverage.matched} cities so far · highest first`);
       await done(page);
     },
   },

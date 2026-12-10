@@ -792,3 +792,5 @@ body.is-dragging, body.is-dragging * { cursor: ns-resize !important; user-select
   .explore { margin-top: 24px; }
   .v-next { font-size: 14px; }
 }
+.elig-people .elig-who { font: 600 14px/1.1 var(--cond); letter-spacing: .04em; text-transform: uppercase; overflow: hidden; text-overflow: ellipsis; }
+.elig-people .elig-pass { font-size: 15px; line-height: 1.3; }

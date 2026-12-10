@@ -155,7 +155,7 @@ function rankingHtml(r: Json): string {
   const shared = sharedSource(rows);
   const metric = !!r.measure?.metric;
   let piece = "";
-  if (!rows.length) piece = "<p>No known cities have this figure and pass these filters.</p>";
+  if (!rows.length) piece = "<p>None of the cities ranked so far has this figure and passes these filters. Any other real place can be fetched on demand.</p>";
   else if (r.view === "world") piece = mapHtml(rows.map((row) => ({ id: row.id, name: row.name, rank: row.rank, value: row.value, unit: row.unit, point: row.point, cite: shared ? "" : sourceText(row) })), r.order, r.label);
   else if (r.view === "months") {
     const nice = r.measure?.criterion === "nice_days";
@@ -171,7 +171,7 @@ function rankingHtml(r: Json): string {
   }
   const c = r.coverage;
   const region = S.query?.filters?.region ? BORGO.regions.find((x) => x.id === S.query.filters.region)?.label : "";
-  const sub = `Top ${c.returned} of ${c.matched} known cities${region ? " in " + region : ""} · ${r.order === "asc" ? "lowest" : "highest"} first`;
+  const sub = `Top ${c.returned} of ${c.matched} cities so far${region ? " in " + region : ""} · ${r.order === "asc" ? "lowest" : "highest"} first`;
   const table = `<div class="tscroll"><table class="vt rank-table"><caption class="sr">${esc(r.label)}</caption><thead><tr><th class="n">#</th><th>City</th><th class="n">Value</th><th>Unit</th><th>Source and period</th></tr></thead><tbody>${rows.map((row) => `<tr><td class="n">${row.rank}</td><td>${esc(row.name)}</td><td class="n">${fmt(row.value)}</td><td>${esc(row.unit)}</td><td>${esc(sourceText(row))}</td></tr>`).join("")}</tbody></table></div>`;
   const notes = [...(r.notes ?? []), ...rows.flatMap((row) => (row.notes ?? []).map((n: string) => row.name + ": " + n))];
   const open = can.link() && rows.length && S.share && !S.selected.length ? '<button type="button" class="ink-btn" data-act="open-shown" data-k="act:open-shown">Open these cities in Borgo</button>' : !can.link() && /^https:\/\/borgo\.abcastor\.com\//.test(r.link) ? `<a class="vlink" href="${esc(r.link)}" target="_blank" rel="noreferrer" data-borgo-link="1">Open these cities in Borgo</a>` : "";

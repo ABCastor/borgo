@@ -142,3 +142,11 @@ function landCard(s: AppState, t: Extract<Target, { kind: "land" }>, cx: CardCon
 export function cardFor(s: AppState, t: Target, cx: CardContext): Raw {
   return t.kind === "city" ? cityCard(s, t.id, cx) : landCard(s, t, cx);
 }
+/** A city's right to live and work in a few words, for the list beside the map; its card carries the detail. */
+export function rightsShort(rights: { status: string }[]): string {
+  if (!rights.length) return "no passports given";
+  const yes = rights.filter((r) => r.status === "yes").length;
+  const unknown = rights.filter((r) => r.status === "unknown").length;
+  if (rights.length === 1) return yes ? "allowed" : unknown ? "not checked" : "needs a visa";
+  return `${yes} of ${rights.length} allowed${unknown ? `, ${unknown} not checked` : ""}`;
+}

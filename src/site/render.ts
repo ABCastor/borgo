@@ -730,7 +730,7 @@ export function filmPage(site: Site): Page {
     <h1>Borgo in ${len}</h1>
     <p class="lede">${lede}</p>
     <video class="film-video" controls preload="metadata" playsinline poster="../${FILM.poster}" width="1920" height="1080"><source src="../${FILM.src}" type="video/mp4"></video>
-    <p><a class="pill-btn" href="../">Compare your cities</a> or <a href="../docs/agents.md">ask Borgo in your chat</a>.</p>
+    <p class="film-next"><a class="ink-btn" href="../">Compare your cities</a> <span>or <a href="../docs/agents.md">ask Borgo in your chat</a>.</span></p>
     <p class="hint">Music: <a href="${FILM.music.url}" rel="noopener">“${FILM.music.title}” by ${FILM.music.artist}</a>, <a href="${FILM.music.licence}" rel="license">CC BY 4.0</a>. Filmed on the live site.</p>
   </article>`;
   return {

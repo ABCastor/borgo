@@ -80,4 +80,9 @@
   .static-doc .doc-table th, .static-doc .doc-table td { padding-right: .5rem; }
 }
 
-.film-doc .film-video { display: block; width: 100%; height: auto; margin: 1.2rem 0 1rem; border-radius: 12px; background: #000; }
+/* The film sits on the page's own ground: no box behind it. Its next step is the app's primary action, the ink button. */
+.film-doc .film-video { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; margin: 1.2rem 0 1rem; background: none; }
+.film-next { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 12px; }
+/* The prerendered pages keep the paper world (no --sheet or --cond there), so the ink button is spelled out with its tokens. */
+.film-next .ink-btn { display: inline-flex; align-items: center; height: 44px; padding: 0 18px; border-radius: 6px; background: var(--ink); color: var(--paper); font: 700 15px/1 Bib, "Barlow Condensed", "Arial Narrow", sans-serif; letter-spacing: .06em; text-transform: uppercase; text-decoration: none; transition: background .18s var(--ease); }
+.film-next .ink-btn:hover { background: color-mix(in oklab, var(--ink) 80%, var(--paper)); }

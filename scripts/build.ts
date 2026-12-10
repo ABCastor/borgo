@@ -4,8 +4,8 @@
 // first screen per region with the data split per city (scripts/first-page.ts).
 // --serve also starts a local server.
 import { build } from "esbuild";
-import { existsSync } from "node:fs";
-import { cp, mkdir, readFile, rm, writeFile } from "node:fs/promises";
+import { existsSync, statSync } from "node:fs";
+import { cp, mkdir, readdir, readFile, rm, writeFile } from "node:fs/promises";
 import { join } from "node:path";
 import { ROOT } from "../pipeline/lib.ts";
 import { loadPublishedDataset } from "../src/registry/load.ts";
@@ -51,6 +51,8 @@ const page = (await readFile(join(ROOT, "public/index.html"), "utf8")).replace("
 await writeFile(join(DIST, "index.html"), page);
 await writeFile(join(DIST, "favicon.svg"), faviconSvg(MARK, await readFile(join(ROOT, "src/ui/brand/castor-mark.svg"), "utf8")));
 await cp(join(ROOT, "public/media"), join(DIST, "media"), { recursive: true });
+// The size of each media file, for the Worker's byte ranges (src/site/worker.ts): the host's answers carry no length.
+await writeFile(join(DIST, "media/index.json"), JSON.stringify(Object.fromEntries((await readdir(join(DIST, "media"))).filter((f) => f !== "index.json").map((f) => [f, statSync(join(DIST, "media", f)).size]))));
 await cp(join(ROOT, "public/fonts"), join(DIST, "fonts"), { recursive: true });
 await cp(join(ROOT, "public/data"), join(DIST, "data"), { recursive: true });
 // The compare chart's MCP App document, which the remote MCP server (/mcp) reads; the local one builds its own.

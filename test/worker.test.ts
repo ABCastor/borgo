@@ -44,3 +44,53 @@ test("pages, 404s and open data pass through; the API keeps its open CORS header
   assert.equal(api.headers.get("access-control-allow-origin"), "*");
   assert.equal(page.headers.get("access-control-allow-origin"), null);
 });
+
+// The film seeks: Cloudflare's static host answers a Range request with the whole file (200), so a browser cannot jump
+// back in the video. The Worker serves /media/ with byte ranges itself, sized from the build's media/index.json.
+const FILM = Uint8Array.from({ length: 1000 }, (_, i) => i % 251);
+const media: Env = {
+  ASSETS: {
+    async fetch(request) {
+      const { pathname } = new URL(request.url);
+      assert.equal(request.headers.get("range"), null, "the host is always asked for the whole file");
+      if (pathname === "/media/index.json") return new Response(JSON.stringify({ "film.mp4": FILM.length }), { headers: { "content-type": "application/json" } });
+      if (pathname === "/media/film.mp4") return new Response(FILM, { headers: { "content-type": "video/mp4", etag: '"v1"' } });
+      return new Response("not found", { status: 404 });
+    },
+  },
+};
+const get = (range?: string, init: RequestInit = {}) => handle(new Request("https://borgo.abcastor.com/media/film.mp4", { ...init, headers: { ...(range ? { range } : {}), ...(init.headers as Record<string, string> | undefined) } }), media);
+
+test("media: a byte range answers 206 with exactly those bytes, its Content-Range and length", async () => {
+  for (const [range, from, to] of [["bytes=0-99", 0, 99], ["bytes=900-", 900, 999], ["bytes=-10", 990, 999], ["bytes=500-5000", 500, 999], ["bytes=0-1", 0, 1]] as const) {
+    const res = await get(range);
+    assert.equal(res.status, 206, range);
+    assert.equal(res.headers.get("content-range"), `bytes ${from}-${to}/1000`, range);
+    assert.equal(res.headers.get("content-length"), String(to - from + 1), range);
+    assert.equal(res.headers.get("accept-ranges"), "bytes");
+    assert.equal(res.headers.get("content-type"), "video/mp4");
+    assert.deepEqual(new Uint8Array(await res.arrayBuffer()), FILM.slice(from, to + 1), range);
+  }
+});
+
+test("media: the whole file says it takes ranges; an unsatisfiable range is 416; a stale If-Range gets the whole file", async () => {
+  const whole = await get();
+  assert.equal(whole.status, 200);
+  assert.equal(whole.headers.get("accept-ranges"), "bytes");
+  assert.equal(whole.headers.get("content-length"), "1000");
+  assert.equal((await whole.arrayBuffer()).byteLength, 1000);
+  for (const range of ["bytes=1000-", "bytes=5000-6000", "bytes=-0"]) {
+    const res = await get(range);
+    assert.equal(res.status, 416, range);
+    assert.equal(res.headers.get("content-range"), "bytes */1000", range);
+  }
+  // A range the server does not take (several at once, or not bytes) is ignored: the whole file, as the standard allows.
+  for (const range of ["bytes=0-1,5-6", "items=0-1", "bytes=9-3"]) assert.equal((await get(range)).status, 200, range);
+  assert.equal((await get("bytes=0-99", { headers: { "if-range": '"v0"' } })).status, 200, "the file changed: start over");
+  assert.equal((await get("bytes=0-99", { headers: { "if-range": '"v1"' } })).status, 206);
+  const head = await get("bytes=0-99", { method: "HEAD" });
+  assert.equal(head.status, 206);
+  assert.equal(head.headers.get("content-length"), "100");
+  assert.equal(await head.text(), "");
+  assert.equal((await handle(new Request("https://borgo.abcastor.com/media/none.mp4", { headers: { range: "bytes=0-1" } }), media)).status, 404);
+});

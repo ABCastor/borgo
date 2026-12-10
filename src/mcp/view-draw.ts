@@ -4,6 +4,7 @@
 // without a browser. It runs in the host's iframe in one script with src/agent/chart.ts, share-link.ts and
 // view-client.ts (src/mcp/chart-source.ts drops the imports of one another), so its names must not clash with theirs.
 import { esc, money } from "../agent/chart.ts";
+import { coverageLine, ON_DEMAND } from "../agent/coverage-words.ts";
 
 type Json = any;
 
@@ -366,6 +367,6 @@ export function sourcesList(sources: Json[]): string {
   }).join("")}</ul>`;
 }
 
-export const coverageText = (c: Json) => `${c.matched} of ${c.known} known cities have the figure and pass the filters (${c.candidates} candidates; ${c.missing} lack the figure; ${c.filterUnknown} cannot pass an unknown filter). Showing ${c.returned}. Known cities only, not a worldwide list.`;
+export const coverageText = (c: Json) => `${coverageLine(c)} ${ON_DEMAND}`;
 
 export const joinNames = nameList;

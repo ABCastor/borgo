@@ -11,7 +11,7 @@ import { local as localText } from "./format.ts";
 import { shortLabel } from "./glance.ts";
 import { CLOSE } from "./results.ts";
 import type { AppState } from "./state.ts";
-import { cardFor, pinAfterClick, sameTarget as same, type Target } from "./map-card.ts";
+import { cardFor, pinAfterClick, rightsShort, sameTarget as same, type Target } from "./map-card.ts";
 
 // The Map: the whole world coloured by what the person values. Land tiles carry what is known everywhere (the
 // average afternoon high of each month, from a global grid; who in the household may live in each country); city
@@ -20,7 +20,7 @@ import { cardFor, pinAfterClick, sameTarget as same, type Target } from "./map-c
 // right to live, the land says how many months of its year are in the person's nice-day range. Pointing at a place
 // reads it; clicking pins its card (src/ui/map-card.ts), and only the card's button adds it.
 
-import { stretchScale, stretched } from "./map-scale.ts";
+import { lensSpan, stretched } from "./map-scale.ts";
 
 interface Palette { lo: number[]; mid: number[]; hi: number[]; land: number[]; landHi: number[]; faint: number[]; ink: string; sheet: string; quiet: string }
 
@@ -137,7 +137,7 @@ function measureSpan(s: AppState): void {
     const [x,y] = toScreen(ui.map, ...project(r.city.lon,r.city.lat));
     return x >= 0 && x <= ui.W && y >= 0 && y <= ui.H;
   }).map(lensValue).filter((v): v is number => v !== null);
-  const span = stretchScale(values);
+  const span = lensSpan(ui.lens, values);
   ui.span = lo && hi && span ? {lo,hi,min:span[0],max:span[1]} : null;
 }
 
@@ -351,7 +351,7 @@ function draw(): void {
     const v = tileValue(s,map,i);
     if (typeof v !== "string") landValues.push(v.v);
   }
-  ui.landSpan = stretchScale(landValues) ?? [0,1];
+  ui.landSpan = lensSpan(ui.lens, landValues) ?? [0,1];
   const colourKey = JSON.stringify([ui.lens, ui.span?.min, ui.span?.max, ui.landSpan]);
   if (colourKey !== ui.colourKey) {
     ui.colourKey = colourKey;
@@ -865,7 +865,7 @@ function legend(s: AppState): Raw {
   }
   const fadeOut = Math.round(ui.fade * 100);
   return html`<div class="mlg">${rows}
-    <p class="hint">The greener, the better the fit. Colour spans the visible 5th–95th percentile, not a fixed score. Numbers and ranks do not change.</p>
+    <p class="hint">The greener, the better the fit. ${ui.lens === "right_to_live" ? "Colour is the share of your household already allowed, 0 to 100%." : "Colour spans the visible 5th–95th percentile, not a fixed score."} Numbers and ranks do not change.</p>
     <div class="mlg-row mlg-keys"><span class="mlg-dot is-mine"></span>your cities, numbered in this order <span class="mlg-dot is-none"></span>${ui.lens === "score" ? "ruled out" : "no data"}</div>
     <label class="mlg-fade"><span>Fade the weakest</span><input type="range" id="map-fade" min="0" max="90" step="5" value="${fadeOut}" style="--fill:${(fadeOut / 90) * 100}%" aria-valuetext="${fadeOut ? `below ${fadeOut}% of the scale` : "nothing faded"}"><output class="num" for="map-fade">${fadeOut ? `below ${fadeOut}%` : "off"}</output></label>
   </div>`;
@@ -876,6 +876,11 @@ function sourcesLine(map: WorldMap | null): Raw {
   const api = power?.what.match(/API (v[\d.]+)/)?.[1] ?? "";
   const period = power?.period.replace("-", "–") ?? "2001–2025";
   return html`<p class="msrc">Land climate: NASA Langley Research Center's <a href="https://power.larc.nasa.gov/" target="_blank" rel="noopener">POWER</a> project (Climatology API ${api}, MERRA-2, ${period}, read ${power?.retrieved ?? ""}); each tile averages about 150 km of ground. Cities: the same open sources as their sheets. Countries and towns: <a href="https://www.naturalearthdata.com/" target="_blank" rel="noopener">Natural Earth</a>. In the spirit of Nick Winans' <a href="https://github.com/Nicell/where-to-live" target="_blank" rel="noopener">Where to Live</a> map of the US.</p>`;
+}
+
+/** A city's figure in the list beside the map: the right to live in a few words (its card has the detail). */
+function listText(r: CityResult): string {
+  return ui.lens === "right_to_live" ? rightsShort(r.rights) : lensText(r);
 }
 
 function lists(s: AppState): Raw {
@@ -893,12 +898,12 @@ function lists(s: AppState): Raw {
     ${mine.length
       ? html`<ol class="mrank">${mine.map((r, i) => {
           const v = lensValue(r);
-          return html`<li class="${ui.pinned?.kind === "city" && ui.pinned.id === r.city.id ? "is-on" : ""}"><button class="mr-go" data-act="map-pin" data-city="${r.city.id}" aria-haspopup="dialog"><b class="mr-n num">${i + 1}</b><span class="mr-name">${r.city.name}</span><span class="mr-v num">${lensText(r)}</span><span class="mr-bar"><i style="width:${v === null ? 0 : Math.max(3, Math.round(100 * shade(v)!))}%"></i></span></button><button class="chip-x" data-act="remove-city" data-city="${r.city.id}" aria-label="Remove ${r.city.name}">${CLOSE}</button></li>`;
+          return html`<li class="${ui.pinned?.kind === "city" && ui.pinned.id === r.city.id ? "is-on" : ""}"><button class="mr-go" data-act="map-pin" data-city="${r.city.id}" aria-haspopup="dialog"><b class="mr-n num">${i + 1}</b><span class="mr-name">${r.city.name}</span><span class="mr-v num">${listText(r)}</span><span class="mr-bar"><i style="width:${v === null ? 0 : Math.max(3, Math.round(100 * shade(v)!))}%"></i></span></button><button class="chip-x" data-act="remove-city" data-city="${r.city.id}" aria-label="Remove ${r.city.name}">${CLOSE}</button></li>`;
         })}</ol>`
       : html`<p class="vs-lede">None yet. Click a city or a town on the map, then add it from its card.</p>`}
     ${rest.length
       ? html`<h3 class="vs-h">Not on your list yet</h3><p class="vs-lede">The best of the rest on ${ui.lens === "score" ? "your score" : label.toLowerCase()}. Pick one to read its card and add it.</p>
-      <ol class="mrank is-rest">${rest.map(({ r }) => html`<li class="${ui.pinned?.kind === "city" && ui.pinned.id === r.city.id ? "is-on" : ""}"><button class="mr-go" data-act="map-pin" data-city="${r.city.id}" aria-haspopup="dialog"><span class="mr-name">${r.city.name}</span><span class="mr-v num">${lensText(r)}</span></button></li>`)}</ol>`
+      <ol class="mrank is-rest">${rest.map(({ r }) => html`<li class="${ui.pinned?.kind === "city" && ui.pinned.id === r.city.id ? "is-on" : ""}"><button class="mr-go" data-act="map-pin" data-city="${r.city.id}" aria-haspopup="dialog"><span class="mr-name">${r.city.name}</span><span class="mr-v num">${listText(r)}</span></button></li>`)}</ol>`
       : ""}`;
 }
 

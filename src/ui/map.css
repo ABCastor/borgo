@@ -94,8 +94,8 @@ body.app {
 .mrank { margin: 0; padding: 0; list-style: none; }
 .mrank li { display: flex; align-items: center; gap: 4px; border-bottom: 1px solid var(--rule); }
 .mrank li:last-child { border-bottom: 0; }
-.mr-go { flex: 1; display: grid; grid-template-columns: 24px minmax(0, 1fr) auto; align-items: baseline; gap: 2px 8px; min-height: 44px; padding: 7px 6px; border: 0; border-radius: 6px; background: none; text-align: left; transition: background .15s var(--ease); }
-.is-rest .mr-go { grid-template-columns: minmax(0, 1fr) auto; }
+.mr-go { flex: 1; display: grid; grid-template-columns: 24px minmax(min(8em, 45%), 1fr) auto; align-items: baseline; gap: 2px 8px; min-height: 44px; padding: 7px 6px; border: 0; border-radius: 6px; background: none; text-align: left; transition: background .15s var(--ease); }
+.is-rest .mr-go { grid-template-columns: minmax(min(8em, 50%), 1fr) auto; }
 .mr-go:hover, .mrank li.is-on .mr-go { background: var(--wash); }
 .mr-n { font: 700 17px/1 var(--cond); color: var(--between-ink); }
 .mr-name { font: 600 16px/1.1 var(--cond); letter-spacing: .03em; text-transform: uppercase; overflow-wrap: anywhere; }

@@ -9,7 +9,9 @@
 //   (src/core/visit-region.ts), with that country named in why its cities are shown. The country is read for this one
 //   answer and never stored or logged; the region pages themselves (/r/...) are not addresses anyone else can open;
 // - /mcp is Borgo's MCP server for assistants (src/mcp/remote.ts): Streamable HTTP, stateless, rate-limited per
-//   network, counting calls per tool and nothing else.
+//   network, counting calls per tool and nothing else;
+// - /media/ (the film) answers byte ranges (206), which the static host does not: it sends the whole file to a Range
+//   request, so a browser could not seek back in the video.
 // Everything else is the file as the host serves it; the app's own files (script, styles, fonts, data) skip this script
 // altogether (wrangler.jsonc run_worker_first), so the Worker costs them nothing.
 import { cityFigures, communityApi, loadMeta, type CommunityEnv, type D1Like } from "./community-api.ts";
@@ -122,6 +124,97 @@ async function appPage(request: Request, env: Env, url: URL): Promise<Response> 
   return new Response(request.method === "HEAD" ? null : page, { status: 200, headers });
 }
 
+const MEDIA = /^\/media\/[A-Za-z0-9._-]+\.(mp4|webm|m4a|mp3)$/;
+
+/** The byte sizes of the files under /media/, written by the build (scripts/build.ts); the host's answer has no length. */
+async function mediaSize(env: Env, url: URL, name: string): Promise<number | null> {
+  const res = await env.ASSETS.fetch(new Request(new URL("/media/index.json", url), { method: "GET" }));
+  if (!res.ok) return null;
+  const n = ((await res.json()) as Record<string, unknown>)[name];
+  return typeof n === "number" && Number.isInteger(n) && n >= 0 ? n : null;
+}
+
+/** One satisfiable "bytes=a-b", "bytes=a-" or "bytes=-n" range of a file of `size` bytes; "none" for a range to
+ * ignore (several ranges, another unit, malformed), as the standard allows; "unsatisfiable" past the end. */
+function byteRange(header: string, size: number): { start: number; end: number } | "none" | "unsatisfiable" {
+  const m = /^bytes=(\d*)-(\d*)$/.exec(header.trim());
+  if (!m || (m[1] === "" && m[2] === "")) return "none";
+  if (m[1] === "") {
+    const n = Number(m[2]);
+    return n === 0 || size === 0 ? "unsatisfiable" : { start: Math.max(0, size - n), end: size - 1 };
+  }
+  const start = Number(m[1]);
+  const end = m[2] === "" ? Infinity : Number(m[2]);
+  if (end < start) return "none";
+  return start >= size ? "unsatisfiable" : { start, end: Math.min(end, size - 1) };
+}
+
+/** The bytes from `start` to `end` (inclusive) of a stream, read once and stopped as soon as they are out. */
+function slice(body: ReadableStream<Uint8Array>, start: number, end: number): ReadableStream<Uint8Array> {
+  const reader = body.getReader();
+  let at = 0;
+  return new ReadableStream<Uint8Array>({
+    async pull(out) {
+      while (true) {
+        const { done, value } = await reader.read();
+        if (done) return out.close();
+        const from = at;
+        at += value.byteLength;
+        if (at <= start) continue;
+        out.enqueue(value.subarray(Math.max(0, start - from), Math.min(value.byteLength, end + 1 - from)));
+        if (at > end) {
+          await reader.cancel();
+          return out.close();
+        }
+        return;
+      }
+    },
+    cancel: (why) => reader.cancel(why),
+  });
+}
+
+/** A body of a known length: on Cloudflare a FixedLengthStream, so the answer carries its Content-Length. */
+function sized(body: ReadableStream<Uint8Array>, length: number): ReadableStream<Uint8Array> {
+  const Fixed = (globalThis as { FixedLengthStream?: new (n: number) => TransformStream<Uint8Array, Uint8Array> }).FixedLengthStream;
+  if (!Fixed) return body;
+  const t = new Fixed(length);
+  void body.pipeTo(t.writable).catch(() => {});
+  return t.readable;
+}
+
+/** A video or sound under /media/, whole or by byte range (206), with Accept-Ranges and a correct 416. */
+async function mediaFile(request: Request, env: Env, url: URL): Promise<Response> {
+  const res = await env.ASSETS.fetch(new Request(url, { method: "GET" }));
+  if (res.status !== 200 || !res.body) return res;
+  const size = await mediaSize(env, url, url.pathname.slice("/media/".length));
+  if (size === null) return res;
+  const headers = new Headers(res.headers);
+  headers.set("accept-ranges", "bytes");
+  const head = request.method === "HEAD";
+  const range = request.headers.get("range");
+  const ifRange = request.headers.get("if-range");
+  const r = range && (!ifRange || ifRange === res.headers.get("etag")) ? byteRange(range, size) : "none";
+  if (r === "unsatisfiable") {
+    void res.body.cancel();
+    headers.set("content-range", `bytes */${size}`);
+    headers.delete("content-type");
+    return new Response(null, { status: 416, headers });
+  }
+  if (r === "none") {
+    headers.set("content-length", String(size));
+    if (head) void res.body.cancel();
+    return new Response(head ? null : sized(res.body, size), { status: 200, headers });
+  }
+  const length = r.end - r.start + 1;
+  headers.set("content-range", `bytes ${r.start}-${r.end}/${size}`);
+  headers.set("content-length", String(length));
+  if (head) {
+    void res.body.cancel();
+    return new Response(null, { status: 206, headers });
+  }
+  return new Response(sized(slice(res.body, r.start, r.end), length), { status: 206, headers });
+}
+
 export async function handle(request: Request, env: Env, ctx?: Waiter): Promise<Response> {
   const url = new URL(request.url);
   if (url.protocol === "http:") {
@@ -140,6 +233,7 @@ export async function handle(request: Request, env: Env, ctx?: Waiter): Promise<
   // The region pages are served as / only.
   if (url.pathname.startsWith("/r/")) return env.ASSETS.fetch(new Request(new URL("/r/-", url), { method: request.method }));
   if (url.pathname === "/" && (request.method === "GET" || request.method === "HEAD")) return appPage(request, env, url);
+  if (MEDIA.test(url.pathname) && (request.method === "GET" || request.method === "HEAD")) return mediaFile(request, env, url);
   let res = permanent(await env.ASSETS.fetch(request), request.method);
   if (CITY_PAGE.test(url.pathname) && request.method === "GET") res = await cityPage(request, env, res);
   // Open data stays open to other sites' browser code (as dist/_headers says), also when the file passes through here.

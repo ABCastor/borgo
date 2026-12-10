@@ -225,3 +225,13 @@ test("only the listed docs are published, and every one exists", () => {
   for (const f of PUBLIC_DOCS) assert.ok(existsSync(join(dist, "docs", f)), `docs/${f} not published`);
   assert.ok(manifest.files.filter((f) => f.startsWith("docs/")).length === PUBLIC_DOCS.length);
 });
+
+test("the film page: its next step is the app's ink button, and nothing paints a box behind the video", () => {
+  const page = read("film/index.html");
+  assert.match(page, /<a class="ink-btn" href="\.\.\/">Compare your cities<\/a>/);
+  assert.doesNotMatch(page, /class="pill-btn"[^>]*>Compare your cities/);
+  const css = readFileSync(join(ROOT, "src/site/site.css"), "utf8");
+  const rule = css.match(/\.film-doc \.film-video \{([^}]*)\}/)![1]!;
+  assert.doesNotMatch(rule, /background:\s*(#000|black|rgb\(0)/);
+  assert.doesNotMatch(readFileSync(join(ROOT, "src/ui/controls.css"), "utf8").match(/\.film-dialog video \{([^}]*)\}/)![1]!, /background:\s*(#000|black)/);
+});

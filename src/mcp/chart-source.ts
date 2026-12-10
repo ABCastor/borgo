@@ -1,4 +1,5 @@
-// The code and the look the MCP App view carries, read from the sources: src/agent/chart.ts, share-link.ts and the
+// The code and the look the MCP App view carries, read from the sources: src/agent/chart.ts, share-link.ts,
+// coverage-words.ts and the
 // view's own modules (src/mcp/view-draw.ts, view-client.ts) with their types stripped and their imports of one another
 // removed, since they run as one script in the host's iframe; the world map's land and monthly highs, packed; the CSS
 // built from the site's stylesheets (view-style.ts) and the site's fonts.
@@ -56,7 +57,7 @@ export const literal = (v: unknown) => JSON.stringify(v).replace(/</g, "\\u003c"
 export function chartSource(): string {
   const map = JSON.parse(readFileSync(join(ROOT, "public/data/map.json"), "utf8")) as WorldMap;
   const packed = { ...packedMap(map), digits: HIGH_DIGITS, floor: HIGH_FLOOR, source: `Land: ${map.sources.find((s) => s.id === "natural-earth")?.period ?? "Natural Earth"}, public domain; monthly highs: NASA POWER (MERRA-2), ${map.sources.find((s) => s.id === "nasa-power")?.period ?? ""}` };
-  return strip("src/agent/chart.ts") + "\n" + strip("src/agent/share-link.ts") + `\nconst BORGO_MAP = ${literal(packed)};`;
+  return strip("src/agent/chart.ts") + "\n" + strip("src/agent/share-link.ts") + "\n" + strip("src/agent/coverage-words.ts") + `\nconst BORGO_MAP = ${literal(packed)};`;
 }
 
 /** The view's own program: what it draws (view-draw.ts), then how it talks to the host (view-client.ts). */

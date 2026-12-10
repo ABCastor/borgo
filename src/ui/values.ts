@@ -5,7 +5,7 @@ import type { Profile } from "../core/types.ts";
 import { niceTestsShort, rangeButton } from "./cards.ts";
 import { html, type Raw } from "./dom.ts";
 import { CLOSE } from "./results.ts";
-import { passportOptions, problemsFor } from "./top.ts";
+import { passportOptions, problemsFor, regionName } from "./top.ts";
 import { CURRENCIES, money } from "./format.ts";
 import { shortLabel } from "./glance.ts";
 import { PRESETS, type AppState } from "./state.ts";
@@ -177,9 +177,13 @@ function eligibility(s: AppState): Raw {
   return html`<section class="elig" aria-labelledby="elig-h">
     <div class="elig-head"><h3 class="val-n" id="elig-h">Right to live and work</h3><button class="must ${must ? "is-on" : ""}" data-act="toggle-breaker" data-id="right_to_live" aria-pressed="${must}" title="Rule out a city where someone moving would need to apply for a visa or permit">Required: rule out cities that fail</button></div>
     <ul class="elig-people">${people.map(
-      (x, i) => html`<li><label for="e${i}-pass">${x.label || "Someone"}</label><select id="e${i}-pass" data-person="${i}" data-field="citizenship"><option value="">Passport not given</option>${passportOptions(x.citizenships[0] ?? "")}</select>${i > 0 ? html`<button class="chip-x" data-act="remove-person" data-i="${i}" aria-label="Remove ${x.label || "this person"}">×</button>` : ""}</li>`,
+      // Once a person has a passport, all of theirs are listed (a select shows only one, and offered "Passport not
+      // given" beside them); the picker is for the first passport only, and Who is moving edits the rest.
+      (x, i) => html`<li>${x.citizenships.length
+        ? html`<span class="elig-who">${x.label || "Someone"}</span><span class="elig-pass">${x.citizenships.map(regionName).join(", ")}</span>`
+        : html`<label for="e${i}-pass">${x.label || "Someone"}</label><select id="e${i}-pass" data-person="${i}" data-field="citizenship"><option value="">Passport not given</option>${passportOptions("")}</select>`}${i > 0 ? html`<button class="chip-x" data-act="remove-person" data-i="${i}" aria-label="Remove ${x.label || "this person"}">×</button>` : ""}</li>`,
     )}</ul>
-    <p class="vs-lede">Rule out cities that fail: everyone must already be allowed. Entry difficulty is a rough guide, not legal advice. <button class="link" data-act="household">${(p.household[0]?.citizenships.length ?? 0) > 1 || p.household.some((h) => h.permits?.length) ? "Edit passports and rights" : "Add another passport or right"}</button>${p.household.length > 1 ? "" : html` · <button class="link" data-act="household">Add someone</button>`}</p>
+    <p class="vs-lede">Rule out cities that fail: everyone must already be allowed. Entry difficulty is a rough guide, not legal advice. <button class="link" data-act="household">${p.household.some((h) => h.citizenships.length || h.permits?.length) ? "Edit passports and rights" : "Add a passport or other right"}</button>${p.household.length > 1 ? "" : html` · <button class="link" data-act="household">Add someone</button>`}</p>
   </section>`;
 }
 

@@ -11,6 +11,7 @@ import { regionOf, type RegionId } from "../core/visit-region.ts";
 import { buildProfile, type QueryArgs } from "./profile.ts";
 import { dsInfo, REPORT_VERSION } from "./report.ts";
 import { findCity } from "./cities.ts";
+import { coverageLine, ON_DEMAND } from "./coverage-words.ts";
 
 export interface Measure {
   metric?: string;
@@ -216,14 +217,14 @@ export function rankCities(data: Dataset, args: RankArgs) {
     definition: args.criterion === "nice_days" ? profile.prefs.comfort : null,
     dataset: dsInfo(data), order: args.order ?? "desc", rows: shown, link,
     coverage: { known: data.cities.length, candidates: candidates.length, matched: rows.length, returned: shown.length, missing: missingIds.length, missingIds, filterUnknown: filterUnknownIds.length, filterUnknownIds, excluded: excludedIds.length },
-    notes: ["Known cities only, not a worldwide census. Missing figures never become zero. Range bounds are inclusive; missing filter figures and unknown rights do not pass.", "Geographic regions use Borgo's five country groups; subdivision is an exact ISO subdivision code. Population comes from city metadata; places without it do not pass population filters.", ...(args.score ? ["Overall scores may be provisional with missing lines. Check each row's coverage and must-pass notes."] : []), ...assumptions.filter((s) => args.score || (args.criterion === "after_tax_rent" ? !/^No monthly spending|Nice days|Weights are/.test(s) : args.criterion === "nice_days" ? /^Nice days/.test(s) : args.metric ? /^Amounts are/.test(s) : true))],
+    notes: [`Ranks every city in Borgo's data so far (published, plus any fetched here). ${ON_DEMAND} Missing figures never become zero. Range bounds are inclusive; missing filter figures and unknown rights do not pass.`, "Geographic regions use Borgo's five country groups; subdivision is an exact ISO subdivision code. Population comes from city metadata; places without it do not pass population filters.", ...(args.score ? ["Overall scores may be provisional with missing lines. Check each row's coverage and must-pass notes."] : []), ...assumptions.filter((s) => args.score || (args.criterion === "after_tax_rent" ? !/^No monthly spending|Nice days|Weights are/.test(s) : args.criterion === "nice_days" ? /^Nice days/.test(s) : args.metric ? /^Amounts are/.test(s) : true))],
   };
 }
 export type Ranking = ReturnType<typeof rankCities>;
 const cell = (s: string) => s.replace(/\|/g, "\\|").replace(/[\r\n]/g, " ");
 export function rankingMarkdown(r: Ranking): string {
   const c = r.coverage;
-  return `## ${r.label}\n\n${c.matched} match from ${c.candidates} candidates (${c.known} known cities); ${c.missing} lack the ranking figure; ${c.filterUnknown} cannot pass an unknown filter. Showing ${c.returned}.\n\n` +
+  return `## ${r.label}\n\n${coverageLine(c)}\n\n` +
     
     `| # | City | Value | Unit | Source and year |\n|---:|---|---:|---|---|\n` + r.rows.map((x) => `| ${x.rank} | ${cell(x.name)} (${x.country}) | ${x.value.toLocaleString("en-GB", { maximumFractionDigits: Math.abs(x.value) >= 100 ? 0 : 1 })} | ${cell(x.unit)} | ${x.sources.map((s) => `${cell(s.label.split(":")[0]!)} [${cell(s.id)}]${/^https?:\/\//.test(s.url) ? `(${s.url.replace(/\s/g, "%20").replace(/\)/g, "%29")})` : ""}, ${cell(s.year ?? "period not recorded")}${s.level && !["city", "metro"].includes(s.level) ? `, ${s.level} level` : ""}`).join("; ")} |`).join("\n") +
     `\n\n[Open these cities in Borgo](${r.link})\n\n` + [...r.notes, ...r.rows.flatMap((x) => x.notes.map((n) => `${x.name}: ${n}`))].map((n) => `- ${n}`).join("\n");

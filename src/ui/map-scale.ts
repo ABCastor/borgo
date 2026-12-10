@@ -20,3 +20,12 @@ export const MAP_RAMP = {
   light: [[0xfa, 0xe0, 0x8a], [0x8e, 0xb0, 0x45], [0x0b, 0x5d, 0x2a]],
   dark: [[0x60, 0x51, 0x20], [0x6f, 0x98, 0x3d], [0x79, 0xdf, 0x83]],
 } as const;
+/**
+ * The span a lens's colours stretch over. The right to live is a share of the household (0, a half, 1), not a spread:
+ * its scale is fixed at 0 to 100%, or a screen almost all allowed (or almost all not) would collapse its percentiles to
+ * one value and paint every tile the same middle colour. Every other lens stretches over the visible spread.
+ */
+export function lensSpan(lens: string, values: number[]): [number, number] | null {
+  if (lens === "right_to_live") return values.some(Number.isFinite) ? [0, 1] : null;
+  return stretchScale(values);
+}
