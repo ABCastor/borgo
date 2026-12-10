@@ -56,9 +56,12 @@ test("a comparison's title, H1 and opening answer 'A vs B' and 'cost of living A
 });
 
 test("a city without an open rent figure is said to have none, and the description never sets a rent beside nothing", () => {
-  const c = compareFacts(data, "athens-gr", "malaga-es", pairs);
-  const m = meta(read("compare/athens-gr-vs-malaga-es/index.html"));
-  assert.ok(c.intent.b.rent !== null, "Málaga has the SERPAVI rent");
+  // Athens against a city that has an official rent (Athens vs Málaga before brief XXI kept only searched pairs).
+  const other = pairs.filter((p) => p.includes("athens-gr")).map((p) => p.find((id) => id !== "athens-gr")!).find((id) => compareFacts(data, "athens-gr", id, pairs).intent.b.rent !== null)!;
+  assert.ok(other, "a kept pair of Athens with a city that has an open rent");
+  const c = compareFacts(data, "athens-gr", other, pairs);
+  const m = meta(read(`compare/${["athens-gr", other].sort().join("-vs-")}/index.html`));
+  assert.ok(c.intent.b.rent !== null, `${other} has an open rent`);
   assert.equal(c.intent.a.rent, null);
   assert.match(m.lede, /Athens has no open rent figure yet/);
   assert.ok(!/rent/i.test(m.description), m.description);
@@ -155,4 +158,57 @@ test("an unchanged page keeps its earlier lastmod on the next build", async () =
   } finally {
     rmSync(again, { recursive: true, force: true });
   }
+});
+
+test("a new dataset build that changes nothing on a page moves no lastmod, and the page dates its figures by its own day", async () => {
+  // Brief XXI: a fix to Greek law (3ab240f) moved all 429 lastmods, because every page printed the dataset's build day.
+  const again = mkdtempSync(join(tmpdir(), "borgo-intent-3-"));
+  try {
+    writeFileSync(join(again, "index.html"), APP);
+    cpSync(join(ROOT, "public/data"), join(again, "data"), { recursive: true });
+    const earlier = Object.fromEntries(Object.entries(manifest.dates).map(([p, d]) => [p, { ...d, lastmod: "2026-11-01" }]));
+    const m2 = await prerender(again, { ...data, version: "2099-01-01" }, { dates: earlier, today: "2026-11-20" });
+    const moved = Object.keys(m2.dates).filter((p) => p !== "/" && m2.dates[p]!.lastmod !== "2026-11-01");
+    assert.deepEqual(moved, [], "pages whose content did not change keep their day");
+    const page = readFileSync(join(again, "city/turin-it/index.html"), "utf8");
+    assert.doesNotMatch(page, /2099-01-01/);
+    assert.match(page, /figures as of 2026-11-01/);
+    assert.match(page, /"dateModified":"2026-11-01"/);
+    assert.match(readFileSync(join(again, "city/turin-it/index.md"), "utf8"), /Figures as of 2026-11-01/);
+    // No placeholder is left anywhere the build writes text.
+    for (const f of ["llms.txt", "llms-full.txt", "sitemap.xml", "compare/index.html", "cities/index.md"]) assert.doesNotMatch(readFileSync(join(again, f), "utf8"), /BORGO-PAGE-AS-OF/, f);
+  } finally {
+    rmSync(again, { recursive: true, force: true });
+  }
+});
+
+test("the sitemap lists only the pairs people search: every same-country pair, near and big neighbours, no far strangers", () => {
+  const keys = new Set(pairs.map(([a, b]) => `${a}|${b}`));
+  const country = new Map(data.cities.map((c) => [c.id, c.country]));
+  for (const a of data.cities) for (const b of data.cities) if (a.id < b.id && a.country === b.country) assert.ok(keys.has(`${a.id}|${b.id}`), `${a.id} and ${b.id} share a country`);
+  for (const k of ["dublin-ie|london-gb", "amsterdam-nl|berlin-de", "geneva-ch|lyon-fr", "melbourne-au|sydney-au"]) assert.ok(keys.has(k), k);
+  // Brief XXI: 366 pairs flooded the sitemap (128 "Discovered, currently not indexed"); far pairs of strangers go.
+  for (const k of ["athens-gr|malaga-es", "madrid-es|turin-it"]) assert.ok(!keys.has(k), k);
+  assert.ok(pairs.length <= 240, `${pairs.length} pairs`);
+  for (const c of data.cities) assert.ok(pairs.filter((p) => p.includes(c.id)).length >= 3, `${c.id} has at least three pairs`);
+  const locs = [...read("sitemap.xml").matchAll(/<loc>([^<]+)<\/loc>/g)].map((m) => m[1]!);
+  const compare = locs.filter((l) => /\/compare\/.+-vs-/.test(l));
+  assert.equal(compare.length, pairs.length);
+  assert.ok(compare.every((l) => country.has(l.split("/compare/")[1]!.split("-vs-")[0]!)), "each listed pair is built");
+});
+
+test("a city page says how it compares with its own ranks, each with links to the two cities nearest on that figure", () => {
+  const page = read("city/dublin-ie/index.html");
+  const at = page.indexOf("<h2>How Dublin compares</h2>");
+  assert.ok(at > 0);
+  const part = page.slice(at, page.indexOf("<h2>", at + 10));
+  assert.match(part, /rents for about €[\d,]+ a month: (tied with \d+ other cit(y|ies) for )?the (\d+(st|nd|rd|th) )?(highest|lowest) of \d+ cities\./);
+  assert.match(part, /nice days a year: (tied with \d+ other cit(y|ies) for )?the (\d+(st|nd|rd|th) )?(most|fewest) of \d+ cities\./);
+  assert.ok((part.match(/<a href="\.\.\/\.\.\/city\/[a-z-]+\/">/g) ?? []).length >= 10, "links to the nearest cities");
+  assert.doesNotMatch(part, /city\/dublin-ie\//, "never itself");
+  // Different cities, different sentences: the section is each page's own.
+  const other = read("city/lisbon-pt/index.html");
+  const op = other.slice(other.indexOf("<h2>How Lisbon compares</h2>"));
+  assert.notEqual(part.replace(/Dublin/g, "X"), op.slice(0, part.length).replace(/Lisbon/g, "X"));
+  assert.match(read("city/dublin-ie/index.md"), /^## How Dublin compares$/m);
 });

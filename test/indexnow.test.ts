@@ -85,11 +85,13 @@ test("indexnow: --dry-run sends nothing", async () => {
   assert.deepEqual(r.posts, []);
 });
 
-test("indexnow: only addresses that are new or whose lastmod moved count as changed", () => {
+test("indexnow: only addresses that are new, whose lastmod moved or that left the sitemap count as changed", () => {
   const before = `<urlset><url><loc>https://x.example/</loc><lastmod>2026-11-14</lastmod></url><url><loc>https://x.example/a/</loc><lastmod>2026-11-14</lastmod></url><url><loc>https://x.example/gone/</loc><lastmod>2026-11-14</lastmod></url></urlset>`;
   const now = `<urlset><url><loc>https://x.example/</loc><lastmod>2026-11-14</lastmod></url><url><loc>https://x.example/a/</loc><lastmod>2026-11-15</lastmod></url><url><loc>https://x.example/new/</loc><lastmod>2026-11-15</lastmod></url><url><loc>https://x.example/undated/</loc></url></urlset>`;
   assert.equal(sitemapEntries(now).get("https://x.example/a/"), "2026-11-15");
-  assert.deepEqual(changedUrls(now, before), ["https://x.example/a/", "https://x.example/new/", "https://x.example/undated/"]);
+  // A page gone from the sitemap goes too (IndexNow takes added, updated and deleted URLs, indexnow.org/faq): a
+  // comparison pair pruned in brief XXI now redirects, and engines should learn it soon.
+  assert.deepEqual(changedUrls(now, before), ["https://x.example/a/", "https://x.example/new/", "https://x.example/undated/", "https://x.example/gone/"]);
   assert.deepEqual(changedUrls(before, before), []);
   assert.deepEqual(changedUrls(now, ""), sitemapUrls(now));
 });

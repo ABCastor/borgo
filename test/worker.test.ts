@@ -12,6 +12,7 @@ const env: Env = {
       if (pathname === "/cities") return new Response(null, { status: 307, headers: { location: `${origin}/cities/` } });
       if (pathname === "/index.html") return new Response(null, { status: 307, headers: { location: "/" } });
       if (pathname === "/nope/") return new Response("not found", { status: 404 });
+      if (pathname.startsWith("/compare/") && pathname !== "/compare/" && !pathname.startsWith("/compare/dublin-ie-vs-london-gb")) return new Response("not found", { status: 404 });
       if (pathname.startsWith("/api/")) return new Response("{}", { status: 200, headers: { "content-type": "application/json" } });
       return new Response("<!doctype html>", { status: 200, headers: { "content-type": "text/html" } });
     },
@@ -93,4 +94,16 @@ test("media: the whole file says it takes ranges; an unsatisfiable range is 416;
   assert.equal(head.headers.get("content-length"), "100");
   assert.equal(await head.text(), "");
   assert.equal((await handle(new Request("https://borgo.abcastor.com/media/none.mp4", { headers: { range: "bytes=0-1" } }), media)).status, 404);
+});
+
+test("a comparison without its own page (a pruned pair) moves for good to the app with both cities in it", async () => {
+  const gone = await handle(new Request("https://borgo.abcastor.com/compare/athens-gr-vs-malaga-es/"), env);
+  assert.equal(gone.status, 301);
+  assert.equal(gone.headers.get("location"), "https://borgo.abcastor.com/?cities=athens-gr,malaga-es");
+  const twin = await handle(new Request("https://borgo.abcastor.com/compare/athens-gr-vs-malaga-es/index.md"), env);
+  assert.equal(twin.status, 301, "its markdown twin too");
+  // A pair with a page, the hub, and anything that is not a pair are left alone.
+  assert.equal((await handle(new Request("https://borgo.abcastor.com/compare/dublin-ie-vs-london-gb/"), env)).status, 200);
+  assert.equal((await handle(new Request("https://borgo.abcastor.com/compare/"), env)).status, 200);
+  assert.equal((await handle(new Request("https://borgo.abcastor.com/compare/nothing-here/"), env)).status, 404);
 });

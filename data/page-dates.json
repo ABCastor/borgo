@@ -1,1702 +1,1122 @@
 {
  "/": {
-  "hash": "a1aaf37a28b5839e",
+  "hash": "39d4eb69ea24d950",
   "lastmod": "2026-12-10"
  },
  "/cities/": {
-  "hash": "2448c9c71cb6a3e1",
+  "hash": "57448278d4da3c0d",
   "lastmod": "2026-12-10"
  },
  "/city/amsterdam-nl/": {
-  "hash": "41a4a042bdecb172",
+  "hash": "82895e06499cc59f",
   "lastmod": "2026-12-10"
  },
  "/city/athens-gr/": {
-  "hash": "5fef53be7c0d2df9",
+  "hash": "bfe4a43680d068fa",
   "lastmod": "2026-12-10"
  },
  "/city/austin-us/": {
-  "hash": "a9b4fca35d2d72e6",
+  "hash": "7236f96f9f89e539",
   "lastmod": "2026-12-10"
  },
  "/city/barcelona-es/": {
-  "hash": "903bd1a6729507f8",
+  "hash": "8c9b511199a99f06",
   "lastmod": "2026-12-10"
  },
  "/city/berlin-de/": {
-  "hash": "bfed3fb2382e6e36",
+  "hash": "1b6b9f98ecabd4ae",
   "lastmod": "2026-12-10"
  },
  "/city/bologna-it/": {
-  "hash": "c44cadbde012083b",
+  "hash": "31255efe37d5ff7b",
   "lastmod": "2026-12-10"
  },
  "/city/boston-us/": {
-  "hash": "dce4ac09bae5c4a3",
+  "hash": "02803a2202f58dd9",
   "lastmod": "2026-12-10"
  },
  "/city/bristol-gb/": {
-  "hash": "0b08f875e2bda23e",
+  "hash": "a1b57d43f30df6aa",
   "lastmod": "2026-12-10"
  },
  "/city/brussels-be/": {
-  "hash": "8093cb0818aac5f1",
+  "hash": "a572689fcf0a78f6",
   "lastmod": "2026-12-10"
  },
  "/city/budapest-hu/": {
-  "hash": "b22a59772e4ea48a",
+  "hash": "110bf313f5b716fa",
   "lastmod": "2026-12-10"
  },
  "/city/cambridge-gb/": {
-  "hash": "4b642adb81fef568",
+  "hash": "c507e62dad5a40ca",
   "lastmod": "2026-12-10"
  },
  "/city/chicago-us/": {
-  "hash": "7052636f2c4dfc9f",
+  "hash": "116dc689236db6d1",
   "lastmod": "2026-12-10"
  },
  "/city/copenhagen-dk/": {
-  "hash": "97c33fdcf42216d6",
+  "hash": "f84754ef6fb13e9b",
   "lastmod": "2026-12-10"
  },
  "/city/cork-ie/": {
-  "hash": "d184e4fd48a19535",
+  "hash": "bf973f04ec4b2d9f",
   "lastmod": "2026-12-10"
  },
  "/city/denver-us/": {
-  "hash": "c9dbec70c9f6812c",
+  "hash": "3eb5f0f9a09d8afa",
   "lastmod": "2026-12-10"
  },
  "/city/dubai-ae/": {
-  "hash": "9ae27d23d61b9bd8",
+  "hash": "a43b09c4e987f12c",
   "lastmod": "2026-12-10"
  },
  "/city/dublin-ie/": {
-  "hash": "5ad56d3ed5dd9f42",
+  "hash": "fc63cadc0cb53b03",
   "lastmod": "2026-12-10"
  },
  "/city/edinburgh-gb/": {
-  "hash": "4b20b680946de79e",
+  "hash": "a1a9f3b1e0dc414a",
   "lastmod": "2026-12-10"
  },
  "/city/florence-it/": {
-  "hash": "b0c50715322f3107",
+  "hash": "f1e173f9c3a0ae2a",
   "lastmod": "2026-12-10"
  },
  "/city/geneva-ch/": {
-  "hash": "616af8f4cb09dc94",
+  "hash": "0054e82ca386f2ac",
   "lastmod": "2026-12-10"
  },
  "/city/hamburg-de/": {
-  "hash": "0e69d79f80a5b03c",
+  "hash": "a4bb10861cbd1041",
   "lastmod": "2026-12-10"
  },
  "/city/helsinki-fi/": {
-  "hash": "88026278aa5fc855",
+  "hash": "d2845f9b409a82d7",
   "lastmod": "2026-12-10"
  },
  "/city/krakow-pl/": {
-  "hash": "6b7d16d5ca9a22ef",
+  "hash": "899a420e2ec047aa",
   "lastmod": "2026-12-10"
  },
  "/city/lisbon-pt/": {
-  "hash": "851c2af3f2319551",
+  "hash": "1e74c387b687b70a",
   "lastmod": "2026-12-10"
  },
  "/city/london-gb/": {
-  "hash": "ecbb2c03e0814b29",
+  "hash": "69ae68a00faa749c",
   "lastmod": "2026-12-10"
  },
  "/city/los-angeles-us/": {
-  "hash": "fb3289a3b168b566",
+  "hash": "aa2a8a3c80d9e1db",
   "lastmod": "2026-12-10"
  },
  "/city/lyon-fr/": {
-  "hash": "917f7a69119d1ed6",
+  "hash": "d9989c1b4bb88aef",
   "lastmod": "2026-12-10"
  },
  "/city/madrid-es/": {
-  "hash": "722fe9e46ae91771",
+  "hash": "e30344d814615067",
   "lastmod": "2026-12-10"
  },
  "/city/malaga-es/": {
-  "hash": "26199d77a1438eaa",
+  "hash": "25a1630c204f70fd",
   "lastmod": "2026-12-10"
  },
  "/city/manchester-gb/": {
-  "hash": "4480f10f9e5865fd",
+  "hash": "8282240a0a6342d0",
   "lastmod": "2026-12-10"
  },
  "/city/melbourne-au/": {
-  "hash": "29d546545ce86010",
+  "hash": "9c80b8f59ff31192",
   "lastmod": "2026-12-10"
  },
  "/city/miami-us/": {
-  "hash": "cb4bade5ed7557cc",
+  "hash": "a2c6cdc960d9e13b",
   "lastmod": "2026-12-10"
  },
  "/city/milan-it/": {
-  "hash": "bed033214c835859",
+  "hash": "b0c2cf99245ef5f8",
   "lastmod": "2026-12-10"
  },
  "/city/montreal-ca/": {
-  "hash": "be86e3b55654ebe3",
+  "hash": "3c7077d4ddf52b34",
   "lastmod": "2026-12-10"
  },
  "/city/munich-de/": {
-  "hash": "fecd77501555e23d",
+  "hash": "d1c224981cd49af0",
   "lastmod": "2026-12-10"
  },
  "/city/naples-it/": {
-  "hash": "d1888ad1916411a1",
+  "hash": "4cb0b3719638f78c",
   "lastmod": "2026-12-10"
  },
  "/city/new-york-us/": {
-  "hash": "4f0572e6cfd61c8e",
+  "hash": "80611bfe2f6b14a3",
   "lastmod": "2026-12-10"
  },
  "/city/oslo-no/": {
-  "hash": "37c2e07b925b5b1e",
+  "hash": "f911c96df58c17c2",
   "lastmod": "2026-12-10"
  },
  "/city/paris-fr/": {
-  "hash": "26cded9dcf318bbd",
+  "hash": "8ab82a7921b14556",
   "lastmod": "2026-12-10"
  },
  "/city/porto-pt/": {
-  "hash": "673b3a398da1b7ba",
+  "hash": "f2246339465564ce",
   "lastmod": "2026-12-10"
  },
  "/city/prague-cz/": {
-  "hash": "69fd731b2315c53f",
+  "hash": "287385a17e1ec3ea",
   "lastmod": "2026-12-10"
  },
  "/city/rome-it/": {
-  "hash": "ce96f10a96a9e404",
+  "hash": "fb79b03932942d3b",
   "lastmod": "2026-12-10"
  },
  "/city/rotterdam-nl/": {
-  "hash": "bb1713614fe5bf92",
+  "hash": "edccd2fce7ee3199",
   "lastmod": "2026-12-10"
  },
  "/city/san-francisco-us/": {
-  "hash": "ca5d32af1ac4aada",
+  "hash": "a47547a858b51db0",
   "lastmod": "2026-12-10"
  },
  "/city/seattle-us/": {
-  "hash": "a6d1746cb6060f87",
+  "hash": "555e3a73c7e8fd95",
   "lastmod": "2026-12-10"
  },
  "/city/singapore-sg/": {
-  "hash": "85a9935eb43365cc",
+  "hash": "f79d76058f029505",
   "lastmod": "2026-12-10"
  },
  "/city/stockholm-se/": {
-  "hash": "5c83fc2afc1ab5c8",
+  "hash": "a159da10c71d80c5",
   "lastmod": "2026-12-10"
  },
  "/city/sydney-au/": {
-  "hash": "2fcfbfb8e1e5ceca",
+  "hash": "14eee4240efd9445",
   "lastmod": "2026-12-10"
  },
  "/city/tallinn-ee/": {
-  "hash": "8efa0f3052032829",
+  "hash": "1475a8d6a7754e4e",
   "lastmod": "2026-12-10"
  },
  "/city/tokyo-jp/": {
-  "hash": "c7aa9c57bcd17f50",
+  "hash": "bdfc65c413b22b5e",
   "lastmod": "2026-12-10"
  },
  "/city/toronto-ca/": {
-  "hash": "dcb82811fac7369b",
+  "hash": "cbbdc6ef21883875",
   "lastmod": "2026-12-10"
  },
  "/city/turin-it/": {
-  "hash": "1c3977c039ab5def",
+  "hash": "13652d1881d1a0f6",
   "lastmod": "2026-12-10"
  },
  "/city/valencia-es/": {
-  "hash": "d4ae613ac54dd3bb",
+  "hash": "c35d9f350f98cb14",
   "lastmod": "2026-12-10"
  },
  "/city/vancouver-ca/": {
-  "hash": "bdc580a550922a3b",
+  "hash": "4559b6da8ee5e64c",
   "lastmod": "2026-12-10"
  },
  "/city/vienna-at/": {
-  "hash": "42bdf0bb41cadb91",
+  "hash": "5cf09ff51a95b944",
   "lastmod": "2026-12-10"
  },
  "/city/warsaw-pl/": {
-  "hash": "629ec8c3b9442bcf",
+  "hash": "1d8833647f654add",
   "lastmod": "2026-12-10"
  },
  "/city/zurich-ch/": {
-  "hash": "6428c790b3826791",
+  "hash": "f454110af6a7c630",
   "lastmod": "2026-12-10"
  },
  "/compare/": {
-  "hash": "6053512d21274a51",
-  "lastmod": "2026-12-10"
- },
- "/compare/amsterdam-nl-vs-athens-gr/": {
-  "hash": "c84df353fef535d2",
+  "hash": "b8daff70a9db1883",
   "lastmod": "2026-12-10"
  },
  "/compare/amsterdam-nl-vs-berlin-de/": {
-  "hash": "cedea5a3e5e50f19",
+  "hash": "8e8127c0f67656d3",
   "lastmod": "2026-12-10"
  },
  "/compare/amsterdam-nl-vs-brussels-be/": {
-  "hash": "e35d0d4baeaa4465",
+  "hash": "4c0fa6a465b72b17",
   "lastmod": "2026-12-10"
  },
  "/compare/amsterdam-nl-vs-cambridge-gb/": {
-  "hash": "0a3687c483d1e815",
-  "lastmod": "2026-12-10"
- },
- "/compare/amsterdam-nl-vs-copenhagen-dk/": {
-  "hash": "c87531f2465843d6",
+  "hash": "d25b096f8cab21d1",
   "lastmod": "2026-12-10"
  },
  "/compare/amsterdam-nl-vs-hamburg-de/": {
-  "hash": "239ad33730dee4af",
-  "lastmod": "2026-12-10"
- },
- "/compare/amsterdam-nl-vs-helsinki-fi/": {
-  "hash": "4c5a5de388b35880",
-  "lastmod": "2026-12-10"
- },
- "/compare/amsterdam-nl-vs-krakow-pl/": {
-  "hash": "77bb55d6882ba4f7",
+  "hash": "a6ce7a6b151a61e0",
   "lastmod": "2026-12-10"
  },
  "/compare/amsterdam-nl-vs-london-gb/": {
-  "hash": "05a37f6cef517809",
-  "lastmod": "2026-12-10"
- },
- "/compare/amsterdam-nl-vs-madrid-es/": {
-  "hash": "543bca51ad894302",
-  "lastmod": "2026-12-10"
- },
- "/compare/amsterdam-nl-vs-rome-it/": {
-  "hash": "811a69cf0cbba71e",
+  "hash": "2965d3e164602994",
   "lastmod": "2026-12-10"
  },
  "/compare/amsterdam-nl-vs-rotterdam-nl/": {
-  "hash": "1d8a11b6a4922c85",
-  "lastmod": "2026-12-10"
- },
- "/compare/amsterdam-nl-vs-valencia-es/": {
-  "hash": "8ff3a46fecc8acc7",
-  "lastmod": "2026-12-10"
- },
- "/compare/athens-gr-vs-bologna-it/": {
-  "hash": "8c5216150565a4a0",
+  "hash": "6942350d6c361b1c",
   "lastmod": "2026-12-10"
  },
  "/compare/athens-gr-vs-budapest-hu/": {
-  "hash": "c3f60bb0f2cc95c3",
+  "hash": "8ded10fa415806f6",
   "lastmod": "2026-12-10"
  },
  "/compare/athens-gr-vs-dubai-ae/": {
-  "hash": "b15eec49e6df68d3",
-  "lastmod": "2026-12-10"
- },
- "/compare/athens-gr-vs-florence-it/": {
-  "hash": "214d310fb7b281b0",
-  "lastmod": "2026-12-10"
- },
- "/compare/athens-gr-vs-helsinki-fi/": {
-  "hash": "8020c72e93c29193",
-  "lastmod": "2026-12-10"
- },
- "/compare/athens-gr-vs-malaga-es/": {
-  "hash": "bda1a757af742306",
-  "lastmod": "2026-12-10"
- },
- "/compare/athens-gr-vs-munich-de/": {
-  "hash": "3be1ef1dd79f4fa0",
+  "hash": "e522fd2c17f4744e",
   "lastmod": "2026-12-10"
  },
  "/compare/athens-gr-vs-naples-it/": {
-  "hash": "75d2f325e7332c5b",
+  "hash": "67b79478539b9d41",
   "lastmod": "2026-12-10"
  },
  "/compare/athens-gr-vs-rome-it/": {
-  "hash": "a23afe71640a4f20",
-  "lastmod": "2026-12-10"
- },
- "/compare/athens-gr-vs-singapore-sg/": {
-  "hash": "6650f5e1bfb93e7b",
-  "lastmod": "2026-12-10"
- },
- "/compare/athens-gr-vs-vienna-at/": {
-  "hash": "cd9ca57530f7a7d4",
+  "hash": "7224bdd4c1e98618",
   "lastmod": "2026-12-10"
  },
  "/compare/austin-us-vs-boston-us/": {
-  "hash": "e053c1e12507da15",
+  "hash": "cd9a8f994f2efd2c",
   "lastmod": "2026-12-10"
  },
  "/compare/austin-us-vs-chicago-us/": {
-  "hash": "29e080e62767939d",
+  "hash": "0723b3c5ea34883b",
   "lastmod": "2026-12-10"
  },
  "/compare/austin-us-vs-denver-us/": {
-  "hash": "e5c41d189388adbb",
+  "hash": "1768491a1f81e854",
   "lastmod": "2026-12-10"
  },
  "/compare/austin-us-vs-los-angeles-us/": {
-  "hash": "fd6cca6cb0137ffb",
+  "hash": "e305a4d5b7e7cf7f",
   "lastmod": "2026-12-10"
  },
  "/compare/austin-us-vs-miami-us/": {
-  "hash": "1af195c6d786a286",
+  "hash": "5feacdd417c86b12",
   "lastmod": "2026-12-10"
  },
  "/compare/austin-us-vs-new-york-us/": {
-  "hash": "b9a81956ccf9f4f2",
+  "hash": "c5b3c5d39e7d22af",
   "lastmod": "2026-12-10"
  },
  "/compare/austin-us-vs-san-francisco-us/": {
-  "hash": "681d841ded4b037d",
+  "hash": "0197596736e0b07a",
   "lastmod": "2026-12-10"
  },
  "/compare/austin-us-vs-seattle-us/": {
-  "hash": "612d64d7f41ea1d7",
-  "lastmod": "2026-12-10"
- },
- "/compare/austin-us-vs-toronto-ca/": {
-  "hash": "3632aa9c6b017b2f",
-  "lastmod": "2026-12-10"
- },
- "/compare/barcelona-es-vs-budapest-hu/": {
-  "hash": "a9e2fbe38ee864a4",
-  "lastmod": "2026-12-10"
- },
- "/compare/barcelona-es-vs-geneva-ch/": {
-  "hash": "9043f0da61e519fb",
-  "lastmod": "2026-12-10"
- },
- "/compare/barcelona-es-vs-lisbon-pt/": {
-  "hash": "e15be1ffd6be07da",
+  "hash": "21f1f85a2a037f7b",
   "lastmod": "2026-12-10"
  },
  "/compare/barcelona-es-vs-london-gb/": {
-  "hash": "ad29617c5b6363a2",
+  "hash": "bfa60a8ddfe6fc6b",
   "lastmod": "2026-12-10"
  },
  "/compare/barcelona-es-vs-lyon-fr/": {
-  "hash": "8e549ebaf429d27e",
+  "hash": "250a0aaad2dfc0a3",
   "lastmod": "2026-12-10"
  },
  "/compare/barcelona-es-vs-madrid-es/": {
-  "hash": "02a4a04c30d2fb31",
+  "hash": "64266d1e2d8e0270",
   "lastmod": "2026-12-10"
  },
  "/compare/barcelona-es-vs-malaga-es/": {
-  "hash": "6c74f8581c1da5d4",
-  "lastmod": "2026-12-10"
- },
- "/compare/barcelona-es-vs-munich-de/": {
-  "hash": "a599e61a3cfda980",
-  "lastmod": "2026-12-10"
- },
- "/compare/barcelona-es-vs-paris-fr/": {
-  "hash": "3d94c13df0ff8752",
-  "lastmod": "2026-12-10"
- },
- "/compare/barcelona-es-vs-porto-pt/": {
-  "hash": "159970307143feb6",
+  "hash": "b57c25ce842893b5",
   "lastmod": "2026-12-10"
  },
  "/compare/barcelona-es-vs-rome-it/": {
-  "hash": "c8ae3c57a53e1a8c",
-  "lastmod": "2026-12-10"
- },
- "/compare/barcelona-es-vs-stockholm-se/": {
-  "hash": "d9838cbe2f6401d8",
+  "hash": "9ff9285eb8e32989",
   "lastmod": "2026-12-10"
  },
  "/compare/barcelona-es-vs-turin-it/": {
-  "hash": "738d81a0c159022b",
+  "hash": "e4126e434aca5997",
   "lastmod": "2026-12-10"
  },
  "/compare/barcelona-es-vs-valencia-es/": {
-  "hash": "82d967a286183123",
-  "lastmod": "2026-12-10"
- },
- "/compare/barcelona-es-vs-vienna-at/": {
-  "hash": "4214839b157154d7",
-  "lastmod": "2026-12-10"
- },
- "/compare/barcelona-es-vs-warsaw-pl/": {
-  "hash": "f2b924b1a0b7b315",
+  "hash": "9ee2f62e45b04949",
   "lastmod": "2026-12-10"
  },
  "/compare/berlin-de-vs-bologna-it/": {
-  "hash": "e94f701da882e60c",
+  "hash": "2e64955d6bfb469e",
   "lastmod": "2026-12-10"
  },
  "/compare/berlin-de-vs-bristol-gb/": {
-  "hash": "06b44d055bc06523",
+  "hash": "42dee45506277e6f",
   "lastmod": "2026-12-10"
  },
  "/compare/berlin-de-vs-brussels-be/": {
-  "hash": "96f5fa61303d5c68",
+  "hash": "8ddf0303191767b1",
   "lastmod": "2026-12-10"
  },
  "/compare/berlin-de-vs-budapest-hu/": {
-  "hash": "33c47ed764111ce5",
+  "hash": "00b6148113d2d0cb",
   "lastmod": "2026-12-10"
  },
  "/compare/berlin-de-vs-cambridge-gb/": {
-  "hash": "090fabbcfde2df3e",
+  "hash": "92a57a2e4fab6b04",
   "lastmod": "2026-12-10"
  },
  "/compare/berlin-de-vs-copenhagen-dk/": {
-  "hash": "98f2f3f56408f395",
+  "hash": "7e76231c55fe9f7a",
   "lastmod": "2026-12-10"
  },
  "/compare/berlin-de-vs-cork-ie/": {
-  "hash": "ad86f9603671a8fa",
+  "hash": "61853938f609b2f4",
   "lastmod": "2026-12-10"
  },
  "/compare/berlin-de-vs-dublin-ie/": {
-  "hash": "a5cd674eb25500ce",
+  "hash": "714e41883d3aa3b1",
   "lastmod": "2026-12-10"
  },
  "/compare/berlin-de-vs-edinburgh-gb/": {
-  "hash": "26ef1192531f6b2f",
+  "hash": "8b3af5b5a0abe1d5",
   "lastmod": "2026-12-10"
  },
  "/compare/berlin-de-vs-florence-it/": {
-  "hash": "11338f06728a7550",
+  "hash": "90e1b7f898b400e7",
   "lastmod": "2026-12-10"
  },
  "/compare/berlin-de-vs-geneva-ch/": {
-  "hash": "80326217ad6cfeb9",
+  "hash": "1ff4ac79508e6417",
   "lastmod": "2026-12-10"
  },
  "/compare/berlin-de-vs-hamburg-de/": {
-  "hash": "88ca38826ca54609",
+  "hash": "8391d65cc3c0a0ca",
   "lastmod": "2026-12-10"
  },
  "/compare/berlin-de-vs-helsinki-fi/": {
-  "hash": "13be465159299edd",
+  "hash": "50232a36708273ae",
   "lastmod": "2026-12-10"
  },
  "/compare/berlin-de-vs-krakow-pl/": {
-  "hash": "7583544027202c73",
+  "hash": "0ad5ee51e2174c61",
   "lastmod": "2026-12-10"
  },
  "/compare/berlin-de-vs-london-gb/": {
-  "hash": "03fa6d0e0fa264f2",
+  "hash": "b29610a9d949bceb",
   "lastmod": "2026-12-10"
  },
  "/compare/berlin-de-vs-lyon-fr/": {
-  "hash": "4174c6f2d546dd1e",
-  "lastmod": "2026-12-10"
- },
- "/compare/berlin-de-vs-madrid-es/": {
-  "hash": "16738fceb2a9ea57",
+  "hash": "be07b01c572ddfb3",
   "lastmod": "2026-12-10"
  },
  "/compare/berlin-de-vs-manchester-gb/": {
-  "hash": "cd5ee185e03d6096",
+  "hash": "2a178080d27035eb",
   "lastmod": "2026-12-10"
  },
  "/compare/berlin-de-vs-milan-it/": {
-  "hash": "615be5fd0a3c2245",
+  "hash": "ffc7e7b79336fd0c",
   "lastmod": "2026-12-10"
  },
  "/compare/berlin-de-vs-munich-de/": {
-  "hash": "81f474dab736e027",
+  "hash": "1d6750547a5dcc47",
   "lastmod": "2026-12-10"
  },
  "/compare/berlin-de-vs-naples-it/": {
-  "hash": "2f6f8242983ff5ed",
+  "hash": "4d91de98f762fb62",
   "lastmod": "2026-12-10"
  },
  "/compare/berlin-de-vs-oslo-no/": {
-  "hash": "c38f3ad7ccc8514e",
+  "hash": "f0ebeb383a8213ed",
   "lastmod": "2026-12-10"
  },
  "/compare/berlin-de-vs-paris-fr/": {
-  "hash": "366878e9bc863085",
+  "hash": "5fe5d0a6cc8a733f",
   "lastmod": "2026-12-10"
  },
  "/compare/berlin-de-vs-prague-cz/": {
-  "hash": "4d70eac51313a3a0",
+  "hash": "28364616f7703523",
   "lastmod": "2026-12-10"
  },
  "/compare/berlin-de-vs-rome-it/": {
-  "hash": "cdd4040c2078e63c",
+  "hash": "2486f2b0c5498387",
   "lastmod": "2026-12-10"
  },
  "/compare/berlin-de-vs-rotterdam-nl/": {
-  "hash": "f97784332006f363",
+  "hash": "81da2093bc69aaf0",
   "lastmod": "2026-12-10"
  },
  "/compare/berlin-de-vs-stockholm-se/": {
-  "hash": "573402b7f9832ddd",
+  "hash": "3841142444f2048d",
   "lastmod": "2026-12-10"
  },
  "/compare/berlin-de-vs-tallinn-ee/": {
-  "hash": "03d88e28b1ea2856",
+  "hash": "05ca05d83c493cae",
   "lastmod": "2026-12-10"
  },
  "/compare/berlin-de-vs-turin-it/": {
-  "hash": "2907d9fbb1f07c8d",
+  "hash": "97b55abddde92e2b",
   "lastmod": "2026-12-10"
  },
  "/compare/berlin-de-vs-vienna-at/": {
-  "hash": "2645e4d6bbdfca54",
+  "hash": "2ec6e8a6bb593236",
   "lastmod": "2026-12-10"
  },
  "/compare/berlin-de-vs-warsaw-pl/": {
-  "hash": "439b1b71e30b49be",
+  "hash": "eea6bd05967dda03",
   "lastmod": "2026-12-10"
  },
  "/compare/berlin-de-vs-zurich-ch/": {
-  "hash": "0490ae5b8f972647",
+  "hash": "8e07408c17ab63a4",
   "lastmod": "2026-12-10"
  },
  "/compare/bologna-it-vs-florence-it/": {
-  "hash": "a9d5d351c80a6448",
+  "hash": "9bba13f07b9da49c",
   "lastmod": "2026-12-10"
  },
  "/compare/bologna-it-vs-london-gb/": {
-  "hash": "87277715dc5f18dc",
-  "lastmod": "2026-12-10"
- },
- "/compare/bologna-it-vs-madrid-es/": {
-  "hash": "9ff2bb6948f06a09",
+  "hash": "e90a8342605d5d4e",
   "lastmod": "2026-12-10"
  },
  "/compare/bologna-it-vs-milan-it/": {
-  "hash": "5a021900e2e3219b",
+  "hash": "c6120c3dfbc6b0c8",
   "lastmod": "2026-12-10"
  },
  "/compare/bologna-it-vs-munich-de/": {
-  "hash": "4d85babd31afa271",
+  "hash": "647c7f58837ef32c",
   "lastmod": "2026-12-10"
  },
  "/compare/bologna-it-vs-naples-it/": {
-  "hash": "857207a0ab11ef46",
+  "hash": "9ec24cd4dc72de3c",
   "lastmod": "2026-12-10"
  },
  "/compare/bologna-it-vs-rome-it/": {
-  "hash": "d97f8d99bab7a2fb",
-  "lastmod": "2026-12-10"
- },
- "/compare/bologna-it-vs-tallinn-ee/": {
-  "hash": "89142c4026aaa349",
+  "hash": "efda9dbabc197129",
   "lastmod": "2026-12-10"
  },
  "/compare/bologna-it-vs-turin-it/": {
-  "hash": "9c992fe0a8d5ec39",
+  "hash": "abbf289fff3ab414",
   "lastmod": "2026-12-10"
  },
  "/compare/bologna-it-vs-zurich-ch/": {
-  "hash": "e605797c5245b04f",
+  "hash": "bce8f806ad2e234f",
   "lastmod": "2026-12-10"
  },
  "/compare/boston-us-vs-chicago-us/": {
-  "hash": "2912045d12125987",
+  "hash": "48d8f51894733406",
   "lastmod": "2026-12-10"
  },
  "/compare/boston-us-vs-denver-us/": {
-  "hash": "d3ace5e787d8486d",
+  "hash": "411912a4c49da3e9",
   "lastmod": "2026-12-10"
  },
  "/compare/boston-us-vs-los-angeles-us/": {
-  "hash": "b796acdbb26ec6bd",
+  "hash": "5db05e4dd44e5cf3",
   "lastmod": "2026-12-10"
  },
  "/compare/boston-us-vs-miami-us/": {
-  "hash": "abf3f378c74895fd",
+  "hash": "86e1035419dcf893",
   "lastmod": "2026-12-10"
  },
  "/compare/boston-us-vs-montreal-ca/": {
-  "hash": "1a5f073d4021bb64",
+  "hash": "fa5bcf7fa391ecb4",
   "lastmod": "2026-12-10"
  },
  "/compare/boston-us-vs-new-york-us/": {
-  "hash": "324f1953e7420948",
+  "hash": "3373b763c0c63ab9",
   "lastmod": "2026-12-10"
  },
  "/compare/boston-us-vs-san-francisco-us/": {
-  "hash": "b55729d8d4764d9a",
+  "hash": "aa84919fd87e8411",
   "lastmod": "2026-12-10"
  },
  "/compare/boston-us-vs-seattle-us/": {
-  "hash": "6490570e6b47b27d",
+  "hash": "dbd5286453798231",
   "lastmod": "2026-12-10"
  },
  "/compare/boston-us-vs-toronto-ca/": {
-  "hash": "d64f5f01277286f5",
+  "hash": "395394bf1510773f",
   "lastmod": "2026-12-10"
  },
  "/compare/bristol-gb-vs-cambridge-gb/": {
-  "hash": "7ef21b408ff808b8",
+  "hash": "0c30e84f293e1607",
   "lastmod": "2026-12-10"
  },
  "/compare/bristol-gb-vs-cork-ie/": {
-  "hash": "2eb6fab992e12427",
+  "hash": "a86b6294706b4687",
   "lastmod": "2026-12-10"
  },
  "/compare/bristol-gb-vs-dublin-ie/": {
-  "hash": "e72f430f9628a3ae",
+  "hash": "8e55b0764f77a597",
   "lastmod": "2026-12-10"
  },
  "/compare/bristol-gb-vs-edinburgh-gb/": {
-  "hash": "e1ee1b53b2283311",
-  "lastmod": "2026-12-10"
- },
- "/compare/bristol-gb-vs-lisbon-pt/": {
-  "hash": "a853b07bf9a0ae78",
+  "hash": "02d51ffec7be6314",
   "lastmod": "2026-12-10"
  },
  "/compare/bristol-gb-vs-london-gb/": {
-  "hash": "f931dbaeffc01b97",
-  "lastmod": "2026-12-10"
- },
- "/compare/bristol-gb-vs-lyon-fr/": {
-  "hash": "c646a77425612bd1",
+  "hash": "577a4c1247e01eec",
   "lastmod": "2026-12-10"
  },
  "/compare/bristol-gb-vs-madrid-es/": {
-  "hash": "8539fc0b413c0cbe",
+  "hash": "d34b0204080ba415",
   "lastmod": "2026-12-10"
  },
  "/compare/bristol-gb-vs-manchester-gb/": {
-  "hash": "1be0abf1fa04eba9",
-  "lastmod": "2026-12-10"
- },
- "/compare/bristol-gb-vs-paris-fr/": {
-  "hash": "96c1e9145ddbf73d",
-  "lastmod": "2026-12-10"
- },
- "/compare/brussels-be-vs-cambridge-gb/": {
-  "hash": "f69708b9a54f348b",
-  "lastmod": "2026-12-10"
- },
- "/compare/brussels-be-vs-dublin-ie/": {
-  "hash": "4cf4ffe81f055095",
-  "lastmod": "2026-12-10"
- },
- "/compare/brussels-be-vs-hamburg-de/": {
-  "hash": "0759b04977866af9",
+  "hash": "10f65f35c052e4ad",
   "lastmod": "2026-12-10"
  },
  "/compare/brussels-be-vs-london-gb/": {
-  "hash": "7bcaaf6e556ed770",
-  "lastmod": "2026-12-10"
- },
- "/compare/brussels-be-vs-madrid-es/": {
-  "hash": "bbc08b0588872cc7",
-  "lastmod": "2026-12-10"
- },
- "/compare/brussels-be-vs-naples-it/": {
-  "hash": "192132f7c755248d",
-  "lastmod": "2026-12-10"
- },
- "/compare/brussels-be-vs-oslo-no/": {
-  "hash": "290dd161ef7d8dc7",
+  "hash": "69a64149b9379942",
   "lastmod": "2026-12-10"
  },
  "/compare/brussels-be-vs-paris-fr/": {
-  "hash": "174791ed95e4cc34",
-  "lastmod": "2026-12-10"
- },
- "/compare/brussels-be-vs-rome-it/": {
-  "hash": "cd49104352821c58",
+  "hash": "d650726def289ae5",
   "lastmod": "2026-12-10"
  },
  "/compare/brussels-be-vs-rotterdam-nl/": {
-  "hash": "7f93c7ea6fec1889",
+  "hash": "f00c69e242aac6c1",
   "lastmod": "2026-12-10"
  },
  "/compare/budapest-hu-vs-dubai-ae/": {
-  "hash": "38dc9289df3136ca",
-  "lastmod": "2026-12-10"
- },
- "/compare/budapest-hu-vs-hamburg-de/": {
-  "hash": "a1b75d3752eb7314",
-  "lastmod": "2026-12-10"
- },
- "/compare/budapest-hu-vs-helsinki-fi/": {
-  "hash": "9f299c697bcb947b",
+  "hash": "f48132296cbf633d",
   "lastmod": "2026-12-10"
  },
  "/compare/budapest-hu-vs-krakow-pl/": {
-  "hash": "10f8fd17dc4a4650",
+  "hash": "6acef046757ecadb",
   "lastmod": "2026-12-10"
  },
  "/compare/budapest-hu-vs-london-gb/": {
-  "hash": "92aa553072bec022",
+  "hash": "39a660c83720ffa9",
   "lastmod": "2026-12-10"
  },
- "/compare/budapest-hu-vs-munich-de/": {
-  "hash": "1d902cb094d5a2c2",
-  "lastmod": "2026-12-10"
- },
- "/compare/budapest-hu-vs-paris-fr/": {
-  "hash": "9be8b3b2cf467621",
-  "lastmod": "2026-12-10"
- },
- "/compare/budapest-hu-vs-prague-cz/": {
-  "hash": "f9b17c27391d2edc",
-  "lastmod": "2026-12-10"
- },
- "/compare/budapest-hu-vs-rome-it/": {
-  "hash": "857623ac1d35f825",
-  "lastmod": "2026-12-10"
- },
- "/compare/budapest-hu-vs-stockholm-se/": {
-  "hash": "4b9074dab9011fbd",
-  "lastmod": "2026-12-10"
- },
- "/compare/budapest-hu-vs-tallinn-ee/": {
-  "hash": "9c7cc06e0135ecb7",
+ "/compare/budapest-hu-vs-naples-it/": {
+  "hash": "afc5c2ce38704c37",
   "lastmod": "2026-12-10"
  },
  "/compare/budapest-hu-vs-vienna-at/": {
-  "hash": "54c19eb305815957",
-  "lastmod": "2026-12-10"
- },
- "/compare/budapest-hu-vs-warsaw-pl/": {
-  "hash": "6f0674dc20ae3e13",
-  "lastmod": "2026-12-10"
- },
- "/compare/cambridge-gb-vs-cork-ie/": {
-  "hash": "740a56ede1879f49",
-  "lastmod": "2026-12-10"
- },
- "/compare/cambridge-gb-vs-dublin-ie/": {
-  "hash": "0c153079e9ba9490",
+  "hash": "a985c482c816a1fc",
   "lastmod": "2026-12-10"
  },
  "/compare/cambridge-gb-vs-edinburgh-gb/": {
-  "hash": "8d6da93b5ad1ea53",
-  "lastmod": "2026-12-10"
- },
- "/compare/cambridge-gb-vs-geneva-ch/": {
-  "hash": "e1be15fda256f04f",
+  "hash": "7eca9da877255f08",
   "lastmod": "2026-12-10"
  },
  "/compare/cambridge-gb-vs-london-gb/": {
-  "hash": "15e0b9ab8e0e253c",
+  "hash": "6fd76b42e4458580",
   "lastmod": "2026-12-10"
  },
  "/compare/cambridge-gb-vs-madrid-es/": {
-  "hash": "65861bc0c63bee81",
+  "hash": "b58381b82532b185",
   "lastmod": "2026-12-10"
  },
  "/compare/cambridge-gb-vs-manchester-gb/": {
-  "hash": "125e7326d637359c",
-  "lastmod": "2026-12-10"
- },
- "/compare/cambridge-gb-vs-paris-fr/": {
-  "hash": "f1848ad11bae0aec",
-  "lastmod": "2026-12-10"
- },
- "/compare/cambridge-gb-vs-porto-pt/": {
-  "hash": "f06b8e60fd9cee63",
-  "lastmod": "2026-12-10"
- },
- "/compare/cambridge-gb-vs-rome-it/": {
-  "hash": "4fa949e7fc9fa64f",
+  "hash": "9085b8fc3b38f8e5",
   "lastmod": "2026-12-10"
  },
  "/compare/cambridge-gb-vs-rotterdam-nl/": {
-  "hash": "70ea2d512a3df771",
+  "hash": "23530cc71ddc9b8a",
   "lastmod": "2026-12-10"
  },
  "/compare/chicago-us-vs-denver-us/": {
-  "hash": "3951a57d8047e44a",
+  "hash": "b18cf537157c183e",
   "lastmod": "2026-12-10"
  },
  "/compare/chicago-us-vs-los-angeles-us/": {
-  "hash": "74b56547efe66451",
+  "hash": "4019a15191f41c49",
   "lastmod": "2026-12-10"
  },
  "/compare/chicago-us-vs-miami-us/": {
-  "hash": "aed8e6f06548df94",
+  "hash": "9c373ff6249489b5",
   "lastmod": "2026-12-10"
  },
  "/compare/chicago-us-vs-montreal-ca/": {
-  "hash": "5ebcfaff8cc078c9",
+  "hash": "692a267a3aab8f49",
   "lastmod": "2026-12-10"
  },
  "/compare/chicago-us-vs-new-york-us/": {
-  "hash": "d9d15eec1cef5073",
+  "hash": "a6e047729fc7bcf1",
   "lastmod": "2026-12-10"
  },
  "/compare/chicago-us-vs-san-francisco-us/": {
-  "hash": "644ea91b68b6f5a1",
+  "hash": "090057274228a1be",
   "lastmod": "2026-12-10"
  },
  "/compare/chicago-us-vs-seattle-us/": {
-  "hash": "1093d8c796d45da8",
+  "hash": "71fcde455ae81b0a",
   "lastmod": "2026-12-10"
  },
  "/compare/chicago-us-vs-toronto-ca/": {
-  "hash": "b35ac2b3df7eaadf",
-  "lastmod": "2026-12-10"
- },
- "/compare/chicago-us-vs-vancouver-ca/": {
-  "hash": "c1fc96ef9bab5966",
-  "lastmod": "2026-12-10"
- },
- "/compare/copenhagen-dk-vs-dublin-ie/": {
-  "hash": "f53e246c50a04231",
+  "hash": "64189999a1dc6b17",
   "lastmod": "2026-12-10"
  },
  "/compare/copenhagen-dk-vs-hamburg-de/": {
-  "hash": "997fcd754b00e0cc",
-  "lastmod": "2026-12-10"
- },
- "/compare/copenhagen-dk-vs-helsinki-fi/": {
-  "hash": "9486e31ab01dcef1",
+  "hash": "bc2f5226e70cd048",
   "lastmod": "2026-12-10"
  },
  "/compare/copenhagen-dk-vs-london-gb/": {
-  "hash": "aa09025c5912ed4a",
+  "hash": "3d9835c180ac454f",
   "lastmod": "2026-12-10"
  },
  "/compare/copenhagen-dk-vs-oslo-no/": {
-  "hash": "d2999c99bace455f",
-  "lastmod": "2026-12-10"
- },
- "/compare/copenhagen-dk-vs-paris-fr/": {
-  "hash": "c1efe06d738dbf57",
-  "lastmod": "2026-12-10"
- },
- "/compare/copenhagen-dk-vs-prague-cz/": {
-  "hash": "2fe79070d1148581",
-  "lastmod": "2026-12-10"
- },
- "/compare/copenhagen-dk-vs-stockholm-se/": {
-  "hash": "5dad93871279dd85",
-  "lastmod": "2026-12-10"
- },
- "/compare/copenhagen-dk-vs-tallinn-ee/": {
-  "hash": "e0efd856e890fce6",
+  "hash": "fb7fc346082432b7",
   "lastmod": "2026-12-10"
  },
  "/compare/cork-ie-vs-dublin-ie/": {
-  "hash": "70ec799aefb163a6",
+  "hash": "0153226e5d764886",
   "lastmod": "2026-12-10"
  },
  "/compare/cork-ie-vs-edinburgh-gb/": {
-  "hash": "4a6d9f6d98425c72",
-  "lastmod": "2026-12-10"
- },
- "/compare/cork-ie-vs-geneva-ch/": {
-  "hash": "4d8afe53365500ef",
+  "hash": "c6d1434440aa46b4",
   "lastmod": "2026-12-10"
  },
  "/compare/cork-ie-vs-london-gb/": {
-  "hash": "66986568ad19876a",
-  "lastmod": "2026-12-10"
- },
- "/compare/cork-ie-vs-madrid-es/": {
-  "hash": "1d7110e3b550dc58",
+  "hash": "86adfd0354c7d56f",
   "lastmod": "2026-12-10"
  },
  "/compare/cork-ie-vs-manchester-gb/": {
-  "hash": "a98aa5d9d55567ff",
-  "lastmod": "2026-12-10"
- },
- "/compare/cork-ie-vs-paris-fr/": {
-  "hash": "0e8d72c5456f4b18",
-  "lastmod": "2026-12-10"
- },
- "/compare/cork-ie-vs-porto-pt/": {
-  "hash": "eee3155d0e288e89",
+  "hash": "703fe42fd48fd6df",
   "lastmod": "2026-12-10"
  },
  "/compare/denver-us-vs-los-angeles-us/": {
-  "hash": "1606779c1e46c1e3",
+  "hash": "28c8fb2a5e3ad272",
   "lastmod": "2026-12-10"
  },
  "/compare/denver-us-vs-miami-us/": {
-  "hash": "793f6359aa6674ce",
+  "hash": "d121b3daca4c398c",
   "lastmod": "2026-12-10"
  },
  "/compare/denver-us-vs-new-york-us/": {
-  "hash": "aaad27f8f24ef889",
+  "hash": "ccbdf1362af32036",
   "lastmod": "2026-12-10"
  },
  "/compare/denver-us-vs-san-francisco-us/": {
-  "hash": "a319e014a366c56b",
+  "hash": "bca1c9420aa793d2",
   "lastmod": "2026-12-10"
  },
  "/compare/denver-us-vs-seattle-us/": {
-  "hash": "0550ee3b2f77078c",
-  "lastmod": "2026-12-10"
- },
- "/compare/denver-us-vs-vancouver-ca/": {
-  "hash": "ced956f1449dbf91",
-  "lastmod": "2026-12-10"
- },
- "/compare/dubai-ae-vs-krakow-pl/": {
-  "hash": "cd61b92f9915935c",
-  "lastmod": "2026-12-10"
- },
- "/compare/dubai-ae-vs-melbourne-au/": {
-  "hash": "a273e4ef69b26aa0",
-  "lastmod": "2026-12-10"
- },
- "/compare/dubai-ae-vs-naples-it/": {
-  "hash": "a863a80c6d7ed09a",
+  "hash": "929312c9dd7d2776",
   "lastmod": "2026-12-10"
  },
  "/compare/dubai-ae-vs-singapore-sg/": {
-  "hash": "a4c9a1bb726ab98e",
-  "lastmod": "2026-12-10"
- },
- "/compare/dubai-ae-vs-sydney-au/": {
-  "hash": "eae2969b64b82887",
-  "lastmod": "2026-12-10"
- },
- "/compare/dubai-ae-vs-warsaw-pl/": {
-  "hash": "50365705483131d5",
+  "hash": "eec94f7d7c4f006f",
   "lastmod": "2026-12-10"
  },
  "/compare/dublin-ie-vs-edinburgh-gb/": {
-  "hash": "8b278291742e8ce2",
+  "hash": "c3f34c4472d783e9",
   "lastmod": "2026-12-10"
  },
  "/compare/dublin-ie-vs-london-gb/": {
-  "hash": "3873b8992e420e53",
-  "lastmod": "2026-12-10"
- },
- "/compare/dublin-ie-vs-madrid-es/": {
-  "hash": "5396122eda0bf058",
+  "hash": "31953c816a60e1bb",
   "lastmod": "2026-12-10"
  },
  "/compare/dublin-ie-vs-manchester-gb/": {
-  "hash": "ffa4ade0e5f71d17",
-  "lastmod": "2026-12-10"
- },
- "/compare/dublin-ie-vs-naples-it/": {
-  "hash": "c21d866324d7b833",
-  "lastmod": "2026-12-10"
- },
- "/compare/dublin-ie-vs-oslo-no/": {
-  "hash": "5594ba450d95bdfb",
-  "lastmod": "2026-12-10"
- },
- "/compare/dublin-ie-vs-paris-fr/": {
-  "hash": "b1a045e0eec1b177",
-  "lastmod": "2026-12-10"
- },
- "/compare/dublin-ie-vs-prague-cz/": {
-  "hash": "01da45c2d8c73221",
-  "lastmod": "2026-12-10"
- },
- "/compare/edinburgh-gb-vs-hamburg-de/": {
-  "hash": "adfa7b5687a476d0",
-  "lastmod": "2026-12-10"
- },
- "/compare/edinburgh-gb-vs-lisbon-pt/": {
-  "hash": "f30de4822bf8451c",
+  "hash": "d274659d7f2be2b8",
   "lastmod": "2026-12-10"
  },
  "/compare/edinburgh-gb-vs-london-gb/": {
-  "hash": "8e50515d3fa99f55",
-  "lastmod": "2026-12-10"
- },
- "/compare/edinburgh-gb-vs-lyon-fr/": {
-  "hash": "521ea5dd75ec9465",
+  "hash": "6e37de4a7072fccf",
   "lastmod": "2026-12-10"
  },
  "/compare/edinburgh-gb-vs-manchester-gb/": {
-  "hash": "7e164bd6fe6eb3df",
+  "hash": "cc72d0ae1ffbb161",
   "lastmod": "2026-12-10"
  },
  "/compare/edinburgh-gb-vs-paris-fr/": {
-  "hash": "f272f85772b9f08d",
+  "hash": "bc05f3c05b5fbd70",
+  "lastmod": "2026-12-10"
+ },
+ "/compare/florence-it-vs-geneva-ch/": {
+  "hash": "80444cc8ee34e0cf",
   "lastmod": "2026-12-10"
  },
  "/compare/florence-it-vs-london-gb/": {
-  "hash": "139be333e7ea236f",
-  "lastmod": "2026-12-10"
- },
- "/compare/florence-it-vs-madrid-es/": {
-  "hash": "549af55e8220f6f8",
+  "hash": "56fbbefef73300a0",
   "lastmod": "2026-12-10"
  },
  "/compare/florence-it-vs-milan-it/": {
-  "hash": "c716effb2efb56f4",
+  "hash": "683168219d49b65a",
   "lastmod": "2026-12-10"
  },
  "/compare/florence-it-vs-naples-it/": {
-  "hash": "ea0b311465160270",
-  "lastmod": "2026-12-10"
- },
- "/compare/florence-it-vs-porto-pt/": {
-  "hash": "1a1ddc45f7c02531",
+  "hash": "54b06ac23f3e3f61",
   "lastmod": "2026-12-10"
  },
  "/compare/florence-it-vs-rome-it/": {
-  "hash": "02c9e77c5150561a",
-  "lastmod": "2026-12-10"
- },
- "/compare/florence-it-vs-tallinn-ee/": {
-  "hash": "7552691708ade007",
+  "hash": "7c4ccf80f294fbc0",
   "lastmod": "2026-12-10"
  },
  "/compare/florence-it-vs-turin-it/": {
-  "hash": "1ac4c74ed9d9f1d8",
+  "hash": "7e9f866e56628a5e",
   "lastmod": "2026-12-10"
  },
  "/compare/florence-it-vs-zurich-ch/": {
-  "hash": "064194d25a3152a2",
+  "hash": "791664cafd9377de",
   "lastmod": "2026-12-10"
  },
  "/compare/geneva-ch-vs-london-gb/": {
-  "hash": "656b24d5036d8228",
+  "hash": "8dfb2d039df2c737",
   "lastmod": "2026-12-10"
  },
  "/compare/geneva-ch-vs-lyon-fr/": {
-  "hash": "c93ea2ec7dd12503",
-  "lastmod": "2026-12-10"
- },
- "/compare/geneva-ch-vs-madrid-es/": {
-  "hash": "a2190d47c5708389",
+  "hash": "8daf4cd4af9d3e42",
   "lastmod": "2026-12-10"
  },
  "/compare/geneva-ch-vs-milan-it/": {
-  "hash": "4e07ae4cacade5ad",
-  "lastmod": "2026-12-10"
- },
- "/compare/geneva-ch-vs-paris-fr/": {
-  "hash": "8d71ed5a74a3b011",
-  "lastmod": "2026-12-10"
- },
- "/compare/geneva-ch-vs-porto-pt/": {
-  "hash": "9b08ec306fd85cd7",
-  "lastmod": "2026-12-10"
- },
- "/compare/geneva-ch-vs-rome-it/": {
-  "hash": "80aa0643917e9948",
+  "hash": "e65944f015c9bafc",
   "lastmod": "2026-12-10"
  },
  "/compare/geneva-ch-vs-turin-it/": {
-  "hash": "8a64cb94a5f0a3e1",
+  "hash": "16de021ab3ebcc20",
   "lastmod": "2026-12-10"
  },
  "/compare/geneva-ch-vs-zurich-ch/": {
-  "hash": "e37de885112d8777",
+  "hash": "5f961579116774e7",
   "lastmod": "2026-12-10"
  },
  "/compare/hamburg-de-vs-helsinki-fi/": {
-  "hash": "a14203ee048e23d2",
+  "hash": "e6662edbf0c8594e",
   "lastmod": "2026-12-10"
  },
  "/compare/hamburg-de-vs-london-gb/": {
-  "hash": "d78ba8d268ed98a1",
+  "hash": "89f9feaaff64d1ae",
   "lastmod": "2026-12-10"
  },
  "/compare/hamburg-de-vs-munich-de/": {
-  "hash": "059d295570549bdd",
-  "lastmod": "2026-12-10"
- },
- "/compare/hamburg-de-vs-naples-it/": {
-  "hash": "22552eab7c313410",
-  "lastmod": "2026-12-10"
- },
- "/compare/hamburg-de-vs-oslo-no/": {
-  "hash": "9095d83f25685179",
-  "lastmod": "2026-12-10"
- },
- "/compare/hamburg-de-vs-paris-fr/": {
-  "hash": "2d2cce2567a22467",
+  "hash": "42fbe1dbcd715d5a",
   "lastmod": "2026-12-10"
  },
  "/compare/hamburg-de-vs-rome-it/": {
-  "hash": "6837be0909fe5f47",
-  "lastmod": "2026-12-10"
- },
- "/compare/hamburg-de-vs-rotterdam-nl/": {
-  "hash": "3f0e71821563156e",
-  "lastmod": "2026-12-10"
- },
- "/compare/hamburg-de-vs-stockholm-se/": {
-  "hash": "1c4cd3e971553c0f",
+  "hash": "ef54962ced011f85",
   "lastmod": "2026-12-10"
  },
  "/compare/hamburg-de-vs-tallinn-ee/": {
-  "hash": "d14bd1ca0e9dad1a",
-  "lastmod": "2026-12-10"
- },
- "/compare/hamburg-de-vs-warsaw-pl/": {
-  "hash": "ea970b1eae0fc9c0",
-  "lastmod": "2026-12-10"
- },
- "/compare/helsinki-fi-vs-manchester-gb/": {
-  "hash": "889fbdfbe04808e8",
-  "lastmod": "2026-12-10"
- },
- "/compare/helsinki-fi-vs-oslo-no/": {
-  "hash": "e5858ce8479b110f",
+  "hash": "7da3a3a53270af99",
   "lastmod": "2026-12-10"
  },
  "/compare/helsinki-fi-vs-stockholm-se/": {
-  "hash": "4ab2aedfcc850616",
+  "hash": "05d9060a74a8e938",
   "lastmod": "2026-12-10"
  },
  "/compare/helsinki-fi-vs-tallinn-ee/": {
-  "hash": "d1dd209ca7cc8484",
-  "lastmod": "2026-12-10"
- },
- "/compare/helsinki-fi-vs-tokyo-jp/": {
-  "hash": "fbe19895e5b88205",
-  "lastmod": "2026-12-10"
- },
- "/compare/helsinki-fi-vs-warsaw-pl/": {
-  "hash": "74f1b7557963a6b6",
+  "hash": "c2092239913a242f",
   "lastmod": "2026-12-10"
  },
  "/compare/krakow-pl-vs-london-gb/": {
-  "hash": "db20c7a04dff0e0e",
-  "lastmod": "2026-12-10"
- },
- "/compare/krakow-pl-vs-paris-fr/": {
-  "hash": "74a0a58ce107a2ca",
-  "lastmod": "2026-12-10"
- },
- "/compare/krakow-pl-vs-prague-cz/": {
-  "hash": "2a9d7f0b4519eeab",
-  "lastmod": "2026-12-10"
- },
- "/compare/krakow-pl-vs-rome-it/": {
-  "hash": "8a2f447d048f3baf",
-  "lastmod": "2026-12-10"
- },
- "/compare/krakow-pl-vs-rotterdam-nl/": {
-  "hash": "176ed2134eb1ac01",
-  "lastmod": "2026-12-10"
- },
- "/compare/krakow-pl-vs-turin-it/": {
-  "hash": "138e5bebfadbb8e7",
-  "lastmod": "2026-12-10"
- },
- "/compare/krakow-pl-vs-valencia-es/": {
-  "hash": "be3b30055c7d310f",
+  "hash": "fcb0dd8fee5cebd8",
   "lastmod": "2026-12-10"
  },
  "/compare/krakow-pl-vs-vienna-at/": {
-  "hash": "9623a28aaf7033a7",
+  "hash": "6900d39b3416f553",
   "lastmod": "2026-12-10"
  },
  "/compare/krakow-pl-vs-warsaw-pl/": {
-  "hash": "c5af061d7fb8464c",
-  "lastmod": "2026-12-10"
- },
- "/compare/lisbon-pt-vs-lyon-fr/": {
-  "hash": "222c4535bd4e3775",
+  "hash": "95526b3a3bb2009c",
   "lastmod": "2026-12-10"
  },
  "/compare/lisbon-pt-vs-madrid-es/": {
-  "hash": "8142ab5cd5bcd5b1",
+  "hash": "19d95577857dd5d2",
   "lastmod": "2026-12-10"
  },
  "/compare/lisbon-pt-vs-malaga-es/": {
-  "hash": "1bc51463301f80da",
-  "lastmod": "2026-12-10"
- },
- "/compare/lisbon-pt-vs-manchester-gb/": {
-  "hash": "fc1a4af85286d25f",
+  "hash": "283002d56e351a69",
   "lastmod": "2026-12-10"
  },
  "/compare/lisbon-pt-vs-paris-fr/": {
-  "hash": "79f881b2e59b6468",
+  "hash": "f75b691f80b367fb",
   "lastmod": "2026-12-10"
  },
  "/compare/lisbon-pt-vs-porto-pt/": {
-  "hash": "84e357ee50bd111e",
+  "hash": "56f9fe0ded9d2ea7",
   "lastmod": "2026-12-10"
  },
  "/compare/lisbon-pt-vs-valencia-es/": {
-  "hash": "d26fc06c9c8c6b76",
+  "hash": "a7ca421c99f8b507",
   "lastmod": "2026-12-10"
  },
  "/compare/london-gb-vs-lyon-fr/": {
-  "hash": "cf7fc26d3acccab0",
+  "hash": "f7a8f88aabb83145",
   "lastmod": "2026-12-10"
  },
  "/compare/london-gb-vs-madrid-es/": {
-  "hash": "1bd9ecdf40c06940",
+  "hash": "4a17e26846f2b69f",
   "lastmod": "2026-12-10"
  },
  "/compare/london-gb-vs-manchester-gb/": {
-  "hash": "b214b5889230f5fd",
+  "hash": "dcfefd5349dd01fa",
   "lastmod": "2026-12-10"
  },
  "/compare/london-gb-vs-milan-it/": {
-  "hash": "bbd4bcc9a63dace8",
+  "hash": "d9c35705882954d4",
   "lastmod": "2026-12-10"
  },
  "/compare/london-gb-vs-munich-de/": {
-  "hash": "37911b75dc643cbf",
+  "hash": "03deb53de402fc32",
   "lastmod": "2026-12-10"
  },
  "/compare/london-gb-vs-oslo-no/": {
-  "hash": "9fc7a93233236ddf",
+  "hash": "416bb9ff6dd095e7",
   "lastmod": "2026-12-10"
  },
  "/compare/london-gb-vs-paris-fr/": {
-  "hash": "6843c275f0175247",
+  "hash": "4f720e35f85a932d",
   "lastmod": "2026-12-10"
  },
  "/compare/london-gb-vs-porto-pt/": {
-  "hash": "0d1db0ab29ba65d3",
+  "hash": "c626eab5de093b10",
   "lastmod": "2026-12-10"
  },
  "/compare/london-gb-vs-prague-cz/": {
-  "hash": "faa4ae0ddc1e4112",
+  "hash": "8cc8216d41f1df84",
   "lastmod": "2026-12-10"
  },
  "/compare/london-gb-vs-rome-it/": {
-  "hash": "82d6cb82fcd7b0ae",
+  "hash": "b005b8605de501c0",
   "lastmod": "2026-12-10"
  },
  "/compare/london-gb-vs-rotterdam-nl/": {
-  "hash": "e8d4cd2d6ddeba72",
+  "hash": "62e5b21abf6a0872",
   "lastmod": "2026-12-10"
  },
  "/compare/london-gb-vs-stockholm-se/": {
-  "hash": "de0b219f7508a9e2",
+  "hash": "1c322ff2d950b31d",
   "lastmod": "2026-12-10"
  },
  "/compare/london-gb-vs-turin-it/": {
-  "hash": "436676671e0dc34f",
+  "hash": "ae73f73974526650",
   "lastmod": "2026-12-10"
  },
  "/compare/london-gb-vs-valencia-es/": {
-  "hash": "8d0b8346fcb490bc",
+  "hash": "fc0b1bc91c895a1e",
   "lastmod": "2026-12-10"
  },
  "/compare/london-gb-vs-vienna-at/": {
-  "hash": "f1048cea0ca3bdee",
+  "hash": "312f8be2643208a3",
   "lastmod": "2026-12-10"
  },
  "/compare/london-gb-vs-warsaw-pl/": {
-  "hash": "265509b5f26e2243",
+  "hash": "899c4542806ee885",
   "lastmod": "2026-12-10"
  },
  "/compare/london-gb-vs-zurich-ch/": {
-  "hash": "f56e77268b214352",
+  "hash": "ecfd9c768ebc0cf9",
   "lastmod": "2026-12-10"
  },
  "/compare/los-angeles-us-vs-miami-us/": {
-  "hash": "66384086c9159d00",
+  "hash": "0c2310e7b79fd144",
   "lastmod": "2026-12-10"
  },
  "/compare/los-angeles-us-vs-new-york-us/": {
-  "hash": "30339cbca93f7da8",
+  "hash": "30603d8c5f915f30",
   "lastmod": "2026-12-10"
  },
  "/compare/los-angeles-us-vs-san-francisco-us/": {
-  "hash": "82e9b9aadf173ed8",
+  "hash": "756939b3164b8d14",
   "lastmod": "2026-12-10"
  },
  "/compare/los-angeles-us-vs-seattle-us/": {
-  "hash": "47764a9aa05c9b6c",
-  "lastmod": "2026-12-10"
- },
- "/compare/los-angeles-us-vs-vancouver-ca/": {
-  "hash": "c1f71832fdbfc38a",
-  "lastmod": "2026-12-10"
- },
- "/compare/lyon-fr-vs-madrid-es/": {
-  "hash": "aab205c0bf63fa05",
-  "lastmod": "2026-12-10"
- },
- "/compare/lyon-fr-vs-malaga-es/": {
-  "hash": "83a974f6aa5b5295",
-  "lastmod": "2026-12-10"
- },
- "/compare/lyon-fr-vs-manchester-gb/": {
-  "hash": "62a23602c77ac2fd",
-  "lastmod": "2026-12-10"
- },
- "/compare/lyon-fr-vs-milan-it/": {
-  "hash": "4905cb3f13905e40",
+  "hash": "a9287cd99d062cad",
   "lastmod": "2026-12-10"
  },
  "/compare/lyon-fr-vs-paris-fr/": {
-  "hash": "520fbb117baf8618",
-  "lastmod": "2026-12-10"
- },
- "/compare/lyon-fr-vs-rome-it/": {
-  "hash": "8fdb853d1f038ed8",
+  "hash": "03b36caeabe6f5d4",
   "lastmod": "2026-12-10"
  },
  "/compare/lyon-fr-vs-turin-it/": {
-  "hash": "b8053824d025ab7e",
-  "lastmod": "2026-12-10"
- },
- "/compare/lyon-fr-vs-zurich-ch/": {
-  "hash": "34b696da827ee2e8",
+  "hash": "9ca5e7a0bf7c2286",
   "lastmod": "2026-12-10"
  },
  "/compare/madrid-es-vs-malaga-es/": {
-  "hash": "aaaff4b58bfc10f4",
+  "hash": "1dbd651fca0b9a51",
   "lastmod": "2026-12-10"
  },
  "/compare/madrid-es-vs-manchester-gb/": {
-  "hash": "f5c0b1033e3ade66",
-  "lastmod": "2026-12-10"
- },
- "/compare/madrid-es-vs-milan-it/": {
-  "hash": "46bdd14f54413f76",
+  "hash": "f34630d9a1168ed9",
   "lastmod": "2026-12-10"
  },
  "/compare/madrid-es-vs-munich-de/": {
-  "hash": "bfc9f943c0062123",
-  "lastmod": "2026-12-10"
- },
- "/compare/madrid-es-vs-paris-fr/": {
-  "hash": "b7a92768de1f848f",
+  "hash": "c373d9db144bbc2d",
   "lastmod": "2026-12-10"
  },
  "/compare/madrid-es-vs-porto-pt/": {
-  "hash": "50ced68644a172b7",
+  "hash": "e04d3853d0f40c66",
   "lastmod": "2026-12-10"
  },
  "/compare/madrid-es-vs-rome-it/": {
-  "hash": "f5644797d683016c",
-  "lastmod": "2026-12-10"
- },
- "/compare/madrid-es-vs-rotterdam-nl/": {
-  "hash": "0e5baccb2ecd57bd",
-  "lastmod": "2026-12-10"
- },
- "/compare/madrid-es-vs-turin-it/": {
-  "hash": "fee01ad050e0e547",
+  "hash": "fe73858207ab2282",
   "lastmod": "2026-12-10"
  },
  "/compare/madrid-es-vs-valencia-es/": {
-  "hash": "5902fb4be3068f29",
-  "lastmod": "2026-12-10"
- },
- "/compare/madrid-es-vs-zurich-ch/": {
-  "hash": "621e0d6a6e2b5d9f",
-  "lastmod": "2026-12-10"
- },
- "/compare/malaga-es-vs-manchester-gb/": {
-  "hash": "10c06d073aa518cf",
+  "hash": "2f34e76333f5f9ec",
   "lastmod": "2026-12-10"
  },
  "/compare/malaga-es-vs-milan-it/": {
-  "hash": "81ae41adedf16a51",
+  "hash": "deb110f353c9f8a1",
   "lastmod": "2026-12-10"
  },
  "/compare/malaga-es-vs-paris-fr/": {
-  "hash": "005fd42687e25dc0",
+  "hash": "f8e3a3ac40f5815a",
   "lastmod": "2026-12-10"
  },
  "/compare/malaga-es-vs-porto-pt/": {
-  "hash": "31af3f4c82b3ca64",
+  "hash": "f01b3b81eb69468e",
   "lastmod": "2026-12-10"
  },
  "/compare/malaga-es-vs-valencia-es/": {
-  "hash": "427631d17fe82328",
-  "lastmod": "2026-12-10"
- },
- "/compare/manchester-gb-vs-paris-fr/": {
-  "hash": "1b72bbcee5a1e2ec",
-  "lastmod": "2026-12-10"
- },
- "/compare/melbourne-au-vs-san-francisco-us/": {
-  "hash": "7e34925632e0994f",
+  "hash": "488390c3a725026a",
   "lastmod": "2026-12-10"
  },
  "/compare/melbourne-au-vs-singapore-sg/": {
-  "hash": "fb22901da7bbca98",
+  "hash": "7cfc71316fb5b186",
   "lastmod": "2026-12-10"
  },
  "/compare/melbourne-au-vs-sydney-au/": {
-  "hash": "c38fb2856003a64a",
+  "hash": "0ab58a0ba2d760c3",
   "lastmod": "2026-12-10"
  },
  "/compare/melbourne-au-vs-tokyo-jp/": {
-  "hash": "e066d6ffad2abcc2",
-  "lastmod": "2026-12-10"
- },
- "/compare/miami-us-vs-montreal-ca/": {
-  "hash": "bd670a1d37988da6",
+  "hash": "89eb62888636fcc6",
   "lastmod": "2026-12-10"
  },
  "/compare/miami-us-vs-new-york-us/": {
-  "hash": "824a1cbf8550db20",
+  "hash": "74aa61034a7302ff",
   "lastmod": "2026-12-10"
  },
  "/compare/miami-us-vs-san-francisco-us/": {
-  "hash": "71750ead68fa0975",
+  "hash": "496af370fd8479dc",
   "lastmod": "2026-12-10"
  },
  "/compare/miami-us-vs-seattle-us/": {
-  "hash": "ac7d458893998c43",
-  "lastmod": "2026-12-10"
- },
- "/compare/miami-us-vs-toronto-ca/": {
-  "hash": "083cbb4355939691",
-  "lastmod": "2026-12-10"
- },
- "/compare/milan-it-vs-munich-de/": {
-  "hash": "cbf608d5a4615bdb",
+  "hash": "9d911df4c690fb45",
   "lastmod": "2026-12-10"
  },
  "/compare/milan-it-vs-naples-it/": {
-  "hash": "37fea3b870cd0eee",
-  "lastmod": "2026-12-10"
- },
- "/compare/milan-it-vs-prague-cz/": {
-  "hash": "4f23afb2f2278a1c",
+  "hash": "46b27192adf2a198",
   "lastmod": "2026-12-10"
  },
  "/compare/milan-it-vs-rome-it/": {
-  "hash": "eb967a072a9bc859",
-  "lastmod": "2026-12-10"
- },
- "/compare/milan-it-vs-stockholm-se/": {
-  "hash": "a3eab5678d83b99c",
+  "hash": "7be6309e3bd71a69",
   "lastmod": "2026-12-10"
  },
  "/compare/milan-it-vs-turin-it/": {
-  "hash": "ef4d55a34f6e19ba",
+  "hash": "ba7b71ee39ae6975",
   "lastmod": "2026-12-10"
  },
  "/compare/milan-it-vs-zurich-ch/": {
-  "hash": "d18578e3bb67ba2e",
+  "hash": "ef2f310f65f5257c",
   "lastmod": "2026-12-10"
  },
  "/compare/montreal-ca-vs-new-york-us/": {
-  "hash": "51ed430ddaebc56c",
+  "hash": "888bb53c33559a45",
   "lastmod": "2026-12-10"
  },
  "/compare/montreal-ca-vs-toronto-ca/": {
-  "hash": "f1b619214616cdb1",
+  "hash": "a52c5431bc2a6196",
   "lastmod": "2026-12-10"
  },
  "/compare/montreal-ca-vs-vancouver-ca/": {
-  "hash": "a54590b0dafd1bc4",
+  "hash": "218ff60493a2279a",
   "lastmod": "2026-12-10"
  },
  "/compare/munich-de-vs-prague-cz/": {
-  "hash": "8b2c362fe8657e9d",
+  "hash": "f7bcc0772cb587b1",
   "lastmod": "2026-12-10"
  },
  "/compare/munich-de-vs-rome-it/": {
-  "hash": "dd832d8756454791",
-  "lastmod": "2026-12-10"
- },
- "/compare/munich-de-vs-stockholm-se/": {
-  "hash": "10d90081fef6f16e",
-  "lastmod": "2026-12-10"
- },
- "/compare/munich-de-vs-vienna-at/": {
-  "hash": "f3cb05de386d467a",
+  "hash": "e2eb0eb5dda7c4a1",
   "lastmod": "2026-12-10"
  },
  "/compare/munich-de-vs-zurich-ch/": {
-  "hash": "a5f8e91a847ab0aa",
+  "hash": "2b84d13cfa55ab65",
   "lastmod": "2026-12-10"
  },
  "/compare/naples-it-vs-paris-fr/": {
-  "hash": "681103c0aec0410e",
+  "hash": "6afbe1602491f35a",
   "lastmod": "2026-12-10"
  },
  "/compare/naples-it-vs-rome-it/": {
-  "hash": "af52036420db8dbc",
-  "lastmod": "2026-12-10"
- },
- "/compare/naples-it-vs-rotterdam-nl/": {
-  "hash": "5e4eb5196241b648",
+  "hash": "a0765f1800271a99",
   "lastmod": "2026-12-10"
  },
  "/compare/naples-it-vs-turin-it/": {
-  "hash": "14424a4b2a441e60",
+  "hash": "32d89faeebcaff4a",
   "lastmod": "2026-12-10"
  },
- "/compare/naples-it-vs-valencia-es/": {
-  "hash": "01f86798b03f6630",
+ "/compare/naples-it-vs-vienna-at/": {
+  "hash": "1c7ce2a8e1befb66",
   "lastmod": "2026-12-10"
  },
  "/compare/new-york-us-vs-san-francisco-us/": {
-  "hash": "6bd985d9a31e536b",
+  "hash": "fae621d743a8fce7",
   "lastmod": "2026-12-10"
  },
  "/compare/new-york-us-vs-seattle-us/": {
-  "hash": "aa1a521f3d457108",
+  "hash": "70ce3ee3eaf66a3d",
   "lastmod": "2026-12-10"
  },
  "/compare/new-york-us-vs-toronto-ca/": {
-  "hash": "ab0185a5ce781f0e",
-  "lastmod": "2026-12-10"
- },
- "/compare/oslo-no-vs-paris-fr/": {
-  "hash": "9e836b95fd4ac31c",
-  "lastmod": "2026-12-10"
- },
- "/compare/oslo-no-vs-prague-cz/": {
-  "hash": "bf7c6e610868a612",
+  "hash": "bc280da6fb7e869e",
   "lastmod": "2026-12-10"
  },
  "/compare/oslo-no-vs-stockholm-se/": {
-  "hash": "462fd697c31ef413",
-  "lastmod": "2026-12-10"
- },
- "/compare/oslo-no-vs-tallinn-ee/": {
-  "hash": "3c3b11a891bec9ff",
-  "lastmod": "2026-12-10"
- },
- "/compare/paris-fr-vs-porto-pt/": {
-  "hash": "cbbc030494ba3d04",
-  "lastmod": "2026-12-10"
- },
- "/compare/paris-fr-vs-prague-cz/": {
-  "hash": "6de172767b0ef06a",
-  "lastmod": "2026-12-10"
- },
- "/compare/paris-fr-vs-rome-it/": {
-  "hash": "90f627bcbad1f3e2",
-  "lastmod": "2026-12-10"
- },
- "/compare/paris-fr-vs-rotterdam-nl/": {
-  "hash": "147d6a330a71c6d5",
-  "lastmod": "2026-12-10"
- },
- "/compare/paris-fr-vs-valencia-es/": {
-  "hash": "7b05ae8197a340fc",
-  "lastmod": "2026-12-10"
- },
- "/compare/paris-fr-vs-vienna-at/": {
-  "hash": "3e0f0cd555f6cd80",
-  "lastmod": "2026-12-10"
- },
- "/compare/paris-fr-vs-warsaw-pl/": {
-  "hash": "e0121cc798d8c29d",
+  "hash": "a4600f6498e5618d",
   "lastmod": "2026-12-10"
  },
  "/compare/porto-pt-vs-valencia-es/": {
-  "hash": "f5b1db8c35361737",
-  "lastmod": "2026-12-10"
- },
- "/compare/prague-cz-vs-rome-it/": {
-  "hash": "1d1d879e4a489b95",
+  "hash": "059a7aa449236a28",
   "lastmod": "2026-12-10"
  },
  "/compare/prague-cz-vs-vienna-at/": {
-  "hash": "c9f69b34fecee635",
+  "hash": "e6ab9705f97e6df1",
   "lastmod": "2026-12-10"
  },
  "/compare/prague-cz-vs-warsaw-pl/": {
-  "hash": "17cbb8ce832cd80e",
-  "lastmod": "2026-12-10"
- },
- "/compare/rome-it-vs-rotterdam-nl/": {
-  "hash": "e94dad43cc883673",
+  "hash": "cd2973b4125f6ab3",
   "lastmod": "2026-12-10"
  },
  "/compare/rome-it-vs-turin-it/": {
-  "hash": "90598cd79a2cf122",
+  "hash": "4cf394b48cc383a1",
   "lastmod": "2026-12-10"
  },
  "/compare/rome-it-vs-valencia-es/": {
-  "hash": "e5c1c35f618275c8",
-  "lastmod": "2026-12-10"
- },
- "/compare/rome-it-vs-vienna-at/": {
-  "hash": "5bef25a8b87cd139",
-  "lastmod": "2026-12-10"
- },
- "/compare/rome-it-vs-warsaw-pl/": {
-  "hash": "6575056dcbd46645",
+  "hash": "09616bbf0b4d6bbf",
   "lastmod": "2026-12-10"
  },
  "/compare/rome-it-vs-zurich-ch/": {
-  "hash": "f3aca2fa805427da",
-  "lastmod": "2026-12-10"
- },
- "/compare/rotterdam-nl-vs-turin-it/": {
-  "hash": "33c0ccb28fab59e0",
-  "lastmod": "2026-12-10"
- },
- "/compare/rotterdam-nl-vs-valencia-es/": {
-  "hash": "5c7bc32faf7f2b81",
+  "hash": "8f4a9288f186ed84",
   "lastmod": "2026-12-10"
  },
  "/compare/san-francisco-us-vs-seattle-us/": {
-  "hash": "144e3b1dc00fc6e7",
-  "lastmod": "2026-12-10"
- },
- "/compare/san-francisco-us-vs-sydney-au/": {
-  "hash": "9536f6e2e0ac469d",
+  "hash": "166196108e07ffd9",
   "lastmod": "2026-12-10"
  },
  "/compare/san-francisco-us-vs-vancouver-ca/": {
-  "hash": "c57e69536d8544d2",
+  "hash": "22f11e88537c3761",
   "lastmod": "2026-12-10"
  },
  "/compare/seattle-us-vs-tokyo-jp/": {
-  "hash": "b70570b9fa09b627",
+  "hash": "2cdb2870bc8fbe18",
   "lastmod": "2026-12-10"
  },
  "/compare/seattle-us-vs-vancouver-ca/": {
-  "hash": "92fc5e90b837bf5a",
+  "hash": "501e83677abc4acb",
   "lastmod": "2026-12-10"
  },
  "/compare/singapore-sg-vs-sydney-au/": {
-  "hash": "af96053e3d6a52d9",
+  "hash": "b0cb7bfd707bd8d6",
   "lastmod": "2026-12-10"
  },
  "/compare/singapore-sg-vs-tokyo-jp/": {
-  "hash": "c2c9b02b46348de9",
+  "hash": "3818c9a2410c1cbf",
   "lastmod": "2026-12-10"
  },
  "/compare/stockholm-se-vs-tallinn-ee/": {
-  "hash": "33c3aa057ba02c76",
+  "hash": "caefece4c1e5ccc5",
   "lastmod": "2026-12-10"
  },
  "/compare/sydney-au-vs-tokyo-jp/": {
-  "hash": "380a1411d936c1cd",
-  "lastmod": "2026-12-10"
- },
- "/compare/tallinn-ee-vs-warsaw-pl/": {
-  "hash": "8954b25a1af015f5",
-  "lastmod": "2026-12-10"
- },
- "/compare/tallinn-ee-vs-zurich-ch/": {
-  "hash": "f75669703f9a70ec",
+  "hash": "d1b5308d2d05570b",
   "lastmod": "2026-12-10"
  },
  "/compare/tokyo-jp-vs-vancouver-ca/": {
-  "hash": "ec4161f4f177b234",
+  "hash": "4555dfd78eea0d11",
   "lastmod": "2026-12-10"
  },
  "/compare/toronto-ca-vs-vancouver-ca/": {
-  "hash": "8e6576a8a04c7e42",
-  "lastmod": "2026-12-10"
- },
- "/compare/turin-it-vs-valencia-es/": {
-  "hash": "997b5b62605c152e",
-  "lastmod": "2026-12-10"
- },
- "/compare/turin-it-vs-zurich-ch/": {
-  "hash": "b4c98972bc5e0034",
-  "lastmod": "2026-12-10"
- },
- "/compare/vienna-at-vs-warsaw-pl/": {
-  "hash": "54ca855a93397967",
+  "hash": "82dcfd595a0fd58e",
   "lastmod": "2026-12-10"
  },
  "/film/": {
@@ -1708,7 +1128,7 @@
   "lastmod": "2026-11-30"
  },
  "/sources/": {
-  "hash": "5aba9204b96e9b9c",
+  "hash": "82c74f66a5d91c75",
   "lastmod": "2026-12-10"
  },
  "/terms/": {

@@ -12,7 +12,7 @@ import { FILM, filmLength } from "../ui/film.ts";
 import { money, num } from "../ui/format.ts";
 import { creditsFor, manifestOf, PARTS, type ManifestEntry } from "../registry/licences.ts";
 import { communityForm } from "../community/view.ts";
-import { countryLabel, hoursText, inSentence, levelText, referenceProfile, type CityFacts, type Climate, type CompareFacts, type Figure, type SourceRef } from "./facts.ts";
+import { countryLabel, hoursText, inSentence, levelText, referenceProfile, type CityFacts, type Climate, type CompareFacts, type Figure, type SourceRef, type Standing } from "./facts.ts";
 
 export interface Site {
   origin: string;
@@ -202,7 +202,7 @@ export function assumptionsText(data: Dataset, p: Profile): string {
 
 // ---------- City page ----------
 
-export function cityPage(site: Site, data: Dataset, f: CityFacts, appParam: string): Page {
+export function cityPage(site: Site, data: Dataset, f: CityFacts, appParam: string, stand: Standing[] = []): Page {
   const { city, country } = f;
   const root = toRoot(f.path);
   const cn = country.name;
@@ -217,6 +217,10 @@ export function cityPage(site: Site, data: Dataset, f: CityFacts, appParam: stri
 
     <h2>Key facts</h2>
     <ul class="keyfacts">${f.keyFacts.map((s) => html`<li>${s}</li>`)}</ul>
+
+    ${stand.length ? html`<h2>How ${city.name} compares</h2>
+    <p class="hint">Among every city here, on the same reference profile as above; the two cities nearest on each figure follow it.</p>
+    <ul class="keyfacts">${stand.map((x) => html`<li>${x.text} Nearest: ${x.near.map((n, i) => html`${i ? " and " : ""}<a href="${root}city/${n.city.id}/">${n.city.name}</a> (${n.text})`)}.</li>`)}</ul>` : ""}
 
     <h2>What you would take home</h2>
     ${f.takeHome
@@ -281,7 +285,7 @@ export function cityPage(site: Site, data: Dataset, f: CityFacts, appParam: stri
     description,
     section: "cities",
     body,
-    markdown: cityMarkdown(site, data, f),
+    markdown: cityMarkdown(site, data, f, stand),
     jsonld: cityJsonLd(site, f),
   };
 }
@@ -345,12 +349,13 @@ function monthTable(b: CityFacts["budget"], name: string): Raw {
   </tbody></table>`;
 }
 
-function cityMarkdown(site: Site, data: Dataset, f: CityFacts): string {
+function cityMarkdown(site: Site, data: Dataset, f: CityFacts, stand: Standing[] = []): string {
   const { city, country } = f;
   const L: string[] = [];
   L.push(`# Living in ${city.name}, ${country.name}`, "");
   L.push(`> Open, sourced figures for ${city.name}: take-home pay, monthly costs, who may live there, climate, air, safety and health. Figures as of ${site.version}. Canonical page: ${abs(site, f.path)}`, "");
   L.push("## Key facts", "", ...f.keyFacts.map((s) => `- ${s}`), "");
+  if (stand.length) L.push(`## How ${city.name} compares`, "", ...stand.map((x) => `- ${x.text} Nearest: ${x.near.map((n) => `[${n.city.name}](${abs(site, `/city/${n.city.id}/`)}index.md) (${n.text})`).join(" and ")}.`), "");
   if (f.takeHome) {
     const t = f.takeHome;
     L.push(`## Take-home pay (${country.name}, ${t.year} rules)`, "", "| Gross a year | Take-home a year | A month | Effective rate |", "|---:|---:|---:|---:|");

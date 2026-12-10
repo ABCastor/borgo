@@ -9,7 +9,7 @@ import { dirname, join } from "node:path";
 import { ROOT } from "../pipeline/lib.ts";
 import { CRITERIA } from "../src/core/criteria.ts";
 import type { Dataset } from "../src/core/types.ts";
-import { cityFacts, compareFacts, comparisonPairs, levelText, appQuery, referenceProfile, summaryLine, type CityFacts } from "../src/site/facts.ts";
+import { cityFacts, compareFacts, comparisonPairs, levelText, appQuery, referenceProfile, standing, summaryLine, type CityFacts } from "../src/site/facts.ts";
 import { assumptionsText, citiesPage, cityPage, comparePage, comparisonsPage, homeJsonLd, mainDataset, shell, siteFooter, sourcesPage, privacyPage, termsPage, filmPage, toRoot, type Page, type Site } from "../src/site/render.ts";
 import { TAX_MODELS } from "../src/tax/index.ts";
 import { html } from "../src/ui/dom.ts";
@@ -75,19 +75,24 @@ export async function prerender(dist: string, data: Dataset, opts: PrerenderOpti
     files.push(rel);
   };
 
+  // A page says "figures as of" the day its own content last changed, not the dataset's build day: otherwise any fix
+  // anywhere (one country's law) changes every page and moves every lastmod. Pages are drawn with a placeholder for
+  // the day, hashed with it, dated (datePages), and written with their own day in its place.
+  const ASOF = "BORGO-PAGE-AS-OF";
+  const pageSite: Site = { ...site, version: ASOF };
   const pairs = comparisonPairs(data);
   const all: CityFacts[] = data.cities.map((c) => cityFacts(data, c.id, pairs)).sort((a, b) => a.city.name.localeCompare(b.city.name));
   const neighbours = (f: CityFacts) => f.comparisons.slice(0, 3).map((c) => c.other.id);
 
   const pages: Page[] = [
-    citiesPage(site, data, all),
-    comparisonsPage(site, data, pairs),
-    sourcesPage(site, data, all),
-    privacyPage(site),
-    termsPage(site),
-    filmPage(site),
-    ...all.map((f) => cityPage(site, data, f, appQuery([f.city.id, ...neighbours(f)]))),
-    ...pairs.map(([a, b]) => comparePage(site, data, compareFacts(data, a, b, pairs))),
+    citiesPage(pageSite, data, all),
+    comparisonsPage(pageSite, data, pairs),
+    sourcesPage(pageSite, data, all),
+    privacyPage(pageSite),
+    termsPage(pageSite),
+    filmPage(pageSite),
+    ...all.map((f) => cityPage(pageSite, data, f, appQuery([f.city.id, ...neighbours(f)]), standing(data, all, f))),
+    ...pairs.map(([a, b]) => comparePage(pageSite, data, compareFacts(data, a, b, pairs))),
   ];
 
   // Pages, each with its markdown twin at index.md (llms.txt v2).
@@ -102,9 +107,15 @@ export async function prerender(dist: string, data: Dataset, opts: PrerenderOpti
     ];
     const header = productHeader(root || "./", nav);
     const dir = page.path.slice(1);
-    await write(`${dir}index.html`, shell(site, page, header));
+    const hash = pageHash(page.title, page.description, page.body.value, page.markdown, JSON.stringify(page.jsonld));
+    hashes[page.path] = hash;
+    const prev = opts.dates?.[page.path];
+    const asOf = prev?.hash === hash ? prev.lastmod : today;
+    const dated = (text: string) => text.split(ASOF).join(asOf);
+    await write(`${dir}index.html`, dated(shell(pageSite, page, header)));
+    // The twin as written is what llms-full.txt gathers too.
+    page.markdown = dated(page.markdown);
     await write(`${dir}index.md`, page.markdown);
-    hashes[page.path] = pageHash(page.title, page.description, page.body.value, page.markdown, JSON.stringify(page.jsonld));
   }
 
   // The page a missing address gets. The host serves 404.html with status 404 at whatever address was asked for, so

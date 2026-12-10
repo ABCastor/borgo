@@ -1,5 +1,6 @@
 // Tells search engines which pages changed in a deploy, through IndexNow (https://www.indexnow.org): the URLs in
-// dist/sitemap.xml whose lastmod differs from the sitemap the live site served before the deploy, posted to
+// dist/sitemap.xml whose lastmod differs from the sitemap the live site served before the deploy, and those it no
+// longer lists (IndexNow takes deleted URLs too), posted to
 // api.indexnow.org, which shares them with every engine that takes part (Bing, Yandex, Seznam, Naver, Yep). Without
 // that earlier sitemap, every URL goes. The key is public by design: public/root/<key>.txt, which scripts/build.ts
 // copies to the site's root, proves the site sent it.
@@ -42,10 +43,12 @@ export function sitemapEntries(xml: string): Map<string, string> {
   return out;
 }
 
-/** The addresses that are new or whose lastmod moved since the earlier sitemap. */
+/** The addresses that are new, whose lastmod moved, or that left the sitemap (now redirected or gone) since the earlier one. */
 export function changedUrls(xml: string, previous: string): string[] {
   const before = sitemapEntries(previous);
-  return [...sitemapEntries(xml)].filter(([loc, lastmod]) => !before.has(loc) || before.get(loc) !== lastmod || !lastmod).map(([loc]) => loc);
+  const now = sitemapEntries(xml);
+  const changed = [...now].filter(([loc, lastmod]) => !before.has(loc) || before.get(loc) !== lastmod || !lastmod).map(([loc]) => loc);
+  return [...changed, ...[...before.keys()].filter((loc) => !now.has(loc))];
 }
 
 export interface IndexNowBody { host: string; key: string; keyLocation: string; urlList: string[] }

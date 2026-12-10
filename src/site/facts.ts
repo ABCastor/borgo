@@ -6,6 +6,7 @@ import { resolve, series, type Resolved } from "../core/lookup.ts";
 import { ALL_TENANCIES, rentBasis } from "../core/rent-basis.ts";
 import { convert, money, type MoneyResult } from "../core/money.ts";
 import { longestDay, monthlyDaylight, shortestDay } from "../core/sun.ts";
+import { DEW_BANDS, dewMetric, RULES } from "../core/weather-days.ts";
 import type { City, Country, Dataset, Iso2, Level, Metric, Observation, Profile, Source } from "../core/types.ts";
 import { mergeCompleteness, type Completeness } from "../tax/common.ts";
 import { taxModelFor } from "../tax/index.ts";
@@ -288,9 +289,11 @@ function km(a: City, b: City): number {
 }
 
 /**
- * The pairs people plausibly weigh against each other: every pair within one country, each city's five nearest
- * cities, its three nearest in kind (closest population within 2,500 km), and the four largest cities within
- * 1,500 km (the London-or-Dublin question). Each pair once, ids in order.
+ * The pairs people search for and weigh against each other, kept few so each page earns its place: every pair within
+ * one country (Milan or Turin), each city's two nearest cities across a border within 1,000 km (Geneva or Lyon), and
+ * the two largest cities across a border within 1,500 km (the London-or-Dublin question). A city with fewer than three
+ * pairs (Singapore, Sydney) gets its nearest cities until it has three. Each pair once, ids in order. Any other pair still opens
+ * in the app: the site sends /compare/a-vs-b/ for a pair without a page there (src/site/worker.ts).
  */
 export function comparisonPairs(data: Dataset): [string, string][] {
   const keys = new Set<string>();
@@ -300,13 +303,15 @@ export function comparisonPairs(data: Dataset): [string, string][] {
   for (const a of data.cities) {
     const others = data.cities.filter((b) => b.id !== a.id);
     for (const b of others) if (b.country === a.country) add(a, b);
-    const byDistance = [...others].sort((x, y) => km(a, x) - km(a, y));
-    for (const b of byDistance.slice(0, 5)) add(a, b);
-    const pop = (c: City) => Math.log(c.population ?? 1);
-    const kin = others.filter((b) => km(a, b) <= 2_500 && b.population).sort((x, y) => Math.abs(pop(x) - pop(a)) - Math.abs(pop(y) - pop(a)));
-    for (const b of kin.slice(0, 3)) add(a, b);
-    const big = others.filter((b) => km(a, b) <= 1_500).sort((x, y) => (y.population ?? 0) - (x.population ?? 0));
-    for (const b of big.slice(0, 4)) add(a, b);
+    const abroad = others.filter((b) => b.country !== a.country);
+    for (const b of [...abroad].sort((x, y) => km(a, x) - km(a, y)).filter((b) => km(a, b) <= 1_000).slice(0, 2)) add(a, b);
+    for (const b of abroad.filter((b) => km(a, b) <= 1_500).sort((x, y) => (y.population ?? 0) - (x.population ?? 0)).slice(0, 2)) add(a, b);
+  }
+  // A city far from the others (Singapore, Sydney) is topped up with its nearest cities until it has three pairs.
+  const count = (id: string) => [...keys].filter((k) => k.split("|").includes(id)).length;
+  for (const a of data.cities) for (const b of data.cities.filter((b) => b.id !== a.id).sort((x, y) => km(a, x) - km(a, y))) {
+    if (count(a.id) >= 3) break;
+    add(a, b);
   }
   return [...keys].sort().map((k) => k.split("|") as [string, string]);
 }
@@ -429,6 +434,12 @@ function keyFacts(data: Dataset, f: CityFacts): string[] {
     out.push(`Between ${f.climate.period.replace("-", " and ")} the air in ${name} reached ${num(Math.max(...f.climate.recordHigh), 1)} °C at its hottest and ${num(Math.min(...f.climate.recordLow), 1)} °C at its coldest (${citeSource(f.climate.source)}).`);
   const wet = fig("wet_days");
   if (wet) out.push(`It rains or snows (at least 1 mm) on about ${num(wet.value)} days a year in ${name} (${cite(wet)}).`);
+  const h = humidity(data, f.city.id);
+  if (h && f.climate) {
+    const top = h.muggy.indexOf(Math.max(...h.muggy));
+    const muggy = Math.round(h.muggy.reduce((a, b) => a + b, 0));
+    out.push(`${name} has about ${num(muggy)} muggy or oppressive days a year, days whose dew point averages ${RULES.muggyDew} °C or more${muggy ? `, most in ${MONTHS[top]} (${num(h.muggy[top]!)})` : ""}, and about ${num(Math.round(h.dry.reduce((a, b) => a + b, 0)))} days of dry air, with a dew point under ${DEW_BANDS[0]!.below} °C (${citeSource(f.climate.source)}, ${f.climate.period}).`);
+  }
   out.push(`The shortest day in ${name} lasts ${hoursText(f.shortestDay)} and the longest ${hoursText(f.longestDay)} (computed from latitude).`);
   const pm = fig("pm25");
   if (pm) out.push(`Fine dust (PM2.5) in ${name} averages ${num(pm.value, 1)} µg/m³ a year, ${num(pm.value / 5, 1)} times the WHO guideline of 5 µg/m³ (${cite(pm)}).`);
@@ -446,6 +457,69 @@ function keyFacts(data: Dataset, f: CityFacts): string[] {
       ? `Besides citizens of ${cn}, citizens of ${areas.map(who).join(" and of ")} can live and work in ${name} without a visa.`
       : `Only citizens of ${cn} can live and work in ${name} without a visa or permit; everyone else needs one.`,
   );
+  return out;
+}
+
+/** A city's muggy-or-worse and dry-air days by month, from the humidity bands (src/core/weather-days.ts DEW_BANDS). */
+function humidity(data: Dataset, cityId: string): { muggy: number[]; dry: number[] } | null {
+  const get = (id: string) => (data.observations[cityId] ?? []).find((o) => o.metric === dewMetric(id as never))?.value as number[] | undefined;
+  const [dry, muggy, opp] = [get("dry"), get("muggy"), get("oppressive")];
+  if (!dry || !muggy || !opp || dry.length !== 12) return null;
+  return { muggy: muggy.map((v, i) => v + opp[i]!), dry };
+}
+
+// ---------- Where a city stands among all of them ----------
+
+export interface Standing {
+  /** The sentence: the figure, and where it ranks. */
+  text: string;
+  /** The cities nearest on this figure, each with its own value: links to their pages. */
+  near: { city: City; text: string }[];
+}
+
+const ordinal = (n: number) => `${n}${n % 100 >= 11 && n % 100 <= 13 ? "th" : (["th", "st", "nd", "rd"][n % 10] ?? "th")}`;
+
+/**
+ * Where a city stands among every city on the figures a mover weighs, each with the two cities nearest to it, and the
+ * cities whose year of temperatures is closest. Every sentence is this city's own: its rank and its neighbours differ
+ * from every other page's, and each neighbour is a link.
+ */
+export function standing(data: Dataset, all: CityFacts[], f: CityFacts): Standing[] {
+  const name = f.city.name;
+  const out: Standing[] = [];
+  const sum = (v: number[] | null | undefined) => (v ? v.reduce((a, b) => a + b, 0) : null);
+  const eur = (x: CityFacts, v: number | null) => (v === null ? null : convert(data, v, x.budget.currency, "EUR"));
+  // Ranked on the values as shown (whole days, whole euros, a tenth of a µg), so cities that read the same tie.
+  const rank = (get: (x: CityFacts) => number | null, o: { most: string; fewest: string; fmt: (v: number) => string; lead: (v: string) => string; step?: number }) => {
+    const step = o.step ?? 1;
+    const have = all.map((x) => ({ x, v: get(x) })).filter((e): e is { x: CityFacts; v: number } => e.v !== null && Number.isFinite(e.v)).map((e) => ({ x: e.x, v: Math.round(e.v / step) * step }));
+    const me = have.find((e) => e.x.city.id === f.city.id);
+    if (!me || have.length < 5) return;
+    const sorted = [...have].sort((a, b) => b.v - a.v);
+    const r = sorted.filter((e) => e.v > me.v).length + 1;
+    const fromEnd = sorted.filter((e) => e.v < me.v).length + 1;
+    const ties = have.filter((e) => e.v === me.v).length - 1;
+    const end = r <= fromEnd ? (r === 1 ? `the ${o.most}` : `the ${ordinal(r)} ${o.most}`) : fromEnd === 1 ? `the ${o.fewest}` : `the ${ordinal(fromEnd)} ${o.fewest}`;
+    const where = ties ? `tied with ${ties} other ${ties === 1 ? "city" : "cities"} for ${end}` : end;
+    const near = have.filter((e) => e.x.city.id !== f.city.id).sort((a, b) => Math.abs(a.v - me.v) - Math.abs(b.v - me.v) || a.x.city.name.localeCompare(b.x.city.name)).slice(0, 2);
+    out.push({ text: `${o.lead(o.fmt(me.v))}: ${where} of ${have.length} cities.`, near: near.map((e) => ({ city: e.x.city, text: o.fmt(e.v) })) });
+  };
+  rank((x) => eur(x, x.budget.left), { most: "highest", fewest: "lowest", fmt: (v) => fmtMoney(v, "EUR"), lead: (v) => `After tax, rent and everyday spending on ${fmtMoney(REFERENCE_GROSS, "EUR")} a year, ${name} leaves about ${v} a month` });
+  rank((x) => eur(x, x.budget.rent), { most: "highest", fewest: "lowest", fmt: (v) => fmtMoney(v, "EUR"), lead: (v) => `A one-bedroom home rents for about ${v} a month` });
+  rank((x) => sum(x.climate?.nice), { most: "most", fewest: "fewest", fmt: (v) => `${num(Math.round(v))} nice days`, lead: (v) => `${name} has about ${v} a year` });
+  rank((x) => sum(x.climate?.wetDays), { most: "most", fewest: "fewest", fmt: (v) => `${num(Math.round(v))} wet days`, lead: (v) => `It has about ${v} a year` });
+  rank((x) => sum(humidity(data, x.city.id)?.muggy), { most: "most", fewest: "fewest", fmt: (v) => (v === 0 ? "almost no muggy days" : `${num(v)} muggy days`), lead: (v) => (v.startsWith("almost") ? `It has ${v} in a year` : `It has about ${v} a year`) });
+  rank((x) => x.figures.find((y) => y.metric === "pm25")?.value ?? null, { most: "most polluted", fewest: "cleanest", step: 0.1, fmt: (v) => `${num(v, 1)} µg/m³`, lead: (v) => `Fine dust (PM2.5) averages ${v}` });
+  // The year's temperatures: the cities whose monthly highs and lows are closest on average.
+  if (f.climate) {
+    const c = f.climate;
+    const near = all
+      .filter((x) => x.city.id !== f.city.id && x.climate)
+      .map((x) => ({ x, d: Math.sqrt(c.high.reduce((t, h, i) => t + (h - x.climate!.high[i]!) ** 2 + (c.low[i]! - x.climate!.low[i]!) ** 2, 0) / 24) }))
+      .sort((a, b) => a.d - b.d)
+      .slice(0, 2);
+    if (near.length === 2) out.push({ text: `Of every city, these two have the year of temperatures closest to ${name}'s, by the average gap between their monthly highs and lows.`, near: near.map((e) => ({ city: e.x.city, text: `${num(e.d, 1)} °C apart` })) });
+  }
   return out;
 }
 

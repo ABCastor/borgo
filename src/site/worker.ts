@@ -1,6 +1,7 @@
 // The Worker in front of Borgo's static files (wrangler.jsonc). It answers every request before the files do:
 // - a page has one address, for search engines: plain http moves to https for good (301), and the clean-address
-//   redirects the static host makes (/cities to /cities/, /index.html to /) become permanent (301), not 307;
+//   redirects the static host makes (/cities to /cities/, /index.html to /) become permanent (301), not 307, and a
+//   comparison pair without its own page moves for good (301) to the app with both cities in it;
 // - the community inbox (src/site/community-api.ts) takes and serves the figures people add, and each city page gets
 //   that city's community figures filled in where the page marks them;
 // - the World Bank's API, which answers browsers without the header that lets another site read it, is passed
@@ -68,6 +69,8 @@ export async function worldBank(url: URL, path: string, timeoutMs = 20_000): Pro
 }
 
 const CITY_PAGE = /^\/city\/([a-z0-9-]+)\/$/;
+/** A comparison's address (or its markdown twin): two city ids, "-vs-" between them. */
+const COMPARE_PAIR = /^\/compare\/([a-z0-9-]+-[a-z]{2})-vs-([a-z0-9-]+-[a-z]{2})\/(?:index\.md)?$/;
 const MARK = /<!--community:([a-z0-9-]+)-->[\s\S]*?<!--\/community-->/;
 
 /** A city page with its community figures in place, and the note after a plain-form send or removal. */
@@ -235,6 +238,9 @@ export async function handle(request: Request, env: Env, ctx?: Waiter): Promise<
   if (url.pathname === "/" && (request.method === "GET" || request.method === "HEAD")) return appPage(request, env, url);
   if (MEDIA.test(url.pathname) && (request.method === "GET" || request.method === "HEAD")) return mediaFile(request, env, url);
   let res = permanent(await env.ASSETS.fetch(request), request.method);
+  // Only the pairs people search have a page (src/site/facts.ts comparisonPairs); any other pair opens in the app.
+  const pair = res.status === 404 ? COMPARE_PAIR.exec(url.pathname) : null;
+  if (pair) return new Response(null, { status: 301, headers: { location: `${url.origin}/?cities=${pair[1]},${pair[2]}`, "cache-control": "public, max-age=86400" } });
   if (CITY_PAGE.test(url.pathname) && request.method === "GET") res = await cityPage(request, env, res);
   // Open data stays open to other sites' browser code (as dist/_headers says), also when the file passes through here.
   if (/^\/(api|data)\//.test(url.pathname) && res.status < 300 && !res.headers.has("access-control-allow-origin")) {
