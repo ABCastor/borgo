@@ -1,5 +1,6 @@
 import type { Metric } from "./types.ts";
-import { BIN_COUNT, BINS, RULES } from "./weather-days.ts";
+import { BIN_COUNT, BINS, DEW_BANDS, dewMetric, RULES } from "./weather-days.ts";
+import { DAY_TERMS, HUMIDITY_TERMS } from "./weather-terms.ts";
 import { WORK_METRICS } from "./work.ts";
 
 const R = RULES;
@@ -39,17 +40,19 @@ export const METRICS: Record<string, Metric> = {
   nice_bins_air: { id: "nice_bins_air", label: "Dry, mostly clear days by air temperature", unit: "days", category: "climate", direction: "neutral", shape: "bins", description: `Days with under ${R.dryMm} mm of rain and at most ${R.niceCloud}% of the sky clouded on average ${DAYTIME}, counted by the average air temperature in the shade over that time, one whole degree at a time from ${BINS.from} to ${BINS.to} °C, by month.`, decimals: 1 },
   nice_kinds_feels: { id: "nice_kinds_feels", label: "Days by feels-like temperature and kind of weather", unit: "days", category: "climate", direction: "neutral", shape: "kinds", description: `Every day ${DAYTIME}, by month, by how warm it feels on average in whole degrees, and by which nice-day tests it fails: rain (${R.dryMm} mm or more), cloud (more than ${R.niceCloud}% of the sky), humidity (a dew point of ${R.muggyDew} °C or more over the day) and wind (${R.calmKmh} km/h or more on average), so your own nice-day tests can pick the days from it.`, decimals: 1 },
   nice_kinds_air: { id: "nice_kinds_air", label: "Days by air temperature and kind of weather", unit: "days", category: "climate", direction: "neutral", shape: "kinds", description: `The same days by the average air temperature in the shade ${DAYTIME}, in whole degrees, and by which nice-day tests they fail.`, decimals: 1 },
-  beach_days: day("beach_days", "Beach days", "higher", `Days that are dry (under ${R.dryMm} mm of rain), mostly sunny (at most ${R.beach.cloud}% of the sky clouded on average) and feel between ${R.beach.min} and ${R.beach.max} °C on average ${DAYTIME}: weather for a beach or an outdoor pool.`),
-  active_days: day("active_days", "Run or ride days", "higher", `Days with at least ${R.active.hours} hours in a row between ${R.active.from} am and ${R.active.to - 12} pm that are dry, not windy (under ${R.active.windKmh} km/h) and feel between ${R.active.min} and ${R.active.max} °C: good for a run or a bike ride.`),
-  muggy_days: day("muggy_days", "Muggy days", "lower", `Days whose average dew point is ${R.muggyDew} °C or more: the air holds so much water that it feels sticky and sweat dries slowly.`),
-  grey_days: day("grey_days", "Grey days", "lower", `Days when cloud covers at least ${R.greyCloud}% of the sky on average ${DAYTIME}.`),
-  hot_nights: day("hot_nights", "Hot nights", "lower", `Nights when the air never cools below ${R.hotNight} °C, which makes sleeping without air conditioning hard (climatologists call them tropical nights).`),
-  hot_days: day("hot_days", "Heat-stress days", "lower", `Days when the feels-like temperature reaches ${R.hotDay} °C or more ${DAYTIME}, where heat starts to strain the body.`),
-  snow_days: day("snow_days", "Snow days", "lower", `Days with at least ${R.snowCm} cm of fresh snow.`),
-  windy_days: day("windy_days", "Windy days", "lower", `Days when the wind averages ${R.windyKmh} km/h or more ${DAYTIME}, a fresh breeze in which small trees sway and umbrellas struggle.`),
+  beach_days: day("beach_days", "Beach days", "higher", DAY_TERMS.beach_days!.what),
+  active_days: day("active_days", "Run or ride days", "higher", DAY_TERMS.active_days!.what),
+  muggy_days: day("muggy_days", "Muggy days", "lower", DAY_TERMS.muggy_days!.what),
+  grey_days: day("grey_days", "Grey days", "lower", DAY_TERMS.grey_days!.what),
+  hot_nights: day("hot_nights", "Hot nights", "lower", DAY_TERMS.hot_nights!.what),
+  hot_days: day("hot_days", "Heat-stress days", "lower", DAY_TERMS.hot_days!.what),
+  snow_days: day("snow_days", "Snow days", "lower", DAY_TERMS.snow_days!.what),
+  windy_days: day("windy_days", "Windy days", "lower", DAY_TERMS.windy_days!.what),
+  // Humidity by the day's average dew point (src/core/weather-days.ts DEW_BANDS): one monthly count per band.
+  ...Object.fromEntries(DEW_BANDS.map((b) => [dewMetric(b.id), day(dewMetric(b.id), `${b.label} days (humidity)`, "neutral", HUMIDITY_TERMS[dewMetric(b.id)]!.what)])),
   cloud_cover: { id: "cloud_cover", label: "Cloud cover", unit: "% of the sky", category: "climate", direction: "lower", shape: "monthly", description: "How much of the sky is covered by cloud, averaged over every hour of the month, day and night.", decimals: 0 },
-  wet_days: { id: "wet_days", label: "Wet days", unit: "days a year", category: "climate", direction: "lower", shape: "scalar", description: "Days a year with at least 1 mm of rain or snow, enough to wet the ground.", decimals: 0 },
-  wet_days_monthly: { id: "wet_days_monthly", label: "Wet days by month", unit: "days", category: "climate", direction: "lower", shape: "monthly", description: "Days with at least 1 mm of rain or snow, by month.", decimals: 1 },
+  wet_days: { id: "wet_days", label: "Wet days", unit: "days a year", category: "climate", direction: "lower", shape: "scalar", description: `Days a year with at least ${R.wetMm} mm of rain or snow (as water) over the whole day, enough to wet the ground.`, decimals: 0 },
+  wet_days_monthly: { id: "wet_days_monthly", label: "Wet days by month", unit: "days", category: "climate", direction: "lower", shape: "monthly", description: `Days with at least ${R.wetMm} mm of rain or snow (as water) over the whole day, by month.`, decimals: 1 },
   sunshine_hours: { id: "sunshine_hours", label: "Sunshine", unit: "hours a year", category: "climate", direction: "higher", shape: "scalar", description: "Hours a year of bright, direct sun, measured at a weather station by the WMO definition: direct sunlight of at least 120 W/m², roughly when the sun is strong enough to cast a sharp shadow.", decimals: 0 },
   sunshine_monthly: { id: "sunshine_monthly", label: "Sunshine by month", unit: "hours", category: "climate", direction: "higher", shape: "monthly", description: "Hours of bright, direct sun in each month (WMO definition: direct sunlight of at least 120 W/m²), measured at a weather station.", decimals: 0 },
   pm25: { id: "pm25", label: "Fine dust (PM2.5)", unit: "µg/m³", category: "environment", direction: "lower", shape: "scalar", description: "Fine dust in the air (particles under 2.5 micrometres, which reach the lungs), averaged over a year; the WHO guideline is 5 µg/m³.", decimals: 1 },

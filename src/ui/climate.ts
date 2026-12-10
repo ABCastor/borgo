@@ -6,6 +6,7 @@ import { html, raw, type Raw } from "./dom.ts";
 import { local, MONTHS, MONTH_NAMES, num, temp, tempUnit, tempValue } from "./format.ts";
 import type { AppState } from "./state.ts";
 import { term } from "./terms.ts";
+import { DAY_TERMS } from "../core/weather-terms.ts";
 
 // The climate views, drawn from whatever the city's data holds. Average highs and lows always; feels-like,
 // the hour-by-hour year, cloud, rain and sunshine when present; the typical range and the records when a
@@ -273,7 +274,7 @@ export function extremesText(c: Climate): string {
 export function monthLegend(c: Climate, measure: "air" | "feels"): Raw {
   const ext = measure === "air";
   return html`<ul class="legend">
-    <li><i class="sw bar-out"></i>usual day, average low to high</li>
+    <li><i class="sw bar-out"></i>${term("usual", "usual day")}, average low to high</li>
     ${c.nice ? html`<li><i class="sw bar-in"></i>greener with more ${term("comfortable", "nice days")}</li>` : ""}
     ${ext && c.typHi && c.typLo ? html`<li><i class="sw typ"></i>${term("typical", "one day in ten beyond")}</li>` : ""}
     ${ext && c.recHi && c.recLo ? html`<li><i class="sw rec"></i>${term("record", "lowest and highest")}</li>` : ""}
@@ -331,7 +332,7 @@ export function dayCounts(c: Climate, labels: Record<string, { label: string; de
     const v = c.days[id]!;
     const total = Math.round(v.reduce((a, b) => a + b, 0));
     const max = Math.max(1, ...v);
-    return html`<div class="dcell" title="${local(labels[id]?.description ?? "")}"><span class="dl">${labels[id]?.label ?? id}</span><span class="dv num">${total}<small> a year</small></span>
+    return html`<div class="dcell"><span class="dl">${term(id, DAY_TERMS[id]?.label ?? labels[id]?.label ?? id)}</span><span class="dv num">${total}<small> a year</small></span>
       <span class="dbars" aria-hidden="true">${v.map((n, i) => html`<i style="height:${Math.max(3, (n / max) * 100).toFixed(1)}%" title="${MONTH_NAMES[i]}: ${num(n, 1)}"></i>`)}</span></div>`;
   })}</div>`;
 }

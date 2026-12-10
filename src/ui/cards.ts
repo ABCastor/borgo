@@ -13,7 +13,8 @@ import { mapShell } from "./map.ts";
 import { breakEvenLine, emptyState, missingText, moneyAdds } from "./results.ts";
 import type { AppState } from "./state.ts";
 import { liveHead, liveSources, problemsFor } from "./top.ts";
-import { term, TERMS } from "./terms.ts";
+import { term } from "./terms.ts";
+import { OTHER_TERMS } from "../core/weather-terms.ts";
 
 // The Cities view: one dossier sheet per city, best first. A sheet says who it is (rank, score, name),
 // why it sits there (where it wins and loses), how the year feels, and what you keep each month.
@@ -27,7 +28,7 @@ export function rangeButton(s: AppState, where: string): Raw {
 /** Feels-like or air: which temperature the range is about. */
 export function basisSeg(s: AppState): Raw {
   const b = s.profile.prefs.comfort.basis ?? "feels";
-  return html`<span class="seg seg-sm" role="radiogroup" aria-label="Which temperature your range is on"><button role="radio" aria-checked="${b === "air"}" data-act="comfort-basis" data-basis="air" id="basis-air" title="${TERMS.air}">Air</button><button role="radio" aria-checked="${b === "feels"}" data-act="comfort-basis" data-basis="feels" id="basis-feels" title="${TERMS.feels}">Feels like</button></span>`;
+  return html`<span class="seg seg-sm" role="radiogroup" aria-label="Which temperature your range is on"><button role="radio" aria-checked="${b === "air"}" data-act="comfort-basis" data-basis="air" id="basis-air" title="${OTHER_TERMS.air!.what}">Air</button><button role="radio" aria-checked="${b === "feels"}" data-act="comfort-basis" data-basis="feels" id="basis-feels" title="${OTHER_TERMS.feels!.what}">Feels like</button></span>`;
 }
 
 /** The two ends of the nice-day range as steppers, in the person's unit; a step is one degree Celsius. */
@@ -38,12 +39,15 @@ export function comfortStep(f: "min" | "max", v: number, label: string, prefix: 
       <button data-act="comfort-step" data-field="${f}" data-d="1" aria-label="${label} warmer" id="${prefix}-${f}-up">+</button></span>`;
 }
 
+/** A nice-day test's own words, from its definition (src/core/weather-terms.ts) without the name in front. */
+const testWhat = (id: "dry" | "clear" | "notMuggy" | "calm") => OTHER_TERMS[id]!.what.replace(/^[^:]+: /, "").replace(/\.$/, "");
+
 /** The tests a nice day can be asked to pass besides temperature, each with what it reads and where that comes from. */
 export const NICE_TESTS: { id: "dry" | "clear" | "notMuggy" | "calm"; label: string; what: string; on: (c: AppState["profile"]["prefs"]["comfort"]) => boolean }[] = [
-  { id: "dry", label: "Dry", what: "under 1 mm of rain from 8 am to 8 pm", on: (c) => c.dry !== false },
-  { id: "clear", label: "Sunny", what: "at most half the sky clouded from 8 am to 8 pm", on: (c) => c.clear !== false },
-  { id: "notMuggy", label: "Not muggy", what: "the day's dew point under 18 °C", on: (c) => !!c.notMuggy },
-  { id: "calm", label: "Calm", what: "the daytime wind under 20 km/h", on: (c) => !!c.calm },
+  { id: "dry", label: "Dry", what: testWhat("dry"), on: (c) => c.dry !== false },
+  { id: "clear", label: "Sunny", what: testWhat("clear"), on: (c) => c.clear !== false },
+  { id: "notMuggy", label: "Not muggy", what: testWhat("notMuggy"), on: (c) => !!c.notMuggy },
+  { id: "calm", label: "Calm", what: testWhat("calm"), on: (c) => !!c.calm },
 ];
 const ERA5_LINK = html`<a href="https://open-meteo.com/" target="_blank" rel="noopener">Open-Meteo</a>`;
 

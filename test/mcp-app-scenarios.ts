@@ -256,6 +256,10 @@ export const SCENARIOS: Scenario[] = [
       assert.equal(await f.locator(".vrows .mr-cite").count(), 0, "no source under each row");
       assert.equal(await f.locator(".vsub").count(), 1);
       assert.equal(await text(f.locator(".vsub")), `Top 5 of ${result.structuredContent.coverage.matched} cities so far · highest first`);
+      // Nice days say exactly what they count, in the frame, with no pointing needed.
+      const def = await text(f.locator(".vhead .vdef"));
+      assert.match(def, /under 1 mm of rain/);
+      assert.match(def, /ERA5[^.]*\d{4}-\d{4}/);
       await done(page);
     },
   },

@@ -27,12 +27,20 @@ export function figureText(value: number, unit: string): { big: string; small: s
 // ---------- Nice days: the person's definition, as the site holds it (core/types.ts Comfort) ----------
 export interface Comfort { min: number; max: number; basis?: "feels" | "air"; dry?: boolean; clear?: boolean; notMuggy?: boolean; calm?: boolean; daylight?: number }
 export const DEFAULT_COMFORT: Comfort = { min: 18, max: 30, basis: "feels" };
+/** The weather definitions the view carries (src/mcp/view.ts, from src/core/weather-terms.ts); none outside the view. */
+declare const BORGO_TERMS: { period: string; defs: Record<string, string>; what: Record<string, string>; byMeasure: Record<string, string> } | undefined;
+const WX = typeof BORGO_TERMS === "undefined" ? { period: "", defs: {} as Record<string, string>, what: {} as Record<string, string>, byMeasure: {} as Record<string, string> } : BORGO_TERMS;
+/** A weather word's whole definition, with its numbers, hours and source years. */
+export const termDef = (key: string): string => WX.defs[key] ?? "";
+/** The definition a ranking measure (a metric or a criterion id) is read by, if it is a weather one. */
+export const measureDef = (id: string | null | undefined): string => (id && WX.byMeasure[id] ? termDef(WX.byMeasure[id]) : "");
+
 /** The tests a nice day can pass besides temperature, worded as the site's "Your nice days" (src/ui/cards.ts). */
 export const NICE_TESTS: { id: "dry" | "clear" | "notMuggy" | "calm"; label: string; what: string; on: (c: Comfort) => boolean }[] = [
-  { id: "dry", label: "Dry", what: "under 1 mm of rain from 8 am to 8 pm", on: (c) => c.dry !== false },
-  { id: "clear", label: "Sunny", what: "at most half the sky clouded from 8 am to 8 pm", on: (c) => c.clear !== false },
-  { id: "notMuggy", label: "Not muggy", what: "the day's dew point under 18 °C", on: (c) => !!c.notMuggy },
-  { id: "calm", label: "Calm", what: "the daytime wind under 20 km/h", on: (c) => !!c.calm },
+  { id: "dry", label: "Dry", what: WX.what.dry ?? "", on: (c) => c.dry !== false },
+  { id: "clear", label: "Sunny", what: WX.what.clear ?? "", on: (c) => c.clear !== false },
+  { id: "notMuggy", label: "Not muggy", what: WX.what.notMuggy ?? "", on: (c) => !!c.notMuggy },
+  { id: "calm", label: "Calm", what: WX.what.calm ?? "", on: (c) => !!c.calm },
 ];
 export const DAYLIGHT_CHOICES = [0, 9, 10, 11, 12, 13, 14, 15];
 
@@ -83,7 +91,7 @@ export function niceEditor(c: Comfort, o: { tests: boolean; note?: string }): st
   const seg = `<span class="seg" role="radiogroup" aria-label="Which temperature the range is on">${[["air", "Air"], ["feels", "Feels like"]].map(([v, l]) => `<button type="button" role="radio" aria-checked="${b === v}" data-act="nice-basis" data-basis="${v}" data-k="nice:${v}">${l}</button>`).join("")}</span>`;
   const tests = o.tests
     ? `<fieldset class="nice-tests"><legend>And the day is</legend>${NICE_TESTS.map((t) => `<label class="nt"><input type="checkbox" data-nice-test="${t.id}" data-k="nice:${t.id}"${t.on(c) ? " checked" : ""}><b>${t.label}</b><span>${esc(t.what)}</span></label>`).join("")}<label class="nt nt-day"><b>Daylight</b><select data-nice-daylight="1" data-k="nice:daylight" aria-label="Hours of daylight a nice day has at least">${DAYLIGHT_CHOICES.map((h) => `<option value="${h}"${(c.daylight ?? 0) === h ? " selected" : ""}>${h ? `At least ${h} h` : "Any length"}</option>`).join("")}</select></label></fieldset>
-      <p class="hint">Rain, sky, humidity and wind: hourly ERA5 reanalysis 2021–2025, via Open-Meteo (CC BY 4.0). Daylight from each city's latitude. Every test must pass on the same day.</p>`
+      <p class="hint">Rain, sky, humidity and wind: hourly ERA5 reanalysis ${esc(WX.period)}, via Open-Meteo (CC BY 4.0). Daylight from each city's latitude. Every test must pass on the same day.</p>`
     : "";
   return `<section class="niced" id="niced" aria-label="Your nice days"><p class="niced-h">Your nice days</p><p class="niced-t">${step("min", "Coolest nice daytime temperature")} to ${step("max", "Warmest nice daytime temperature")} °C ${seg}</p>${tests}${o.note ? `<p class="hint">${esc(o.note)}</p>` : ""}</section>`;
 }

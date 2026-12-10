@@ -9,6 +9,8 @@ export const RULES = {
   daytime: { from: 8, to: 20 },
   /** Dry: under 1 mm of rain or snow (as water) falls during the daytime; 1 mm is the usual wet-day line. */
   dryMm: 1,
+  /** Wet day: at least 1 mm of rain or snow (as water) over the whole local day, midnight to midnight. */
+  wetMm: 1,
   /** Nice: dry, at most this share of the sky covered on average in the daytime, and the person's temperature range. */
   niceCloud: 50,
   /** The starting range for the daytime feels-like temperature; each person sets their own (DEFAULT_COMFORT in criteria.ts). */
@@ -32,6 +34,44 @@ export const RULES = {
   /** Calm, a nice-day test a person can add: the daytime wind averages under this speed (the HCI rates 10-19 km/h 9 of 10, 20-29 km/h 8). */
   calmKmh: 20,
 } as const;
+
+/**
+ * Humidity as the day's average dew point, in named bands: how sticky the air feels, which the air temperature alone
+ * does not say. The steps follow Weather Spark's comfort levels in whole degrees Celsius, and muggy starts where the
+ * muggy-day test does (RULES.muggyDew), so muggy and oppressive days together are the muggy days.
+ */
+export const DEW_BANDS = [
+  { id: "dry", label: "Dry", below: 10 },
+  { id: "comfortable", label: "Comfortable", below: 15 },
+  { id: "humid", label: "Humid", below: RULES.muggyDew },
+  { id: "muggy", label: "Muggy", below: 21 },
+  { id: "oppressive", label: "Oppressive", below: Infinity },
+] as const;
+export type DewBandId = (typeof DEW_BANDS)[number]["id"];
+/** The metric that counts a band's days by month: humidity_dry_days, humidity_comfortable_days... */
+export const dewMetric = (id: DewBandId) => `humidity_${id}_days`;
+/** The band a day's average dew point (°C) falls in, as an index of DEW_BANDS. */
+export const dewBand = (dew: number) => DEW_BANDS.findIndex((b) => dew < b.below);
+
+/** Each local day's average dew point from hourly readings; a day with fewer than 22 readings is left out. */
+export function dewDays(time: string[], dew: (number | null)[]): { date: string; month: number; dew: number }[] {
+  const by = new Map<string, Map<number, number>>();
+  time.forEach((t, i) => {
+    const v = dew[i];
+    if (v == null) return;
+    const date = t.slice(0, 10);
+    let m = by.get(date);
+    if (!m) by.set(date, (m = new Map()));
+    const hour = Number(t.slice(11, 13));
+    if (!m.has(hour)) m.set(hour, v);
+  });
+  return [...by].filter(([, m]) => m.size >= 22).map(([date, m]) => ({ date, month: Number(date.slice(5, 7)) - 1, dew: avg([...m.values()]) }));
+}
+
+/** Days a month in each humidity band, on average, by metric id: what the humidity chart draws. */
+export function dewBandsPerMonth(days: { date: string; month: number; dew: number }[]): Record<string, number[]> {
+  return Object.fromEntries(DEW_BANDS.map((b, i) => [dewMetric(b.id), daysPerMonth(days, (d) => dewBand(d.dew) === i)]));
+}
 
 /**
  * The tests a nice day can be asked to pass besides temperature, one bit each, so that a day's "kind" says which it
@@ -194,7 +234,7 @@ export const DAY_SCORES: { metric: string; test: (d: Day) => boolean }[] = [
 ];
 
 /** Average calendar days in each month over the period the days cover (February 28.2 over 2021-2025). */
-function calendarDays(days: Day[]): number[] {
+function calendarDays(days: { date: string }[]): number[] {
   const years = new Set(days.map((d) => d.date.slice(0, 4)));
   const n = years.size || 1;
   return Array.from({ length: 12 }, (_, m) => {
@@ -208,7 +248,7 @@ function calendarDays(days: Day[]): number[] {
  * Days a month that pass `test`, on average: the share of readable days that pass, times the month's length, so a
  * missing day neither adds nor removes a nice one.
  */
-export function daysPerMonth(days: Day[], test: (d: Day) => boolean): number[] {
+export function daysPerMonth<D extends { date: string; month: number }>(days: D[], test: (d: D) => boolean): number[] {
   const len = calendarDays(days);
   const pass = new Array(12).fill(0);
   const seen = new Array(12).fill(0);

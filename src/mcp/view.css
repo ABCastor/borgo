@@ -17,6 +17,8 @@ input, select { caret-color: var(--human); accent-color: var(--human); }
 .vhead { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 12px; }
 .vtitle { margin: 0; font: 700 26px/1 var(--cond); letter-spacing: .03em; text-transform: uppercase; text-wrap: balance; }
 .vsub { flex: 1 1 100%; margin: 2px 0 0; font-size: 13px; color: var(--quiet); }
+/* A weather measure's definition, always shown: no hover needed in a chat frame. */
+.vdef { flex: 1 1 100%; max-width: 72ch; margin: 6px 0 0; font-size: 12.5px; line-height: 1.45; color: var(--quiet); }
 .vverdict { margin: 8px 0 0; font-size: 15px; line-height: 1.45; max-width: 90ch; }
 .vsrc { margin: 10px 0 0; font-size: 12px; color: var(--quiet); }
 .vsrc b { font-weight: 600; color: var(--ink); }

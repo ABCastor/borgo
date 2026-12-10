@@ -13,7 +13,7 @@
 import { esc, money } from "../agent/chart.ts";
 import { BORGO_ORIGIN, shareLink } from "../agent/share-link.ts";
 import {
-  CHEVRON, climateChart, comfortOf, comparison, coverageText, figureText, fmt, fold, joinNames, landPaths, lineName, monthStrip, moneyLines, nextComfort, niceEditor,
+  CHEVRON, climateChart, comfortOf, comparison, coverageText, figureText, fmt, fold, joinNames, landPaths, lineName, measureDef, monthStrip, moneyLines, nextComfort, niceEditor, termDef,
   mapWindow, placeLabels, ramp, rangeButton, rangeLabel, sharedSource, sourcesList, sourceText, stretch, stretchSpan, testsShort, toX, toY, unpackLand, waterfall, winsLosses, winsLossesHtml,
   type Comfort, type ComfortChange, type Comparison, type Land, type PackedMap,
 } from "./view-draw.ts";
@@ -175,7 +175,9 @@ function rankingHtml(r: Json): string {
   const table = `<div class="tscroll"><table class="vt rank-table"><caption class="sr">${esc(r.label)}</caption><thead><tr><th class="n">#</th><th>City</th><th class="n">Value</th><th>Unit</th><th>Source and period</th></tr></thead><tbody>${rows.map((row) => `<tr><td class="n">${row.rank}</td><td>${esc(row.name)}</td><td class="n">${fmt(row.value)}</td><td>${esc(row.unit)}</td><td>${esc(sourceText(row))}</td></tr>`).join("")}</tbody></table></div>`;
   const notes = [...(r.notes ?? []), ...rows.flatMap((row) => (row.notes ?? []).map((n: string) => row.name + ": " + n))];
   const open = can.link() && rows.length && S.share && !S.selected.length ? '<button type="button" class="ink-btn" data-act="open-shown" data-k="act:open-shown">Open these cities in Borgo</button>' : !can.link() && /^https:\/\/borgo\.abcastor\.com\//.test(r.link) ? `<a class="vlink" href="${esc(r.link)}" target="_blank" rel="noreferrer" data-borgo-link="1">Open these cities in Borgo</a>` : "";
-  return `<section class="sheet vsheet"><header class="vhead"><h2 class="vtitle">${esc(r.label)}</h2><p class="vsub">${esc(sub)}</p></header>` + niceRow() + controlsHtml(r) + statusLine() + piece +
+  // A weather measure says exactly what it counts, in words anyone can read without pointing at anything.
+  const def = measureDef(r.measure?.criterion ?? r.measure?.metric);
+  return `<section class="sheet vsheet"><header class="vhead"><h2 class="vtitle">${esc(r.label)}</h2><p class="vsub">${esc(sub)}</p>${def ? `<p class="vdef">${esc(def)}</p>` : ""}</header>` + niceRow() + controlsHtml(r) + statusLine() + piece +
     (shared ? `<p class="vsrc">Source: <b>${esc(shared)}</b></p>` : "") + selectionHtml() +
     `<div class="vfoot">${open}<span class="quiet">Dataset ${esc(r.dataset?.version ?? "")}</span></div>` +
     fold("Sources and calculations", `<p>${esc(coverageText(c))}</p>${table}<h3>Sources</h3>${sourcesList(rows.flatMap((row) => row.sources ?? []))}${notes.length ? `<h3>Notes</h3><ul>${notes.map((n) => `<li>${esc(n)}</li>`).join("")}</ul>` : ""}`, "sources") + "</section>";
@@ -281,7 +283,7 @@ function climateOf(figures: Json[], name: string): string {
   const feels = c.basis !== "air" && get("feels_high") && get("feels_low");
   const hi = feels ? get("feels_high") : get("temp_high"), lo = feels ? get("feels_low") : get("temp_low");
   if (!hi || !lo) return "";
-  return `<figure class="dclim"><p class="lab">The year, ${feels ? "feels like" : "air"}</p>${climateChart(lo.value, hi.value, c, name, narrow())}<figcaption>Average daily low to high each month over the nice-day range; olive months sit in it. ${esc(hi.cite ?? "")}.</figcaption></figure>`;
+  return `<figure class="dclim"><p class="lab">The year, ${feels ? "feels like" : "air"}</p>${climateChart(lo.value, hi.value, c, name, narrow())}<figcaption>Average daily low to high each month over the nice-day range; olive months sit in it. ${esc(hi.cite ?? "")}. ${esc(termDef("comfortable"))}</figcaption></figure>`;
 }
 function cityMoney(id: string): string {
   if (S.kind !== "compare" || !S.cmp) return "";
@@ -417,7 +419,7 @@ function weatherPiece(cmp: Comparison): string {
   return `<div class="vmonths">${cmp.cities.map((c) => {
     const row = rows.find((y) => y.id === c.id);
     return `<div class="vm-row"><div class="vm-name"><div class="mr-go"><b class="mr-n">${c.rank}</b><span class="mr-name">${esc(c.name)}</span></div><span class="vm-total">${row ? `<b>${fmt(row.value, 0)}</b> nice days a year` : "No weather figures"}</span></div>${row?.months?.length === 12 ? monthStrip(row.months, { name: c.name, what: "nice days", top: 31 }) : ""}</div>`;
-  }).join("")}</div>${shared ? `<p class="vsrc">Source: <b>${esc(shared)}</b></p>` : ""}`;
+  }).join("")}</div><p class="vdef">${esc(termDef("comfortable"))}</p>${shared ? `<p class="vsrc">Source: <b>${esc(shared)}</b></p>` : ""}`;
 }
 function comparedMap(cmp: Comparison): string {
   const x = S.extra.map;

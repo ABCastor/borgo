@@ -587,7 +587,7 @@ body.is-dragging, body.is-dragging * { cursor: ns-resize !important; user-select
 .cl-line .seg { margin: 0; }
 /* The other weather days, as small multiples */
 .dgrid { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 10px; margin-top: 10px; }
-.dcell { display: grid; grid-template-columns: 1fr auto; align-items: baseline; gap: 2px 8px; padding: 10px 12px; border-radius: 8px; background: var(--wash); cursor: help; }
+.dcell { display: grid; grid-template-columns: 1fr auto; align-items: baseline; gap: 2px 8px; padding: 10px 12px; border-radius: 8px; background: var(--wash); }
 .dl { font: 600 14px/1.15 var(--cond); letter-spacing: .04em; text-transform: uppercase; }
 .dv { font: 700 22px/1 var(--cond); }
 .dv small { font: 600 12px/1 var(--cond); color: var(--quiet); }
@@ -794,3 +794,7 @@ body.is-dragging, body.is-dragging * { cursor: ns-resize !important; user-select
 }
 .elig-people .elig-who { font: 600 14px/1.1 var(--cond); letter-spacing: .04em; text-transform: uppercase; overflow: hidden; text-overflow: ellipsis; }
 .elig-people .elig-pass { font-size: 15px; line-height: 1.3; }
+/* The weather section's help: a quiet disclosure under the heading, opened by a tap or a key. */
+.wx-help { margin: 4px 0 14px; max-width: 78ch; font-size: 13.5px; line-height: 1.5; }
+.wx-help > summary { display: inline-flex; align-items: center; min-height: 32px; cursor: pointer; color: var(--machine); text-decoration: underline; text-underline-offset: 3px; }
+.wx-help p { margin: 6px 0; color: var(--ink); }

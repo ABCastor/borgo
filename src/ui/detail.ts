@@ -4,15 +4,17 @@ import { linksOut } from "../core/links.ts";
 import { resolve } from "../core/lookup.ts";
 import { shortestDay } from "../core/sun.ts";
 import { bandLegend, climateOf, cloudChart, dayCounts, extremesText, hourCanvas, monthChart, monthLegend, niceTotal, sunChart, warmCold, wetChart } from "./climate.ts";
-import { basisSeg, comfortStep } from "./cards.ts";
+import { basisSeg, comfortStep, NICE_TESTS, niceTestsShort } from "./cards.ts";
 import { html, type Raw } from "./dom.ts";
 import { KM_PER_MILE } from "../core/units.ts";
-import { countryName, currentUnits, hours, local, money, num, tempUnit } from "./format.ts";
+import { countryName, currentUnits, hours, local, money, num, tempUnit, tempValue } from "./format.ts";
 import { failText, ruler, scoreShare, shortLabel } from "./glance.ts";
 import { advanced, cell, missingText, rentTag, srcMark, waterfall } from "./results.ts";
 import { moneyGap } from "../core/criteria.ts";
 import type { AppState } from "./state.ts";
-import { term } from "./terms.ts";
+import { era5Period, term } from "./terms.ts";
+import { clock } from "../core/weather-terms.ts";
+import { RULES } from "../core/weather-days.ts";
 import { partialNote } from "./partial.ts";
 import { communitySection } from "./community.ts";
 import { workWhy } from "../core/work-why.ts";
@@ -76,6 +78,20 @@ function qolPart(s: AppState, r: CityResult): Raw {
   </section>`;
 }
 
+/**
+ * The weather section's own help: what the section is, how a nice day is counted (with the person's definition and
+ * the tests' numbers, from src/core/weather-terms.ts) and where to change it. A disclosure, so a tap or a key opens it.
+ */
+export function climateHelp(s: AppState, cityName: string): Raw {
+  const period = era5Period(s.data);
+  const c = s.profile.prefs.comfort;
+  return html`<details class="wx-help"><summary>About this weather and nice days</summary>
+    <p><b>What this is.</b> ${cityName}'s weather over ${period}: temperature, feels-like, cloud, rain, wind and humidity counted hour by hour from the ${term("era5", "ERA5")} reanalysis at the city's grid point (${local("about 25 km wide")}), via Open-Meteo. Sunshine comes from a weather station near the city; daylight from its latitude.</p>
+    <p><b>How a nice day is counted.</b> Yours now: ${tempValue(c.min)} to ${tempValue(c.max)} ${tempUnit()} ${c.basis === "air" ? "air" : "feels-like"}, ${niceTestsShort(c).toLowerCase()}. A day counts as nice when it passes every test you keep on, all on the same day: ${NICE_TESTS.filter((x) => x.on(c)).map((x) => `${x.label.toLowerCase()} (${local(x.what)})`).join("; ") || "no weather test, temperature only"}; and its daytime temperature, averaged from ${clock(RULES.daytime.from)} to ${clock(RULES.daytime.to)}, inside your range. Each month's count is the share of its days that pass, times the month's length; the year adds the months.</p>
+    <p><b>How to change it.</b> Move your range with the steppers or drag the band's ends on the chart below. <button class="link" data-act="comfort" data-where="values-tests" aria-haspopup="dialog">Edit weather tests</button> adds or drops dry, sunny, not muggy, calm and a least daylight. How much nice days count in your score is the Weather share in What matters. Every dotted word here opens its exact test: point at it, focus it or tap it.</p>
+  </details>`;
+}
+
 function climate(s: AppState, r: CityResult, e: Evaluation): Raw {
   const c = climateOf(s, r.city);
   if (!c) return html`<section class="part" id="climate"><h2 class="ph">Climate</h2><p class="note">No climate figures for ${r.city.name} yet.</p></section>`;
@@ -88,8 +104,9 @@ function climate(s: AppState, r: CityResult, e: Evaluation): Raw {
   const others = e.results.filter((x) => x.city.id !== r.city.id);
   return html`<section class="part" id="climate">
     <h2 class="ph">Climate</h2>
+    ${climateHelp(s, r.city.name)}
     <dl class="facts6">
-      <div><dt>Warmest</dt><dd class="num">${wc.warm}</dd></div><div><dt>Coldest</dt><dd class="num">${wc.cold}</dd></div>
+      <div><dt>${term("warmest", "Warmest")}</dt><dd class="num">${wc.warm}</dd></div><div><dt>${term("coldest", "Coldest")}</dt><dd class="num">${wc.cold}</dd></div>
       <div><dt>${term("comfortable", "Nice days")}</dt><dd class="num">${n ?? "–"}</dd></div>
       <div><dt>${term("sunshine", "Sun a year")}</dt><dd class="num">${c.sunYear ? `${num(c.sunYear)} h` : "–"}</dd></div>
       <div><dt>${term("daylight", "Shortest day")}</dt><dd class="num">${hours(shortestDay(r.city.lat))}</dd></div>
@@ -113,7 +130,7 @@ function climate(s: AppState, r: CityResult, e: Evaluation): Raw {
           return xc?.hourly ? html`<a class="hcell ${x.city.id === r.city.id ? "is-on" : ""}" href="#/city/${x.city.id}" ${x.city.id === r.city.id ? html`aria-current="page"` : ""}><span class="hn">${x.city.name}<span>${niceTotal(xc) === null ? "" : `${niceTotal(xc)} nice days`}</span></span>${hourCanvas(x.city.id, "strip", `${x.city.name}: every hour of the year`)}</a>` : "";
         })}</div>` : ""}</div>`
       : ""}
-    ${Object.keys(c.days).length ? html`<div class="sub"><h3>Weather days</h3><p class="note">Days a year that pass each test, from the same five years; point at one for its definition.</p>${dayCounts(c, s.data.metrics)}</div>` : ""}
+    ${Object.keys(c.days).length ? html`<div class="sub"><h3>Weather days</h3><p class="note">Days a year that pass each test, counted from the same ERA5 hours, ${era5Period(s.data)}. Each name opens its exact test: point at it, focus it or tap it.</p>${dayCounts(c, s.data.metrics)}</div>` : ""}
     <div class="pair">
       ${c.cloud ? html`<div class="sub"><h3>${term("cloud", "Clouds")}</h3><p class="note">Share of the sky covered, on average.</p>${cloudChart(c, r.city.name)}</div>` : ""}
       <div class="sub"><h3>${term("sunshine", "Sunshine")} in the ${term("daylight", "daylight")}</h3><p class="note">${c.sun ? `Sunny hours a day (amber) within the daylight (grey). ${local(c.sunNote ?? "")}` : "Daylight only: no sunshine recorder near the city that we can use yet."}</p>${sunChart(c, r.city.name)}</div>

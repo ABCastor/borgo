@@ -12,7 +12,7 @@ import { rentBasis } from "../core/rent-basis.ts";
 import { html, raw, type Raw } from "./dom.ts";
 import { correctionUrl } from "../community/prefill.ts";
 import { REPO_URL } from "../community/proposal.ts";
-import { term } from "./terms.ts";
+import { lineTerm, term } from "./terms.ts";
 import { countryName, money, num } from "./format.ts";
 import type { AppState } from "./state.ts";
 import { climateOf, niceStrip } from "./climate.ts";
@@ -182,7 +182,7 @@ export function compareView(s: AppState, e: Evaluation): Raw {
       )}</tr></thead>
     <tbody>
       ${results.length > 1 ? html`<tr class="cmp-wl"><th scope="row">Wins and loses<small>points against your other cities</small></th>${results.map((r) => html`<td>${winsLosses(r, e, wlScale, s.profile.dealBreakers, { open: s.wlOpen?.includes("cmp"), key: "cmp" })}</td>`)}</tr>` : ""}
-      <tr class="cmp-nice"><th scope="row">Nice days by month<small>Your own weather definition · days</small></th>${results.map(r => {
+      <tr class="cmp-nice"><th scope="row">${term("comfortable", "Nice days")} by month<small>Your own weather definition · days</small></th>${results.map(r => {
         const c = climateOf(s, r.city);
         return html`<td>${c ? niceStrip(c, r.city.name) : "No monthly weather data"}</td>`;
       })}</tr>
@@ -195,7 +195,7 @@ export function compareView(s: AppState, e: Evaluation): Raw {
       })}</tr>
       ${lines.map((l) => {
         const b = best(l.id);
-        return html`<tr class="${l.weight === 0 ? "is-off" : ""}"><th scope="row">${l.label}<small>${l.personal ? "your line · " : ""}${s.profile.dealBreakers.includes(l.id) ? "requirement, not scored" : `${Math.round((100 * l.weight) / wsum)}% of the score`}</small></th>
+        return html`<tr class="${l.weight === 0 ? "is-off" : ""}"><th scope="row">${l.personal ? l.label : lineTerm(l.id, l.label)}<small>${l.personal ? "your line · " : ""}${s.profile.dealBreakers.includes(l.id) ? "requirement, not scored" : `${Math.round((100 * l.weight) / wsum)}% of the score`}</small></th>
           ${results.map((r) => {
             const rl = r.lines.find((x) => x.id === l.id)!;
             return html`<td class="${b !== null && rl.score === b ? "is-best" : ""} ${rl.failed && s.profile.dealBreakers.includes(l.id) ? "is-fail" : ""}">${cell(s, r, rl)}</td>`;

@@ -9,7 +9,8 @@ import { passportOptions, problemsFor, regionName } from "./top.ts";
 import { CURRENCIES, money } from "./format.ts";
 import { shortLabel } from "./glance.ts";
 import { PRESETS, type AppState } from "./state.ts";
-import { term } from "./terms.ts";
+import { CRITERION_TERM } from "../core/weather-terms.ts";
+import { lineTerm, term } from "./terms.ts";
 import { kindOf, WORK_KINDS } from "../core/work.ts";
 
 // The sheets beside the cards. Each view carries the inputs that drive it: values on Cities and Compare,
@@ -32,7 +33,10 @@ export function removeX(act: string, id: string, what: string): Raw {
 
 function dial(id: string, label: string, weight: number, total: number, o: { personal?: boolean; mustPass?: boolean; canBreak?: boolean; question?: string; stance?: Raw; missing?: string[]; x?: boolean; extra?: Raw }): Raw {
   return html`<li class="vline ${o.personal ? "is-personal" : ""} ${o.stance ? "is-position" : ""} ${weight === 0 ? "is-zero" : ""} ${o.x || o.personal ? "has-x" : ""}">
-    <label class="val-n" for="w-${id}" title="${o.question ?? ""}">${label}${o.personal ? html`<span class="yours">Yours</span>` : ""}</label>
+    ${CRITERION_TERM[id]
+      // A weather line's name is its dotted term; a button may not sit in a label, and the slider is named on its own.
+      ? html`<span class="val-n">${lineTerm(id, label)}</span>`
+      : html`<label class="val-n" for="w-${id}" title="${o.question ?? ""}">${label}${o.personal ? html`<span class="yours">Yours</span>` : ""}</label>`}
     <output class="val-p num" id="o-${id}" for="w-${id}">${o.mustPass ? "requirement, not scored" : `${share(weight, total)} of score`}</output>
     ${o.personal ? removeX("remove-line", id, label) : o.x ? removeX("line", id, label) : ""}
     <input type="range" id="w-${id}" min="0" max="${PART_MAX}" step="1" value="${weight}" data-weight="${id}" ${o.mustPass ? "disabled" : ""} style="--fill:${((Math.min(weight, PART_MAX) / PART_MAX) * 100).toFixed(1)}%" aria-label="How much ${label} matters">
@@ -78,7 +82,7 @@ function niceDef(s: AppState): Raw {
 function onLine(s: AppState, c: Criterion, total: number): Raw {
   const p = s.profile;
   const req = p.dealBreakers.includes(c.id);
-  return html`<li class="vg-line ${c.id === "nice_days" ? "is-nice" : ""}"><span class="vg-ln">${lineName(c)}${c.category === "personal" ? html`<span class="yours">Yours</span>` : ""}</span><span class="vg-lp num" id="ol-${c.id}">${req ? "required" : share(weightOf(p, c), total)}</span>${c.id === "nice_days" ? niceDef(s) : ""}</li>`;
+  return html`<li class="vg-line ${c.id === "nice_days" ? "is-nice" : ""}"><span class="vg-ln">${lineTerm(c.id, lineName(c))}${c.category === "personal" ? html`<span class="yours">Yours</span>` : ""}</span><span class="vg-lp num" id="ol-${c.id}">${req ? "required" : share(weightOf(p, c), total)}</span>${c.id === "nice_days" ? niceDef(s) : ""}</li>`;
 }
 
 /** One click to add a standard line, or to take it out again: pressed while it counts. */

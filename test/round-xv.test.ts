@@ -30,13 +30,14 @@ test("nice days is a line inside Weather, with its definition in place, never a 
   assert.doesNotMatch(ui, /nice-headline|<h3[^>]*>Nice days<\/h3>/);
   const weather = row(ui, "climate");
   assert.match(weather, /<ul class="vg-on" aria-label="What counts in Weather">/);
-  assert.match(weather, /<li class="vg-line is-nice"><span class="vg-ln">Nice days<\/span>/);
+  // Its name is a dotted term (brief XXI): hover, focus or tap opens what a nice day is.
+  assert.match(weather, /<li class="vg-line is-nice"><span class="vg-ln"><button type="button" class="term" data-term="comfortable">Nice days<\/button><\/span>/);
   assert.match(weather, /data-act="comfort" data-where="values"/, "the range is edited on the line");
   assert.match(weather, /Edit weather tests: Dry, sunny/);
   assert.match(weather, /Sunshine/);
   // Opened, nice days is a dial of Weather with its definition under it, and Weather's other standard lines are one click each.
   const open = row(valuesSheet(app(p, { openGroups: ["climate"] })).value, "climate");
-  assert.match(open, /<label class="val-n" for="w-nice_days"[^>]*>Nice days<\/label>[\s\S]*class="vg-def"/);
+  assert.match(open, /<span class="val-n"><button type="button" class="term" data-term="comfortable">Nice days<\/button><\/span>[\s\S]*aria-label="How much Nice days matters"[\s\S]*class="vg-def"/);
   assert.match(open, /More weather lines/);
   assert.match(open, /data-act="line" data-id="dry_days" aria-pressed="false"/);
   assert.doesNotMatch(open, /data-act="line" data-id="nice_days" aria-pressed/, "a line that counts is not offered again");

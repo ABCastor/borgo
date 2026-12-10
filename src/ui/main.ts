@@ -29,7 +29,7 @@ import { transitionView, enhanceDisclosures, flipRows, FLIP } from "./transition
 import { shortLabel } from "./glance.ts";
 import { openFilm } from "./film.ts";
 import { settingsPanel } from "./settings.ts";
-import { TERMS } from "./terms.ts";
+import { era5Period, termText } from "./terms.ts";
 import { local, num, useUnits } from "./format.ts";
 import { KM_PER_MILE, tempFrom, tempIn, unitsOf, type Units } from "../core/units.ts";
 import { hasRightsGiven } from "../core/rights.ts";
@@ -465,9 +465,17 @@ function editPopover(cityId: string, metric: string): string {
 
 // ---------- Definitions: one floating tip for every dotted term ----------
 
+// A tip opens on hover (mouse), focus (keyboard, and a tap's own focus) and click or tap. A click or tap pins it, so the
+// focus a tap brings and its click do not open and close it at once; a second click or tap, or one elsewhere, closes it.
+let tipFor: HTMLElement | null = null;
+let tipPinned = false;
+
 function showTip(el: HTMLElement): void {
   const tip = $("#tip");
-  const text = el.dataset.term === "comfortable" ? niceDefinition(state.profile.prefs.comfort) : TERMS[el.dataset.term ?? ""];
+  const key = el.dataset.term ?? "";
+  const general = termText(key, era5Period(state.data));
+  // Nice days are the person's own: their definition first, then how any nice day is counted.
+  const text = key === "comfortable" ? `${niceDefinition(state.profile.prefs.comfort)} ${general}` : general;
   if (!text) return;
   tip.textContent = local(text);
   tip.hidden = false;
@@ -478,11 +486,25 @@ function showTip(el: HTMLElement): void {
   const th = tip.offsetHeight;
   tip.style.top = `${(r.top - th - 10 > 0 ? r.top - th - 10 : r.bottom + 10) + scrollY}px`;
   el.setAttribute("aria-describedby", "tip");
+  tipFor = el;
 }
 
 function hideTip(): void {
   const tip = document.getElementById("tip");
   if (tip) tip.hidden = true;
+  tipFor = null;
+  tipPinned = false;
+}
+
+/** A click or tap on a term: pins the tip it opened (or the hover or focus did); on a pinned one, closes it. */
+function clickTip(el: HTMLElement): void {
+  if (!$("#tip").hidden && tipFor === el) {
+    if (tipPinned) return hideTip();
+    tipPinned = true;
+    return;
+  }
+  showTip(el);
+  tipPinned = true;
 }
 
 // ---------- Events ----------
@@ -516,9 +538,10 @@ function onClick(e: MouseEvent): void {
   const termEl = target.closest<HTMLElement>(".term");
   if (termEl) {
     e.preventDefault();
-    $("#tip").hidden ? showTip(termEl) : hideTip();
+    clickTip(termEl);
     return;
   }
+  if (tipPinned) hideTip();
   const t = target.closest<HTMLElement>("[data-act]");
   if (!t) {
     if (!target.closest("#pop")) closePopover();
@@ -1573,13 +1596,14 @@ async function boot(): Promise<void> {
     if (t && e.pointerType === "mouse") showTip(t);
   });
   document.addEventListener("pointerout", (e) => {
-    if ((e.target as Element).closest?.(".term") && e.pointerType === "mouse") hideTip();
+    if ((e.target as Element).closest?.(".term") && e.pointerType === "mouse" && !tipPinned) hideTip();
   });
   document.addEventListener("focusin", (e) => {
     const t = (e.target as Element).closest?.<HTMLElement>(".term");
     t ? showTip(t) : hideTip();
   });
-  addEventListener("scroll", hideTip, { passive: true });
+  // The tip sits in the page, so a pinned one scrolls with its word; one opened by hover or focus goes.
+  addEventListener("scroll", () => { if (!tipPinned) hideTip(); }, { passive: true });
   let resize = 0;
   let wasNarrow = narrow();
   addEventListener("resize", () => {

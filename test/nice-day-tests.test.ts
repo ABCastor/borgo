@@ -80,7 +80,7 @@ test("the fetcher publishes the days by kind for both temperatures, so a place f
   for (const m of ["nice_kinds_feels", "nice_kinds_air"]) {
     const o = obs.find((x) => x.metric === m);
     assert.ok(o, m);
-    assert.equal(o!.fetcher, "open-meteo-era5@4");
+    assert.equal(o!.fetcher, "open-meteo-era5@5");
     assert.ok(Array.isArray(o!.value) && (o!.value.length - 12) % 2 === 0);
   }
 });

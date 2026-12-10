@@ -5,7 +5,7 @@
 // from the hours, as Open-Meteo derives its own. Sunshine is deliberately NOT taken from here: ERA5's
 // sunshine_duration overstates measured hours by 30-90% (see registry/open-meteo-era5.json).
 import type { Observation } from "../core/types.ts";
-import { DAY_SCORES, daysPerMonth, mean, monthly, niceBins, niceKinds, quantile, toDays, type Hourly } from "../core/weather-days.ts";
+import { DAY_SCORES, daysPerMonth, dewBandsPerMonth, mean, monthly, niceBins, niceKinds, quantile, RULES, toDays, type Hourly } from "../core/weather-days.ts";
 import { lastFullYears, round, type Fetcher } from "./context.ts";
 
 interface Archive {
@@ -14,7 +14,8 @@ interface Archive {
 }
 
 // 4: adds the days by kind of weather (nice_kinds_*), for nice days a person defines beyond temperature.
-const VERSION = 4;
+// 5: adds the days in each humidity band by month (humidity_*_days), from the day's average dew point.
+const VERSION = 5;
 
 export const HOURLY = ["temperature_2m", "apparent_temperature", "dew_point_2m", "precipitation", "snowfall", "cloud_cover", "wind_speed_10m"] as const;
 
@@ -42,7 +43,7 @@ export function climateObservations(a: Archive, meta: { period: string; years: n
     const c = a.hourly.cloud_cover[i];
     if (c != null) cloud[mo]!.push(c);
   });
-  const wetPerMonth = daysPerMonth(days, (d) => d.precip >= 1);
+  const wetPerMonth = daysPerMonth(days, (d) => d.precip >= RULES.wetMm);
   const note = "ERA5 reanalysis at the city's coordinates (a grid about 25 km wide)";
   const air = `Air temperature in the shade. ${note}`;
   const span = `${note}; ${meta.period} only, so a rarer extreme can lie outside it`;
@@ -66,6 +67,7 @@ export function climateObservations(a: Archive, meta: { period: string; years: n
     { metric: "nice_bins_air", value: niceBins(days, "air").map((x) => round(x)), ...base, note: `Dry, mostly clear days by their daytime air temperature, whole degrees from -5 to 40 °C, by month. ${scoreNote}` },
     ...kindsObservations(days, base, scoreNote),
     ...DAY_SCORES.map((s) => ({ metric: s.metric, value: daysPerMonth(days, s.test).map((x) => round(x)), ...base, note: scoreNote })),
+    ...Object.entries(dewBandsPerMonth(days)).map(([metric, v]) => ({ metric, value: v.map((x) => round(x)), ...base, note: scoreNote })),
   ];
   return obs.filter((o) => (Array.isArray(o.value) ? finite(o.value) : Number.isFinite(o.value)));
 }
