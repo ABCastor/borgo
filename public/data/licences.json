@@ -1,5 +1,5 @@
 {
-  "builtAt": "2026-12-07T07:00:11.340Z",
+  "builtAt": "2026-12-10T09:28:12.121Z",
   "parts": [
     {
       "id": "open",
@@ -1286,7 +1286,7 @@
       ],
       "part": "open",
       "file": "data/dataset.json",
-      "observations": 1482,
+      "observations": 1767,
       "metrics": [
         "active_days",
         "beach_days",
@@ -1296,6 +1296,11 @@
         "grey_days",
         "hot_days",
         "hot_nights",
+        "humidity_comfortable_days",
+        "humidity_dry_days",
+        "humidity_humid_days",
+        "humidity_muggy_days",
+        "humidity_oppressive_days",
         "muggy_days",
         "nice_bins_air",
         "nice_bins_feels",
@@ -1317,7 +1322,7 @@
       ],
       "retrieved": [
         "2026-10-28",
-        "2026-11-14"
+        "2026-12-10"
       ],
       "provides": []
     },

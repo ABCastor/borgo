@@ -3256,6 +3256,26 @@
         "definition": "Days whose average dew point is 18 °C or more, by month."
       },
       {
+        "metric": "humidity_dry_days",
+        "definition": "Days whose average dew point, midnight to midnight local time, is under 10 °C, by month."
+      },
+      {
+        "metric": "humidity_comfortable_days",
+        "definition": "Days whose average dew point, midnight to midnight local time, is 10 °C to under 15 °C, by month."
+      },
+      {
+        "metric": "humidity_humid_days",
+        "definition": "Days whose average dew point, midnight to midnight local time, is 15 °C to under 18 °C, by month."
+      },
+      {
+        "metric": "humidity_muggy_days",
+        "definition": "Days whose average dew point, midnight to midnight local time, is 18 °C to under 21 °C, by month."
+      },
+      {
+        "metric": "humidity_oppressive_days",
+        "definition": "Days whose average dew point, midnight to midnight local time, is 21 °C or more, by month."
+      },
+      {
         "metric": "grey_days",
         "definition": "Days at least 80% clouded on average from 8 am to 8 pm, by month."
       },

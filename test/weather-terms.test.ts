@@ -115,7 +115,9 @@ test("weather terms: every weather word on the city sheet, What matters and Comp
   for (const c of weather) p.weights[c.id] = 5;
   const e = evaluate(data, p);
   const sheet = cityView(app(p), e, "lisbon-pt").value;
-  const climate = sheet.slice(sheet.indexOf('<section class="part" id="climate">'), sheet.indexOf("</section>", sheet.indexOf('<section class="part" id="climate">')));
+  const at = sheet.indexOf('id="climate"');
+  assert.ok(at > 0, "the city sheet has its Climate section");
+  const climate = sheet.slice(at, sheet.indexOf("</section>", at));
   const values = valuesSheet(app(p, { view: "cities", openGroups: ["climate"] })).value;
   const closed = valuesSheet(app(p, { view: "cities" })).value;
   const compare = compareView(app(p, { view: "compare" }), e).value;

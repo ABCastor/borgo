@@ -16,6 +16,7 @@ import { lineTerm, term } from "./terms.ts";
 import { countryName, money, num } from "./format.ts";
 import type { AppState } from "./state.ts";
 import { climateOf, niceStrip } from "./climate.ts";
+import { compareWeather } from "./wx-link.ts";
 import { glanceScale, winsLosses } from "./glance.ts";
 
 /** The drawn close mark, one stroke weight everywhere. */
@@ -202,7 +203,8 @@ export function compareView(s: AppState, e: Evaluation): Raw {
           })}</tr>`;
       })}
     </tbody></table></div></div>
-    ${empty.length ? html`<p class="hint">No open data yet for your cities on: ${empty.map((l) => l.label.toLowerCase()).join(", ")}. Those lines do not affect the ranking.</p>` : ""}`;
+    ${empty.length ? html`<p class="hint">No open data yet for your cities on: ${empty.map((l) => l.label.toLowerCase()).join(", ")}. Those lines do not affect the ranking.</p>` : ""}
+    ${compareWeather(s, results.map((r) => r.city))}`;
 }
 
 /** Gross to kept, line by line, in the display currency; every tax and payroll line opens under its total. */

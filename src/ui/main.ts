@@ -264,6 +264,8 @@ function applyUnits(): void {
 
 function render(): void {
   readRoute();
+  // A new page starts with no month picked.
+  wxPinned = null;
   applyUnits();
   const v = state.view;
   document.body.dataset.route = v;
@@ -364,6 +366,7 @@ function renderLive(): void {
   typed?.();
   if (v === "cities" && mapHere()) refreshMap(state);
   paintCanvases();
+  wxRestore();
   flipPlay(before);
   markCard();
   refreshPopover();
@@ -507,6 +510,47 @@ function clickTip(el: HTMLElement): void {
   tipPinned = true;
 }
 
+// ---------- Linked weather months (src/ui/wx-link.ts): one month read across every chart of a scope ----------
+
+/** The month picked by a tap, a click or the month buttons; a pointer resting on a month shows it for as long. */
+let wxPinned: number | null = null;
+
+function wxShow(scope: Element, m: number | null, say = false): void {
+  const key = m === null ? null : String(m);
+  scope.classList.toggle("has-month", key !== null);
+  for (const el of scope.querySelectorAll<HTMLElement | SVGElement>("[data-m]")) el.classList.toggle("is-month", el.dataset.m === key);
+  for (const b of scope.querySelectorAll<HTMLElement>('[data-act="wx-month"]')) b.setAttribute("aria-pressed", String(b.dataset.m === key));
+  const card = scope.querySelector<HTMLElement>(".wx-card");
+  if (!card) return;
+  card.hidden = key === null;
+  for (const p of card.querySelectorAll<HTMLElement>("[data-read]")) p.hidden = p.dataset.read !== key;
+  // A screen reader hears the month picked by a tap, a click or a key; a live region that is always there says it.
+  const live = scope.querySelector<HTMLElement>(".wx-say");
+  if (say && live) live.textContent = key === null ? "Month closed." : (card.querySelector<HTMLElement>(`[data-read="${key}"]`)?.textContent ?? "").replace(/\s+/g, " ").trim();
+}
+
+/** After a redraw: the picked month stays picked. */
+function wxRestore(): void {
+  for (const scope of document.querySelectorAll(".wx-linked")) wxShow(scope, wxPinned);
+}
+
+/** A tap or click on a month mark, a month button, previous, next or close. True when it was one. */
+function wxClick(target: HTMLElement): boolean {
+  const scope = target.closest(".wx-linked");
+  if (!scope || target.closest(".chandle, .term")) return false;
+  const act = target.closest<HTMLElement>("[data-act]")?.dataset.act;
+  if (act === "wx-close") wxPinned = null;
+  else if (act === "wx-step") wxPinned = ((wxPinned ?? 0) + Number(target.closest<HTMLElement>("[data-d]")!.dataset.d) + 12) % 12;
+  else {
+    const mark = target.closest<HTMLElement>("[data-m]");
+    if (!mark) return false;
+    const m = Number(mark.dataset.m);
+    wxPinned = wxPinned === m ? null : m;
+  }
+  wxShow(scope, wxPinned, true);
+  return true;
+}
+
 // ---------- Events ----------
 
 function setComfort(field: "min" | "max", v: number): void {
@@ -542,6 +586,7 @@ function onClick(e: MouseEvent): void {
     return;
   }
   if (tipPinned) hideTip();
+  if (wxClick(target)) return;
   const t = target.closest<HTMLElement>("[data-act]");
   if (!t) {
     if (!target.closest("#pop")) closePopover();
@@ -1594,6 +1639,20 @@ async function boot(): Promise<void> {
   document.addEventListener("pointerover", (e) => {
     const t = (e.target as Element).closest?.<HTMLElement>(".term");
     if (t && e.pointerType === "mouse") showTip(t);
+  });
+  // A mouse resting on a month shows it in every linked chart; leaving it goes back to the picked month.
+  document.addEventListener("pointerover", (e) => {
+    if (e.pointerType !== "mouse") return;
+    const mark = (e.target as Element).closest?.<HTMLElement>(".wx-linked .chart [data-m], .wx-linked .dbars [data-m], .wx-linked .nstrip [data-m]");
+    const scope = mark?.closest(".wx-linked");
+    if (mark && scope) wxShow(scope, Number(mark.dataset.m));
+  });
+  document.addEventListener("pointerout", (e) => {
+    if (e.pointerType !== "mouse") return;
+    const from = (e.target as Element).closest?.("[data-m]");
+    const to = (e.relatedTarget as Element | null)?.closest?.("[data-m]");
+    const scope = from?.closest(".wx-linked");
+    if (scope && !to) wxShow(scope, wxPinned);
   });
   document.addEventListener("pointerout", (e) => {
     if ((e.target as Element).closest?.(".term") && e.pointerType === "mouse" && !tipPinned) hideTip();

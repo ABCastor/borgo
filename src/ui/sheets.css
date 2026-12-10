@@ -331,7 +331,8 @@ canvas.hours { display: block; width: 100%; }
 .ctabs a.is-on { background: var(--ink); color: var(--sheet); }
 .ctabs a.is-out span:first-child { text-decoration: line-through 2px currentColor; }
 .ctabs .back { background: none; box-shadow: none; color: var(--quiet); justify-content: flex-start; padding-left: 4px; }
-.big { overflow: hidden; }
+/* clip, not hidden: it rounds the corners without making a scroll box, so the month card can stick. */
+.big { overflow: clip; }
 .bighead { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 16px 28px; align-items: end; padding: 20px 24px 14px; }
 .big .dname { font-size: 58px; margin-top: 10px; }
 .bh-keep { display: grid; justify-items: end; gap: 3px; text-align: right; }
@@ -545,6 +546,7 @@ body.is-dragging, body.is-dragging * { cursor: ns-resize !important; user-select
   .hours-map { height: 200px; }
   .hmap { grid-template-columns: 38px minmax(0, 1fr); }
   .hx { margin-left: 44px; }
+  .hm-mon { left: 44px; }
   .hx span:nth-child(even) { visibility: hidden; }
   .lines th:nth-child(3), .lines td:nth-child(3) { display: none; }
   .lines tbody th { width: 40%; }
@@ -798,3 +800,50 @@ body.is-dragging, body.is-dragging * { cursor: ns-resize !important; user-select
 .wx-help { margin: 4px 0 14px; max-width: 78ch; font-size: 13.5px; line-height: 1.5; }
 .wx-help > summary { display: inline-flex; align-items: center; min-height: 32px; cursor: pointer; color: var(--machine); text-decoration: underline; text-underline-offset: 3px; }
 .wx-help p { margin: 6px 0; color: var(--ink); }
+
+/* ---------- Linked weather months and humidity (src/ui/wx-link.ts) ---------- */
+/* Humidity bands: sourced data, so teal, deeper as the air holds more water. */
+.hb-0 { --hb: color-mix(in oklab, var(--machine) 6%, var(--perf)); }
+.hb-1 { --hb: color-mix(in oklab, var(--machine) 35%, var(--perf)); }
+.hb-2 { --hb: color-mix(in oklab, var(--machine) 68%, var(--perf)); }
+.hb-3 { --hb: var(--machine); }
+.hb-4 { --hb: color-mix(in oklab, var(--machine) 50%, var(--ink)); }
+:is(.hb-0, .hb-1, .hb-2, .hb-3, .hb-4) { fill: var(--hb); background: var(--hb); }
+.hlegend { display: flex; flex-wrap: wrap; gap: 4px 16px; margin: 8px 0 0; padding: 0; list-style: none; font-size: 13px; }
+.hlegend li { display: inline-flex; align-items: center; gap: 6px; }
+.hlegend i { display: inline-block; width: 12px; height: 12px; border-radius: 2px; }
+/* A month in focus: every other month's marks step back, in every chart of the scope. */
+.wx-linked :is(.chart, .dbars, .nstrip) [data-m] { transition: opacity .15s var(--ease); cursor: pointer; }
+.wx-linked.has-month :is(.chart, .dbars, .nstrip) [data-m]:not(.is-month) { opacity: .4; }
+/* The hour map is one canvas: a veil over the other months' columns links it too. */
+.hmap { position: relative; }
+.hm-mon { position: absolute; top: 0; bottom: 0; left: 50px; right: 0; display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); pointer-events: none; }
+.wx-linked.has-month .hm-mon i:not(.is-month) { background: color-mix(in oklab, var(--sheet) 62%, transparent); }
+.wx-pick { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); gap: 4px; margin: 18px 0 0; }
+.wx-m { min-height: 44px; padding: 0; border: 1px solid var(--rule); border-radius: 6px; background: transparent; color: var(--ink); font: 600 13px/1 var(--cond); letter-spacing: .05em; text-transform: uppercase; cursor: pointer; }
+.wx-m:hover { border-color: var(--quiet); }
+.wx-m[aria-pressed="true"] { background: var(--ink); border-color: var(--ink); color: var(--sheet); }
+.wx-m:focus-visible, .wx-step:focus-visible { outline: 2px solid var(--between); outline-offset: 2px; }
+.wx-card { position: sticky; bottom: 12px; z-index: 6; display: flex; gap: 10px; align-items: flex-start; margin: 18px 0 0; padding: 12px 12px 12px 16px; border: 1px solid var(--rule); border-radius: 10px; background: var(--sheet); box-shadow: var(--shadow); }
+.wx-card[hidden] { display: none; }
+.wx-read { flex: 1 1 auto; min-width: 0; font-size: 14px; line-height: 1.45; }
+.wx-read p { margin: 0; }
+.wx-nav { display: flex; gap: 4px; flex: 0 0 auto; order: 2; }
+.wx-step { width: 44px; height: 44px; border: 1px solid var(--rule); border-radius: 6px; background: transparent; color: var(--ink); font: 600 20px/1 var(--ui); cursor: pointer; }
+.wx-mt { width: 100%; margin-top: 6px; border-collapse: collapse; font-size: 13px; }
+.wx-mt th, .wx-mt td { padding: 4px 10px 4px 0; border-bottom: 1px solid var(--rule); text-align: left; white-space: nowrap; }
+.wx-mt thead th { font-weight: 600; color: var(--quiet); }
+.wx-sheet { margin-top: 18px; padding: 22px 24px; }
+.wx-sm { margin-top: 12px; }
+.wx-sn { display: flex; justify-content: space-between; gap: 10px; margin: 0; font-size: 13px; color: var(--quiet); }
+.wx-sn b { font: 600 15px/1.2 var(--cond); letter-spacing: .04em; text-transform: uppercase; color: var(--ink); }
+@media (max-width: 599px) {
+  .wx-pick { grid-template-columns: repeat(6, minmax(0, 1fr)); }
+  /* The buttons float at the card's top right and the words wrap around them, so the card stays short. */
+  .wx-card { display: block; padding: 10px 10px 10px 14px; }
+  .wx-nav { float: right; margin: 0 0 4px 8px; }
+  .wx-read { font-size: 13.5px; }
+  .wx-mt { font-size: 12px; }
+  .wx-mt th, .wx-mt td { padding-right: 6px; white-space: normal; }
+  .wx-sheet { padding: 18px 16px; }
+}

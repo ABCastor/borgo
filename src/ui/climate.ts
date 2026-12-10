@@ -7,6 +7,7 @@ import { local, MONTHS, MONTH_NAMES, num, temp, tempUnit, tempValue } from "./fo
 import type { AppState } from "./state.ts";
 import { term } from "./terms.ts";
 import { DAY_TERMS } from "../core/weather-terms.ts";
+import { DEW_BANDS, dewMetric } from "../core/weather-days.ts";
 
 // The climate views, drawn from whatever the city's data holds. Average highs and lows always; feels-like,
 // the hour-by-hour year, cloud, rain and sunshine when present; the typical range and the records when a
@@ -34,6 +35,8 @@ export interface Climate {
   typLo: number[] | null;
   /** Nice days a month for the person's range and basis; null until the city has the nice-day counts. */
   nice: number[] | null;
+  /** Days a month in each humidity band (DEW_BANDS order: dry to oppressive), where the data has all five. */
+  humid: number[][] | null;
   /** Other weather-day counts by month (beach, run or ride, muggy…), by metric id, where the data has them. */
   days: Record<string, number[]>;
   source: Resolved;
@@ -86,6 +89,7 @@ export function climateOf(s: AppState, city: City): Climate | null {
     typHi: get(x.typHi),
     typLo: get(x.typLo),
     nice: niceDays(s.data, s.profile, city)?.months ?? null,
+    humid: ((b) => (b.every((x) => x && x.length === 12) ? (b as number[][]) : null))(DEW_BANDS.map((x) => get(dewMetric(x.id)))),
     days: Object.fromEntries(DAY_METRICS.map((id) => [id, get(id)]).filter((e): e is [string, number[]] => !!e[1])),
     source: hiR,
   };
@@ -202,7 +206,7 @@ export function niceStrip(c: Climate, cityName: string, k?: Comfort): Raw {
   const counts = niceMonthCounts(c.nice);
   const total = counts.reduce((a,b)=>a+b,0);
   return html`<span class="nstrip" role="img" aria-label="${cityName}: ${total} nice days a year. ${counts.map((n,i) => `${MONTH_NAMES[i]}: ${n}`).join('; ')}">${c.nice.map(
-    (n, i) => html`<span class="nm" title="${MONTH_NAMES[i]}: ${counts[i]} nice days"><i style="height:${Math.max(4, Math.min(100, (n / 31) * 100)).toFixed(1)}%"></i><b>${MONTHS[i]}</b><small>${counts[i]}</small></span>`,
+    (n, i) => html`<span class="nm" data-m="${i}" title="${MONTH_NAMES[i]}: ${counts[i]} nice days"><i style="height:${Math.max(4, Math.min(100, (n / 31) * 100)).toFixed(1)}%"></i><b>${MONTHS[i]}</b><small>${counts[i]}</small></span>`,
   )}</span>`;
 }
 
@@ -246,7 +250,7 @@ export function monthChart(c: Climate, k: Comfort, o: { measure?: "air" | "feels
     const n = nice ? nice[i]! : null;
     const tip = `${MONTH_NAMES[i]}: average daily low ${temp(l, { decimals: 1, short: true })}, high ${temp(h, { decimals: 1, short: true })} (${feels ? "feels like" : "air"})${typHi && typLo ? `; one night in ten below ${temp(typLo[i]!, { short: true })}, one afternoon in ten above ${temp(typHi[i]!, { short: true })}` : ""}${recHi && recLo ? `; lowest ${temp(recLo[i]!, { short: true })}, highest ${temp(recHi[i]!, { short: true })}` : ""}${n !== null ? `. ${num(n, 0)} nice days for you` : ""}.`;
     const share = n === null ? 0 : Math.min(100, (n / 20) * 100);
-    return html`<g class="mb"><title>${tip}</title>${rec}${typ}<rect class="bar" x="${cx - w / 2}" y="${y(h)}" width="${w}" height="${Math.max(3, y(l) - y(h))}" rx="${w / 2}" style="fill:color-mix(in oklab, var(--between) ${share.toFixed(0)}%, var(--bar-out))"/>
+    return html`<g class="mb" data-m="${i}"><title>${tip}</title>${rec}${typ}<rect class="bar" x="${cx - w / 2}" y="${y(h)}" width="${w}" height="${Math.max(3, y(l) - y(h))}" rx="${w / 2}" style="fill:color-mix(in oklab, var(--between) ${share.toFixed(0)}%, var(--bar-out))"/>
       <text x="${cx}" y="${y(h) - 6}" class="v hi" text-anchor="middle">${tempValue(h)}</text><text x="${cx}" y="${y(l) + 13}" class="v lo" text-anchor="middle">${tempValue(l)}</text>
       <text x="${cx}" y="${H - (nice ? 24 : 6)}" class="ax mo" text-anchor="middle">${narrow() ? MON3[i]!.slice(0, 1) : MON3[i]}</text>
       ${n !== null ? html`<text x="${cx}" y="${H - 5}" class="nice-n" text-anchor="middle">${num(n, 0)}</text>` : ""}</g>`;
@@ -284,39 +288,42 @@ export function monthLegend(c: Climate, measure: "air" | "feels"): Raw {
 
 // ---------- Smaller monthly charts ----------
 
+// The pair's charts sit in half a sheet, or a phone's width: drawn 400 wide, their numbers stay readable in both.
+const PAIR_W = 400;
+
 function columns(values: (number | null)[], o: { max: number; unit: string; cls: string; label: (i: number, v: number) => string; H?: number; fmt?: (v: number) => string }): Raw {
-  const W = narrow() ? 400 : 680, H = o.H ?? 150, padL = 30, top = 16, bot = 22, bw = (W - padL) / 12, ih = H - top - bot;
+  const W = PAIR_W, H = o.H ?? 150, padL = 30, top = 16, bot = 22, bw = (W - padL) / 12, ih = H - top - bot;
   const y = (v: number) => top + ih * (1 - Math.min(1, v / o.max));
   return html`${values.map((v, i) => {
     if (v === null) return "";
     const x = padL + i * bw + bw * 0.22;
     const w = bw * 0.56;
-    return html`<g><title>${o.label(i, v)}</title><rect class="${o.cls}" x="${x}" y="${y(v)}" width="${w}" height="${Math.max(1, y(0) - y(v))}" rx="2"/><text x="${x + w / 2}" y="${y(v) - 4}" class="v" text-anchor="middle">${o.fmt ? o.fmt(v) : num(v, 0)}</text></g>`;
+    return html`<g data-m="${i}"><title>${o.label(i, v)}</title><rect class="${o.cls}" x="${x}" y="${y(v)}" width="${w}" height="${Math.max(1, y(0) - y(v))}" rx="2"/><text x="${x + w / 2}" y="${y(v) - 4}" class="v" text-anchor="middle">${o.fmt ? o.fmt(v) : num(v, 0)}</text></g>`;
   })}${MON3.map((m, i) => html`<text x="${padL + (i + 0.5) * bw}" y="${H - 6}" class="ax" text-anchor="middle">${narrow() ? m.slice(0, 1) : m}</text>`)}
     <line x1="${padL}" x2="${W}" y1="${y(0)}" y2="${y(0)}" class="grid"/>`;
 }
 
 export function cloudChart(c: Climate, name: string): Raw {
   if (!c.cloud) return html``;
-  return html`<svg class="chart small ${narrow() ? "is-narrow" : ""}" viewBox="0 0 ${narrow() ? 400 : 680} 150" role="img" aria-label="${name}: cloud cover by month">${columns(c.cloud, { max: 100, unit: "%", cls: "cloud", label: (i, v) => `${MONTH_NAMES[i]}: ${num(v, 0)}% of the sky covered on average`, fmt: (v) => `${num(v, 0)}%` })}</svg>`;
+  return html`<svg class="chart small ${narrow() ? "is-narrow" : ""}" viewBox="0 0 ${PAIR_W} 150" role="img" aria-label="${name}: cloud cover by month">${columns(c.cloud, { max: 100, unit: "%", cls: "cloud", label: (i, v) => `${MONTH_NAMES[i]}: ${num(v, 0)}% of the sky covered on average`, fmt: (v) => `${num(v, 0)}%` })}</svg>`;
 }
 
 export function wetChart(c: Climate, name: string): Raw {
   if (!c.wet) return html``;
-  return html`<svg class="chart small ${narrow() ? "is-narrow" : ""}" viewBox="0 0 ${narrow() ? 400 : 680} 130" role="img" aria-label="${name}: wet days by month">${columns(c.wet, { max: Math.max(20, ...c.wet), unit: "days", cls: "wetbar", H: 130, label: (i, v) => `${MONTH_NAMES[i]}: ${num(v, 1)} wet days` })}</svg>`;
+  return html`<svg class="chart small ${narrow() ? "is-narrow" : ""}" viewBox="0 0 ${PAIR_W} 130" role="img" aria-label="${name}: wet days by month">${columns(c.wet, { max: Math.max(20, ...c.wet), unit: "days", cls: "wetbar", H: 130, label: (i, v) => `${MONTH_NAMES[i]}: ${num(v, 1)} wet days, a ${num((100 * v) / DAYS[i]!, 0)}% chance any day is wet` })}</svg>`;
 }
 
-const DAYS = [31, 28.25, 31, 30, 31, 30, 31, 31, 30, 31, 30, 31];
+export const DAYS = [31, 28.25, 31, 30, 31, 30, 31, 31, 30, 31, 30, 31];
 
 /** Sunshine against the daylight it could have had, hours a day. */
 export function sunChart(c: Climate, name: string): Raw {
-  const W = narrow() ? 400 : 680, H = 160, padL = 30, top = 16, bot = 22, bw = (W - padL) / 12, ih = H - top - bot;
+  const W = PAIR_W, H = 160, padL = 30, top = 16, bot = 22, bw = (W - padL) / 12, ih = H - top - bot;
   const y = (v: number) => top + ih * (1 - v / 18);
   const cols = c.daylight.map((d, i) => {
     const x = padL + i * bw + bw * 0.2;
     const w = bw * 0.6;
     const s = c.sun ? c.sun[i]! / DAYS[i]! : null;
-    return html`<g><title>${MONTH_NAMES[i]}: ${num(d, 1)} h of daylight a day${s !== null ? `, ${num(s, 1)} h of it sunny` : ""}</title>
+    return html`<g data-m="${i}"><title>${MONTH_NAMES[i]}: ${num(d, 1)} h of daylight a day${s !== null ? `, ${num(s, 1)} h of it sunny` : ""}</title>
       <rect class="daylen" x="${x}" y="${y(d)}" width="${w}" height="${y(0) - y(d)}" rx="2"/>
       ${s !== null ? html`<rect class="sunlen" x="${x}" y="${y(s)}" width="${w}" height="${y(0) - y(s)}" rx="2"/><text x="${x + w / 2}" y="${y(s) - 4}" class="v" text-anchor="middle">${num(s, 1)}</text>` : html`<text x="${x + w / 2}" y="${y(d) - 4}" class="v" text-anchor="middle">${num(d, 0)}</text>`}</g>`;
   });
@@ -333,7 +340,7 @@ export function dayCounts(c: Climate, labels: Record<string, { label: string; de
     const total = Math.round(v.reduce((a, b) => a + b, 0));
     const max = Math.max(1, ...v);
     return html`<div class="dcell"><span class="dl">${term(id, DAY_TERMS[id]?.label ?? labels[id]?.label ?? id)}</span><span class="dv num">${total}<small> a year</small></span>
-      <span class="dbars" aria-hidden="true">${v.map((n, i) => html`<i style="height:${Math.max(3, (n / max) * 100).toFixed(1)}%" title="${MONTH_NAMES[i]}: ${num(n, 1)}"></i>`)}</span></div>`;
+      <span class="dbars" aria-hidden="true">${v.map((n, i) => html`<i data-m="${i}" style="height:${Math.max(3, (n / max) * 100).toFixed(1)}%" title="${MONTH_NAMES[i]}: ${num(n, 1)}"></i>`)}</span></div>`;
   })}</div>`;
 }
 

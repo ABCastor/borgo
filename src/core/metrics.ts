@@ -49,7 +49,7 @@ export const METRICS: Record<string, Metric> = {
   snow_days: day("snow_days", "Snow days", "lower", DAY_TERMS.snow_days!.what),
   windy_days: day("windy_days", "Windy days", "lower", DAY_TERMS.windy_days!.what),
   // Humidity by the day's average dew point (src/core/weather-days.ts DEW_BANDS): one monthly count per band.
-  ...Object.fromEntries(DEW_BANDS.map((b) => [dewMetric(b.id), day(dewMetric(b.id), `${b.label} days (humidity)`, "neutral", HUMIDITY_TERMS[dewMetric(b.id)]!.what)])),
+  ...Object.fromEntries(DEW_BANDS.map((b) => [dewMetric(b.id), day(dewMetric(b.id), `Humidity: ${b.label.toLowerCase()} days`, "neutral", HUMIDITY_TERMS[dewMetric(b.id)]!.what)])),
   cloud_cover: { id: "cloud_cover", label: "Cloud cover", unit: "% of the sky", category: "climate", direction: "lower", shape: "monthly", description: "How much of the sky is covered by cloud, averaged over every hour of the month, day and night.", decimals: 0 },
   wet_days: { id: "wet_days", label: "Wet days", unit: "days a year", category: "climate", direction: "lower", shape: "scalar", description: `Days a year with at least ${R.wetMm} mm of rain or snow (as water) over the whole day, enough to wet the ground.`, decimals: 0 },
   wet_days_monthly: { id: "wet_days_monthly", label: "Wet days by month", unit: "days", category: "climate", direction: "lower", shape: "monthly", description: `Days with at least ${R.wetMm} mm of rain or snow (as water) over the whole day, by month.`, decimals: 1 },

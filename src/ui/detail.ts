@@ -3,6 +3,7 @@ import { criterionById, figureWords } from "../core/criteria.ts";
 import { linksOut } from "../core/links.ts";
 import { resolve } from "../core/lookup.ts";
 import { shortestDay } from "../core/sun.ts";
+import { cityHumidity, cityMonths, wetSummary } from "./wx-link.ts";
 import { bandLegend, climateOf, cloudChart, dayCounts, extremesText, hourCanvas, monthChart, monthLegend, niceTotal, sunChart, warmCold, wetChart } from "./climate.ts";
 import { basisSeg, comfortStep, NICE_TESTS, niceTestsShort } from "./cards.ts";
 import { html, type Raw } from "./dom.ts";
@@ -88,7 +89,7 @@ export function climateHelp(s: AppState, cityName: string): Raw {
   return html`<details class="wx-help"><summary>About this weather and nice days</summary>
     <p><b>What this is.</b> ${cityName}'s weather over ${period}: temperature, feels-like, cloud, rain, wind and humidity counted hour by hour from the ${term("era5", "ERA5")} reanalysis at the city's grid point (${local("about 25 km wide")}), via Open-Meteo. Sunshine comes from a weather station near the city; daylight from its latitude.</p>
     <p><b>How a nice day is counted.</b> Yours now: ${tempValue(c.min)} to ${tempValue(c.max)} ${tempUnit()} ${c.basis === "air" ? "air" : "feels-like"}, ${niceTestsShort(c).toLowerCase()}. A day counts as nice when it passes every test you keep on, all on the same day: ${NICE_TESTS.filter((x) => x.on(c)).map((x) => `${x.label.toLowerCase()} (${local(x.what)})`).join("; ") || "no weather test, temperature only"}; and its daytime temperature, averaged from ${clock(RULES.daytime.from)} to ${clock(RULES.daytime.to)}, inside your range. Each month's count is the share of its days that pass, times the month's length; the year adds the months.</p>
-    <p><b>How to change it.</b> Move your range with the steppers or drag the band's ends on the chart below. <button class="link" data-act="comfort" data-where="values-tests" aria-haspopup="dialog">Edit weather tests</button> adds or drops dry, sunny, not muggy, calm and a least daylight. How much nice days count in your score is the Weather share in What matters. Every dotted word here opens its exact test: point at it, focus it or tap it.</p>
+    <p><b>How to change it.</b> Move your range with the steppers or drag the band's ends on the chart below. <button class="link" data-act="comfort" data-where="values-tests" aria-haspopup="dialog">Edit weather tests</button> adds or drops dry, sunny, not muggy, calm and a minimum of daylight. How much nice days count in your score is the Weather share in What matters. Every dotted word here opens its exact test: point at it, focus it or tap it.</p>
   </details>`;
 }
 
@@ -102,7 +103,8 @@ function climate(s: AppState, r: CityResult, e: Evaluation): Raw {
   const wet = c.wet ? Math.round(c.wet.reduce((a, b) => a + b, 0)) : null;
   const src = c.source.origin.kind === "source" ? c.source.origin.observation : null;
   const others = e.results.filter((x) => x.city.id !== r.city.id);
-  return html`<section class="part" id="climate">
+  const months = cityMonths(c);
+  return html`<section class="part wx-linked" id="climate">
     <h2 class="ph">Climate</h2>
     ${climateHelp(s, r.city.name)}
     <dl class="facts6">
@@ -112,6 +114,7 @@ function climate(s: AppState, r: CityResult, e: Evaluation): Raw {
       <div><dt>${term("daylight", "Shortest day")}</dt><dd class="num">${hours(shortestDay(r.city.lat))}</dd></div>
       <div><dt>${term("wet", "Wet days")}</dt><dd class="num">${wet ?? "–"}</dd></div>
     </dl>
+    ${months.picker}
     <div class="sub">
       <div class="sub-h"><h3>Low to high, month by month</h3></div>
       ${comfortSteps(s)}
@@ -121,7 +124,7 @@ function climate(s: AppState, r: CityResult, e: Evaluation): Raw {
     </div>
     ${c.hourly
       ? html`<div class="sub"><h3>${term("hourly", "Every hour of the year")}</h3>
-        <div class="hmap"><div class="hy" aria-hidden="true">${[0, 6, 12, 18, 24].map((h) => html`<span style="top:${(h / 24) * 100}%">${String(h).padStart(2, "0")}:00</span>`)}</div>${hourCanvas(r.city.id, "map", `${r.city.name}: average air temperature at each hour of the day through the year, in your bands`)}</div>
+        <div class="hmap"><div class="hy" aria-hidden="true">${[0, 6, 12, 18, 24].map((h) => html`<span style="top:${(h / 24) * 100}%">${String(h).padStart(2, "0")}:00</span>`)}</div>${hourCanvas(r.city.id, "map", `${r.city.name}: average air temperature at each hour of the day through the year, in your bands`)}<div class="hm-mon" aria-hidden="true">${Array.from({ length: 12 }, (_, i) => html`<i data-m="${i}"></i>`)}</div></div>
         <div class="hx" aria-hidden="true">${["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"].map((m) => html`<span>${m}</span>`)}</div>
         <p class="readout" id="readout" aria-live="polite"><span class="quiet">Point at the map to read any hour.</span></p>
         ${bandLegend(k)}
@@ -132,11 +135,13 @@ function climate(s: AppState, r: CityResult, e: Evaluation): Raw {
       : ""}
     ${Object.keys(c.days).length ? html`<div class="sub"><h3>Weather days</h3><p class="note">Days a year that pass each test, counted from the same ERA5 hours, ${era5Period(s.data)}. Each name opens its exact test: point at it, focus it or tap it.</p>${dayCounts(c, s.data.metrics)}</div>` : ""}
     <div class="pair">
+      ${cityHumidity(c, r.city.name)}
+      ${c.wet ? html`<div class="sub"><h3>Rain</h3><p class="note">${term("wet", "Wet days")} a month, ${wet} a year. ${wetSummary(c.wet)}</p>${wetChart(c, r.city.name)}</div>` : ""}
       ${c.cloud ? html`<div class="sub"><h3>${term("cloud", "Clouds")}</h3><p class="note">Share of the sky covered, on average.</p>${cloudChart(c, r.city.name)}</div>` : ""}
       <div class="sub"><h3>${term("sunshine", "Sunshine")} in the ${term("daylight", "daylight")}</h3><p class="note">${c.sun ? `Sunny hours a day (amber) within the daylight (grey). ${local(c.sunNote ?? "")}` : "Daylight only: no sunshine recorder near the city that we can use yet."}</p>${sunChart(c, r.city.name)}</div>
-      ${c.wet ? html`<div class="sub"><h3>Rain</h3><p class="note">${term("wet", "Wet days")} a month, ${wet} a year.</p>${wetChart(c, r.city.name)}</div>` : ""}
     </div>
     <p class="src-line">Temperatures, cloud and rain: ${term("era5", "ERA5")}${src ? `, ${src.period}` : ""}, at ${num(r.city.lat, 2)}°, ${num(r.city.lon, 2)}° ${srcMark(c.source, r.city.id, "temp_high")}</p>
+    ${months.card}
   </section>`;
 }
 

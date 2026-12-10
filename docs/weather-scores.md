@@ -75,6 +75,20 @@ The temperature range is always the person's; the other tests are theirs too. Ea
 
 The defaults are the nice day of section 3, read from the same bins, so no ranking moves until a person changes a test. Any other choice is read from `nice_kinds_feels` and `nice_kinds_air`: every readable day by month, by its daytime temperature in whole degrees and by which of the four weather tests it fails (four bits), packed as twelve month factors and then pairs of key and day count (`niceKinds` in `src/core/weather-days.ts`). Summing the days whose kind passes the chosen tests gives the same bins as before, so the range still moves live. Daylight needs no data: each month's nice days are kept in the share of its days that are long enough at the city's latitude, which assumes a long and a short day of the same month are equally likely to be nice. Because these figures are large and few people change the tests, the published data keeps them in `data/dataset-days.json`, which the app reads only when a test changes; the command line, the MCP server and the API read them always.
 
+## 4c. Humidity bands
+
+Muggy days answer one question (is it sticky?). To see when a city is too humid, and how humid the rest of the year is, each day also falls in one of five bands by its mean dew point over the whole local day, midnight to midnight. The thresholds follow the dew-point comfort scale of section 2, with the muggy line the same as the Muggy days line and the Not muggy test:
+
+| Band | Mean dew point | How it feels |
+| --- | --- | --- |
+| Dry | under 10 °C | the air feels dry |
+| Comfortable | 10 °C to under 15 °C | the air feels comfortable |
+| Humid | 15 °C to under 18 °C | the air starts to feel humid |
+| Muggy | 18 °C to under 21 °C | the air feels sticky |
+| Oppressive | 21 °C or more | sweat barely dries |
+
+Each band is a monthly count, `humidity_dry_days` to `humidity_oppressive_days` (`DEW_BANDS` and `dewBandsPerMonth` in `src/core/weather-days.ts`), averaged over the same five years; muggy plus oppressive equals Muggy days. A day with fewer than 22 hourly readings is left out. The seed cities' counts come from `pipeline/sources/open-meteo-humidity.ts` (the same ERA5 archive and address as the other climate figures, hourly `dew_point_2m` only); a place fetched live gets them from the fetcher. The city page draws them as the share of each month's days in each band, with each month's muggy or oppressive days over it; Compare draws the same chart for each city on one scale. The definitions people read come from `src/core/weather-terms.ts`, built from these rules, so the words and the counts cannot drift.
+
 ## 5. Limits: what a person should not read as precise
 
 - **Cloud cover** is ERA5's total cloud, which counts thin high cloud; whether a day is "mostly clear" is the weakest test here. Read nice, beach and grey days as comparisons between cities, not exact days.
@@ -86,6 +100,7 @@ The defaults are the nice day of section 3, read from the same bins, so no ranki
 ## 6. Where it lives
 
 - Rules and day reduction: `src/core/weather-days.ts` (pure, tested in `test/weather-days.test.ts` on synthetic hours).
-- Fetcher: `src/fetch/open-meteo.ts` (version 3); snapshot: `pipeline/sources/open-meteo.ts`.
+- Fetcher: `src/fetch/open-meteo.ts` (version 5); snapshot: `pipeline/sources/open-meteo.ts`, humidity bands `pipeline/sources/open-meteo-humidity.ts`.
 - Metrics and their sentences: `src/core/metrics.ts`; lines: `src/core/criteria.ts` (`nice_days`, `beach`, `run_ride`, `muggy`, `grey`, `hot_nights`, `heat`, `snow`, `wind`).
-- Chart (app and published pages): `src/ui/climate-chart.ts`.
+- Chart (app and published pages): `src/ui/climate-chart.ts`; humidity, wet days and the linked months: `src/ui/wx-link.ts`.
+- Definitions shown on hover, focus or tap, in the app and the MCP view: `src/core/weather-terms.ts`.
