@@ -24,7 +24,7 @@ before(async () => {
   // The app page's shape as public/index.html has it: the footer's place after the app's own, inside .site (checked below).
   writeFileSync(join(dist, "index.html"), `<!doctype html><html><head><title>app</title></head><body><div class="site"><div id="page"></div>\n<!--FOOTER-->\n</div>\n<div id="pop" hidden></div></body></html>`);
   cpSync(join(ROOT, "public/data"), join(dist, "data"), { recursive: true }); // as scripts/build.ts does
-  manifest = await prerender(dist, data);
+  manifest = await prerender(dist, data, { today: "2030-01-02" });
 });
 
 after(() => rmSync(dist, { recursive: true, force: true }));
@@ -193,7 +193,9 @@ test("every page ends with one footer: the links, how fresh the figures are, and
       assert.ok(foot.includes(href), `${p}: footer misses ${href}`);
     }
     assert.ok(foot.includes("borgo.abcastor.com/mcp"), `${p}: footer misses the MCP address`);
-    assert.ok(foot.includes(`Figures as of ${data.version}`), `${p}: footer misses the figures' date`);
+    // A static page shows its own content date, not the date of the dataset build.
+    const expectedDate = p === "index.html" || p === "404.html" ? data.version : "2030-01-02";
+    assert.ok(foot.includes(`Figures as of ${expectedDate}`), `${p}: footer misses the figures' date`);
     assert.match(foot, /which builds software and writes essays/);
   }
   // The real app page has the footer's place where the stub above has it: after the app's own element, inside .site.

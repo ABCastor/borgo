@@ -41,7 +41,7 @@ decision to the woman within the limit while naming grounds she states herself (
 | JP | 2 | Before 22 weeks, serious harm to her health for physical or economic reasons, or after rape; her and her spouse's consent | [Maternal Health Act art. 14](https://www.mhlw.go.jp/web/t_doc?dataId=80120000&dataType=0&pageNo=1); ministry notice for 22 weeks | Checked |
 | US-CA | 4 | Until viability, later to protect her life or health; constitutional right since 2022 | [Health and Safety Code s. 123466](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?sectionNum=123466.&lawCode=HSC); [Constitution art. I s. 1.1](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CONS&sectionNum=SEC.%201.1.&article=I) (added by Prop. 1, 8 Nov 2022); read 9 Nov 2026 | Checked |
 | US-NY | 4 | To 24 weeks, later when the fetus is not viable or for life or health | [PBH § 2599-bb](https://www.nysenate.gov/legislation/laws/PBH/2599-BB), read 7 Nov 2026 (the viability ground was missing) | Checked |
-| US-MA | 4 | To 24 weeks | malegislature.gov did not answer | Not verifiable |
+| US-MA | 4 | Before 24 weeks, an authorized clinician may perform an abortion within their licensed scope; from 24 weeks, a physician may perform it based on their professional judgment | [Mass. General Laws c. 112, § 12M](https://www.mass.gov/info-details/mass-general-laws-c112-ss-12m); [§ 12N](https://www.mass.gov/info-details/mass-general-laws-c112-ss-12n), as amended by St. 2026, c. 188, § 1 | Checked |
 | US-WA | 4 | Until viability, later for life or health | [RCW 9.02.110](https://app.leg.wa.gov/rcw/default.aspx?cite=9.02.110) | Checked |
 | US-IL | 4 | Until viability | ilga.gov did not answer | Not verifiable |
 | US-CO | 4 | A fundamental right in state law, no gestational limit | [HB22-1279](https://leg.colorado.gov/bills/hb22-1279) | Checked |
@@ -138,6 +138,6 @@ ParlGov's published figures and stay, marked, until an expert source covers thos
 
 ## Not verified
 
-Abortion: US-MA, US-IL (official hosts are inaccessible through OmniRead and Chrome). Couples: JP (the official Civil Code API does not establish the absence of another national union statute). Greece's two entries cite the official enactments, not a current consolidated code; later amendments are outside this source check. Politics: ES
+Abortion: US-IL (the official host is inaccessible through OmniRead and Chrome). Couples: JP (the official Civil Code API does not establish the absence of another national union statute). Greece's two entries cite the official enactments, not a current consolidated code; later amendments are outside this source check. Politics: ES
 and GR have no figure until their official results can be read; the Swiss, Canadian and Australian regional rows were
 compared row by row with their sources (Zug's "other" share is 3.7 against the official 3.75).
