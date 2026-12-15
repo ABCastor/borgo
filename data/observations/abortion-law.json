@@ -522,12 +522,12 @@
       {
         "metric": "abortion_law",
         "value": 4,
-        "period": "2026",
+        "period": "2026-12-14",
         "level": "region",
         "source": "abortion-law",
-        "retrieved": "2026-11-09",
-        "url": "https://malegislature.gov/Laws/GeneralLaws/PartI/TitleXVI/Chapter112/Section12M",
-        "note": "On request to 24 weeks (General Laws c. 112, s. 12M; stated from the law cited)"
+        "retrieved": "2026-12-14",
+        "url": "https://www.mass.gov/info-details/mass-general-laws-c112-ss-12n",
+        "note": "Before 24 weeks, an authorized clinician may perform an abortion within their licensed scope; from 24 weeks, a physician may perform it based on their professional judgment (Mass. General Laws c. 112, §§ 12M and 12N; St. 2026, c. 188, § 1; checked against the source linked on 2026-12-14)"
       }
     ],
     "seattle-us": [

@@ -251,7 +251,7 @@ test("stale-fact round of 30 Nov 2026: Italy's civil union matches the words of 
   assert.equal(COUPLES.IT!.checked, "2026-11-30");
   // Japan stays unchecked: the Civil Code alone does not show that no other national statute creates a union (second review, 30 Nov 2026).
   assert.equal(COUPLES.JP!.checked, undefined);
-  for (const k of ["US-IL", "US-MA"] as const) assert.equal(ABORTION[k]!.checked, undefined, `${k} stays unchecked: its official text could not be read`);
+  assert.equal(ABORTION["US-IL"]!.checked, undefined, "Illinois stays unchecked: its official text could not be read");
 });
 
 test("stale-fact round of 7 Dec 2026: Greek and New Zealand statutes reach the fetched observations", async () => {
@@ -282,6 +282,20 @@ test("stale-fact round of 7 Dec 2026: Greek and New Zealand statutes reach the f
     assert.match(marriage!.note!, /checked against the source linked on 2026-12-07/);
     assert.match(marriage!.note!, /Marriage:/);
   }
+});
+
+test("Massachusetts law distinguishes the clinician and judgment required before and from 24 weeks", async () => {
+  // https://www.mass.gov/info-details/mass-general-laws-c112-ss-12m: before 24 weeks, the
+  // listed clinicians may perform an abortion within the scope of their practice and license.
+  // https://www.mass.gov/info-details/mass-general-laws-c112-ss-12n: at 24 weeks or more,
+  // an abortion may be performed by a physician based on the physician's professional judgment.
+  const ctx = makeCtx({ runtime: "node", fetch: () => Promise.reject(new Error("no network in this test")), now: () => new Date("2026-12-14T10:00:00Z") });
+  const [fact] = await abortionLaw.fetch({ ...place("US"), region: "US-MA" }, ctx);
+  assert.equal(fact!.value, 4);
+  assert.equal(fact!.level, "region");
+  assert.equal(fact!.url, "https://www.mass.gov/info-details/mass-general-laws-c112-ss-12n");
+  assert.match(fact!.note!, /^Before 24 weeks, an authorized clinician may perform an abortion within their licensed scope; from 24 weeks, a physician may perform it based on their professional judgment \(/);
+  assert.match(fact!.note!, /checked against the source linked on 2026-12-14/);
 });
 
 test("cli and mcp take stances", async () => {
