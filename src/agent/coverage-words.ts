@@ -4,4 +4,4 @@ export const ON_DEMAND = "Any other real place can be fetched on demand (Add any
 
 /** "Showing 20 of the 57 cities ranked so far (...)". */
 export const coverageLine = (c: { known: number; candidates: number; matched: number; returned: number; missing: number; filterUnknown: number }) =>
-  `Showing ${c.returned} of the ${c.known} cities ranked so far (${c.matched} match from ${c.candidates} candidates; ${c.missing} lack the ranking figure; ${c.filterUnknown} cannot pass an unknown filter).`;
+  `Showing ${c.returned} of the ${c.known} cities ranked so far (${c.matched} match from ${c.candidates} candidates; ${c.missing} without this figure yet; ${c.filterUnknown} waiting on a figure a filter needs).`;

@@ -575,16 +575,39 @@ export const SCENARIOS: Scenario[] = [
     },
   },
   {
-    name: "every view ends with a small by Castor link that opens through the host",
+    name: "every view ends with Castor's signature, the line and the beaver, which opens abcastor.com through the host",
     async run(env) {
       const { page } = await compared(env, COMPARE);
-      await page.frame.getByRole("button", { name: "by Castor" }).click();
+      const sig = page.frame.getByRole("button", { name: "Made by Castor, abcastor.com" });
+      assert.equal(await sig.locator("svg #c-tail").count(), 1, "the signature itself: Chip's tail, as on Castor's GitHub profile");
+      const box = await sig.boundingBox();
+      assert.ok(box && box.height >= 44, "a 44 px target");
+      await sig.click();
       await settle(page, 200);
       assert.equal(await lastLink(page), "https://abcastor.com");
       await done(page);
       const bare = await compared(env, COMPARE, BARE_HOST);
       assert.equal(await bare.page.frame.locator('a[href="https://abcastor.com"]').count(), 1, "a plain link where the host opens none");
       await done(bare.page);
+    },
+  },
+  {
+    name: "a comparison says a nice day is yours and offers more cities that fit, each a tap to add",
+    async run(env) {
+      const { page, result } = await compared(env, { cities: ["lisbon-pt", "turin-it", "berlin-de"], work: "software" });
+      const f = page.frame;
+      assert.equal(await text(f.locator(".vnice .you")), "you");
+      const want = result.structuredContent.suggestions;
+      assert.equal(want.length, 3);
+      assert.deepEqual(await f.locator(".vfit b").allTextContents(), want.map((x: any) => x.name));
+      await f.getByRole("button", { name: new RegExp("^Add " + want[0].name) }).click();
+      await settle(page, 1500);
+      const call = (await toolCalls(page, "compare_cities")).at(-1)!;
+      assert.deepEqual(call.arguments.cities, ["lisbon-pt", "turin-it", "berlin-de", want[0].id], "the city is added, everything else carried");
+      assert.equal(call.arguments.work, "software");
+      assert.ok((await f.locator(".cr-name").allTextContents()).includes(want[0].name), "now compared");
+      assert.ok(!(await f.locator(".vfit b").allTextContents()).includes(want[0].name), "and no longer suggested");
+      await done(page);
     },
   },
   {

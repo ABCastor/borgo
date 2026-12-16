@@ -29,6 +29,7 @@ declare const BORGO: {
 declare function splitGroupWeight(parts: { id: string; weight: number; defaultWeight: number; applies?: boolean }[], total: number): Record<string, number>;
 declare const BORGO_MAP: PackedMap;
 declare const BORGO_FONTS: Record<string, string>;
+declare const BORGO_SIGNATURE: string;
 
 type Json = any;
 
@@ -118,7 +119,7 @@ function niceRow(): string {
   const c: Comfort = S.comfort;
   const edit = niceEditable();
   const tests = niceCounts();
-  return `<p class="vnice"><span class="quiet">A nice day:</span> ${edit ? rangeButton(c, S.niceOpen) : `<b>${esc(rangeLabel(c))}</b>`}${tests ? ` <span class="quiet">${esc(testsShort(c))}</span>` : ""}${S.kind === "ranking" && measureDef(S.report?.measure?.criterion ?? S.report?.measure?.metric) ? "" : ` <span class="vnice-src">Counted from ${esc(era5Short())}</span>`}</p>` +
+  return `<p class="vnice"><span class="quiet">A nice day for <span class="you">you</span>:</span> ${edit ? rangeButton(c, S.niceOpen) : `<b>${esc(rangeLabel(c))}</b>`}${tests ? ` <span class="quiet">${esc(testsShort(c))}</span>` : ""}${S.kind === "ranking" && measureDef(S.report?.measure?.criterion ?? S.report?.measure?.metric) ? "" : ` <span class="vnice-src">Counted from ${esc(era5Short())}</span>`}</p>` +
     (edit && S.niceOpen ? niceEditor(c, { tests, note: tests ? undefined : S.kind === "city" ? "The chart follows the range here; rain, sky and wind count where cities are ranked." : "The land follows the range: its months whose afternoon high sits in it." }) : "");
 }
 
@@ -337,8 +338,12 @@ function cityHtml(r: Json): string {
     fold("Every figure", `${table}<h3>Sources</h3>${sourcesList(r.sources ?? [])}${r.note ? `<p>${esc(r.note)}</p>` : ""}`, "figures") + byCastor() + "</section>";
 }
 
-/** Who makes Borgo, at the foot of every answer: the host opens the link (and may ask first); a bare host gets a plain link. */
-const byCastor = () => `<p class="vby">${can.link() ? `<button type="button" class="vlink" data-act="castor" data-k="act:castor">by Castor</button>` : `<a class="vlink" href="${esc(BORGO.castor)}" target="_blank" rel="noreferrer">by Castor</a>`}</p>`;
+/**
+ * Who makes Borgo, at the foot of every answer: Castor's signature (docs/castor-footer.svg, the one on the ABCastor
+ * GitHub profile), linking to abcastor.com. The host opens the link (and may ask first); a bare host gets a plain link.
+ */
+const SIGNED = "Made by Castor, abcastor.com";
+const byCastor = () => `<p class="vby">${can.link() ? `<button type="button" class="vsig" data-act="castor" data-k="act:castor" aria-label="${SIGNED}">${BORGO_SIGNATURE}</button>` : `<a class="vsig" href="${esc(BORGO.castor)}" target="_blank" rel="noreferrer" aria-label="${SIGNED}">${BORGO_SIGNATURE}</a>`}</p>`;
 
 // ---------- Take-home pay ----------
 function payHtml(r: Json): string {
@@ -379,11 +384,23 @@ function scoresPiece(cmp: Comparison): string {
     const name = interactive() ? `<button type="button" class="cr-name city-btn" data-open="${esc(c.id)}" data-k="open:${esc(c.id)}" aria-haspopup="dialog">${esc(c.name)}</button>` : `<span class="cr-name">${esc(c.name)}</span>`;
     return `<li class="${i === 0 && !out ? "is-lead" : ""}${out ? " is-out" : ""}"><div class="cr"><b class="cr-n">${c.rank}</b>${name}<span class="cr-score" data-score="${esc(c.id)}">${Math.round(c.total)}<small>/ 100</small></span>` +
       `<div class="band" role="img" aria-label="${esc(c.name)}: ${c.total.toFixed(1)} of 100"><i style="width:${Math.max(0, Math.min(100, c.total)).toFixed(1)}%"></i></div>` +
-      `<div class="cr-meta">${left}${c.coverage < 0.999 ? `<span>${Math.round(c.coverage * 100)}% of the weight on real figures</span>` : ""}${out ? `<span class="fail">Ruled out: ${esc(c.ruledOut.join(", "))}</span>` : c.status === "unknown" ? `<span>Must-pass unknown: ${esc(c.unresolved.join(", "))}</span>` : ""}` +
+      `<div class="cr-meta">${left}${out ? `<span class="fail">Ruled out: ${esc(c.ruledOut.join(", "))}</span>` : c.status === "unknown" ? `<span>Must-pass unknown: ${esc(c.unresolved.join(", "))}</span>` : ""}` +
       (!interactive() ? "" : `<button type="button" class="cr-why" data-act="why" data-city="${esc(c.id)}" data-k="why:${esc(c.id)}" aria-expanded="${open}" aria-controls="wl-${esc(c.id)}">${cmp.cities.length > 1 ? "Wins and losses" : "Where it earns"} ${CHEVRON}</button>`) + "</div></div>" +
       (open ? `<div class="cr-wl glance" id="wl-${esc(c.id)}">${winsLossesHtml(by.get(c.id)!, scale)}</div>` : "") + cardHtml(c.id) + "</li>";
   }).join("")}</ol>`;
-  return stand + linesGrid(cmp);
+  return stand + alsoFits(cmp) + linesGrid(cmp);
+}
+
+/** A few more cities that fit the same weights, in one row: a tap adds one to the comparison, where the host lets it. */
+function alsoFits(cmp: Comparison): string {
+  if (!cmp.suggestions.length) return "";
+  const add = requerying() || can.message();
+  const item = (x: Json) => {
+    const why = x.reasons?.[0] ? `${x.reasons[0].line}: ${x.reasons[0].figure}` : "";
+    const inner = `<b>${esc(x.name)}</b> <span class="quiet">${fmt(x.score, 0)}</span>`;
+    return add ? `<button type="button" class="vfit" data-act="add-city" data-city="${esc(x.id)}" data-name="${esc(x.name)}" data-k="add:${esc(x.id)}" title="${esc(why)}" aria-label="Add ${esc(x.name)}, ${fmt(x.score, 0)} of 100 on your weights${why ? ", " + esc(why) : ""}">+ ${inner}</button>` : `<span class="vfit">${inner}</span>`;
+  };
+  return `<div class="vfits"><p class="vfits-h">Also fits what you value</p><div class="vfits-row">${cmp.suggestions.map(item).join("")}</div></div>`;
 }
 
 // ---------- What matters: the site's priority groups, each opening to the lines it is made of ----------
@@ -417,8 +434,8 @@ function waitingGroups(cmp: Comparison): { id: string; label: string; needs: str
     // Children's lines count only with children; a stance line only once the person said where they stand.
     if (number(w) > 0 && !shown.has(g) && !["own", "stand", "children"].includes(g)) out.set(g, (out.get(g) ?? 0) + number(w));
   }
-  const needs: Record<string, string> = { money: "Counts once a salary is given.", right_to_live: "Counts once passports are given." };
-  return [...out].sort((a, b) => b[1] - a[1]).map(([id]) => ({ id, label: groupInfo(id).label, needs: needs[id] ?? "No figures for these cities yet." }));
+  const needs: Record<string, string> = { money: "Add your salary to see what you would keep in each city.", right_to_live: "Add your passports to see where you can already live and work." };
+  return [...out].sort((a, b) => b[1] - a[1]).map(([id]) => ({ id, label: groupInfo(id).label, needs: needs[id] ?? "Counts once these cities have a figure: add your own if you know it." }));
 }
 const groupDial = (g: GroupRow, edit: boolean) => {
   const w = Math.round(g.weight);
@@ -555,7 +572,7 @@ function moneyPiece(cmp: Comparison): string {
     const m = c.money;
     const lines = moneyLines(m);
     const head = m?.grossYear ? `${money(m.grossYear, cmp.currency)} gross a year${typeof m.effectiveRate === "number" ? ` · ${fmt(m.effectiveRate * 100, 0)}% tax` : ""}` : "";
-    return `<div class="mcard"><div class="mcard-h"><b>${esc(c.name)}</b><span>${esc(head)}</span></div>${lines.length ? waterfall(lines, cmp.currency, c.name + ": money a month") : `<p class="mnote">No take-home figure here${m?.missing?.length ? ": needs " + esc(m.missing.join(", ")) : ""}.</p>`}${m?.missing?.length && lines.length ? `<p class="mnote">Not counted: ${esc(m.missing.join(", "))}.</p>` : ""}</div>`;
+    return `<div class="mcard"><div class="mcard-h"><b>${esc(c.name)}</b><span>${esc(head)}</span></div>${lines.length ? waterfall(lines, cmp.currency, c.name + ": money a month") : `<p class="mnote">${m?.missing?.length ? "Add " + esc(m.missing.join(", ")) + " to see take-home pay here." : "Add your salary to see take-home pay here."}</p>`}${m?.missing?.length && lines.length ? `<p class="mnote">Add ${esc(m.missing.join(", "))} to count it here too.</p>` : ""}</div>`;
   }).join("")}</div><p class="vsrc">A month, in ${esc(cmp.currency)}: take-home pay after tax, then each cost Borgo counts.</p>`;
 }
 
@@ -878,6 +895,11 @@ app.addEventListener("click", (e) => {
   } else if (act === "src") { S.src = S.src === t.dataset.src ? "" : t.dataset.src!; S.focus = t.dataset.k; draw(); }
   else if (act === "url" && /^https:\/\//.test(t.dataset.url ?? "")) void openUrl(t.dataset.url!);
   else if (act === "castor") void openUrl(BORGO.castor);
+  else if (act === "add-city" && t.dataset.city) {
+    const id = t.dataset.city, name = t.dataset.name ?? id;
+    if (requerying()) { S.focus = "status"; void requery({ ...S.query, cities: [...(S.query.cities ?? S.cmp.cities.map((c: Json) => c.id)), id] }, "Adding " + name + "…"); }
+    else void message("Add " + name + " to the comparison");
+  }
   else if (act === "about") { S.aboutOpen = !S.aboutOpen; S.focus = S.aboutOpen ? "about:work" : "act:about"; draw(); }
   else if (act === "view" && S.query && t.getAttribute("aria-checked") !== "true") { const next = patchRanking("view", t.dataset.view!); if (next) void requery(next, "Updating the chart…"); }
   else if (act === "tab") {

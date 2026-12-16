@@ -65,7 +65,22 @@ export function clientSource(): string {
   return strip("src/mcp/view-draw.ts") + "\n" + strip("src/mcp/view-client.ts");
 }
 
-/** The view's stylesheet and its fonts (base64 woff2 by face), built from the site's (view-style.ts). */
-export function styleSource(): { css: string; fonts: Record<string, string> } {
-  return { css: viewCss(ROOT), fonts: viewFonts(ROOT) };
+/** The view's stylesheet, its fonts (base64 woff2 by face), built from the site's (view-style.ts), and Castor's signature. */
+export function styleSource(): { css: string; fonts: Record<string, string>; signature: string } {
+  return { css: viewCss(ROOT), fonts: viewFonts(ROOT), signature: castorSignature(ROOT) };
+}
+
+/**
+ * Castor's signature as the ABCastor GitHub profile shows it (docs/castor-footer.svg, the line and Chip the beaver),
+ * drawn inline. Its colours follow the view's theme (the host's light or dark) instead of the system's: the same ink,
+ * machine teal and sheet ground the view already uses. Its name is the link's, so the drawing itself is hidden.
+ */
+export function castorSignature(root: string): string {
+  const svg = readFileSync(join(root, "docs/castor-footer.svg"), "utf8").trim();
+  const theme = ":root{--sigink:#14130f;--sigground:#ffffff;--sigmachine:#006770}@media(prefers-color-scheme:dark){:root{--sigink:#e9e6df;--sigground:#0d1117;--sigmachine:#00858f}}";
+  if (!svg.includes(theme)) throw new Error("docs/castor-footer.svg changed its colour rules: update castorSignature");
+  return svg
+    .replace(theme, ".vsig svg{--sigink:var(--ink);--sigground:var(--sheet);--sigmachine:var(--machine)}")
+    .replace(/^<svg ([^>]*?)role="img" aria-label="[^"]*"/, '<svg $1aria-hidden="true" focusable="false"')
+    .replace(/<title>[^<]*<\/title>/, "");
 }

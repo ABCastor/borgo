@@ -19,6 +19,7 @@ import { householdTax } from "../tax/household.ts";
 import { PENSION_RELIEF, pensionPlans, pensionStatus, type PensionStatus } from "../tax/pension.ts";
 import { chosenRegime, REGIMES, regimeById, regimesFor, withRegime } from "../tax/regimes.ts";
 import { findCity, matchCity } from "./cities.ts";
+import { suggestCities } from "../core/suggest.ts";
 import { buildProfile, type QueryArgs } from "./profile.ts";
 
 /** The shape of every report, versioned: a program reading `reportVersion` knows which fields to expect. */
@@ -30,8 +31,8 @@ export interface Figure {
   label: string;
   unit: string;
   value: Value | null;
-  /** "you" when the person's own number replaced the data. */
-  origin: "source" | "you" | "none";
+  /** "you" when the person's own number replaced the data; "method" when Borgo works it out itself (cite says how). */
+  origin: "source" | "you" | "none" | "method";
   /** Who and when, in a few words: "Meteostat, 1961-1990" or "World Bank, 2023, country level". */
   cite?: string;
   period?: string;
@@ -217,11 +218,11 @@ export interface CompareReport {
   reportVersion: string;
   detail: "full";
   dataset: DatasetInfo;
-  /** One sentence: who leads, qualified when a must-pass is unknown, the lead is provisional, money was compared on another basis or little of the score is observed. */
+  /** Who leads, then what the person can add and what it shows; says who could still move ahead when the lead is not settled, a must-pass still open, money compared on another basis. */
   verdict: string;
   /** True when missing figures, partial money or money on another basis could still change who leads (Evaluation.provisional). */
   provisional: boolean;
-  /** Who could overtake the leader, then what is missing, one sentence each. */
+  /** What would settle the lead, one sentence per line: the input to add, or the figure a city still needs. */
   provisionalReasons: string[];
   /** The money line asked for and the basis it was scored on for every city. */
   moneyBasis: Evaluation["moneyBasis"];
@@ -234,6 +235,8 @@ export interface CompareReport {
   cities: CityVerdict[];
   /** What the person could add to make the comparison sharper, most useful first. */
   whatToAdd: string[];
+  /** A few more published cities that fit the same weights, best first, each with its two biggest observed reasons. */
+  suggestions: Suggested[];
   displayCurrency: string;
   profile: Profile;
 }
@@ -328,9 +331,12 @@ function line(data: Dataset, profile: Profile, city: City, l: LineResult): Line 
     failed: l.failed,
     check: l.check,
     dealBreaker: profile.dealBreakers.includes(l.id),
-    sources: l.raw.sources.map((s) => figureFromResolved(data, city, s, CRITERIA.find((c) => c.id === l.id)?.metric)),
+    sources: l.raw.sources.length || !METHODS[l.id] ? l.raw.sources.map((s) => figureFromResolved(data, city, s, CRITERIA.find((c) => c.id === l.id)?.metric)) : [{ metric: "", label: l.label, unit: "", value: l.raw.value, origin: "method", cite: METHODS[l.id] }],
   };
 }
+
+/** Lines Borgo works out itself rather than reading from a source: their method stands where a source would be cited. */
+const METHODS: Record<string, string> = { winter_light: "worked out from the city's latitude: day length at the winter solstice" };
 
 const pts = (n: number) => `${n.toFixed(1)} pts`;
 
@@ -368,14 +374,14 @@ function whatToAdd(data: Dataset, profile: Profile, results: CityResult[]): stri
   const out: string[] = [];
   const names = (rs: CityResult[]) => rs.map((r) => r.city.name).join(", ");
   const lacking = (what: string) => results.filter((r) => r.money.missing.includes(what));
-  if (lacking("salary").length) out.push("A gross yearly salary (one figure, or an offer per city) to compute take-home pay and money left.");
-  if (!profile.income.everyday) out.push("Your monthly spending on everything except housing, and the city where you spend it today, to compute living costs.");
-  if (!profile.household.length) out.push("The passports of everyone moving, and any other right to live and work they hold (permanent residence, a work visa, an EU Blue Card), to check who may live and work in each country.");
+  if (lacking("salary").length) out.push("Your gross yearly salary (one figure, or an offer per city): see what you would take home and keep each month in each city.");
+  if (!profile.income.everyday) out.push("Your monthly spending on everything except housing, and the city where you spend it today: see what is left after rent and everyday costs.");
+  if (!profile.household.length) out.push("The passports of everyone moving, and any other right to live and work they hold (permanent residence, a work visa, an EU Blue Card): see where each of you can already live and work.");
   const noPassport = profile.household.filter((p) => !hasRightsGiven(p)).map((p) => p.label);
-  if (noPassport.length) out.push(`Passports for ${noPassport.join(", ")}, and any other right to live and work they hold, to check who may live and work in each country.`);
+  if (noPassport.length) out.push(`Passports for ${noPassport.join(", ")}, and any other right to live and work they hold: see where each of you can already live and work.`);
   const noRent = lacking("rent");
   if (noRent.length)
-    out.push(`Rent for ${names(noRent)}: no official figure yet; give your own as an override (${rentMetric(profile)}, monthly, local currency).`);
+    out.push(`Rent for ${names(noRent)}: add what you pay or a listing you saw (${rentMetric(profile)}, a month, local currency) and it counts in the money line.`);
   const noTax = results.filter((r) => r.money.missing.some((x) => x.startsWith("a tax model")));
   const noFx = results.filter((r) => r.money.missing.some((x) => x.startsWith("an exchange rate")));
   if (noFx.length) out.push(`No exchange rate for ${[...new Set(noFx.map((r) => data.countries[r.city.country]?.currency ?? "?"))].join(", ")} (the ECB does not publish one), so money for ${names(noFx)} cannot be computed; nothing is guessed.`);
@@ -383,10 +389,90 @@ function whatToAdd(data: Dataset, profile: Profile, results: CityResult[]): stri
   for (const c of CRITERIA) {
     if (!c.metric || weightOf(profile, c) === 0) continue;
     const gaps = results.filter((r) => !r.lines.find((x) => x.id === c.id)?.observed);
-    if (gaps.length) out.push(`${c.label}: no open data yet for ${names(gaps)}; add your own number (${c.metric}) if you know it.`);
+    if (gaps.length) out.push(`${c.label} for ${names(gaps)}: add your own figure (${c.metric}) and it counts.`);
   }
-  if (!profile.personal.length) out.push("Your own 1-5 lines for what no dataset knows (family nearby, a partner's job, a gut feeling).");
+  if (!profile.personal.length) out.push("Your own 1-5 lines for what no dataset knows (family nearby, a partner's job, a gut feeling): they count beside the data.");
   return out;
+}
+
+/** A suggested city in brief: its score on the same weights and why, in the figures' own words. */
+export interface Suggested { id: string; name: string; country: string; score: number; reasons: { line: string; figure: string }[] }
+
+/** How many cities a comparison suggests besides those compared. */
+export const SUGGESTED = 3;
+
+/** suggest_cities' choice (core/suggest.ts) for the same profile: the published cities that fit these weights best. */
+function alsoFits(data: Dataset, profile: Profile): Suggested[] {
+  return suggestCities(data, profile).slice(0, SUGGESTED).map((x) => ({ id: x.id, name: x.name, country: x.country, score: round(x.score, 1), reasons: x.reasons.map((r) => ({ line: r.line, figure: r.figure })) }));
+}
+
+/**
+ * What the person can add that brings a weighted line into the score, and what adding it shows. A missing input is
+ * answered with this invitation, never with doubt about the data: the facts (coverage, bounds) stay in the report.
+ */
+export interface Invite { line: string; inputs: string[]; shows: string }
+function invites(profile: Profile, results: CityResult[]): Invite[] {
+  const counts = (id: string) => { const c = CRITERIA.find((x) => x.id === id); return !!c && (weightOf(profile, c) > 0 || profile.dealBreakers.includes(id)); };
+  const label = (id: string) => CRITERIA.find((x) => x.id === id)!.label;
+  const out: Invite[] = [];
+  const noSalary = results.some((r) => r.money.missing.includes("salary"));
+  const noSpending = !profile.income.everyday;
+  if (counts("money_left") && (noSalary || noSpending))
+    out.push({ line: label("money_left"), inputs: [...(noSalary ? ["your salary"] : []), ...(noSpending ? ["your monthly spending"] : [])], shows: noSalary ? "what you would keep each month in each city" : "what is left after rent and everyday costs" });
+  else if (counts("living_cost") && noSpending) out.push({ line: label("living_cost"), inputs: ["your monthly spending"], shows: "what a month costs in each city" });
+  if (counts("right_to_live") && (!profile.household.length || profile.household.some((p) => !hasRightsGiven(p))))
+    out.push({ line: label("right_to_live"), inputs: ["your passports"], shows: "where you can already live and work" });
+  return out;
+}
+
+const andList = (xs: string[]) => (xs.length <= 1 ? xs.join("") : `${xs.slice(0, -1).join(", ")} and ${xs.at(-1)}`);
+
+/** "Add your salary and your passports to see what you would keep each month in each city and where you can already live and work." */
+export function inviteSentence(inv: Invite[]): string {
+  if (!inv.length) return "";
+  return `Add ${andList([...new Set(inv.flatMap((i) => i.inputs))])} to see ${andList(inv.map((i) => i.shows))}.`;
+}
+
+/**
+ * The engine's notes, said as what brings a line in. A line left out only for inputs the person has not given (salary,
+ * spending, passports) becomes its invitation, once; a line waiting on anything else keeps every step, as one to take.
+ */
+function invitedNotes(notes: string[], inv: Invite[]): string[] {
+  const personal = (step: string) => /^add (a|your) (salary|spending)\b|passport|right to live/i.test(step.trim());
+  const said = new Set<string>();
+  const out: string[] = [];
+  for (const n of notes) {
+    const i = inv.find((x) => n.includes(`${x.line} is left out of the score`) || n.includes(`${x.line} does not count here`) || n.includes(`${x.line} counts for no city`));
+    const why = /, because [^:]+: (.+)\.$/.exec(n)?.[1] ?? /\((add [^)]+)\)\.$/.exec(n)?.[1] ?? "";
+    if (i && (!why || why.split(";").every(personal))) {
+      if (!said.has(i.line)) out.push(`${i.line} joins the score once you add ${andList(i.inputs)}: it shows ${i.shows}.`);
+      said.add(i.line);
+      continue;
+    }
+    const names = /^([^:]+): /.exec(n)?.[1] ?? "";
+    const step = why.startsWith(`${names}: `) ? why.slice(names.length + 2) : why;
+    const add = /^add /.test(step);
+    out.push(!why ? n : n.replace(/ is left out of the score (here|for every city), because [^:]+: .+$/, add ? ` joins the score once you ${step}.` : ` joins the score with one more figure: ${step}.`).replace(/ (here|for every city), because [^:]+: .+$/, add ? ` $1 until you ${step}.` : ` $1 until one more figure is in: ${step}.`));
+  }
+  return out;
+}
+
+/** Why the lead is open, as what would settle it: an input the person can add, or a city's figure they may know. */
+function openLines(ev: Evaluation, inv: Invite[]): string[] {
+  const lead = ev.results[0];
+  if (!lead || !ev.provisional) return [];
+  const open = new Map<string, { names: string[]; metric?: string }>();
+  for (const r of [lead, ...ev.results.filter((x) => ev.rivals.includes(x.city.name))])
+    for (const l of r.lines) if (l.weight > 0 && (l.raw.value === null || l.basis)) {
+      const e = open.get(l.label) ?? { names: [], metric: CRITERIA.find((c) => c.id === l.id)?.metric };
+      if (!e.names.includes(r.city.name)) e.names.push(r.city.name);
+      open.set(l.label, e);
+    }
+  return [...open].map(([label, e]) => {
+    const i = inv.find((x) => x.line === label);
+    if (i) return `${label}: add ${andList(i.inputs)} to bring it in.`;
+    return e.metric ? `${label} for ${andList(e.names)}: add your own figure (${e.metric}) and it counts.` : `${label} counts for ${andList(e.names)} once ${e.names.length === 1 ? "it has" : "they have"} a figure.`;
+  });
 }
 
 /** Lines whose figures describe different periods across the cities compared: precision the inputs do not have. */
@@ -410,33 +496,43 @@ function periodNotes(cities: CityVerdict[]): string[] {
 }
 
 /** The basis money was compared on, as a sentence, when it is not the one asked for. */
-function basisSentence(b: Evaluation["moneyBasis"]): string {
+function basisSentence(b: Evaluation["moneyBasis"], invited: boolean): string {
   if (!b || b.used === "money_left") return "";
   if (b.used === "net_pay") return " Money was compared on take-home pay only, without costs.";
   if (b.used === "cost") return " Money was compared on costs only, without pay.";
-  return " Money is not in the score: no city has a figure every city can be compared on.";
+  // A salary or spending not given yet is already the invitation; a figure a city lacks is said here.
+  return invited ? "" : " Money joins the score once every city has a figure for it.";
 }
 
 /** "Lisbon, Berlin or 3 more". */
 const orList = (names: string[]) => (names.length <= 1 ? names.join("") : names.length <= 3 ? `${names.slice(0, -1).join(", ")} or ${names.at(-1)}` : `${names.slice(0, 2).join(", ")} or ${names.length - 2} more`);
 
-function verdictOf(ranking: RankRow[], unresolvedNext: string | null, ev: Pick<Evaluation, "provisional" | "rivals" | "moneyBasis">): string {
-  const base = verdictCore(ranking, unresolvedNext, ev.provisional ? orList(ev.rivals) : null);
-  return `${base}${basisSentence(ev.moneyBasis)}`.replace(/\s+/g, " ").trim();
+function verdictOf(ranking: RankRow[], unresolvedNext: string | null, ev: Pick<Evaluation, "provisional" | "rivals" | "moneyBasis">, inv: Invite[]): string {
+  const base = verdictCore(ranking, unresolvedNext, ev.provisional ? orList(ev.rivals) : null, inv);
+  const invited = inv.some((i) => i.line === CRITERIA.find((c) => c.id === "money_left")!.label);
+  return `${base}${basisSentence(ev.moneyBasis, invited)}`.replace(/\s+/g, " ").trim();
 }
 
-function verdictCore(ranking: RankRow[], unresolvedNext: string | null, rivals: string | null): string {
+/**
+ * Who leads, said with confidence, then what the person can add: an input they have not given is an invitation
+ * ("Add your salary to see what you would keep"), never a doubt about the data. A lead that is not settled says who
+ * could still move ahead; a must-pass not checked yet is still never a pass.
+ */
+function verdictCore(ranking: RankRow[], unresolvedNext: string | null, rivals: string | null, inv: Invite[]): string {
   const lead = ranking[0];
   if (!lead) return "No city to rank.";
+  const add = inviteSentence(inv);
   if (lead.status === "ruled out") return `Every city fails a must-pass; ${lead.name} fails least badly on your weights (${lead.total}/100).`;
-  if (lead.status === "unknown")
-    return `No city can be said to pass every must-pass yet. ${lead.name} scores highest (${lead.total}/100), but whether it passes ${lead.unresolved.map((x) => x.toLowerCase()).join(" and ")} is unknown${unresolvedNext ? `: ${unresolvedNext}` : ""}.`;
-  if (ranking.length === 1) return `${lead.name} scores ${lead.total}/100 on your weights; add another city to compare.${lead.requestedCoverage < 0.7 ? ` Only ${Math.round(lead.requestedCoverage * 100)}% of the score rests on observed figures.` : ""}`;
+  if (lead.status === "unknown") {
+    const open = lead.unresolved.map((x) => x.toLowerCase()).join(" and ");
+    const invited = lead.unresolved.every((x) => inv.some((i) => i.line === x));
+    return `${lead.name} scores highest, ${lead.total}/100; whether it passes your must-pass (${open}) is still open.${!invited && unresolvedNext ? ` ${unresolvedNext}.` : ""} ${add}`;
+  }
+  if (ranking.length === 1) return `${lead.name} scores ${lead.total}/100 on your weights; add another city to compare. ${add}`;
   const second = ranking[1];
   const close = second && second.status === "passes" && lead.total - second.total < 2 ? ` ${second.name} is within ${(lead.total - second.total).toFixed(1)} points: a near tie.` : "";
-  const thin = lead.requestedCoverage < 0.7 ? ` Only ${Math.round(lead.requestedCoverage * 100)}% of its score rests on observed figures.` : "";
-  if (rivals) return `Provisional: ${lead.name} leads for now, ${lead.total}/100, but ${rivals} could still overtake it once the missing figures are known.${thin}`;
-  return `${lead.name} ranks first on your weights, ${lead.total}/100.${close}${thin}`;
+  if (rivals) return `${lead.name} leads, ${lead.total}/100 on your weights.${close} ${add} ${rivals} could still move ahead once ${inv.length ? "they count" : "the figures under what to add next are in"}.`;
+  return `${lead.name} ranks first on your weights, ${lead.total}/100.${close} ${add}`;
 }
 
 /** Compared cities that share a name are told apart by their country ("Cambridge, GB" and "Cambridge, US") everywhere the answer names them. */
@@ -491,6 +587,7 @@ export function compare(input: Dataset, args: QueryArgs): CompareReport {
     ...(c.money.leftAtMost !== null ? { monthlyLeftAtMost: c.money.leftAtMost } : {}),
   }));
   const add = whatToAdd(data, profile, ev.results);
+  const inv = invites(profile, ev.results);
   // What would settle the leader's unknown must-pass comes first.
   const lead = cities[0];
   const leadNext = lead?.unresolved.length
@@ -500,16 +597,17 @@ export function compare(input: Dataset, args: QueryArgs): CompareReport {
     reportVersion: REPORT_VERSION,
     detail: "full",
     dataset: dsInfo(data),
-    verdict: verdictOf(ranking, leadNext, ev),
+    verdict: verdictOf(ranking, leadNext, ev, inv),
     provisional: ev.provisional,
-    provisionalReasons: ev.provisionalReasons,
+    provisionalReasons: openLines(ev, inv),
     moneyBasis: ev.moneyBasis,
-    notes: [...ev.notes, ...periodNotes(cities)],
+    notes: [...invitedNotes(ev.notes, inv), ...periodNotes(cities)],
     requiredUnknowns: cities.filter((c) => c.unresolved.length).map((c) => ({ id: c.id, name: c.name, lines: c.unresolved })),
     assumptions,
     ranking,
     cities,
     whatToAdd: add,
+    suggestions: alsoFits(data, profile),
     displayCurrency: profile.displayCurrency,
     profile,
   };
@@ -529,6 +627,8 @@ export interface CompareSummary {
   requiredUnknowns: CompareReport["requiredUnknowns"];
   /** What to add next, most useful first: the inputs that would settle an unknown or sharpen the ranking. */
   nextInputs: string[];
+  /** A few more published cities that fit the same weights (CompareReport.suggestions). */
+  suggestions: Suggested[];
   assumptions: string[];
   displayCurrency: string;
   /** Every city ranked, or the top `limit`. */
@@ -621,6 +721,7 @@ export function summarize(r: CompareReport, opts: { limit?: number } = {}): Comp
     notes: r.notes,
     requiredUnknowns: r.requiredUnknowns,
     nextInputs: r.whatToAdd,
+    suggestions: r.suggestions,
     // "No salary given..." says again what nextInputs asks for; the full report keeps both.
     assumptions: r.assumptions.filter((a) => !/^No (passports|monthly spending|salary|household) given/.test(a)),
     displayCurrency: r.displayCurrency,

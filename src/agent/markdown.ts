@@ -32,6 +32,7 @@ export function textBar(value: number, max: number, width = 24): string {
 
 export function sourceLabel(f: Figure): string {
   if (f.origin === "you") return "your number";
+  if (f.origin === "method") return f.cite ?? "worked out by Borgo";
   if (f.origin === "none" || !f.source) return "no open data yet";
   const level = f.level && f.level !== "city" ? `, ${f.level} level` : "";
   const basis = isRent(f.metric) && f.source.tenancies === "all" ? `; ${ALL_TENANCIES}` : "";
@@ -70,19 +71,20 @@ function lineCell(x: Cell): string {
   return `${num(x.points, 1)} pts · ${x.text}${cite ? ` (${cite})` : ""}${x.approximate ? " (country figure)" : ""}${mark}`;
 }
 
-function rankTable(ranking: CompareReport["ranking"], cur: string, mustPass: boolean): string {
+/** The ranking; `observed` adds each city's share of the score on observed figures (the full report keeps it). */
+function rankTable(ranking: CompareReport["ranking"], cur: string, mustPass: boolean, observed = true): string {
   const anyMoney = ranking.some((x) => x.monthlyLeft !== null);
   return table(
-    ["#", "City", "Score /100", "Observed", ...(mustPass ? ["Must-pass"] : []), ...(anyMoney ? [`Left a month (${cur})`] : [])],
+    ["#", "City", "Score /100", ...(observed ? ["Observed"] : []), ...(mustPass ? ["Must-pass"] : []), ...(anyMoney ? [`Left a month (${cur})`] : [])],
     ranking.map((x) => [
       String(x.rank),
       x.name,
       num(x.total, 1),
-      `${Math.round(x.requestedCoverage * 100)}%`,
+      ...(observed ? [`${Math.round(x.requestedCoverage * 100)}%`] : []),
       ...(mustPass ? [x.status === "ruled out" ? `fails: ${x.ruledOut.join(", ")}` : x.status === "unknown" ? `unknown: ${x.unresolved.join(", ")}` : "passes"] : []),
       ...(anyMoney ? [x.monthlyLeft === null && x.monthlyLeftAtMost !== undefined ? `at most ${money(x.monthlyLeftAtMost, cur)}` : money(x.monthlyLeft, cur)] : []),
     ]),
-    ["r", "l", "r", "r", ...(mustPass ? ["l" as const] : []), "r"],
+    ["r", "l", "r", ...(observed ? ["r" as const] : []), ...(mustPass ? ["l" as const] : []), "r"],
   );
 }
 
@@ -99,6 +101,11 @@ function rightsNotes(cities: { name: string; rights: RightResult[] }[]): string 
   return out.join("\n");
 }
 
+/** The cities suggested beside a comparison: name, id, score on the same weights and their two biggest reasons. */
+function alsoFitsText(xs: CompareReport["suggestions"]): string {
+  return "### Also fits what you value\n" + xs.map((x) => `- ${x.name} (${x.id}): ${num(x.score, 1)}/100${x.reasons.length ? `; ${x.reasons.map((y) => `${y.line.toLowerCase()} ${y.figure}`).join(", ")}` : ""}`).join("\n");
+}
+
 /** The compact comparison an agent gets by default: the answer, what qualifies it, what to add, and the citations. */
 export function summaryMarkdown(r: CompareSummary, why: Record<string, string[]> = {}): string {
   const cur = r.displayCurrency;
@@ -106,7 +113,7 @@ export function summaryMarkdown(r: CompareSummary, why: Record<string, string[]>
   out.push(`## Borgo: ${r.ranking.length + r.moreCities} ${r.ranking.length + r.moreCities === 1 ? "city" : "cities"} ranked`);
   // What keeps a provisional lead open is in the notes and each city's reasons; the structured answer lists it too.
   out.push(`**${r.verdict}**`);
-  out.push(rankTable(r.ranking, cur, r.lines.some((l) => l.mustPass)) + (r.moreCities ? `\n\n${r.moreCities} more ${r.moreCities === 1 ? "city" : "cities"} ranked below; raise \`limit\` to see them.` : ""));
+  out.push(rankTable(r.ranking, cur, r.lines.some((l) => l.mustPass), false) + (r.moreCities ? `\n\n${r.moreCities} more ${r.moreCities === 1 ? "city" : "cities"} ranked below; raise \`limit\` to see them.` : ""));
   if (r.notes.length) out.push("### How it was scored\n" + r.notes.map((x) => `- ${x}`).join("\n"));
   if (r.requiredUnknowns.length) out.push("### Must-pass not known yet\n" + r.requiredUnknowns.map((x) => `- ${x.name}: ${x.lines.join(", ")}`).join("\n"));
   out.push("### Why\n" + r.cities.map((c) => `**${c.rank}. ${c.name}.** ${(why[c.id] ?? []).join(" ") || "Close to the others on everything you weighted."}`).join("\n\n"));
@@ -124,7 +131,7 @@ export function summaryMarkdown(r: CompareSummary, why: Record<string, string[]>
   // Too many lines for points and citations side by side: the figures alone, so every city's figure on every weighted
   // line is still in the text (a model that builds its own table from the highlights above leaves holes).
   else if (lines.length)
-    out.push("### Figures by line\n" + table(["Line", ...r.cities.map((c) => c.name)], lines.map((l) => [head(l), ...r.cities.map((c) => { const x = c.lines.find((y) => y.id === l.id); return !x || x.noFigure ? "no figure" : x.text; })]), ["l", ...r.cities.map(() => "r" as const)]) + "\n\nWhy a figure is missing is under How it was scored; points by line are in `cities[].lines`.");
+    out.push("### Figures by line\n" + table(["Line", ...r.cities.map((c) => c.name)], lines.map((l) => [head(l), ...r.cities.map((c) => { const x = c.lines.find((y) => y.id === l.id); return !x || x.noFigure ? "no figure" : x.text; })]), ["l", ...r.cities.map(() => "r" as const)]) + "\n\nWhat brings a missing figure in is under What to add next; points by line are in `cities[].lines`.");
   const withMoney = r.cities.filter((c) => c.money);
   if (withMoney.length) {
     out.push(
@@ -147,6 +154,7 @@ export function summaryMarkdown(r: CompareSummary, why: Record<string, string[]>
     const no = rightsNotes(rights.map((c) => ({ name: c.name, rights: c.rights.map((x) => ({ ...x, sources: x.sources ?? [], allowed: x.status === "yes" })) })));
     if (no) out.push(no);
   }
+  if (r.suggestions.length) out.push(alsoFitsText(r.suggestions));
   if (r.nextInputs.length) out.push("### What to add next\n" + r.nextInputs.map((x) => `- ${x}`).join("\n"));
   if (r.assumptions.length) out.push("### Assumed\n" + r.assumptions.map((x) => `- ${x}`).join("\n"));
   if (r.sources.length) out.push("### Sources\n" + r.sources.map((x) => `- [${x.name}](${x.url}), ${x.licence.split(/[;(]/)[0]!.trim()}`).join("\n"));
@@ -159,7 +167,7 @@ export function compareMarkdown(r: CompareReport): string {
   const out: string[] = [];
   out.push(`## Borgo: ${r.cities.map((c) => c.name).join(", ")}`);
   out.push(`**${r.verdict}**`);
-  if (r.provisional && r.provisionalReasons.length) out.push("### Why the lead is provisional\n" + r.provisionalReasons.map((x) => `- ${x}`).join("\n"));
+  if (r.provisional && r.provisionalReasons.length) out.push("### What would settle the lead\n" + r.provisionalReasons.map((x) => `- ${x}`).join("\n"));
   out.push(rankTable(r.ranking, cur, r.profile.dealBreakers.length > 0));
   if (r.notes.length) out.push("### How it was scored\n" + r.notes.map((x) => `- ${x}`).join("\n"));
   const nameW = Math.max(...r.cities.map((c) => c.name.length));
@@ -231,7 +239,8 @@ export function compareMarkdown(r: CompareReport): string {
   }
 
   if (r.requiredUnknowns.length) out.push("### Must-pass not known yet\n" + r.requiredUnknowns.map((x) => `- ${x.name}: ${x.lines.join(", ")}`).join("\n"));
-  if (r.whatToAdd.length) out.push("### Missing data and what to add\n" + r.whatToAdd.map((x) => `- ${x}`).join("\n"));
+  if (r.suggestions.length) out.push(alsoFitsText(r.suggestions));
+  if (r.whatToAdd.length) out.push("### What to add next\n" + r.whatToAdd.map((x) => `- ${x}`).join("\n"));
   if (r.assumptions.length) out.push("### Assumed\n" + r.assumptions.map((x) => `- ${x}`).join("\n"));
   const figs = r.cities.flatMap((c) => [...c.lines.flatMap((l) => l.sources), ...(c.money.rentSource ? [c.money.rentSource] : []), ...c.money.everydaySources, ...(c.money.childcare?.sources ?? []), ...(c.money.health?.sources ?? []), ...c.money.leave.sources]);
   out.push("### Sources\n" + sourcesUsed(figs).map((x) => `- ${x}`).join("\n") + `\n\nDataset ${r.dataset.version}, exchange rates of ${r.dataset.fxDate}, engine ${r.dataset.engine}. Scores use your weights; no ranking is objective.`);

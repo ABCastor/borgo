@@ -57,7 +57,7 @@ let cached: string | null = null;
 /** The view document. The chart and client code are the sources themselves, with their types stripped. */
 export function viewHtml(): string {
   if (cached) return cached;
-  const { css, fonts } = styleSource();
-  cached = `<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Borgo</title><style>${css}</style></head><body><div id="app"><p class="wait">Waiting for the answer…</p></div><script type="module">\nconst BORGO_FONTS = ${literal(fonts)};\nconst BORGO_TERMS = ${literal(TERMS)};\n${chartSource()}\nconst BORGO = ${literal(BORGO)};\n${clientSource()}</script></body></html>`;
+  const { css, fonts, signature } = styleSource();
+  cached = `<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Borgo</title><style>${css}</style></head><body><div id="app"><p class="wait">Waiting for the answer…</p></div><script type="module">\nconst BORGO_FONTS = ${literal(fonts)};\nconst BORGO_TERMS = ${literal(TERMS)};\nconst BORGO_SIGNATURE = ${literal(signature)};\n${chartSource()}\nconst BORGO = ${literal(BORGO)};\n${clientSource()}</script></body></html>`;
   return cached;
 }

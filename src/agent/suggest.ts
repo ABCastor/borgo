@@ -8,5 +8,5 @@ export function suggest(data: Dataset, args: Omit<QueryArgs, "cities"> & { citie
   return { assumptions, cities: suggestCities(data, profile), note: "Top published cities not already chosen. Up to two biggest observed point contributions per city; fewer means fewer scored lines have figures. Missing lines do not count there. Entry difficulty is a rough guide, not legal advice." };
 }
 export function suggestionsMarkdown(result: ReturnType<typeof suggest>): string {
-  return `${result.note}\n\n${result.cities.map((r, i) => `${i + 1}. ${r.name} (${r.id}): ${r.score.toFixed(1)}/100, ${Math.round(r.requestedCoverage * 100)}% requested-weight coverage\n   ${r.reasons.map((x) => `${x.line}: ${x.figure}${x.sources.length ? ` (${x.sources.map((s) => `${s.publisher}, ${s.period}`).join("; ")})` : ""}`).join("; ") || "No scored figures."}`).join("\n")}\n\n${result.assumptions.join("\n")}`;
+  return `${result.note}\n\n${result.cities.map((r, i) => `${i + 1}. ${r.name} (${r.id}): ${r.score.toFixed(1)}/100\n   ${r.reasons.map((x) => `${x.line}: ${x.figure}${x.sources.length ? ` (${x.sources.map((s) => `${s.publisher}, ${s.period}`).join("; ")})` : ""}`).join("; ") || "No scored figures."}`).join("\n")}\n\n${result.assumptions.join("\n")}`;
 }

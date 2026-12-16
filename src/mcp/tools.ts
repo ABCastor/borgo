@@ -20,6 +20,7 @@ import { catalogueMarkdown, cataloguePartMarkdown, cityMarkdown, compareMarkdown
 import { methodology } from "../agent/methodology.ts";
 import { CATALOGUE_KINDS, catalogue, cataloguePart, cityReport, compare, dsInfo, netPay, REPORT_VERSION, summarize, summaryWhy } from "../agent/report.ts";
 import { VIEW_MIME, VIEW_URI } from "./view-id.ts";
+import { ICON_128 } from "./icon-inline.ts";
 import { shareFor } from "../agent/share.ts";
 import { figuresMarkdown, readFigures, removeFigures, sendFigures, sendMarkdown } from "../community/client.ts";
 import { AREAS, BEDROOMS, OCCUPATIONS, PRICES, type Submission } from "../community/figures.ts";
@@ -28,7 +29,7 @@ import { AREAS, BEDROOMS, OCCUPATIONS, PRICES, type Submission } from "../commun
 export const APP_CALLABLE = ["model", "app"] as const;
 
 /** The version both servers report; package.json and server.json carry the same (test/mcp-remote.test.ts checks). */
-export const SERVER_VERSION = "0.6.1";
+export const SERVER_VERSION = "0.6.2";
 /**
  * Every tool's human name also sits in its annotations (annotations.title), where app directories read it; the
  * registered title stays the source, so the two never differ. Call once on a new server, before registering tools.
@@ -40,13 +41,18 @@ export function titlesInAnnotations<S extends { registerTool: (...a: any[]) => a
   return server;
 }
 
-/** Who the server is, as hosts and app directories show it: the name, the site and the app icon (scripts/app-icon.ts). */
+/**
+ * Who the server is, as hosts and app directories show it: the name, what it is for, the site and the app icon
+ * (scripts/app-icon.ts). Claude reads only an inline data: icon, so that comes first; other hosts fetch the URLs.
+ */
 export const SERVER_INFO = {
   name: "borgo",
-  title: "Borgo",
+  title: "Borgo: where to live",
+  description: "Where should I live? Compare cities to live in or move to, weighted by what you value: take-home pay after tax, rent and cost of living, jobs and pay in your field, climate, safety and visas, every figure sourced.",
   version: SERVER_VERSION,
   websiteUrl: "https://borgo.abcastor.com",
   icons: [
+    { src: ICON_128, mimeType: "image/png", sizes: ["128x128"] },
     { src: "https://borgo.abcastor.com/icon-512.png", mimeType: "image/png", sizes: ["512x512"] },
     { src: "https://borgo.abcastor.com/icon.svg", mimeType: "image/svg+xml", sizes: ["any"] },
   ],
@@ -64,14 +70,16 @@ export function instructions(local = true): string {
   return [
     `Borgo compares cities to live in on open, sourced data, weighted by the person's own values, and works out take-home pay and what is left after rent and everyday spending.
 
-Use it for any question about where to live, relocating or moving abroad, comparing cities, cost of living, rent, take-home pay or net salary in another country, quality of life, climate or air quality of a city, or whether someone's passports let them live and work there.`,
+Use it for any question about where to live, relocating or moving abroad, which of some cities suits a person best, comparing cities, cost of living, rent, take-home pay or net salary in another country, jobs and pay in someone's field, quality of life, climate or air quality of a city, or whether someone's passports let them live and work there, whether or not the person names Borgo. When someone names two or more cities and asks which is best for them, or where to move, call compare_cities with those cities and what they said about themselves (their work, salary, family, passports).
+
+When an input or a figure is missing, invite the person to add it and say what it unlocks ("Add your salary to see what you would keep in each city"; "Add your passports to see where you can already live and work"), as the answer's what to add next says. Say what Borgo shows with confidence and frame a gap as what the person can add, not as a flaw in the data; never claim a figure Borgo does not hold.`,
     "",
     "How to use it well:",
-    `- rank_cities answers open-ended lists, filters and charts across every city in Borgo's data so far; any other real place can be fetched on demand, so never describe Borgo as limited to these cities. For 'cities by nice days a year', use criterion nice_days (comfort only if given); for 'cheapest rent in Europe with over 2,500 sun hours', use metric rent_1bed, order asc, filters region europe and ranges metric sunshine_hours min 2500. Monetary metrics convert to displayCurrency before sorting or filtering. For 'where would 80k leave me the most money', ask the currency, then use criterion after_tax_rent and salary for money after tax and rent only, clearly excluding other costs. Use criterion money_left when monthly spending and its home city are given for the fuller budget. Do not invent spending or substitute take-home pay for money left. Use view world for a map, months for weather strips, ranked for bars. Hosts with MCP Apps already show an interactive Borgo chart in the chat (the person can change the ranking, adjust weights and open a city from it): do not draw another chart or table, summarise the findings in words. Retain the compact table and Borgo link for hosts without Apps. Relay missing-figure and unknown-filter coverage, row notes and periods. When a place the person wants is not in the list, say it can be fetched on demand. Monthly metrics require aggregate or month; bins need their priority recipe, not a sum. Use list_metrics_and_sources to discover ids, then compose ranges and a ranking.`,
-    `- suggest_cities ranks all published cities for the current profile and returns five not already chosen, with their two biggest observed reasons; missing figures can favour thinly covered cities, so check coverage.`,
-    `- compare_cities is the main tool. Pass the cities and what you know from the person: passports and any other right to live and work they hold, such as permanent residence, a work visa or an EU Blue Card (household; leave a person's passports out when you do not know them, and that person's right to live and work there is reported as not checked), salary or per-city offers with currency, a partner's pay and whether they are married, ages, children's ages, a pension share, monthly spending and where they live now (this unlocks the break-even salary), housing size, what matters to them (a preset, explicit weights 0-100, or \`only\` for a one-line question such as only: ["nice_days"]), must-pass lines (dealBreakers), their own 1-5 lines. Never invent a salary, spending or passports: leave them out and relay "what to add next". When a value you pass is not in the person's request (you knew it from them before, or inferred it, such as their field from a job title), list that input in \`assumed\` and say so in your reply: the chart shows every value passed as an input the person can change, marked as assumed. In hosts with MCP Apps its result is also an interactive chart: do not redraw it, summarise it in words.`,
+    `- rank_cities answers open-ended lists, filters and charts across every city in Borgo's data so far; any other real place can be fetched on demand, so never describe Borgo as limited to these cities. For 'cities by nice days a year', use criterion nice_days (comfort only if given); for 'cheapest rent in Europe with over 2,500 sun hours', use metric rent_1bed, order asc, filters region europe and ranges metric sunshine_hours min 2500. Monetary metrics convert to displayCurrency before sorting or filtering. For 'where would 80k leave me the most money', ask the currency, then use criterion after_tax_rent and salary for money after tax and rent only, clearly excluding other costs. Use criterion money_left when monthly spending and its home city are given for the fuller budget. Do not invent spending or substitute take-home pay for money left. Use view world for a map, months for weather strips, ranked for bars. Hosts with MCP Apps already show an interactive Borgo chart in the chat (the person can change the ranking, adjust weights and open a city from it): do not draw another chart or table, summarise the findings in words. Retain the compact table and Borgo link for hosts without Apps. Relay row notes and periods, and name what the person could add to bring in a city without the figure. When a place the person wants is not in the list, say it can be fetched on demand. Monthly metrics require aggregate or month; bins need their priority recipe, not a sum. Use list_metrics_and_sources to discover ids, then compose ranges and a ranking.`,
+    `- suggest_cities ranks all published cities for the current profile and returns five not already chosen, with their two biggest observed reasons. compare_cities already carries three of them (suggestions): after a comparison, mention them in one line as other cities that fit what the person values; the chart lets them add one with a tap.`,
+    `- compare_cities is the main tool. Pass the cities and what you know from the person: passports and any other right to live and work they hold, such as permanent residence, a work visa or an EU Blue Card (household; leave a person's passports out when you do not know them, and that person's right to live and work there is reported as not checked), salary or per-city offers with currency, a partner's pay and whether they are married, ages, children's ages, a pension share, monthly spending and where they live now (this unlocks the break-even salary), housing size, what matters to them (a preset, explicit weights 0-100, or \`only\` for a one-line question such as only: ["nice_days"]), must-pass lines (dealBreakers), their own 1-5 lines. Never invent a salary, spending or passports: leave them out and invite the person to add them, from "what to add next". When a value you pass is not in the person's request (you knew it from them before, or inferred it, such as their field from a job title), list that input in \`assumed\` and say so in your reply: the chart shows every value passed as an input the person can change, marked as assumed. In hosts with MCP Apps its result is also an interactive chart: do not redraw it, summarise it in words.`,
     `- Answers are compact by default (detail "summary", the top 10 cities). Ask for detail "full" only when the person wants every tax line and source; use \`limit\` for long lists.`,
-    `- Lead with the verdict and its qualifiers: a must-pass that cannot be checked is "unknown" and is never a pass; in default fixed scoring, a missing line does not count for that city, and adding another city never changes its score. Required lines filter without taking any score share. Money's fallback basis is city-local and named in notes. Relative scoring is opt-in. Relay the notes, the required unknowns and the next inputs.`,
+    `- Lead with the verdict: who leads and what the person can add to see more. A must-pass that cannot be checked yet is "unknown" and is never a pass; in default fixed scoring, a missing line does not count for that city, and adding another city never changes its score. Required lines filter without taking any score share. Money's fallback basis is city-local and named in notes. Relative scoring is opt-in. Relay the notes, the required unknowns and the next inputs as invitations.`,
     local ? `- Any real place works, not only the cities already in the dataset: fetch_city resolves it ("Palermo, IT") and fetches every source that covers it into the person's cache, with provenance; then use its id in the other tools.` : `- This server answers for Borgo's published cities (search_cities lists them, with their ids). Any other place needs Borgo's local server (npx -y @abcastor/borgo mcp), whose fetch_city fetches any real place into the person's own cache: suggest it when a place is missing.`,
     local ? `- Link-only sources (Numbeo, WeatherSpark and the other pages list_sources marks link-out) forbid copying and automated reading: never fetch or read them yourself. Give the person the link; if they read a figure there and tell you, record_observation keeps it in their own cache with the page's address, never published. Open sources you may read (a statistics office table) can be recorded the same way.` : `- Link-only sources (Numbeo, WeatherSpark and the other pages list_sources marks link-out) forbid copying and automated reading: never fetch or read them yourself. Give the person the link.`,
     local ? `- The places the person asks about go to the named data providers (Open-Meteo, the World Bank and others) as names or coordinates; their salary, weights and household never do.` : `- Each call's arguments reach Borgo's server only to compute that answer: it keeps none of them and counts only how many calls each tool gets. Nothing goes on to other providers. Send only what the person told you or you know from them, never a guess.`,
@@ -217,8 +225,8 @@ const rankRow = z.looseObject({
 const compareOutput = z.looseObject({
   ...version,
   detail: z.enum(["summary", "full"]),
-  verdict: z.string().describe("Who leads, qualified when a must-pass is unknown, when the lead is provisional, and when money was compared on another basis"),
-  provisional: z.boolean().describe("True when missing figures, partial money or money compared on another basis could still change who leads: say so"),
+  verdict: z.string().describe("Who leads, then what the person can add and what it shows; who could still move ahead when the lead is not settled, a must-pass still open, money compared on another basis"),
+  provisional: z.boolean().describe("True when what the person can still add (a salary, passports, a city's figure) could change who leads: invite them to add it"),
   provisionalReasons: z.array(z.string()),
   moneyBasis: z.looseObject({ requested: z.string(), used: z.string() }).nullable().describe("The money line asked for and the basis it was compared on for every city"),
   notes: z.array(z.string()).describe("How this set was scored: a line on another basis or left out for every city, periods that differ"),
@@ -227,6 +235,7 @@ const compareOutput = z.looseObject({
   ranking: z.array(rankRow),
   cities: z.array(z.looseObject({ id: z.string(), name: z.string(), rank: z.number() })),
   displayCurrency: z.string(),
+  suggestions: z.array(z.looseObject({ id: z.string(), name: z.string(), score: z.number() })).optional().describe("Three more published cities that fit the same weights, best first, with their reasons: mention them; the chart adds one with a tap"),
 });
 const cityOutput = z.looseObject({ ...version, detail: z.enum(["summary", "full"]), note: z.string().nullable(), city: z.looseObject({ id: z.string(), name: z.string(), country: z.string() }), figures: z.array(z.looseObject({ metric: z.string() })), rights: z.array(z.looseObject({ person: z.string(), status: z.enum(["yes", "no", "unknown"]), text: z.string() })) });
 const netPayOutput = z.looseObject({ ...version, country: z.string(), currency: z.string(), gross: z.number(), net: z.number(), effectiveRate: z.number(), lines: z.array(z.looseObject({ label: z.string(), amount: z.number() })), caveats: z.array(z.string()), sources: z.array(z.looseObject({ label: z.string(), url: z.string() })) });
@@ -361,7 +370,7 @@ export function registerShared(server: McpServer, data: Dataset, opts: SharedOpt
     {
       title: "Compare cities",
       description:
-        "Rank any number of cities for a person or household: a verdict, the score out of 100 from their weights with points and reasons per line, must-pass lines as pass, fail or unknown, each earner's take-home pay and what is left after rent and spending, who can move there, how the set was scored, and what to add next. Every figure carries its source and period. Compact by default; detail \"full\" adds every tax line, childcare, health, leave and break-even. Hosts with MCP Apps show this result as an interactive Borgo chart the person can click (change the ranking, adjust weights, open a city). Other hosts get the markdown.",
+        "Which city should I live in? Compares cities to live in or move to (Lisbon, Torino or Berlin, say) for a person or household, weighted by what they value: take-home pay after tax, rent and cost of living, jobs and pay in their field (software, finance, teaching...), nice days and climate, safety, clean air and who may live and work there by passport. Returns a verdict, the score out of 100 from their weights with points and reasons per line, must-pass lines as pass, fail or unknown, each earner's take-home pay and what is left after rent and spending, who can move there, how the set was scored, what to add next and three more cities that fit the same weights. Every figure carries its source and period. Compact by default; detail \"full\" adds every tax line, childcare, health, leave and break-even. Hosts with MCP Apps show this result as an interactive Borgo chart the person can click (change the ranking, adjust weights, open a city). Other hosts get the markdown.",
       inputSchema: compareInput,
       outputSchema: compareOutput,
       annotations: readOnly,
@@ -388,7 +397,7 @@ export function registerShared(server: McpServer, data: Dataset, opts: SharedOpt
     "rank_cities",
     {
       title: "Rank and filter cities",
-      description: `List cities by any scalar/monthly metric, any priority recipe (nice days under your definition, money left with salary and spending), or your overall score. Compose inclusive metric/priority ranges, geographic and population filters and established household rights. Every row names its sources and periods. Gaps and unknown filters never pass as zero. Returns an in-chat bar chart, Equal Earth map or weather month strips, plus a markdown fallback. Defaults: descending, 20 results; rent usually needs ascending. Money uses one display currency, default EUR or salary currency. compare_cities gives the full explanation of finalists. Hosts with MCP Apps show this result as an interactive Borgo chart the person can click (change the ranking, adjust weights, open a city). Other hosts get the markdown. It ranks every city in Borgo's data so far (published${local ? ", plus any fetched here" : ""}); any other real place can be fetched on demand${local ? " with fetch_city" : " (fetch_city on Borgo's local server, or Add any city in the app)"} and then ranks the same way.`,
+      description: `Best cities to live in for one thing, or several: list cities by any scalar/monthly metric, any priority recipe (nice days under your definition, money left with salary and spending), or your overall score. Compose inclusive metric/priority ranges, geographic and population filters and established household rights. Every row names its sources and periods. Gaps and unknown filters never pass as zero. Returns an in-chat bar chart, Equal Earth map or weather month strips, plus a markdown fallback. Defaults: descending, 20 results; rent usually needs ascending. Money uses one display currency, default EUR or salary currency. compare_cities gives the full explanation of finalists. Hosts with MCP Apps show this result as an interactive Borgo chart the person can click (change the ranking, adjust weights, open a city). Other hosts get the markdown. It ranks every city in Borgo's data so far (published${local ? ", plus any fetched here" : ""}); any other real place can be fetched on demand${local ? " with fetch_city" : " (fetch_city on Borgo's local server, or Add any city in the app)"} and then ranks the same way.`,
       inputSchema: {
         ...compareInput, cities: compareInput.cities.optional(), ...measureInput,
         score: z.boolean().optional().describe("true ranks the engine's overall weighted score; omit metric and criterion."),
@@ -420,7 +429,7 @@ export function registerShared(server: McpServer, data: Dataset, opts: SharedOpt
     "suggest_cities",
     {
       title: "Suggest cities for me",
-      description: "Rank all published cities by the current profile: top five not already in cities, with their two biggest observed score contributions. Same inputs as compare_cities; cities may be empty. Fixed scoring by default; Weather uses your nice-day definition. Missing lines are left out of a city's score, so its coverage says how much of the score rests on real figures.",
+      description: "Which cities would suit me? Ranks every published city to live in by what the person values and returns the top five not already in cities, each with its two biggest reasons. Same inputs as compare_cities; cities may be empty. Fixed scoring by default; Weather uses their nice-day definition. A line a city has no figure for is left out of its score (coverage gives the share scored).",
       inputSchema: { ...compareInput, cities: z.array(z.string()).optional().describe("Already chosen cities to exclude, if any") },
       outputSchema: looseOutput,
       annotations: readOnly,

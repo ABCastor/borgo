@@ -227,7 +227,7 @@ export function placeLabels(items: LabelIn[], box: [number, number, number, numb
 // ---------- A comparison, read from either shape compare_cities returns ----------
 export interface CLine { id: string; label: string; weight: number; mustPass: boolean; cite?: string; source?: string }
 export interface CCity { id: string; name: string; country: string; rank: number; total: number; coverage: number; status: string; ruledOut: string[]; unresolved: string[]; left: number | null; leftAtMost?: number; lines: { id: string; points: number; text: string; noFigure: boolean; cite?: string; source?: string }[]; money: Json | null }
-export interface Comparison { currency: string; verdict: string; lines: CLine[]; cities: CCity[]; notes: string[]; next: string[]; dataset: string; sources: Json[] }
+export interface Comparison { currency: string; verdict: string; lines: CLine[]; cities: CCity[]; notes: string[]; next: string[]; dataset: string; sources: Json[]; suggestions: Json[] }
 
 export function comparison(r: Json): Comparison {
   const full = r.detail === "full" || !Array.isArray(r.lines);
@@ -252,7 +252,7 @@ export function comparison(r: Json): Comparison {
   });
   const notes = [...(r.notes ?? []), ...(r.provisionalReasons ?? [])];
   const next = r.nextInputs ?? r.whatToAdd ?? [];
-  return { currency: r.displayCurrency, verdict: r.verdict ?? "", lines, cities, notes, next, dataset: r.dataset?.version ?? "", sources: r.sources ?? [] };
+  return { currency: r.displayCurrency, verdict: r.verdict ?? "", lines, cities, notes, next, dataset: r.dataset?.version ?? "", sources: r.sources ?? [], suggestions: (r.suggestions ?? []).filter((x: Json) => x?.id && x?.name && !cities.some((c) => c.id === x.id)) };
 }
 
 export interface WL { id: string; label: string; d: number; text: string; cite?: string; failing: boolean }

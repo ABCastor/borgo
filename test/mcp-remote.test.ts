@@ -265,9 +265,17 @@ test("remote mcp: a chart read left unfinished by one request never blocks the n
 test("remote mcp: the server names itself with a title, its site and the app icon directories show", async () => {
   const client = await remoteClient(remoteEnv());
   const info = client.getServerVersion() as { title?: string; websiteUrl?: string; icons?: { src: string; mimeType?: string }[] };
-  assert.equal(info.title, "Borgo");
+  assert.equal(info.title, "Borgo: where to live");
+  assert.match((info as { description?: string }).description ?? "", /Where should I live\?/);
   assert.equal(info.websiteUrl, "https://borgo.abcastor.com");
   assert.ok(info.icons?.some((i) => i.src.endsWith("/icon-512.png") && i.mimeType === "image/png"));
+  // Claude shows a server's own icon only from an inline PNG or JPEG data: URI, 64-128 px and under 10 KB, listed first,
+  // in a serverInfo of at most about 16,000 characters of JSON (beyond that it drops it all).
+  const first = info.icons?.[0];
+  assert.match(first?.src ?? "", /^data:image\/png;base64,/);
+  assert.deepEqual((first as { sizes?: string[] }).sizes, ["128x128"]);
+  assert.ok(Buffer.from(first!.src.split(",")[1]!, "base64").length < 10_000);
+  assert.ok(JSON.stringify(info).length < 16_000, `serverInfo is ${JSON.stringify(info).length} characters`);
 });
 
 test("remote mcp: every tool carries its title in its annotations too, as app directories read it", async () => {

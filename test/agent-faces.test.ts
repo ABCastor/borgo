@@ -113,7 +113,9 @@ test("household: unknown passports and per-person regime confirmations are expre
   assert.ok(assumptions.some((a) => /No passports given for you/.test(a)));
   const r = compare(data, { cities: ["Turin", "London"], household: [{}], dealBreakers: ["right_to_live"] });
   assert.ok(r.ranking.every((x) => x.status === "unknown"));
-  assert.match(r.verdict, /No city can be said to pass every must-pass yet/);
+  // A must-pass that cannot be checked is never a pass: the verdict says it is still open and what settles it.
+  assert.match(r.verdict, /whether it passes your must-pass \(everyone can move there\) is still open/);
+  assert.match(r.verdict, /your passports to see/);
   assert.deepEqual(r.requiredUnknowns.map((x) => x.lines), [["Everyone can move there"], ["Everyone can move there"]]);
   assert.ok(r.cities.every((c) => c.rights.every((x) => x.status === "unknown" && /Not checked/.test(x.text))));
 });
@@ -127,9 +129,10 @@ test("mcp: compact by default, versioned, and small enough for a context window"
   assert.equal(sc.reportVersion, REPORT_VERSION);
   assert.equal(sc.detail, "summary");
   assert.ok(sc.nextInputs.length && sc.notes.length && sc.verdict);
-  // 22 kB: the text carries every city's figure on every weighted line (v0.6.0, about 1.6 kB here), because a model that
-  // built its own table from the highlights alone left holes in it; this answer was 19.9 kB before that table.
-  assert.ok(bytes(s) < 22_000, `a four-city compare is ${bytes(s)} bytes`);
+  // 23 kB: the text carries every city's figure on every weighted line (v0.6.0, about 1.6 kB here), because a model that
+  // built its own table from the highlights alone left holes in it; this answer was 19.9 kB before that table. Three
+  // more cities that fit the same weights (v0.6.2, suggestions, about 0.9 kB in text and structure) take it past 22 kB.
+  assert.ok(bytes(s) < 23_000, `a four-city compare is ${bytes(s)} bytes`);
   const full = await client.callTool({ name: "compare_cities", arguments: { ...args, detail: "full" } });
   assert.equal((full.structuredContent as { detail: string }).detail, "full");
   assert.ok(bytes(full) > bytes(s));

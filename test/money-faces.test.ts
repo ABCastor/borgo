@@ -195,7 +195,8 @@ test("relative opt-in: shared take-home basis is named and its incomplete lead r
   assert.equal(e.provisional, true);
   const r = compare(d, { cities: ["Turin", "Dublin", "London"], normalise: "relative", only: ["money_left"], salaryByCity: { Dublin: { amount: 120_000 } }, salary: { amount: 60_000 }, spending: { amount: 900, homeCity: "Turin" }, overrides: { Dublin: { rent_1bed: 7_000 } } });
   assert.equal(r.provisional, true);
-  assert.match(r.verdict, /^Provisional: Dublin leads for now/);
+  // The lead is said with confidence, and who could still move ahead is named.
+  assert.match(r.verdict, /^Dublin leads, [\d.]+\/100 on your weights\..* could still move ahead/);
   assert.match(r.verdict, /Money was compared on take-home pay only/);
   // The app's verdict says the same in plain words.
   const ui = verdict({ data: d, profile: p, view: "cities", city: null, measure: "air", valuesOpen: false, openGroups: [], live: null, fetchedHere: [], taxOpen: [], moreOpen: false, shareInclude: [] }, e).value.replace(/<[^>]+>/g, "");

@@ -58,3 +58,31 @@ test("compare_cities: inputs the assistant assumed are said in the answer and ca
   const none = await compareCall({ ...ASKED, assumed: ["passports"] });
   assert.ok(!none.s.assumptions.some((a: string) => /passports.*assumed/i.test(a)));
 });
+
+test("compare_cities: what is missing is an invitation saying what adding it shows, never a doubt about the data", async () => {
+  const { text, s } = await compareCall(ASKED);
+  for (const doubt of [/Provisional/, /rests on observed figures/, /is left out of the score/, /no open data yet/]) assert.doesNotMatch(text, doubt);
+  assert.match(s.verdict, /^Lisbon leads, [\d.]+\/100 on your weights\./);
+  assert.match(s.verdict, /Add your salary, your monthly spending and your passports to see what you would keep each month in each city and where you can already live and work\./);
+  assert.match(s.verdict, /could still move ahead/, "a lead that is not settled still says who could overtake it");
+  assert.equal(s.provisional, true, "the fact stays in the structure");
+  assert.ok(s.ranking.every((x: any) => typeof x.coverage === "number"), "and coverage too");
+  assert.ok(s.nextInputs.some((x: string) => /^Your gross yearly salary .*: see what you would take home and keep/.test(x)));
+});
+
+test("compare_cities: three more published cities that fit the same weights, in the text and the structure", async () => {
+  const { text, s } = await compareCall(ASKED);
+  assert.equal(s.suggestions.length, 3);
+  const compared = new Set(s.cities.map((c: any) => c.id));
+  for (const x of s.suggestions) {
+    assert.ok(!compared.has(x.id), `${x.name} is not one of the compared cities`);
+    assert.ok(x.reasons.length > 0 && text.includes(`- ${x.name} (${x.id}):`), `${x.name} is in the text with why`);
+  }
+  assert.match(text, /### Also fits what you value/);
+});
+
+test("compare_cities: winter daylight cites how it is worked out, from the latitude", async () => {
+  const { text, s } = await compareCall(ASKED);
+  assert.match(s.lines.find((l: any) => l.id === "winter_light").cite, /latitude/);
+  assert.match(text, /\| Winter daylight \(worked out from the city's latitude/);
+});
