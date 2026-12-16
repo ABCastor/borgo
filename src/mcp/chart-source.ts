@@ -57,7 +57,7 @@ export const literal = (v: unknown) => JSON.stringify(v).replace(/</g, "\\u003c"
 export function chartSource(): string {
   const map = JSON.parse(readFileSync(join(ROOT, "public/data/map.json"), "utf8")) as WorldMap;
   const packed = { ...packedMap(map), digits: HIGH_DIGITS, floor: HIGH_FLOOR, source: `Land: ${map.sources.find((s) => s.id === "natural-earth")?.period ?? "Natural Earth"}, public domain; monthly highs: NASA POWER (MERRA-2), ${map.sources.find((s) => s.id === "nasa-power")?.period ?? ""}` };
-  return strip("src/agent/chart.ts") + "\n" + strip("src/agent/share-link.ts") + "\n" + strip("src/agent/coverage-words.ts") + `\nconst BORGO_MAP = ${literal(packed)};`;
+  return strip("src/agent/chart.ts") + "\n" + strip("src/agent/share-link.ts") + "\n" + strip("src/core/split-weight.ts") + "\n" + strip("src/agent/coverage-words.ts") + `\nconst BORGO_MAP = ${literal(packed)};`;
 }
 
 /** The view's own program: what it draws (view-draw.ts), then how it talks to the host (view-client.ts). */

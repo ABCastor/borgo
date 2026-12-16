@@ -121,7 +121,10 @@ export function summaryMarkdown(r: CompareSummary, why: Record<string, string[]>
     out.push("### Points by line\n" + table(["Line", "Weight", ...r.cities.map((c) => c.name)], lines.map((l) => [head(l), String(l.weight), ...r.cities.map((c) => cellOf(c, l.id))]), ["l", "r", ...r.cities.map(() => "r" as const)]));
   else if (lines.length && lines.length <= 4)
     out.push("### Points by line\n" + table(["City", ...lines.map((l) => `${head(l)}, weight ${l.weight}`)], r.cities.map((c) => [c.name, ...lines.map((l) => cellOf(c, l.id))])));
-  else if (lines.length) out.push("Points by line are in the structured result (`cities[].lines`), or ask for fewer cities.");
+  // Too many lines for points and citations side by side: the figures alone, so every city's figure on every weighted
+  // line is still in the text (a model that builds its own table from the highlights above leaves holes).
+  else if (lines.length)
+    out.push("### Figures by line\n" + table(["Line", ...r.cities.map((c) => c.name)], lines.map((l) => [head(l), ...r.cities.map((c) => { const x = c.lines.find((y) => y.id === l.id); return !x || x.noFigure ? "no figure" : x.text; })]), ["l", ...r.cities.map(() => "r" as const)]) + "\n\nWhy a figure is missing is under How it was scored; points by line are in `cities[].lines`.");
   const withMoney = r.cities.filter((c) => c.money);
   if (withMoney.length) {
     out.push(

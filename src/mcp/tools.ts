@@ -28,7 +28,7 @@ import { AREAS, BEDROOMS, OCCUPATIONS, PRICES, type Submission } from "../commun
 export const APP_CALLABLE = ["model", "app"] as const;
 
 /** The version both servers report; package.json and server.json carry the same (test/mcp-remote.test.ts checks). */
-export const SERVER_VERSION = "0.5.2";
+export const SERVER_VERSION = "0.6.0";
 /**
  * Every tool's human name also sits in its annotations (annotations.title), where app directories read it; the
  * registered title stays the source, so the two never differ. Call once on a new server, before registering tools.
@@ -69,15 +69,15 @@ Use it for any question about where to live, relocating or moving abroad, compar
     "How to use it well:",
     `- rank_cities answers open-ended lists, filters and charts across every city in Borgo's data so far; any other real place can be fetched on demand, so never describe Borgo as limited to these cities. For 'cities by nice days a year', use criterion nice_days (comfort only if given); for 'cheapest rent in Europe with over 2,500 sun hours', use metric rent_1bed, order asc, filters region europe and ranges metric sunshine_hours min 2500. Monetary metrics convert to displayCurrency before sorting or filtering. For 'where would 80k leave me the most money', ask the currency, then use criterion after_tax_rent and salary for money after tax and rent only, clearly excluding other costs. Use criterion money_left when monthly spending and its home city are given for the fuller budget. Do not invent spending or substitute take-home pay for money left. Use view world for a map, months for weather strips, ranked for bars. Hosts with MCP Apps already show an interactive Borgo chart in the chat (the person can change the ranking, adjust weights and open a city from it): do not draw another chart or table, summarise the findings in words. Retain the compact table and Borgo link for hosts without Apps. Relay missing-figure and unknown-filter coverage, row notes and periods. When a place the person wants is not in the list, say it can be fetched on demand. Monthly metrics require aggregate or month; bins need their priority recipe, not a sum. Use list_metrics_and_sources to discover ids, then compose ranges and a ranking.`,
     `- suggest_cities ranks all published cities for the current profile and returns five not already chosen, with their two biggest observed reasons; missing figures can favour thinly covered cities, so check coverage.`,
-    `- compare_cities is the main tool. Pass the cities and only what the person told you: passports and any other right to live and work they hold, such as permanent residence, a work visa or an EU Blue Card (household; leave a person's passports out when you do not know them, and that person's right to live and work there is reported as not checked), salary or per-city offers with currency, a partner's pay and whether they are married, ages, children's ages, a pension share, monthly spending and where they live now (this unlocks the break-even salary), housing size, what matters to them (a preset, explicit weights 0-100, or \`only\` for a one-line question such as only: ["nice_days"]), must-pass lines (dealBreakers), their own 1-5 lines. Never invent a salary, spending or passports: leave them out and relay "what to add next". In hosts with MCP Apps its result is also an interactive chart: do not redraw it, summarise it in words.`,
+    `- compare_cities is the main tool. Pass the cities and what you know from the person: passports and any other right to live and work they hold, such as permanent residence, a work visa or an EU Blue Card (household; leave a person's passports out when you do not know them, and that person's right to live and work there is reported as not checked), salary or per-city offers with currency, a partner's pay and whether they are married, ages, children's ages, a pension share, monthly spending and where they live now (this unlocks the break-even salary), housing size, what matters to them (a preset, explicit weights 0-100, or \`only\` for a one-line question such as only: ["nice_days"]), must-pass lines (dealBreakers), their own 1-5 lines. Never invent a salary, spending or passports: leave them out and relay "what to add next". When a value you pass is not in the person's request (you knew it from them before, or inferred it, such as their field from a job title), list that input in \`assumed\` and say so in your reply: the chart shows every value passed as an input the person can change, marked as assumed. In hosts with MCP Apps its result is also an interactive chart: do not redraw it, summarise it in words.`,
     `- Answers are compact by default (detail "summary", the top 10 cities). Ask for detail "full" only when the person wants every tax line and source; use \`limit\` for long lists.`,
     `- Lead with the verdict and its qualifiers: a must-pass that cannot be checked is "unknown" and is never a pass; in default fixed scoring, a missing line does not count for that city, and adding another city never changes its score. Required lines filter without taking any score share. Money's fallback basis is city-local and named in notes. Relative scoring is opt-in. Relay the notes, the required unknowns and the next inputs.`,
     local ? `- Any real place works, not only the cities already in the dataset: fetch_city resolves it ("Palermo, IT") and fetches every source that covers it into the person's cache, with provenance; then use its id in the other tools.` : `- This server answers for Borgo's published cities (search_cities lists them, with their ids). Any other place needs Borgo's local server (npx -y @abcastor/borgo mcp), whose fetch_city fetches any real place into the person's own cache: suggest it when a place is missing.`,
     local ? `- Link-only sources (Numbeo, WeatherSpark and the other pages list_sources marks link-out) forbid copying and automated reading: never fetch or read them yourself. Give the person the link; if they read a figure there and tell you, record_observation keeps it in their own cache with the page's address, never published. Open sources you may read (a statistics office table) can be recorded the same way.` : `- Link-only sources (Numbeo, WeatherSpark and the other pages list_sources marks link-out) forbid copying and automated reading: never fetch or read them yourself. Give the person the link.`,
-    local ? `- The places the person asks about go to the named data providers (Open-Meteo, the World Bank and others) as names or coordinates; their salary, weights and household never do.` : `- Each call's arguments reach Borgo's server only to compute that answer: it keeps none of them and counts only how many calls each tool gets. Nothing goes on to other providers. Send only what the person told you.`,
+    local ? `- The places the person asks about go to the named data providers (Open-Meteo, the World Bank and others) as names or coordinates; their salary, weights and household never do.` : `- Each call's arguments reach Borgo's server only to compute that answer: it keeps none of them and counts only how many calls each tool gets. Nothing goes on to other providers. Send only what the person told you or you know from them, never a guess.`,
     local ? `- search_cities finds ids (a miss means: try fetch_city); get_city gives a city's figures with source, period, level and licence (pass \`metrics\` for a few, \`passports\` for who may live there); net_pay answers take-home pay questions on their own; list_metrics_and_sources (filter with \`kind\`, e.g. kind "regimes" and country "NL") and methodology explain what the scores mean.` : `- search_cities finds ids (a miss means the place is not in the published data); get_city gives a city's figures with source, period, level and licence (pass \`metrics\` for a few, \`passports\` for who may live there); net_pay answers take-home pay questions on their own; list_metrics_and_sources (filter with \`kind\`, e.g. kind "regimes" and country "NL") and methodology explain what the scores mean.`,
     `- Position lines (politics, abortion, couples_law) are stances, not more-is-better: pass a stance only when the person stated it or you already know it from them, never from their nationality, city or any other guess, and give the line a weight. Report each place's fact in neutral words, with its date.`,
-    `- When the person says what work they do, pass \`work\` (e.g. "software", "founder"): Work and ambition then counts what that work pays there, how many jobs its field holds and, for founders, how many young companies are around, and each city carries plain sentences saying why (cities[].work). Relay them. Pay in the field is a guide; take-home pay still uses the salary they give.`,
+    `- When you know what work the person does, pass \`work\` (e.g. "software", "founder"; inferred from a job title counts as \`assumed\`): Work and ambition then counts what that work pays there, how many jobs its field holds and, for founders, how many young companies are around, and each city carries plain sentences saying why (cities[].work). Relay them. Pay in the field is a guide; take-home pay still uses the salary they give.`,
     `- get_city includes Borgo's generic quality-of-life index (qualityOfLife): fixed weights shown, the same for everyone. Present it as a generic view, never as the person's ranking; it counts in compare_cities only when they give the qol line a weight. Other indices (Numbeo, Mercer, EIU, Monocle) are link-only.`,
     `- Quote figures with their source and period. Rankings depend on the weights: no ranking is objective.`,
     local ? `- When a figure or rule looks wrong or out of date, list_stale shows the curated facts due for review, and propose_change turns a correction into a checked proposal for the maintainers: cite the official text (statute, gazette, official table), never a news article alone or a link-only source. It returns a prefilled GitHub issue link for the person; post it for them only after they agreed to that exact proposal.` : `- When a figure or rule looks wrong or out of date, point the person to "Suggest a correction" beside the figure on its city page at https://borgo.abcastor.com, which opens a public GitHub issue for the maintainers; cite the official text (statute, gazette, official table), never a news article alone or a link-only source.`,
@@ -106,13 +106,37 @@ const permitArg = z.object({
   work: z.boolean().optional().describe("false when it allows living there but not working; default true"),
 });
 
+/** The inputs an assistant can say it assumed rather than heard: the chart marks each as theirs to check. */
+export const ASSUMABLE = ["work", "salary", "salaryByCity", "spending", "passports", "rights", "household", "children", "comfort", "housing", "pension"] as const;
+
+/** One sentence per assumed input that was actually passed, for the answer's assumptions. */
+export function assumedNotes(args: Record<string, any>): string[] {
+  const said = (v: { amount: number; currency?: string }) => `${Number(v.amount).toLocaleString("en-GB")}${v.currency ? " " + v.currency : ""}`;
+  const people = (args.household ?? []) as Record<string, any>[];
+  const facts: Record<string, string | null> = {
+    work: args.work ? `Kind of work, ${WORK_KINDS.find((k) => k.id === args.work)?.label ?? args.work}` : null,
+    salary: args.salary ? `Salary, ${said(args.salary)} a year` : null,
+    salaryByCity: args.salaryByCity && Object.keys(args.salaryByCity).length ? "Salary offers by city" : null,
+    spending: args.spending ? `Monthly spending, ${said(args.spending)}` : null,
+    passports: people.some((p) => p.passports?.length) ? `Passports, ${people.map((p) => (p.passports ?? []).join(" and ") || "not given").join("; ")}` : null,
+    rights: people.some((p) => p.rights?.length) ? "Rights to live and work besides citizenship" : null,
+    household: people.length ? `Household, ${people.length === 1 ? "one person" : people.length + " people"}` : null,
+    children: args.children?.length ? `Children aged ${args.children.join(", ")}` : null,
+    comfort: args.comfort ? `Nice days, ${args.comfort.min} to ${args.comfort.max} °C` : null,
+    housing: args.housing ? `Home size, ${args.housing === "3bed" ? "three bedrooms" : "one bedroom"}` : null,
+    pension: typeof args.pension === "number" ? `Pension saving, ${Math.round(args.pension * 100)}% of gross` : null,
+  };
+  return [...new Set((args.assumed ?? []) as string[])].flatMap((k) => (facts[k] ? [`${facts[k]}: assumed by the assistant, not given by you here; change it if it is wrong.`] : []));
+}
+
 const compareInput = {
+  assumed: z.array(z.enum(ASSUMABLE)).optional().describe("Which of the inputs passed here the person did not give in this request, so they are the assistant's assumption: the answer lists them and the chart marks each one as assumed, beside an input to change it"),
   cities: z.array(z.string()).describe("City ids (e.g. turin-it) or names in any common spelling (Turin, Torino, 'Paris, FR'); a name two places share needs its country"),
   preset: z.enum(PRESETS.map((p) => p.id) as [string, ...string[]]).optional().describe("Starting weights"),
   work: z
     .enum(WORK_KINDS.map((k) => k.id) as [string, ...string[]])
     .optional()
-    .describe(`The person's kind of work, only if they said it: ${WORK_KINDS.map((k) => `${k.id} (${k.label})`).join(", ")}. Adds what people in that work earn there and how many jobs its field holds to Work and ambition, and shares the group's weight by the kind's recipe (founder: young companies, developers, graduates); each city then says why in plain sentences (work). Leave out for the same Work and ambition as everyone`),
+    .describe(`The person's kind of work, when known (one inferred rather than said is listed in \`assumed\`): ${WORK_KINDS.map((k) => `${k.id} (${k.label})`).join(", ")}. Adds what people in that work earn there and how many jobs its field holds to Work and ambition, and shares the group's weight by the kind's recipe (founder: young companies, developers, graduates); each city then says why in plain sentences (work). Leave out for the same Work and ambition as everyone`),
   weights: z.record(z.string(), z.number().min(0).max(100)).optional().describe(`Weight 0-100 per criterion, on top of the preset. Criteria: ${criteriaIds}`),
   only: z.array(z.string()).optional().describe('Score only these criteria; every other line gets weight 0 (each listed one keeps its `weights` value, else 100). For a one-line question: only ["nice_days"] with comfort {min:20,max:28}'),
   detail: z.enum(["summary", "full"]).optional().describe('"summary" (default): verdict, ranking, weighted lines with citations, money in brief, who can move there, notes, required unknowns and next inputs. "full": every line, tax line and source, for programs'),
@@ -344,8 +368,9 @@ export function registerShared(server: McpServer, data: Dataset, opts: SharedOpt
       _meta: { ui: { resourceUri: VIEW_URI, visibility: [...APP_CALLABLE] }, "ui/resourceUri": VIEW_URI },
     },
     guarded((all) => {
-      const { detail, limit, ...args } = all;
+      const { detail, limit, assumed: _assumed, ...args } = all;
       const r = compare(data, args);
+      r.assumptions.unshift(...assumedNotes(all));
       const app = appMeta(data, all);
       if (detail === "full") return { ...reply(compareMarkdown(r), r), ...app };
       const s = summarize(r, { limit });

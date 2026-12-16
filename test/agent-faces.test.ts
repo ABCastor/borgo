@@ -127,7 +127,9 @@ test("mcp: compact by default, versioned, and small enough for a context window"
   assert.equal(sc.reportVersion, REPORT_VERSION);
   assert.equal(sc.detail, "summary");
   assert.ok(sc.nextInputs.length && sc.notes.length && sc.verdict);
-  assert.ok(bytes(s) < 20_000, `a four-city compare is ${bytes(s)} bytes`);
+  // 22 kB: the text carries every city's figure on every weighted line (v0.6.0, about 1.6 kB here), because a model that
+  // built its own table from the highlights alone left holes in it; this answer was 19.9 kB before that table.
+  assert.ok(bytes(s) < 22_000, `a four-city compare is ${bytes(s)} bytes`);
   const full = await client.callTool({ name: "compare_cities", arguments: { ...args, detail: "full" } });
   assert.equal((full.structuredContent as { detail: string }).detail, "full");
   assert.ok(bytes(full) > bytes(s));

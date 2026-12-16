@@ -32,6 +32,8 @@ declare const BORGO_TERMS: { period: string; defs: Record<string, string>; what:
 const WX = typeof BORGO_TERMS === "undefined" ? { period: "", defs: {} as Record<string, string>, what: {} as Record<string, string>, byMeasure: {} as Record<string, string> } : BORGO_TERMS;
 /** A weather word's whole definition, with its numbers, hours and source years. */
 export const termDef = (key: string): string => WX.defs[key] ?? "";
+/** Where the weather counts come from, in a few words: the nice-day row names it beside the range. */
+export const era5Short = () => `the hourly ERA5 reanalysis (ECMWF, via Open-Meteo), ${WX.period}`;
 /** The definition a ranking measure (a metric or a criterion id) is read by, if it is a weather one. */
 export const measureDef = (id: string | null | undefined): string => (id && WX.byMeasure[id] ? termDef(WX.byMeasure[id]) : "");
 
@@ -189,7 +191,7 @@ export interface LabelIn { id: string; x: number; y: number; gap: number; w: num
 export interface LabelOut { id: string; x: number; y: number; anchor: "start" | "end" | "middle" }
 /**
  * Places each label, in the order given (the best city first), at the first of right, left, above and below of its
- * dot that stays inside `box` and overlaps no label placed before nor any dot in `dots`; a label with no free spot is
+ * dot, then a row up or down to either side, that stays inside `box` and overlaps no label placed before nor any dot in `dots`; a label with no free spot is
  * left out (its dot still names the city to a pointer and a screen reader).
  */
 export function placeLabels(items: LabelIn[], box: [number, number, number, number], dots: { x: number; y: number; r: number }[]): LabelOut[] {
@@ -201,6 +203,11 @@ export function placeLabels(items: LabelIn[], box: [number, number, number, numb
       [it.x - it.gap - it.w, it.y, "end"],
       [it.x - it.w / 2, it.y - it.gap - it.h / 2, "middle"],
       [it.x - it.w / 2, it.y + it.gap + it.h / 2, "middle"],
+      // On the whole world, a crowded continent: a row up or down, to either side.
+      [it.x + it.gap, it.y - it.h, "start"],
+      [it.x + it.gap, it.y + it.h, "start"],
+      [it.x - it.gap - it.w, it.y - it.h, "end"],
+      [it.x - it.gap - it.w, it.y + it.h, "end"],
     ];
     for (const [lx, ly, anchor] of spots) {
       // A margin in proportion to the label, so it holds at any zoom.
@@ -218,8 +225,8 @@ export function placeLabels(items: LabelIn[], box: [number, number, number, numb
 }
 
 // ---------- A comparison, read from either shape compare_cities returns ----------
-export interface CLine { id: string; label: string; weight: number; mustPass: boolean; cite?: string }
-export interface CCity { id: string; name: string; country: string; rank: number; total: number; coverage: number; status: string; ruledOut: string[]; unresolved: string[]; left: number | null; leftAtMost?: number; lines: { id: string; points: number; text: string; noFigure: boolean; cite?: string }[]; money: Json | null }
+export interface CLine { id: string; label: string; weight: number; mustPass: boolean; cite?: string; source?: string }
+export interface CCity { id: string; name: string; country: string; rank: number; total: number; coverage: number; status: string; ruledOut: string[]; unresolved: string[]; left: number | null; leftAtMost?: number; lines: { id: string; points: number; text: string; noFigure: boolean; cite?: string; source?: string }[]; money: Json | null }
 export interface Comparison { currency: string; verdict: string; lines: CLine[]; cities: CCity[]; notes: string[]; next: string[]; dataset: string; sources: Json[] }
 
 export function comparison(r: Json): Comparison {
@@ -227,7 +234,7 @@ export function comparison(r: Json): Comparison {
   const lines: CLine[] = full
     // The summary's own rule (src/agent/report.ts summarize): must-pass lines, and weighted lines some city has a score on.
     ? (r.cities[0]?.lines ?? []).filter((l: Json) => l.id && l.label && (l.dealBreaker || (l.weight > 0 && r.cities.some((c: Json) => c.lines?.find((x: Json) => x.id === l.id)?.score != null)))).map((l: Json) => ({ id: l.id, label: l.label, weight: Number(l.weight) || 0, mustPass: !!l.dealBreaker }))
-    : r.lines.filter((l: Json) => l.id && l.label).map((l: Json) => ({ id: l.id, label: l.label, weight: Number(l.weight) || 0, mustPass: !!l.mustPass, cite: l.cite }));
+    : r.lines.filter((l: Json) => l.id && l.label).map((l: Json) => ({ id: l.id, label: l.label, weight: Number(l.weight) || 0, mustPass: !!l.mustPass, cite: l.cite, source: l.source }));
   const order: Json[] = r.ranking ?? r.cities;
   const cities = order.map((x: Json) => {
     const c = r.cities.find((y: Json) => y.id === x.id) ?? x;
@@ -239,7 +246,7 @@ export function comparison(r: Json): Comparison {
       id: x.id, name: x.name ?? c.name, country: x.country ?? c.country ?? "", rank: x.rank ?? c.rank, total: Number(x.total ?? c.total) || 0, coverage: Number(x.coverage ?? c.coverage) || 0,
       status: x.status ?? (x.ruledOut?.length ? "ruled out" : "passes"), ruledOut: x.ruledOut ?? [], unresolved: x.unresolved ?? [],
       left: x.monthlyLeft ?? money?.leftMonth ?? null, leftAtMost: money?.leftMonthAtMost,
-      lines: (c.lines ?? []).filter((l: Json) => l.id).map((l: Json) => ({ id: l.id, points: Number(l.points) || 0, text: String(l.text ?? ""), noFigure: full ? l.observed === false || !!l.imputed : !!l.noFigure, cite: l.cite ?? l.sources?.[0]?.cite })),
+      lines: (c.lines ?? []).filter((l: Json) => l.id).map((l: Json) => ({ id: l.id, points: Number(l.points) || 0, text: String(l.text ?? ""), noFigure: full ? l.observed === false || !!l.imputed : !!l.noFigure, cite: l.cite ?? l.sources?.[0]?.cite, source: l.source ?? (full ? l.sources?.[0]?.source?.id : undefined) })),
       money,
     } as CCity;
   });

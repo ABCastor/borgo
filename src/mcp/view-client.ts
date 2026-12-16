@@ -15,13 +15,18 @@ import { BORGO_ORIGIN, shareLink } from "../agent/share-link.ts";
 import {
   CHEVRON, climateChart, comfortOf, comparison, coverageText, figureText, fmt, fold, joinNames, landPaths, lineName, measureDef, monthStrip, moneyLines, nextComfort, niceEditor, termDef,
   mapWindow, placeLabels, ramp, rangeButton, rangeLabel, sharedSource, sourcesList, sourceText, stretch, stretchSpan, testsShort, toX, toY, unpackLand, waterfall, winsLosses, winsLossesHtml,
-  type Comfort, type ComfortChange, type Comparison, type Land, type PackedMap,
+  era5Short, type CCity, type CLine, type Comfort, type ComfortChange, type Comparison, type Land, type PackedMap,
 } from "./view-draw.ts";
 
 export {};
 
 interface Measure { key: string; group: string; label: string; arg: Record<string, unknown>; order: "asc" | "desc"; needs: string[]; months: boolean }
-declare const BORGO: { protocol: string; version: string; measures: Measure[]; regions: { id: string; label: string }[]; limits: number[]; cardMetrics: string[]; climateMetrics: string[] };
+declare const BORGO: {
+  protocol: string; version: string; measures: Measure[]; regions: { id: string; label: string }[]; limits: number[]; cardMetrics: string[]; climateMetrics: string[];
+  groups: { id: string; label: string; question: string }[]; lineGroup: Record<string, string>; lineDefs: Record<string, string>; defaults: Record<string, number>;
+  work: { id: string; label: string }[]; currencies: string[]; places: [string, string, string, number, number][]; castor: string;
+};
+declare function splitGroupWeight(parts: { id: string; weight: number; defaultWeight: number; applies?: boolean }[], total: number): Record<string, number>;
 declare const BORGO_MAP: PackedMap;
 declare const BORGO_FONTS: Record<string, string>;
 
@@ -82,6 +87,8 @@ const S: Json = {
   weights: {} as Record<string, number>, baseWeights: {} as Record<string, number>, lines: [] as { id: string; label: string }[],
   mode: "inline", own: [] as string[], sentContext: "",
   comfort: null as Comfort | null, niceOpen: false, tab: "scores" as Tab, extra: {} as Record<string, Json>, why: new Set<string>(), folds: new Set<string>(),
+  // Priorities opened to their lines, definitions shown, the one figure whose source is shown, inputs set in the frame.
+  open: new Set<string>(), defs: new Set<string>(), src: "", setHere: new Set<string>(), aboutOpen: false,
 };
 const number = (n: unknown): number => (typeof n === "number" && Number.isFinite(n) ? n : 0);
 const interactive = () => can.tools() || can.message() || can.link();
@@ -111,7 +118,7 @@ function niceRow(): string {
   const c: Comfort = S.comfort;
   const edit = niceEditable();
   const tests = niceCounts();
-  return `<p class="vnice"><span class="quiet">A nice day:</span> ${edit ? rangeButton(c, S.niceOpen) : `<b>${esc(rangeLabel(c))}</b>`}${tests ? ` <span class="quiet">${esc(testsShort(c))}</span>` : ""}</p>` +
+  return `<p class="vnice"><span class="quiet">A nice day:</span> ${edit ? rangeButton(c, S.niceOpen) : `<b>${esc(rangeLabel(c))}</b>`}${tests ? ` <span class="quiet">${esc(testsShort(c))}</span>` : ""}${S.kind === "ranking" && measureDef(S.report?.measure?.criterion ?? S.report?.measure?.metric) ? "" : ` <span class="vnice-src">Counted from ${esc(era5Short())}</span>`}</p>` +
     (edit && S.niceOpen ? niceEditor(c, { tests, note: tests ? undefined : S.kind === "city" ? "The chart follows the range here; rain, sky and wind count where cities are ranked." : "The land follows the range: its months whose afternoon high sits in it." }) : "");
 }
 
@@ -180,7 +187,7 @@ function rankingHtml(r: Json): string {
   return `<section class="sheet vsheet"><header class="vhead"><h2 class="vtitle">${esc(r.label)}</h2><p class="vsub">${esc(sub)}</p>${def ? `<p class="vdef">${esc(def)}</p>` : ""}</header>` + niceRow() + controlsHtml(r) + statusLine() + piece +
     (shared ? `<p class="vsrc">Source: <b>${esc(shared)}</b></p>` : "") + selectionHtml() +
     `<div class="vfoot">${open}<span class="quiet">Dataset ${esc(r.dataset?.version ?? "")}</span></div>` +
-    fold("Sources and calculations", `<p>${esc(coverageText(c))}</p>${table}<h3>Sources</h3>${sourcesList(rows.flatMap((row) => row.sources ?? []))}${notes.length ? `<h3>Notes</h3><ul>${notes.map((n) => `<li>${esc(n)}</li>`).join("")}</ul>` : ""}`, "sources") + "</section>";
+    fold("Sources and calculations", `<p>${esc(coverageText(c))}</p>${table}<h3>Sources</h3>${sourcesList(rows.flatMap((row) => row.sources ?? []))}${notes.length ? `<h3>Notes</h3><ul>${notes.map((n) => `<li>${esc(n)}</li>`).join("")}</ul>` : ""}`, "sources") + byCastor() + "</section>";
 }
 
 /** Rows picked for a comparison or for the site, with what to do with them. */
@@ -216,9 +223,12 @@ function mapHtml(dots: Dot[], order: "asc" | "desc", label: string): string {
   const c: Comfort = S.comfort ?? comfortOf(null, null);
   const weather = landByWeather();
   const located = dots.filter((d) => Array.isArray(d.point));
-  const vb = mapWindow(land.box, located.map((d) => [toX(number(d.point![0])), toY(number(d.point![1]))]));
-  // Dots, rings and labels keep their size on screen however far the window zooms in.
-  const k = vb[2] / (land.box[2] - land.box[0] + 8);
+  // The whole world, always: every city Borgo has as a small dot, the ones in this answer coloured, ringed when picked
+  // and named. Full screen gives the room to look closer.
+  const vb = mapWindow(land.box, []);
+  const k = 1.3;
+  const shown = new Set(dots.map((d) => d.id));
+  const others = BORGO.places.filter((p) => !shown.has(p[0])).map((p) => `<circle class="dot-other" cx="${toX(p[3])}" cy="${toY(p[4])}" r="${(2.6 * k).toFixed(2)}"><title>${esc(p[1])}</title></circle>`).join("");
   const values = dots.map((d) => d.value).filter((v): v is number => typeof v === "number" && Number.isFinite(v));
   const span = stretchSpan(values) ?? [0, 1];
   const act = interactive();
@@ -237,10 +247,12 @@ function mapHtml(dots: Dot[], order: "asc" | "desc", label: string): string {
   const end = (v: number | null) => (v === null ? "–" : figureText(v, dots[0]?.unit ?? "").big);
   const best = order === "asc" ? [hi, lo] : [lo, hi];
   return `<div class="vmap"><svg class="world-view" viewBox="${vb.map((v) => v.toFixed(1)).join(" ")}" role="${act ? "group" : "img"}" aria-label="${esc(label)}: the cities shown, on the Equal Earth world map${weather ? "; the land by the months in the nice-day range" : ""}" data-vb="${vb.join(" ")}">` +
-    `<g class="land">${weather ? landSvg(c) : plainLand()}</g><g class="dots">${circles}</g><g class="lbls" aria-hidden="true"></g></svg></div>` +
+    `<g class="land">${weather ? landSvg(c) : plainLand()}</g><g class="others" aria-hidden="true">${others}</g><g class="dots">${circles}</g><g class="lbls" aria-hidden="true"></g></svg></div>` +
     `<div class="vlegend"><div class="mlg-row"><span class="mlg-end">${esc(end(best[0]!))}</span><span class="mlg-ramp is-cities" aria-hidden="true"></span><span class="mlg-end">${esc(end(best[1]!))}</span><span class="mlg-what"><b>Cities:</b> ${esc(lineName(label).toLowerCase())}, greener is better</span></div>` +
     (weather ? `<div class="mlg-row"><span class="mlg-end">0</span><span class="mlg-ramp is-land" aria-hidden="true"></span><span class="mlg-end">12</span><span class="mlg-what"><b>Land:</b> months in the ${c.min}–${c.max} °C range, by each month's average afternoon high</span></div>` : "") + `</div>` +
-    `<p class="vsrc">Equal Earth projection. ${esc(BORGO_MAP.source)}. The dots are the cities shown, not every place.</p>` + (S.detail && dots.some((d) => d.id === S.detail.id) ? cardHtml() : "");
+    // Every city of the answer named once, in rank order, whether or not its label found room on the map.
+    `<ol class="vkey">${dots.slice().sort((a, b) => a.rank - b.rank).map((d) => { const t = d.text ?? (d.value === null ? "no figure" : `${figureText(d.value, d.unit).big} ${figureText(d.value, d.unit).small}`.trim()); return `<li>${act ? `<button type="button" class="vkey-b" data-open="${esc(d.id)}" data-k="key:${esc(d.id)}" aria-haspopup="dialog">` : "<span>"}<b>${d.rank}</b> ${esc(d.name)} <span class="quiet">${esc(t)}</span>${act ? "</button>" : "</span>"}</li>`; }).join("")}</ol>` +
+    `<p class="vsrc">Equal Earth projection. ${esc(BORGO_MAP.source)}. Coloured dots are the cities in this answer; grey dots are Borgo's other cities, and any other real place can be fetched on demand.</p>` + (S.detail && dots.some((d) => d.id === S.detail.id) ? cardHtml() : "");
 }
 
 /** Labels for the dots, once the iframe's width and the fonts are known: the site's collision-aware placement. */
@@ -322,8 +334,11 @@ function cityHtml(r: Json): string {
   const d = { id: c.id, name: c.name };
   return `<section class="sheet vsheet dsheet"><div class="dhead"><div><h2 class="dname">${esc(c.name)}</h2><p class="dmeta">${esc(meta)}</p></div></div>` + niceRow() + statusLine() +
     figureCells(figures) + climateOf(figures, c.name) + rights + (interactive() ? cityActions(d, false) : "") +
-    fold("Every figure", `${table}<h3>Sources</h3>${sourcesList(r.sources ?? [])}${r.note ? `<p>${esc(r.note)}</p>` : ""}`, "figures") + "</section>";
+    fold("Every figure", `${table}<h3>Sources</h3>${sourcesList(r.sources ?? [])}${r.note ? `<p>${esc(r.note)}</p>` : ""}`, "figures") + byCastor() + "</section>";
 }
+
+/** Who makes Borgo, at the foot of every answer: the host opens the link (and may ask first); a bare host gets a plain link. */
+const byCastor = () => `<p class="vby">${can.link() ? `<button type="button" class="vlink" data-act="castor" data-k="act:castor">by Castor</button>` : `<a class="vlink" href="${esc(BORGO.castor)}" target="_blank" rel="noreferrer">by Castor</a>`}</p>`;
 
 // ---------- Take-home pay ----------
 function payHtml(r: Json): string {
@@ -332,7 +347,7 @@ function payHtml(r: Json): string {
   const where = r.cityName ?? r.countryName ?? r.country;
   return `<section class="sheet vsheet"><header class="vhead"><h2 class="vtitle">Take-home pay in ${esc(where)}</h2><p class="vsub">${esc(money(r.gross, cur))} gross a year, ${esc(String(r.year))} rules · ${fmt(number(r.effectiveRate) * 100, 1)}% in tax and contributions · ${esc(money(number(r.monthlyNet), cur))} a month</p></header>` +
     `<div class="vpay">${waterfall(lines, cur, "Take-home pay")}</div>` +
-    fold("Sources and calculations", `<p>${esc(r.scope ?? "")}</p>${(r.caveats ?? []).length ? `<ul>${r.caveats.map((x: string) => `<li>${esc(x)}</li>`).join("")}</ul>` : ""}<h3>Sources</h3>${sourcesList(r.sources ?? [])}`, "sources") + "</section>";
+    fold("Sources and calculations", `<p>${esc(r.scope ?? "")}</p>${(r.caveats ?? []).length ? `<ul>${r.caveats.map((x: string) => `<li>${esc(x)}</li>`).join("")}</ul>` : ""}<h3>Sources</h3>${sourcesList(r.sources ?? [])}`, "sources") + byCastor() + "</section>";
 }
 
 // ---------- A comparison ----------
@@ -341,16 +356,18 @@ function compareHtml(): string {
   const names = cmp.cities.map((c) => c.name);
   const hasMoney = cmp.cities.some((c) => moneyLines(c.money).length > 0);
   // A host that offers nothing gets no controls at all: the scores and the money, one under the other.
-  const tabs: [Tab, string][] = !interactive() ? [] : [["scores", "Scores"], ...(hasMoney ? [["money", "Money"] as [Tab, string]] : []), ...(requerying() ? [["weather", "Weather"], ["map", "Map"]] as [Tab, string][] : [])];
+  // The map needs no call for Borgo's published cities: their places are built into the view.
+  const mappable = requerying() || cmp.cities.every((c) => placeOf(c.id));
+  const tabs: [Tab, string][] = !interactive() ? [] : [["scores", "Scores"], ...(hasMoney ? [["money", "Money"] as [Tab, string]] : []), ...(requerying() ? [["weather", "Weather"] as [Tab, string]] : []), ...(mappable ? [["map", "Map"] as [Tab, string]] : [])];
   if (!tabs.some(([t]) => t === S.tab)) S.tab = "scores";
   const seg = tabs.length > 1 ? `<div class="vctl"><span class="seg" role="radiogroup" aria-label="Show">${tabs.map(([t, l]) => `<button type="button" role="radio" aria-checked="${S.tab === t}" data-act="tab" data-tab="${t}" data-k="tab:${t}">${l}</button>`).join("")}</span>${S.tab === "map" && can.fullscreen() ? fullscreenButton() : ""}</div>` : "";
   const piece = !tabs.length ? scoresPiece(cmp) + (hasMoney ? `<div class="vlines-h"><p class="sh">Money a month</p></div>` + moneyPiece(cmp) : "") : S.tab === "money" ? moneyPiece(cmp) : S.tab === "weather" ? weatherPiece(cmp) : S.tab === "map" ? comparedMap(cmp) : scoresPiece(cmp);
   const status = (x: Json) => x.status === "ruled out" ? "Ruled out: " + x.ruledOut.join(", ") : x.status === "unknown" ? "Must-pass unknown: " + x.unresolved.join(", ") : "Passes";
   const table = `<div class="tscroll"><table class="vt compare-table"><caption class="sr">Ranking</caption><thead><tr><th class="n">#</th><th>City</th><th class="n">Score</th><th class="n">Data</th><th class="n">Left a month (${esc(cmp.currency)})</th><th>Must-pass</th></tr></thead><tbody>${cmp.cities.map((x) => `<tr><td class="n">${x.rank}</td><td>${esc(x.name)}</td><td class="n">${x.total.toFixed(1)}</td><td class="n">${Math.round(x.coverage * 100)}%</td><td class="n">${x.left === null ? "–" : money(x.left, cmp.currency)}</td><td>${esc(status(x))}</td></tr>`).join("")}</tbody></table></div>`;
   const points = `<div class="tscroll"><table class="vt"><caption class="sr">Points by line and city</caption><thead><tr><th>Line</th><th class="n">Weight</th>${cmp.cities.map((c) => `<th class="n">${esc(c.name)}</th>`).join("")}</tr></thead><tbody>${cmp.lines.map((l) => `<tr><th scope="row">${esc(l.label)}${l.cite ? `<br><span class="quiet">${esc(l.cite)}</span>` : ""}</th><td class="n">${fmt(l.weight, 0)}</td>${cmp.cities.map((c) => { const x = c.lines.find((y) => y.id === l.id); return `<td class="n">${x ? fmt(x.points) + `<br><span class="quiet">${esc(x.noFigure ? "no figure" : x.text)}${x.cite ? ", " + esc(x.cite) : ""}</span>` : "–"}</td>`; }).join("")}</tr>`).join("")}</tbody></table></div>`;
-  return `<section class="sheet vsheet"><header class="vhead"><h2 class="vtitle">${esc(joinNames(names))}</h2></header>${cmp.verdict ? `<p class="vverdict">${esc(cmp.verdict)}</p>` : ""}` + niceRow() + seg + statusLine() + piece +
+  return `<section class="sheet vsheet"><header class="vhead"><h2 class="vtitle">${esc(joinNames(names))}</h2></header>${cmp.verdict ? `<p class="vverdict">${esc(cmp.verdict)}</p>` : ""}` + aboutHtml() + niceRow() + seg + statusLine() + piece +
     `<div class="vfoot">${can.link() && S.share ? '<button type="button" class="ink-btn" data-act="open-shown" data-k="act:open-shown">Open this comparison in Borgo</button>' : ""}<span class="quiet">Dataset ${esc(cmp.dataset)}. Your weights; no ranking is objective.</span></div>` +
-    fold("Sources and calculations", table + "<h3>Points by line</h3>" + points + (cmp.notes.length ? `<h3>Notes</h3><ul>${cmp.notes.map((n) => `<li>${esc(n)}</li>`).join("")}</ul>` : "") + (cmp.next.length ? `<h3>What to add</h3><ul>${cmp.next.map((n) => `<li>${esc(n)}</li>`).join("")}</ul>` : "") + (cmp.sources.length ? `<h3>Sources</h3>${sourcesList(cmp.sources)}` : ""), "sources") + "</section>";
+    fold("Sources and calculations", table + "<h3>Points by line</h3>" + points + (cmp.notes.length ? `<h3>Notes</h3><ul>${cmp.notes.map((n) => `<li>${esc(n)}</li>`).join("")}</ul>` : "") + (cmp.next.length ? `<h3>What to add</h3><ul>${cmp.next.map((n) => `<li>${esc(n)}</li>`).join("")}</ul>` : "") + (cmp.sources.length ? `<h3>Sources</h3>${sourcesList(cmp.sources)}` : ""), "sources") + byCastor() + "</section>";
 }
 
 function scoresPiece(cmp: Comparison): string {
@@ -369,28 +386,168 @@ function scoresPiece(cmp: Comparison): string {
   return stand + linesGrid(cmp);
 }
 
-/** Every weighted line with its weight beside it (the input lives with its line) and the points each city earns on it. */
+// ---------- What matters: the site's priority groups, each opening to the lines it is made of ----------
+const groupOfLine = (id: string) => BORGO.lineGroup[id] ?? "own";
+const groupInfo = (id: string) => BORGO.groups.find((g) => g.id === id) ?? { id, label: id, question: "" };
+const workLabel = () => BORGO.work.find((k) => k.id === S.query?.work)?.label ?? "";
+/** A line's name as the person reads it: the lines about "your field" say which field. */
+const partName = (l: { label: string }) => lineName(l.label);
+const FIELD_LINES = new Set(["field_pay", "field_jobs"]);
+/** What a line or a group means, from the same words the site shows on hover (built in at src/mcp/view.ts). */
+const defText = (key: string) => (key.startsWith("group:") ? groupInfo(key.slice(6)).question : BORGO.lineDefs[key] ?? "");
+/** A defined name: one tap shows its definition beneath, another hides it. No hover needed in a chat frame. */
+const termBtn = (key: string, label: string) =>
+  defText(key) ? `<button type="button" class="term vterm" data-act="def" data-def="${esc(key)}" data-k="def:${esc(key)}" aria-expanded="${S.defs.has(key)}" aria-controls="def-${esc(key)}">${esc(label)}</button>` : `<span class="vterm-plain">${esc(label)}</span>`;
+const defHtml = (key: string) => (S.defs.has(key) && defText(key) ? `<p class="vdefn" id="def-${esc(key)}">${esc(defText(key))}</p>` : "");
+
+interface GroupRow { id: string; label: string; lines: CLine[]; weight: number }
+function groupRows(cmp: Comparison, edit: boolean): GroupRow[] {
+  const by = new Map<string, CLine[]>();
+  for (const l of cmp.lines) by.set(groupOfLine(l.id), [...(by.get(groupOfLine(l.id)) ?? []), l]);
+  const w = (l: CLine) => number(edit ? S.weights[l.id] : l.weight);
+  return [...by].map(([id, lines]) => ({ id, label: groupInfo(id).label, lines, weight: lines.reduce((a, l) => a + w(l), 0) })).sort((a, b) => b.weight - a.weight);
+}
+/** Priorities the person weighs that no city here has a figure on yet, and what would bring them in. */
+function waitingGroups(cmp: Comparison): { id: string; label: string; needs: string }[] {
+  const shown = new Set(cmp.lines.map((l) => groupOfLine(l.id)));
+  const weights: Record<string, number> = S.share?.weights ?? {};
+  const out = new Map<string, number>();
+  for (const [id, w] of Object.entries(weights)) {
+    const g = groupOfLine(id);
+    // Children's lines count only with children; a stance line only once the person said where they stand.
+    if (number(w) > 0 && !shown.has(g) && !["own", "stand", "children"].includes(g)) out.set(g, (out.get(g) ?? 0) + number(w));
+  }
+  const needs: Record<string, string> = { money: "Counts once a salary is given.", right_to_live: "Counts once passports are given." };
+  return [...out].sort((a, b) => b[1] - a[1]).map(([id]) => ({ id, label: groupInfo(id).label, needs: needs[id] ?? "No figures for these cities yet." }));
+}
+const groupDial = (g: GroupRow, edit: boolean) => {
+  const w = Math.round(g.weight);
+  const open = S.open.has(g.id);
+  // The parts as a phrase, as the site writes them ("Nice days, winter daylight"); a group of one line says what opening shows.
+  const names = g.lines.map((l, i) => { const n = partName(l).replace(/:.*$/, ""); return i ? n.charAt(0).toLowerCase() + n.slice(1) : n; });
+  const same = names.length === 1 && lineName(g.lines[0]!.label) === g.label;
+  // As on the site: the group's name and dial, and under it the parts it holds, which open it (src/ui/values.ts).
+  return `<div class="slider vg-dial">${edit ? `<label class="val-n" for="gw-${esc(g.id)}">${esc(g.label)}</label>` : `<span class="val-n">${esc(g.label)}</span>`}<output>${w}</output>` +
+    (edit ? `<input type="range" id="gw-${esc(g.id)}" data-gw="${esc(g.id)}" data-k="gw:${esc(g.id)}" min="0" max="100" step="1" value="${w}" style="--fill:${w}%" aria-valuetext="${w} out of 100">` : "") +
+    // A host that offers nothing to press gets the parts as words; their figures and sources are in the fold below.
+    (interactive() ? `<button type="button" class="vg-toggle" data-act="group" data-group="${esc(g.id)}" data-k="group:${esc(g.id)}" aria-expanded="${open}" aria-controls="vg-${esc(g.id)}"><span>${esc(same ? "Its figures and sources" : names.join(", "))}</span>${CHEVRON}</button>` : same ? "" : `<span class="vg-toggle is-static">${esc(names.join(", "))}</span>`) + "</div>";
+};
+/** One figure of one city on one line, and where it comes from, one tap away. */
+function figureRow(cmp: Comparison, l: CLine, c: CCity): string {
+  const x = c.lines.find((y) => y.id === l.id);
+  if (!x) return "";
+  const key = l.id + "|" + c.id;
+  const open = S.src === key;
+  const cite = x.cite ?? l.cite;
+  const src = cmp.sources.find((s: Json) => s.id === (x.source ?? l.source));
+  const url = /^https:\/\//.test(String(src?.url ?? "")) ? String(src.url) : "";
+  const link = !src ? "" : url && can.link() ? `<button type="button" class="vlink" data-act="url" data-url="${esc(url)}" data-k="url:${esc(key)}">${esc(src.name)}</button>` : url ? `<a href="${esc(url)}" target="_blank" rel="noreferrer">${esc(src.name)}</a>` : esc(src.name);
+  const where = cite || src ? [cite ? esc(cite) : "", link, src?.licence ? esc(String(src.licence).split(":")[0]!) : ""].filter(Boolean).join(" · ") : "Worked out by Borgo from the city's position: no outside source.";
+  return `<li class="${x.noFigure ? "is-none" : ""}"><button type="button" class="vp-fig" data-act="src" data-src="${esc(key)}" data-k="src:${esc(key)}" aria-expanded="${open}" aria-label="${esc(c.name)}: ${esc(x.noFigure ? "no figure" : x.text)}. Where it comes from">` +
+    `<span class="vp-c">${esc(c.name)}</span><span class="vp-v">${esc(x.noFigure ? "No figure" : x.text)}</span><b class="vp-p">${fmt(x.points)}</b></button>` +
+    (open ? `<p class="vp-src">Source: ${where}</p>` : "") + "</li>";
+}
+function partBlock(cmp: Comparison, l: CLine, edit: boolean): string {
+  const w = Math.round(number(edit ? S.weights[l.id] : l.weight));
+  const dial = edit
+    ? `<input type="range" id="w-${esc(l.id)}" data-w="${esc(l.id)}" data-k="w:${esc(l.id)}" min="0" max="100" step="1" value="${w}" style="--fill:${w}%" aria-label="${esc(partName(l))}: its weight" aria-valuetext="${w} out of 100">`
+    : "";
+  return `<div class="vp${w === 0 ? " is-zero" : ""}"><div class="vp-h">${termBtn(l.id, partName(l))}<output>${w}</output>${dial}</div>${defHtml(l.id)}` +
+    `<ul class="vp-cities">${cmp.cities.map((c) => figureRow(cmp, l, c)).join("")}</ul></div>`;
+}
+
+/** Every priority with its weight (the input lives with its line), the points each city earns on it, and inside, its lines. */
 function linesGrid(cmp: Comparison): string {
-  const edit = requerying() && S.lines.length;
+  const edit = !!(requerying() && S.lines.length);
   const n = cmp.cities.length;
-  const head = `<div class="vl-row is-head" style="--n:${n}" aria-hidden="true"><span>Line${edit ? " and its weight" : ""}</span>${cmp.cities.map((c) => `<span title="${esc(c.name)}">${esc(c.name)}</span>`).join("")}</div>`;
-  const rows = cmp.lines.map((l) => {
-    const w = Math.round(number(edit ? S.weights[l.id] : l.weight));
-    const pts = cmp.cities.map((c) => c.lines.find((x) => x.id === l.id));
-    const top = Math.max(0.01, ...pts.map((x) => (x && !x.noFigure ? x.points : 0)));
-    const label = `<label class="val-n" for="w-${esc(l.id)}">${esc(lineName(l.label))}</label>`;
-    const dial = edit
-      ? `<div class="slider">${label}<output for="w-${esc(l.id)}">${w}</output><input type="range" id="w-${esc(l.id)}" data-w="${esc(l.id)}" data-k="w:${esc(l.id)}" min="0" max="100" step="1" value="${w}" style="--fill:${w}%" aria-valuetext="${w} out of 100"></div>`
-      : `<div class="slider"><span class="val-n">${esc(lineName(l.label))}</span><output>${w}</output></div>`;
-    return `<div class="vl-row${w === 0 ? " is-zero" : ""}" style="--n:${n}">${dial}${cmp.cities.map((c, i) => {
-      const x = pts[i];
-      if (!x) return '<span class="vl-pts is-none"><b>–</b></span>';
-      const best = !x.noFigure && x.points >= top - 1e-9 && x.points > 0 && n > 1;
-      return `<span class="vl-pts${best ? " is-best" : ""}${x.noFigure ? " is-none" : ""}" title="${esc(c.name)}, ${esc(lineName(l.label))}: ${esc(x.noFigure ? "no figure" : x.text)}${x.cite ?? l.cite ? " (" + esc(String(x.cite ?? l.cite)) + ")" : ""}. ${fmt(x.points)} points."><b>${fmt(x.points)}</b><i style="--w:${x.noFigure ? 0 : ((x.points / top) * 100).toFixed(1)}%"></i></span>`;
-    }).join("")}</div>`;
+  const head = `<div class="vl-row is-head" style="--n:${n}" aria-hidden="true"><span>Priority${edit ? " and its weight" : ""}</span>${cmp.cities.map((c) => `<span title="${esc(c.name)}">${esc(c.name)}</span>`).join("")}</div>`;
+  const rows = groupRows(cmp, edit).map((g) => {
+    const pts = cmp.cities.map((c) => { const xs = g.lines.map((l) => c.lines.find((x) => x.id === l.id)).filter((x): x is NonNullable<typeof x> => !!x); return { pts: xs.reduce((a, x) => a + (x.noFigure ? 0 : x.points), 0), none: !xs.length || xs.every((x) => x.noFigure) }; });
+    const top = Math.max(0.01, ...pts.map((p) => p.pts));
+    const open = interactive() && S.open.has(g.id);
+    return `<div class="vg${open ? " is-open" : ""}"><div class="vl-row${Math.round(g.weight) === 0 ? " is-zero" : ""}" style="--n:${n}">${groupDial(g, edit)}${cmp.cities.map((c, i) => {
+      const p = pts[i]!;
+      const best = !p.none && p.pts >= top - 1e-9 && p.pts > 0 && n > 1;
+      return `<span class="vl-pts${best ? " is-best" : ""}${p.none ? " is-none" : ""}" title="${esc(c.name)}, ${esc(g.label)}: ${fmt(p.pts)} points."><b>${p.none ? "–" : fmt(p.pts)}</b><i style="--w:${p.none ? 0 : ((p.pts / top) * 100).toFixed(1)}%"></i></span>`;
+    }).join("")}</div>` +
+      (open ? `<div class="vg-parts" id="vg-${esc(g.id)}"><p class="vdefn">${esc(groupInfo(g.id).question)}</p>${g.lines.map((l) => partBlock(cmp, l, edit)).join("")}</div>` : "") + "</div>";
   }).join("");
-  return `<div class="vlines-h"><p class="sh">What matters</p><p class="vs-lede">Points each city earns on each line, out of 100 in all.${edit ? " Drag a weight and the scores are worked out again here, with no message to the chat." : ""}</p></div><div class="vlines">${head}${rows}</div>` +
+  const waiting = waitingGroups(cmp);
+  const later = waiting.length ? `<ul class="vg-wait">${waiting.map((g) => `<li><b>${esc(g.label)}</b> <span>${esc(g.needs)}</span></li>`).join("")}</ul>` : "";
+  return `<div class="vlines-h"><p class="sh">What matters</p><p class="vs-lede">Your priorities, biggest share first, and the points each city earns on them, out of 100 in all. Open one to see what it is made of and where each figure comes from.${edit ? " Drag a weight and the scores are worked out again here." : ""}</p></div><div class="vlines">${head}${rows}</div>${later}` +
     (edit ? '<button type="button" class="pill-btn vl-reset" data-act="reset-weights" data-k="act:reset">Reset to the first answer</button>' : "");
+}
+
+// ---------- About you: what the answer was given, each one changeable here ----------
+const TAGS = { said: "From the chat", assumed: "Assumed by your assistant", set: "Set here" } as const;
+function provenance(key: string, present: boolean): keyof typeof TAGS | "" {
+  if (!present) return "";
+  if (S.setHere.has(key)) return "set";
+  return (S.query?.assumed ?? []).includes(key) ? "assumed" : "said";
+}
+const tagHtml = (key: string, present: boolean) => { const p = provenance(key, present); return p ? `<span class="vtag is-${p}">${TAGS[p]}</span>` : ""; };
+const moneyText = (m: Json) => (m && number(m.amount) > 0 ? money(number(m.amount), m.currency ?? S.cmp?.currency ?? "EUR") : "");
+const parseList = (v: string) => v.split(/[\s,;]+/).map((x) => x.trim()).filter(Boolean);
+
+function aboutHtml(): string {
+  if (S.kind !== "compare" || !S.query) return "";
+  const q = S.query;
+  const me = (q.household ?? [])[0] ?? {};
+  const work = BORGO.work.find((k) => k.id === q.work);
+  const pass: string[] = me.passports ?? [];
+  const kids: number[] = q.children ?? [];
+  const offers = q.salaryByCity && Object.keys(q.salaryByCity).length;
+  const items = [
+    { key: "work", label: "Field", text: work?.label ?? "", none: "No field" },
+    { key: "salary", label: "Salary", text: offers ? "Offers by city" : moneyText(q.salary) ? moneyText(q.salary) + " a year" : "", none: "No salary" },
+    { key: "passports", label: "Passports", text: pass.join(", "), none: "No passports" },
+    { key: "children", label: "Children", text: kids.length ? "aged " + kids.join(", ") : "", none: "" },
+  ];
+  const summary = items.filter((i) => i.text || i.none).map((i) => i.text ? `<span class="vab-i"><span class="sr">${esc(i.label)}: </span>${esc(i.text)}${provenance(i.key, true) === "assumed" ? ` <span class="vtag is-assumed">assumed</span>` : ""}</span>` : `<span class="vab-i is-none">${esc(i.none)}</span>`).join("");
+  const edit = requerying();
+  const open = edit && S.aboutOpen;
+  const toggle = edit ? `<button type="button" class="pill-btn vab-go" data-act="about" data-k="act:about" aria-expanded="${open}" aria-controls="vab-edit">${open ? "Done" : "Change"}</button>` : "";
+  let editor = "";
+  if (open) {
+    const cur = q.salary?.currency ?? S.cmp?.currency ?? "EUR";
+    const curs = [...new Set([cur, ...BORGO.currencies])];
+    const row = (key: string, label: string, control: string, present: boolean, hint: string) =>
+      `<div class="vab-row"><label class="lab" for="ab-${key}">${esc(label)}</label><div class="vab-c">${control}${tagHtml(key, present)}</div>${present ? "" : `<p class="hint">${esc(hint)}</p>`}</div>`;
+    editor = `<div class="vab-edit" id="vab-edit">` +
+      row("work", "Your field", `<select id="ab-work" data-about="work" data-k="about:work"><option value="">Not given</option>${BORGO.work.map((k) => `<option value="${esc(k.id)}"${k.id === q.work ? " selected" : ""}>${esc(k.label)}</option>`).join("")}</select>`, !!work, "Adds what your field pays and how many jobs it holds to Work and ambition.") +
+      (offers ? "" : row("salary", "Salary a year, before tax", `<input id="ab-salary" data-about="salary" data-k="about:salary" type="number" inputmode="numeric" min="0" step="1000" value="${number(q.salary?.amount) > 0 ? number(q.salary.amount) : ""}" placeholder="e.g. 60000"><select data-about="currency" data-k="about:currency" aria-label="Currency">${curs.map((c) => `<option${c === cur ? " selected" : ""}>${esc(c)}</option>`).join("")}</select>`, !!moneyText(q.salary), "Counts your take-home pay and what is left after rent.")) +
+      row("passports", "Your passports", `<input id="ab-passports" data-about="passports" data-k="about:passports" type="text" autocomplete="off" spellcheck="false" value="${esc(pass.join(", "))}" placeholder="e.g. IT, US">`, pass.length > 0, "Two-letter country codes: checks where you may live and work.") +
+      row("children", "Children's ages", `<input id="ab-children" data-about="children" data-k="about:children" type="text" inputmode="numeric" autocomplete="off" value="${esc(kids.join(", "))}" placeholder="e.g. 3, 7">`, kids.length > 0, "Adds childcare and family leave.") +
+      `<p class="hint">Sent to Borgo only to work out this answer. Borgo keeps none of it.</p></div>`;
+  }
+  return `<div class="vabout"><p class="vab-sum"><span class="lab">About you</span>${summary}${toggle}</p>${editor}</div>`;
+}
+
+/** The arguments with one thing about the person changed here: set by the person, so it leaves `assumed`. */
+function patchAbout(key: string, value: string): Json | null {
+  const q: Json = structuredClone(S.query ?? {});
+  let mark = key;
+  if (key === "work") { if (value) q.work = value; else delete q.work; }
+  else if (key === "salary" || key === "currency") {
+    mark = "salary";
+    const amount = Number(String(key === "salary" ? value : q.salary?.amount ?? "").replace(/[^\d.]/g, ""));
+    const currency = key === "currency" ? value : q.salary?.currency ?? S.cmp?.currency ?? "EUR";
+    if (amount > 0) q.salary = { amount, currency }; else if (key === "salary") delete q.salary; else return null;
+  } else if (key === "passports") {
+    const codes = parseList(value.toUpperCase()).filter((c) => /^[A-Z]{2}$/.test(c));
+    const people: Json[] = q.household ? [...q.household] : [{}];
+    const me = { ...(people[0] ?? {}) };
+    if (codes.length) me.passports = codes; else delete me.passports;
+    people[0] = me;
+    if (people.length === 1 && !Object.keys(me).length) delete q.household; else q.household = people;
+  } else if (key === "children") {
+    const ages = parseList(value).map(Number).filter((n) => Number.isFinite(n) && n >= 0 && n <= 29).map(Math.round);
+    if (ages.length) q.children = ages; else delete q.children;
+  } else return null;
+  const assumed = (q.assumed ?? []).filter((k: string) => k !== mark && !(mark === "passports" && k === "household"));
+  if (assumed.length) q.assumed = assumed; else delete q.assumed;
+  S.setHere.add(mark);
+  return q;
 }
 
 function moneyPiece(cmp: Comparison): string {
@@ -421,12 +578,14 @@ function weatherPiece(cmp: Comparison): string {
     return `<div class="vm-row"><div class="vm-name"><div class="mr-go"><b class="mr-n">${c.rank}</b><span class="mr-name">${esc(c.name)}</span></div><span class="vm-total">${row ? `<b>${fmt(row.value, 0)}</b> nice days a year` : "No weather figures"}</span></div>${row?.months?.length === 12 ? monthStrip(row.months, { name: c.name, what: "nice days", top: 31 }) : ""}</div>`;
   }).join("")}</div><p class="vdef">${esc(termDef("comfortable"))}</p>${shared ? `<p class="vsrc">Source: <b>${esc(shared)}</b></p>` : ""}`;
 }
+const placeOf = (id: string): number[] | null => { const p = BORGO.places.find((x) => x[0] === id); return p ? [p[3], p[4]] : null; };
 function comparedMap(cmp: Comparison): string {
   const x = S.extra.map;
-  if (!x || x.status === "loading") return '<p class="quiet">Drawing the map…</p>';
-  if (x.status === "error") return `<p class="quiet">${esc(x.error)}</p>`;
-  const rows: Json[] = x.result.rows;
-  return mapHtml(cmp.cities.map((c) => { const row = rows.find((y) => y.id === c.id); return { id: c.id, name: c.name, rank: c.rank, value: c.total, unit: "points", point: row?.point ?? null, cite: "", text: `${Math.round(c.total)} of 100` }; }), "desc", "Your score");
+  const rows: Json[] = x?.status === "ready" ? x.result.rows : [];
+  const missing = cmp.cities.filter((c) => !placeOf(c.id) && !rows.some((y) => y.id === c.id));
+  if (missing.length && (!x || x.status === "loading")) return '<p class="quiet">Drawing the map…</p>';
+  if (missing.length && x?.status === "error") return `<p class="quiet">${esc(x.error)}</p>`;
+  return mapHtml(cmp.cities.map((c) => ({ id: c.id, name: c.name, rank: c.rank, value: c.total, unit: "points", point: placeOf(c.id) ?? rows.find((y) => y.id === c.id)?.point ?? null, cite: "", text: `${Math.round(c.total)} of 100` })), "desc", "Your score");
 }
 
 // ---------- Drawing ----------
@@ -461,8 +620,16 @@ function adopt(result: Json, own: boolean): boolean {
   S.input = null;
   S.share = meta?.share ?? (own ? S.share : null);
   S.cmp = kind === "compare" ? comparison(report) : null;
+  // "Pay in your field" says which field, wherever the line is named (its row, wins and losses, the table).
+  if (S.cmp && workLabel()) for (const l of S.cmp.lines) if (FIELD_LINES.has(l.id)) l.label = `${lineName(l.label)}: ${workLabel()}`;
   if (kind === "ranking") for (const row of report.rows) S.known.set(row.id, { name: row.name, country: row.country ?? "" });
   if (kind === "compare") for (const c of S.cmp.cities) S.known.set(c.id, { name: c.name, country: c.country });
+  // An answer to a change made here can bring lines the first one lacked, or share a priority anew (a field adds its pay
+  // and jobs to Work and ambition by its own recipe): the dials follow the answer.
+  if (kind === "compare" && own) {
+    for (const l of S.cmp.lines) S.weights[l.id] = l.weight;
+    S.lines = S.cmp.lines.map((l: Json) => ({ id: l.id, label: l.label }));
+  }
   if (kind === "city") S.known.set(report.city.id, { name: report.city.name, country: report.city.country });
   if (!own) {
     S.selected = [];
@@ -514,7 +681,7 @@ async function requery(next: Record<string, unknown>, saying: string): Promise<v
     if (S.kind === "ranking" && S.detail) S.detail.row = S.report.rows.find((x: Json) => x.id === S.detail.id);
     S.status = S.kind === "ranking" ? "Updated: " + S.report.label + "." : "Scores worked out again.";
     S.busy = false;
-    if (S.kind === "compare" && (S.tab === "weather" || S.tab === "map")) void loadExtra(S.tab, true);
+    if (S.kind === "compare" && (S.tab === "weather" || (S.tab === "map" && needsMapCall()))) void loadExtra(S.tab, true);
     draw();
     tellModel();
   } catch (e) {
@@ -525,6 +692,8 @@ async function requery(next: Record<string, unknown>, saying: string): Promise<v
   }
 }
 
+/** Only a city fetched on demand, which the view's built-in places do not hold, needs rank_cities to be placed. */
+const needsMapCall = () => requerying() && !!S.cmp?.cities.some((c: Json) => !placeOf(c.id));
 async function loadExtra(tab: "weather" | "map", force = false): Promise<void> {
   const args = extraArgs(tab);
   const key = JSON.stringify(args);
@@ -634,6 +803,15 @@ async function openSite(ids: string[]): Promise<void> {
   }
 }
 
+async function openUrl(url: string): Promise<void> {
+  try {
+    const r = await request("ui/open-link", { url });
+    say(ok(r) ? "Opened." : "The host did not open the link.");
+  } catch (e) {
+    say("The host did not open the link: " + (e as Error).message);
+  }
+}
+
 // ---------- Telling the model what the person is looking at ----------
 let told: ReturnType<typeof setTimeout> | undefined;
 function tellModel(): void {
@@ -691,11 +869,21 @@ app.addEventListener("click", (e) => {
   else if (act === "open-shown") void openSite(S.kind === "ranking" ? S.report.rows.map((x: Json) => x.id) : S.cmp.cities.map((x: Json) => x.id));
   else if (act === "clear") { S.selected = []; S.focus = undefined; draw(); tellModel(); }
   else if (act === "reset-weights") { S.weights = { ...S.baseWeights }; S.focus = t.dataset.k; draw(); weightsChanged(); }
+  else if (act === "group" || act === "def") {
+    const set: Set<string> = act === "group" ? S.open : S.defs;
+    const id = (act === "group" ? t.dataset.group : t.dataset.def)!;
+    set.has(id) ? set.delete(id) : set.add(id);
+    S.focus = t.dataset.k;
+    draw();
+  } else if (act === "src") { S.src = S.src === t.dataset.src ? "" : t.dataset.src!; S.focus = t.dataset.k; draw(); }
+  else if (act === "url" && /^https:\/\//.test(t.dataset.url ?? "")) void openUrl(t.dataset.url!);
+  else if (act === "castor") void openUrl(BORGO.castor);
+  else if (act === "about") { S.aboutOpen = !S.aboutOpen; S.focus = S.aboutOpen ? "about:work" : "act:about"; draw(); }
   else if (act === "view" && S.query && t.getAttribute("aria-checked") !== "true") { const next = patchRanking("view", t.dataset.view!); if (next) void requery(next, "Updating the chart…"); }
   else if (act === "tab") {
     S.tab = t.dataset.tab as Tab;
     S.focus = t.dataset.k;
-    if (S.tab === "weather" || S.tab === "map") void loadExtra(S.tab);
+    if (S.tab === "weather" || (S.tab === "map" && needsMapCall())) void loadExtra(S.tab);
     draw();
     tellModel();
   } else if (act === "why") {
@@ -718,7 +906,11 @@ app.addEventListener("change", (e) => {
     S.focus = t.dataset.k;
     draw();
     tellModel();
-  } else if (t.dataset.niceTest) comfortChanged({ test: t.dataset.niceTest as "dry", on: t.checked }, t.dataset.k);
+  } else if (t.dataset.about && S.query) {
+    const next = patchAbout(t.dataset.about, t.value);
+    if (next) { S.focus = t.dataset.k; void requery(next, "Working out the scores for you…"); }
+  } else if (t.dataset.gw) weightsChanged();
+  else if (t.dataset.niceTest) comfortChanged({ test: t.dataset.niceTest as "dry", on: t.checked }, t.dataset.k);
   else if (t.dataset.niceDaylight) comfortChanged({ daylight: Number(t.value) }, t.dataset.k);
   else if (t.dataset.ctl && S.query) {
     const next = patchRanking(t.dataset.ctl, t.value);
@@ -727,6 +919,17 @@ app.addEventListener("change", (e) => {
 });
 app.addEventListener("input", (e) => {
   const t = e.target as HTMLInputElement;
+  if (t.dataset.gw) {
+    // A priority's dial shares its new weight over its lines in their proportions, as the site's does.
+    const g = groupRows(S.cmp, true).find((x) => x.id === t.dataset.gw);
+    if (!g) return;
+    Object.assign(S.weights, splitGroupWeight(g.lines.map((l) => ({ id: l.id, weight: number(S.weights[l.id]), defaultWeight: number(BORGO.defaults[l.id]) })), Number(t.value)));
+    const out = t.parentElement?.querySelector("output");
+    if (out) out.textContent = t.value;
+    t.style.setProperty("--fill", t.value + "%");
+    t.setAttribute("aria-valuetext", t.value + " out of 100");
+    return;
+  }
   if (!t.dataset.w) return;
   S.weights[t.dataset.w] = Number(t.value);
   const out = t.parentElement?.querySelector("output");

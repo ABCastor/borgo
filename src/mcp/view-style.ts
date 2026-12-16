@@ -19,6 +19,7 @@ export const LIFTED = [
   ".wl-bar", ".wl-none", ".cell", ".tear", ".chart", ".nstrip", ".nm", ".nice-tests", ".mc-months", ".mc-highs", ".wf", ".wf-bar",
   ".wf-out", ".wf-sum", ".src", ".quiet", ".hint", ".sr", ".fail", ".mlg-row", ".mlg-ramp", ".mlg-end", ".mlg-what", ".mlg-dot",
   ".mrank", ".mr-go", ".mr-n", ".mr-name", ".mr-v", ".mr-bar", ".lab", ".val-n", ".val-p", ".v-lead", ".v-more", ".sh", ".vs-lede", ".glance",
+  ".term", ".vg-toggle", ".vg-parts",
 ];
 
 /** Top-level rules of a stylesheet, comments removed; at-rules (media queries, font faces) are skipped. */

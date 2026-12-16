@@ -10,6 +10,11 @@ import { CARD_METRICS, CLIMATE_METRICS } from "../src/mcp/measures.ts";
 import { comfortOf, comparison, nextComfort, winsLosses, type Comfort } from "../src/mcp/view-draw.ts";
 import { BARE_HOST, FULL_HOST, openHost, type HostCaps, type Opened, type Server } from "./mcp-app-host.ts";
 import { siteOpens } from "./site-reader.ts";
+import { CRITERIA } from "../src/core/criteria.ts";
+import { groupOf } from "../src/core/groups.ts";
+
+/** The priority groups a comparison's lines fall in, as the site groups them. */
+const groupsOf = (lines: { id: string }[]) => [...new Set(lines.map((l) => groupOf(CRITERIA.find((c) => c.id === l.id)!)))];
 
 export const RANK = { metric: "rent_1bed", order: "asc", filters: { region: "europe", ranges: [{ metric: "sunshine_hours", min: 2500 }] }, view: "ranked", limit: 5 };
 export const WORLD = { criterion: "after_tax_rent", salary: { amount: 80000, currency: "EUR" }, view: "world", limit: 5 };
@@ -387,14 +392,17 @@ export const SCENARIOS: Scenario[] = [
       const f = page.frame;
       assert.equal(await f.locator(".vstand > li").count(), 3);
       assert.equal(await f.locator(".compare-table tbody tr").count(), 3, "the full table, in the fold");
-      assert.equal(await f.locator(".vl-row:not(.is-head)").count(), result.structuredContent.lines.length);
+      const groups = groupsOf(result.structuredContent.lines);
+      assert.equal(await f.locator(".vl-row:not(.is-head)").count(), groups.length, "one row per priority, its lines inside");
+      assert.equal(await f.locator("input[data-gw]").count(), groups.length, "a dial per priority");
+      assert.equal(await f.locator("input[data-w]").count(), 0, "the lines' dials open with their priority");
       assert.ok(!(await f.locator("#app").innerText()).includes("Could not draw"));
       assert.ok((await f.locator("#app").innerText()).includes(result.structuredContent.verdict));
       await done(page);
       // detail "full" returns the full report: it draws too, with the same sliders.
       const full = await compared(env, { ...COMPARE, detail: "full" });
       assert.equal(await text(full.page.frame.locator("h2").first()), "Lisbon, Torino and Berlin");
-      assert.ok(await full.page.frame.locator("input[type=range]").count() > 5);
+      assert.equal(await full.page.frame.locator("input[type=range]").count(), groups.length, "the same priorities");
       assert.ok(!(await full.page.frame.locator("#app").innerText()).includes("Could not draw"));
       await done(full.page);
     },
@@ -441,10 +449,13 @@ export const SCENARIOS: Scenario[] = [
       await settle(page, 900);
       assert.deepEqual((await toolCalls(page, "rank_cities")).at(-1), { name: "rank_cities", arguments: { cities: ids, criterion: "nice_days", view: "months", limit: 3 } });
       assert.equal(await f.locator(".nm").count(), 36);
+      const asked = (await toolCalls(page)).length;
       await f.getByRole("radio", { name: "Map" }).click();
       await settle(page, 900);
-      assert.deepEqual((await toolCalls(page, "rank_cities")).at(-1), { name: "rank_cities", arguments: { salary: COMPARE.salary, spending: COMPARE.spending, cities: ids, score: true, view: "world", limit: 3 } });
+      assert.equal((await toolCalls(page)).length, asked, "published cities need no call: their places are built in");
       assert.equal(await f.locator(".city-dot").count(), 3);
+      assert.ok(await f.locator(".dot-other").count() > 20, "the whole world, with Borgo's other cities as grey dots");
+      assert.deepEqual((await f.locator(".vkey li").allInnerTexts()).map((t: string) => t.split(/\s+/).slice(0, 2).join(" ")), result.structuredContent.ranking.map((r: any, i: number) => `${i + 1} ${r.name}`), "every compared city named once, by rank");
       assert.equal(await f.locator(".world-view text.lbl").count(), 3, "every compared city is named on the map");
       await env.shot?.(page, "compare-map");
       assert.equal((await page.calls("ui/message")).length, 0, "no model turn");
@@ -458,8 +469,11 @@ export const SCENARIOS: Scenario[] = [
       const f = page.frame;
       const lines = result.structuredContent.lines as { id: string; weight: number }[];
       const scores = () => f.locator(".compare-table tbody tr td:nth-child(3)").allTextContents();
-      assert.equal(await f.locator("input[type=range]").count(), lines.length);
+      assert.equal(await f.locator("input[type=range]").count(), groupsOf(lines).length, "a dial per priority");
       const was = await scores();
+      await f.locator('[data-act="group"][data-group="money"]').click();
+      assert.equal(await f.locator('[data-act="group"][data-group="money"]').getAttribute("aria-expanded"), "true");
+      assert.equal(await f.locator('#vg-money input[data-w]').count(), lines.filter((l) => groupOf(CRITERIA.find((c) => c.id === l.id)!) === "money").length, "the priority opens to its lines' dials");
       await f.locator('input[data-w="money_left"]').fill("80");
       await settle(page, 1500);
       const call = (await toolCalls(page, "compare_cities")).at(-1)!;
@@ -484,7 +498,7 @@ export const SCENARIOS: Scenario[] = [
       const { page, result } = await compared(env, COMPARE);
       const f = page.frame;
       const before = (await toolCalls(page, "compare_cities")).length;
-      await f.locator('input[data-w="safety"]').focus();
+      await f.locator('input[data-gw="safety"]').focus();
       await page.page.keyboard.press("ArrowRight");
       await page.page.keyboard.press("ArrowRight");
       await settle(page, 1500);
@@ -492,7 +506,7 @@ export const SCENARIOS: Scenario[] = [
       assert.equal(calls.length, before + 1, "two steps, one question");
       const safety = (result.structuredContent.lines as any[]).find((l) => l.id === "safety").weight;
       assert.equal(calls.at(-1)!.arguments.weights.safety, safety + 2);
-      assert.equal(await focused(f), "w:safety", "focus stays on the slider");
+      assert.equal(await focused(f), "gw:safety", "focus stays on the slider");
       await f.getByRole("button", { name: "Open this comparison in Borgo" }).click();
       await settle(page, 200);
       const site = await siteOpens(await lastLink(page));
@@ -509,6 +523,71 @@ export const SCENARIOS: Scenario[] = [
     },
   },
   {
+    name: "compare: a priority opens to its lines, each defined in one tap, each figure's source one tap away, the field named",
+    async run(env) {
+      const { page, result } = await compared(env, { ...COMPARE, work: "software" });
+      const f = page.frame;
+      const r = result.structuredContent;
+      await f.locator('[data-act="group"][data-group="ambition"]').click();
+      const part = f.locator("#vg-ambition .vp").filter({ hasText: "Pay in your field: Software and IT" });
+      assert.equal(await part.count(), 1, "the field is named on its line");
+      const term = part.locator('[data-act="def"]');
+      assert.equal(await term.getAttribute("aria-expanded"), "false");
+      await term.click();
+      assert.equal(await term.getAttribute("aria-expanded"), "true");
+      assert.equal(await text(part.locator(".vdefn")), CRITERIA.find((c) => c.id === "field_pay")!.question, "the site's own definition, not a second copy");
+      const pay = r.lines.find((l: any) => l.id === "field_pay");
+      const src = r.sources.find((x: any) => x.id === pay.source);
+      assert.ok(src, "the line names its source");
+      const berlin = part.locator(".vp-fig").filter({ hasText: "Berlin" });
+      await berlin.click();
+      assert.equal(await berlin.getAttribute("aria-expanded"), "true");
+      assert.ok((await text(part.locator(".vp-src"))).includes(src.name), "the source, one tap away");
+      await part.locator('.vp-src [data-act="url"]').click();
+      await settle(page, 200);
+      assert.equal(await lastLink(page), src.url, "the source opens through the host");
+      assert.equal((await toolCalls(page)).length, 0, "opening needs no call");
+      await env.shot?.(page, "compare-priority-open");
+      await done(page);
+    },
+  },
+  {
+    name: "compare: About you shows what the answer used and where each came from; a change asks again with it as the person's own",
+    async run(env) {
+      const args = { ...COMPARE, work: "software", assumed: ["work"] };
+      const { page } = await compared(env, args);
+      const f = page.frame;
+      const sum = await text(f.locator(".vab-sum"));
+      assert.ok(sum.includes("Software and IT") && sum.includes("assumed"), "the field, marked as the assistant's assumption");
+      await f.getByRole("button", { name: "Change", exact: true }).click();
+      assert.equal(await text(f.locator("#ab-work").locator("xpath=..").locator(".vtag")), "Assumed by your assistant");
+      await f.locator("#ab-work").selectOption("finance");
+      await settle(page, 1500);
+      const call = (await toolCalls(page, "compare_cities")).at(-1)!;
+      assert.equal(call.arguments.work, "finance");
+      assert.equal(call.arguments.assumed, undefined, "set here, so no longer assumed");
+      assert.deepEqual(call.arguments.salary, COMPARE.salary, "everything else carried");
+      assert.ok((await text(f.locator(".vab-sum"))).includes("Finance and accounting"));
+      assert.equal(await text(f.locator("#ab-work").locator("xpath=..").locator(".vtag")), "Set here");
+      assert.equal((await page.calls("ui/message")).length, 0, "no model turn");
+      await env.shot?.(page, "compare-about-you");
+      await done(page);
+    },
+  },
+  {
+    name: "every view ends with a small by Castor link that opens through the host",
+    async run(env) {
+      const { page } = await compared(env, COMPARE);
+      await page.frame.getByRole("button", { name: "by Castor" }).click();
+      await settle(page, 200);
+      assert.equal(await lastLink(page), "https://abcastor.com");
+      await done(page);
+      const bare = await compared(env, COMPARE, BARE_HOST);
+      assert.equal(await bare.page.frame.locator('a[href="https://abcastor.com"]').count(), 1, "a plain link where the host opens none");
+      await done(bare.page);
+    },
+  },
+  {
     name: "take-home pay: net_pay draws the waterfall from gross to take-home",
     async run(env) {
       const { page, result } = await opened(env, "net_pay", PAY);
@@ -516,7 +595,7 @@ export const SCENARIOS: Scenario[] = [
       const r = result.structuredContent;
       assert.deepEqual(await f.locator(".wf tbody th").allTextContents(), ["Gross pay a year", ...r.lines.map((l: any) => l.label), "Take-home a year"]);
       assert.equal(await text(f.locator(".wf-sum td.num")), money(r.net, r.currency));
-      assert.equal(await f.locator("#app button, #app select, #app input").count(), 0, "nothing to press");
+      assert.equal(await f.locator('#app button:not([data-act="castor"]), #app select, #app input').count(), 0, "nothing to press but the maker's link");
       await done(page);
     },
   },
@@ -613,9 +692,9 @@ export const SCENARIOS: Scenario[] = [
         await settle(o, 1200);
         assert.equal((await o.calls("ui/update-model-context")).length, 0, "no context call to a host that does not take it");
       });
-      // Weather and Map ask the server: without serverTools a comparison offers Scores and Money only.
+      // Weather asks the server; the Map of published cities is built in: without serverTools, Scores, Money and Map.
       const c = await compared(env, COMPARE, { capabilities: { openLinks: {} } });
-      assert.deepEqual(await c.page.frame.locator('[data-act="tab"]').allTextContents(), ["Scores", "Money"]);
+      assert.deepEqual(await c.page.frame.locator('[data-act="tab"]').allTextContents(), ["Scores", "Money", "Map"]);
       assert.equal(await c.page.frame.locator("input[type=range]").count(), 0, "no sliders without serverTools");
       await done(c.page);
     },
@@ -671,6 +750,22 @@ export const SCENARIOS: Scenario[] = [
         }
         return bad;
       });
+      // The comparison first: its priorities, an open one with a source showing, and About you's editor.
+      const c = await compared(env, { ...COMPARE, work: "software", assumed: ["work"] });
+      const cf = c.page.frame;
+      const sliders = await cf.locator(".slider").evaluateAll((els: HTMLElement[]) => els.map((e) => e.getBoundingClientRect().height));
+      assert.ok(sliders.every((h: number) => h >= 43.5), "slider rows are 44px");
+      assert.equal(await cf.locator("input[type=range][aria-valuetext]").count(), sliders.length);
+      assert.deepEqual(await small(cf), [], "comparison");
+      await cf.locator('[data-act="group"][data-group="ambition"]').click();
+      await cf.locator("#vg-ambition .vp-fig").first().click();
+      await cf.locator('#vg-ambition [data-act="def"]').first().click();
+      await cf.getByRole("button", { name: "Change", exact: true }).click();
+      await settle(c.page, 600);
+      assert.deepEqual(await small(cf), [], "comparison, with a priority, a source, a definition and About you open");
+      assert.equal(await cf.locator("#vg-ambition input[type=range]:not([aria-label])").count(), 0, "every line's dial is named");
+      for (const id of ["ab-work", "ab-salary", "ab-passports", "ab-children"]) assert.equal(await cf.locator(`label[for="${id}"]`).count(), 1, id);
+      await done(c.page);
       const { page, result } = await ranked(env, NICE);
       const f = page.frame;
       await f.locator('[data-act="nice"]').click();
@@ -693,12 +788,6 @@ export const SCENARIOS: Scenario[] = [
       assert.equal(await focused(f), `open:${result.structuredContent.rows[0].id}`, "focus returns to the row");
       assert.equal(await f.locator("[role=status][aria-live=polite]").count(), 1);
       await done(page);
-      const c = await compared(env, COMPARE);
-      const sliders = await c.page.frame.locator(".slider").evaluateAll((els: HTMLElement[]) => els.map((e) => e.getBoundingClientRect().height));
-      assert.ok(sliders.every((h: number) => h >= 43.5), "slider rows are 44px");
-      assert.equal(await c.page.frame.locator("input[type=range][aria-valuetext]").count(), sliders.length);
-      assert.deepEqual(await small(c.page.frame), [], "comparison");
-      await done(c.page);
     },
   },
   {

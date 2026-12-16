@@ -7,7 +7,10 @@ import { readFileSync } from "node:fs";
 import { DATASET_PATH } from "../agent/dataset.ts";
 import { CRITERIA } from "../core/criteria.ts";
 import { METRICS } from "../core/metrics.ts";
-import { era5Period, measureTerm, WEATHER_TERMS, weatherDefinition } from "../core/weather-terms.ts";
+import { project } from "../core/equal-earth.ts";
+import { GROUPS, groupOf } from "../core/groups.ts";
+import { WORK_KINDS } from "../core/work.ts";
+import { CRITERION_TERM, era5Period, measureTerm, WEATHER_TERMS, weatherDefinition } from "../core/weather-terms.ts";
 import { chartSource, clientSource, literal, styleSource } from "./chart-source.ts";
 import { CARD_METRICS, CLIMATE_METRICS, LIMIT_CHOICES, measures, REGION_CHOICES } from "./measures.ts";
 import { SERVER_VERSION } from "./tools.ts";
@@ -28,8 +31,26 @@ const TERMS = (() => {
   };
 })();
 
+/**
+ * The priorities as the site groups them (src/core/groups.ts) and what each line means, from the one place the site
+ * reads it: a weather line's term (src/core/weather-terms.ts, with the years its figures cover), any other line's question.
+ */
+const PRIORITIES = (() => {
+  const data = JSON.parse(readFileSync(DATASET_PATH, "utf8")) as { cities: { id: string; name: string; country: string; lat: number; lon: number }[]; fx: { base: string; rates: Record<string, number> } };
+  return {
+    groups: GROUPS.map((g) => ({ id: g.id, label: g.label, question: g.question })),
+    lineGroup: Object.fromEntries(CRITERIA.map((c) => [c.id, groupOf(c)])),
+    lineDefs: Object.fromEntries(CRITERIA.map((c) => [c.id, CRITERION_TERM[c.id] ? weatherDefinition(CRITERION_TERM[c.id]!, TERMS.period)! : c.question])),
+    defaults: Object.fromEntries(CRITERIA.map((c) => [c.id, c.defaultWeight])),
+    work: WORK_KINDS.map((k) => ({ id: k.id, label: k.label })),
+    currencies: [data.fx.base, ...Object.keys(data.fx.rates)].sort(),
+    // Every published city on the Equal Earth map: the chat's map shows them all, the ones in the answer highlighted.
+    places: data.cities.map((c) => { const [x, y] = project(c.lon, c.lat); return [c.id, c.name, c.country, Math.round(x * 1e4) / 1e4, Math.round(y * 1e4) / 1e4] as const; }),
+  };
+})();
+
 // What the view's program is told about Borgo at build time.
-const BORGO = { protocol: APPS_PROTOCOL, version: SERVER_VERSION, measures: measures(), regions: REGION_CHOICES, limits: LIMIT_CHOICES, cardMetrics: CARD_METRICS, climateMetrics: CLIMATE_METRICS };
+const BORGO = { protocol: APPS_PROTOCOL, version: SERVER_VERSION, measures: measures(), regions: REGION_CHOICES, limits: LIMIT_CHOICES, cardMetrics: CARD_METRICS, climateMetrics: CLIMATE_METRICS, ...PRIORITIES, castor: "https://abcastor.com" };
 
 let cached: string | null = null;
 

@@ -536,7 +536,7 @@ export interface CompareSummary {
   /** How many ranked cities are left out by `limit`. */
   moreCities: number;
   /** The lines that count (weighted, or must-pass), with who and when when every city's figure shares it. */
-  lines: { id: string; label: string; weight: number; mustPass: boolean; cite?: string }[];
+  lines: { id: string; label: string; weight: number; mustPass: boolean; cite?: string; /** The source's id in `sources`, when every city's figure shares it. */ source?: string }[];
   /** The top `limit` cities in brief: each line's points and figure, money in the display currency, who can move there. */
   cities: {
     id: string;
@@ -547,7 +547,7 @@ export interface CompareSummary {
     /** Only when it differs from `coverage`: the share observed on each line's own basis. */
     requestedCoverage?: number;
     /** In the order of `lines`; `cite` only where it differs from the line's; `noFigure` when the city has none (scored as the lowest city). */
-    lines: { id: string; points: number; text: string; noFigure?: true; check?: Check; cite?: string }[];
+    lines: { id: string; points: number; text: string; noFigure?: true; check?: Check; cite?: string; source?: string }[];
     money: {
       takeHomeYear: number | null;
       effectiveRate: number | null;
@@ -604,6 +604,12 @@ export function summarize(r: CompareReport, opts: { limit?: number } = {}): Comp
     const all = new Set(top.map((c) => c.lines.find((x) => x.id === l.id)?.sources[0]?.cite));
     return [l.id, all.size === 1 ? [...all][0] : undefined];
   }));
+  // The source of each figure, by its id in `sources`, said once on the line when every city's figure shares it.
+  const srcOf = (l: CompareReport["cities"][number]["lines"][number] | undefined) => (l?.sources[0]?.origin === "source" ? l.sources[0].source?.id : undefined);
+  const srcs = new Map(counted.map((l) => {
+    const all = new Set(top.map((c) => srcOf(c.lines.find((x) => x.id === l.id))));
+    return [l.id, all.size === 1 ? [...all][0] : undefined];
+  }));
   return {
     reportVersion: r.reportVersion,
     detail: "summary",
@@ -620,7 +626,7 @@ export function summarize(r: CompareReport, opts: { limit?: number } = {}): Comp
     displayCurrency: r.displayCurrency,
     ranking: r.ranking.slice(0, limit),
     moreCities: Math.max(0, r.ranking.length - limit),
-    lines: counted.map((l) => ({ id: l.id, label: l.label, weight: l.weight, mustPass: l.dealBreaker, ...(cites.get(l.id) ? { cite: cites.get(l.id) } : {}) })),
+    lines: counted.map((l) => ({ id: l.id, label: l.label, weight: l.weight, mustPass: l.dealBreaker, ...(cites.get(l.id) ? { cite: cites.get(l.id) } : {}), ...(srcs.get(l.id) ? { source: srcs.get(l.id) } : {}) })),
     cities: top.map((c) => ({
       id: c.id,
       name: c.name,
@@ -631,7 +637,8 @@ export function summarize(r: CompareReport, opts: { limit?: number } = {}): Comp
       lines: counted.map(({ id }) => {
         const l = c.lines.find((x) => x.id === id)!;
         const cite = l.sources[0]?.cite;
-        return { id, points: round(l.points, 1), text: l.text, ...(l.observed ? {} : { noFigure: true as const }), ...(l.dealBreaker ? { check: l.check } : {}), ...(cite && cite !== cites.get(id) ? { cite } : {}) };
+        const source = srcOf(l);
+        return { id, points: round(l.points, 1), text: l.text, ...(l.observed ? {} : { noFigure: true as const }), ...(l.dealBreaker ? { check: l.check } : {}), ...(cite && cite !== cites.get(id) ? { cite } : {}), ...(source && source !== srcs.get(id) ? { source } : {}) };
       }),
       money:
         salaryGiven || costsGiven

@@ -228,6 +228,85 @@ input, select { caret-color: var(--human); accent-color: var(--human); }
 .selection p { flex: 1 1 14rem; margin: 6px 0; font-size: 13.5px; }
 .selection p b { font: 700 15px/1 var(--cond); letter-spacing: .05em; text-transform: uppercase; color: var(--human-ink); }
 
+/* What matters as the site's priority groups: the name and dial, the parts that open it, and inside, each line's figures */
+.vg { border-bottom: 1px solid var(--rule); }
+.vg:last-child { border-bottom: 0; }
+.vg > .vl-row { border-bottom: 0; }
+.vg-dial { align-items: center; }
+.vg-dial .val-n { font-size: 16px; font-weight: 700; }
+/* The parts' summary never widens the column: it wraps or clips inside the width the name and dial set. */
+.vg-dial { min-width: 0; }
+.vg-dial .vg-toggle { grid-column: 1 / -1; min-width: 0; min-height: 44px; padding: 2px 0; contain: inline-size; }
+.vg-dial .vg-toggle.is-static { display: block; min-height: 0; padding: 2px 0 4px; }
+.vg-dial .vg-toggle span { min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.vg.is-open .vg-toggle span { white-space: normal; }
+.vg-parts { margin: 0 0 10px 4px; padding-left: 12px; border-left: 1.5px solid var(--rule); }
+.vdefn { max-width: 72ch; margin: 2px 0 8px; font-size: 12.5px; line-height: 1.45; color: var(--quiet); }
+.vp { padding: 8px 0 4px; border-top: 1px solid var(--rule); }
+.vp:first-of-type { border-top: 0; }
+.vp-h { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: center; gap: 0 8px; }
+.vp-h .term { justify-self: start; min-height: 32px; font: 600 14px/1.3 var(--cond); letter-spacing: .04em; text-transform: uppercase; position: relative; }
+.vp-h .term::after { content: ""; position: absolute; left: 0; right: 0; top: 50%; height: 44px; transform: translateY(-50%); }
+.vp-h .term[aria-expanded="true"] { text-decoration-style: solid; }
+.vterm-plain { font: 600 14px/1.3 var(--cond); letter-spacing: .04em; text-transform: uppercase; }
+.vp-h output { font: 700 15px/1.3 var(--cond); color: var(--human-ink); }
+.vp-h input[type="range"] { grid-column: 1 / -1; height: 24px; }
+.vp.is-zero .term, .vp.is-zero output { color: var(--quiet); }
+.vp-cities { margin: 2px 0 0; padding: 0; list-style: none; }
+.vp-fig { display: grid; grid-template-columns: minmax(64px, 7.5rem) minmax(0, 1fr) 2.6rem; align-items: baseline; gap: 0 10px; width: 100%; min-height: 44px; margin: 0; padding: 6px 0; border: 0; border-top: 1px dotted var(--rule); background: none; color: var(--ink); text-align: left; }
+.vp-cities li:first-child .vp-fig { border-top: 0; }
+.vp-fig:hover .vp-v { text-decoration: underline dotted; text-underline-offset: 3px; }
+.vp-c { font: 600 14px/1.2 var(--cond); letter-spacing: .04em; text-transform: uppercase; overflow-wrap: anywhere; }
+.vp-v { font-size: 13.5px; line-height: 1.35; }
+.vp-p { font: 600 15px/1 var(--cond); text-align: right; color: var(--quiet); }
+.vp-cities li.is-none .vp-v { color: var(--quiet); }
+.vp-src { margin: 0 0 6px; padding: 6px 10px; border-radius: 6px; background: var(--wash); font-size: 12px; line-height: 1.45; color: var(--quiet); }
+.vp-src a, .vp-src .vlink { font-size: 12px; }
+.vg-wait { margin: 8px 0 0; padding: 8px 0 0; list-style: none; border-top: 1px solid var(--rule); font-size: 12.5px; color: var(--quiet); }
+.vg-wait li { margin: 2px 0; }
+.vg-wait b { font: 700 14px/1.3 var(--cond); letter-spacing: .04em; text-transform: uppercase; color: var(--quiet); }
+
+/* About you: what the answer was given, said in one line, each changeable in place */
+.vabout { margin: 12px 0 0; padding: 4px 12px; border-radius: 10px; background: var(--wash); }
+.vab-sum { display: flex; flex-wrap: wrap; align-items: center; gap: 2px 14px; margin: 0; min-height: 44px; font-size: 13.5px; }
+.vab-sum .lab { margin: 0; }
+.vab-i { display: inline-flex; align-items: center; gap: 6px; }
+.vab-i.is-none { color: var(--quiet); }
+.vab-go { margin: 4px 0 4px auto; height: 32px; }
+.vtag { display: inline-flex; align-items: center; height: 20px; padding: 0 7px; border-radius: 999px; font: 600 11px/1 var(--cond); letter-spacing: .06em; text-transform: uppercase; white-space: nowrap; }
+.vtag.is-said { border: 1px solid var(--rule); color: var(--quiet); }
+.vtag.is-assumed { border: 1.5px dashed var(--quiet); color: var(--ink); }
+.vtag.is-set { border: 1.5px solid var(--human); color: var(--human-ink); }
+.vab-edit { padding: 4px 0 8px; border-top: 1px solid var(--rule); }
+.vab-row { display: grid; grid-template-columns: 10rem minmax(0, 1fr); align-items: center; gap: 2px 12px; padding: 6px 0; }
+.vab-row .lab { margin: 0; }
+.vab-row .hint { grid-column: 2; margin: 0; font-size: 12px; }
+.vab-c { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 8px; }
+.vab-c input, .vab-c select { height: 44px; min-width: 0; margin: 0; padding: 0 10px; border: 1.5px solid var(--rule); border-radius: 6px; background: var(--sheet); color: var(--ink); font: 500 14px var(--ui); }
+.vab-c input { flex: 0 1 12rem; }
+.vab-c input[type="number"] { flex-basis: 9rem; }
+.vab-c select { flex: 0 1 auto; max-width: 100%; }
+.vab-c input:focus, .vab-c select:focus { outline: none; border-color: var(--human); }
+.vab-c input:focus-visible, .vab-c select:focus-visible { outline: 2px solid var(--between); outline-offset: 1px; }
+.vab-edit > .hint { margin: 6px 0 0; font-size: 12px; }
+
+/* Where the weather counts come from, beside the range */
+.vnice-src { flex: 1 1 100%; font-size: 12px; color: var(--quiet); }
+
+/* The world: Borgo's other cities, quiet; the answer's cities carry the colour */
+.vmap .dot-other { fill: var(--quiet); opacity: .45; }
+
+.vkey { display: flex; flex-wrap: wrap; gap: 0 14px; margin: 8px 0 0; padding: 0; list-style: none; font-size: 13px; }
+.vkey-b, .vkey li > span { display: inline-flex; align-items: baseline; gap: 5px; min-height: 44px; padding: 0; border: 0; background: none; color: var(--ink); text-align: left; }
+.vkey-b:hover { text-decoration: underline; text-underline-offset: 3px; }
+.vkey b { font: 700 14px/1 var(--cond); color: var(--between-ink); }
+.vkey .quiet { font-size: 12px; }
+
+/* Who makes it */
+.vby { margin: 8px 0 0; text-align: right; }
+.vby .vlink { font: 600 12px/1 var(--cond); letter-spacing: .06em; text-transform: uppercase; color: var(--quiet); text-decoration: none; }
+.vby .vlink:hover { color: var(--ink); text-decoration: underline; }
+
 @media (max-width: 560px) {
   body { padding: 6px; }
   .vsheet { padding: 14px 14px 12px; }
@@ -245,5 +324,8 @@ input, select { caret-color: var(--human); accent-color: var(--human); }
   .vl-row.is-head > span:first-child { display: none; }
   .vl-row.is-head span:not(:first-child) { text-align: right; }
   .vlines { overflow-x: visible; }
+  .vab-row { grid-template-columns: minmax(0, 1fr); }
+  .vab-row .hint { grid-column: 1; }
+  .vp-fig { grid-template-columns: minmax(56px, 5.5rem) minmax(0, 1fr) 2.2rem; gap: 0 8px; }
 }
 @media (prefers-reduced-motion: reduce) { *, *::before, *::after { transition: none !important; animation: none !important; } }
