@@ -14,6 +14,8 @@ It runs in the browser at https://borgo.abcastor.com with no account, and what y
 
 **Status:** early. Any city can be fetched on demand; 57 have public pages, and 49 of those have an official rent. Take-home pay covers 26 countries (most of Europe, the United Kingdom, the United States with eight state modules and New York City, Canada, Australia, Singapore, Japan and the UAE), with 17 tax regimes for people moving in, their conditions and how long they last.
 
+**Not advice.** Borgo gives general information from public sources. It is not immigration, tax, legal or financial advice: check your own case with a qualified adviser or the official authority.
+
 ## In an AI assistant
 
 One address, nothing to install: **`https://borgo.abcastor.com/mcp`** (MCP over Streamable HTTP, no account).
@@ -23,36 +25,11 @@ claude mcp add --transport http borgo https://borgo.abcastor.com/mcp    # Claude
 codex mcp add borgo --url https://borgo.abcastor.com/mcp                # Codex
 ```
 
-In Claude (web or desktop) or ChatGPT, add a custom connector with that address. It answers for the 57 published cities. It keeps none of what you send; it counts calls per tool, nothing more.
+In Claude (web or desktop) or ChatGPT, add a custom connector with that address. It answers for the 57 published cities. It needs no account and keeps nothing about you, except figures you choose to send with `submit_figures`: those are kept without your name, published as open data, and removable with the code you are given ([privacy](https://borgo.abcastor.com/privacy/)). Apart from that it counts calls per tool, nothing more.
 
-To compare any other place, or to keep everything on your own machine, run the same server locally with [Node.js](https://nodejs.org/) 22.13 or newer:
+**Two tools write.** `submit_figures` sends figures the person gives (their rent, prices, take-home pay) to Borgo's open community data, only after they approve the exact draft. `remove_figures` deletes a submission with the removal code it returned. Every other tool only reads.
 
-**Claude Code**
-
-```sh
-claude mcp add borgo -- npx -y @abcastor/borgo mcp
-```
-
-**Claude Desktop, Cursor** and other JSON-configured clients:
-
-```json
-{
-  "mcpServers": {
-    "borgo": {
-      "command": "npx",
-      "args": ["-y", "@abcastor/borgo", "mcp"]
-    }
-  }
-}
-```
-
-**Codex**
-
-```sh
-codex mcp add borgo -- npx -y @abcastor/borgo mcp
-```
-
-[docs/agents.md](docs/agents.md) lists every tool and where each client keeps its configuration.
+[docs/agents.md](docs/agents.md) lists every tool and where each client keeps its configuration, and how to run the same server on your own machine.
 
 ## In the terminal
 
@@ -151,7 +128,7 @@ Numbeo, WeatherSpark, the EIU and similar closed sources are link-only: their te
 
 ## Figures people add
 
-Anyone can add what they pay and earn where they live, without an account: rent, six everyday prices, take-home pay by kind of work, and a 1 to 5 rating. Use the form on any city page or the MCP tool `submit_figures`. Nothing about the sender is kept, an automated review holds outliers, and what passes shows labelled as community beside the official figures, never in a score. Every entry is open data under CC BY 4.0 ([JSON](https://borgo.abcastor.com/api/community/dataset.json), [CSV](https://borgo.abcastor.com/api/community/dataset.csv)).
+Anyone can add what they pay and earn where they live, without an account: rent, six everyday prices, take-home pay by kind of work, and a 1 to 5 rating. Use the form on any city page or the MCP tool `submit_figures` (only after the sender approves the exact draft; `remove_figures` deletes an entry with its removal code). Nothing that names the sender is kept, an automated review holds outliers, and what passes shows labelled as community beside the official figures, never in a score. Every entry is open data under CC BY 4.0 ([JSON](https://borgo.abcastor.com/api/community/dataset.json), [CSV](https://borgo.abcastor.com/api/community/dataset.csv)).
 
 ## Contributing
 

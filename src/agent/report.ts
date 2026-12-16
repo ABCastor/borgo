@@ -402,8 +402,8 @@ export interface Suggested { id: string; name: string; country: string; score: n
 export const SUGGESTED = 3;
 
 /** suggest_cities' choice (core/suggest.ts) for the same profile: the published cities that fit these weights best. */
-function alsoFits(data: Dataset, profile: Profile): Suggested[] {
-  return suggestCities(data, profile).slice(0, SUGGESTED).map((x) => ({ id: x.id, name: x.name, country: x.country, score: round(x.score, 1), reasons: x.reasons.map((r) => ({ line: r.line, figure: r.figure })) }));
+function alsoFits(data: Dataset, profile: Profile, anywhere?: boolean): Suggested[] {
+  return suggestCities(data, profile, undefined, { anywhere }).slice(0, SUGGESTED).map((x) => ({ id: x.id, name: x.name, country: x.country, score: round(x.score, 1), reasons: x.reasons.map((r) => ({ line: r.line, figure: r.figure })) }));
 }
 
 /**
@@ -607,7 +607,7 @@ export function compare(input: Dataset, args: QueryArgs): CompareReport {
     ranking,
     cities,
     whatToAdd: add,
-    suggestions: alsoFits(data, profile),
+    suggestions: alsoFits(data, profile, args.suggestAnywhere),
     displayCurrency: profile.displayCurrency,
     profile,
   };

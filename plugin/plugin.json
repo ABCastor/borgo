@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "borgo",
-  "version": "0.6.2",
+  "version": "0.6.3",
   "description": "Compare cities to live in by what matters to you: take-home pay and money left after rent, nice days, safety and who may move there, each figure with its source.",
   "author": {
     "name": "Castor",
@@ -32,7 +32,7 @@
       "interface": {
         "displayName": "Borgo",
         "shortDescription": "Compare cities to live in",
-        "longDescription": "Borgo helps you decide where to live. Ask it to rank or compare cities and it answers with an interactive chart in the chat: change what is ranked, re-weight your priorities, set what a nice day means to you, open a city's figures or the world map, and open the same view on borgo.abcastor.com when you want to go further.\n\nIt covers take-home pay after tax and the money left after rent for a salary you give, rent, climate and nice days a year, air quality, safety, life expectancy, and whether you may live and work there with your passports. Every figure carries its source, period and licence. A missing figure is left out of a city's score, never counted as zero.\n\nWho it is for: anyone weighing a move, alone or as a household. Limits: Borgo gives information from public sources and models of tax, not financial, tax, legal or immigration advice; figures can be out of date, and coverage varies by city, which each answer states.\n\nBorgo is open source (code Apache 2.0, data CC BY 4.0). It needs no account and keeps nothing about you.",
+        "longDescription": "Borgo helps you decide where to live. Ask it to rank or compare cities and it answers with an interactive chart in the chat: change what is ranked, re-weight your priorities, set what a nice day means to you, open a city's figures or the world map, and open the same view on borgo.abcastor.com when you want to go further.\n\nIt covers take-home pay after tax and the money left after rent for a salary you give, rent, climate and nice days a year, air quality, safety, life expectancy, and whether you may live and work there with your passports. Every figure carries its source, period and licence. A missing figure is left out of a city's score, never counted as zero.\n\nWho it is for: anyone weighing a move, alone or as a household. Limits: Borgo gives general information from public sources and models of tax. It is not immigration, tax, legal or financial advice: check your own case with a qualified adviser or the official authority. Figures can be out of date, and coverage varies by city, which each answer states.\n\nTwo tools write: submit_figures sends figures you give (your rent, prices, take-home pay) to Borgo's open community data, only after you approve the exact draft, and remove_figures deletes a submission with the removal code it returned. Every other tool only reads.\n\nBorgo is open source (code Apache 2.0, data CC BY 4.0). It needs no account and keeps nothing about you, except figures you choose to send with submit_figures: those are kept without your name, published as open data, and removable with the code you are given.",
         "developerName": "Castor",
         "category": "Travel",
         "capabilities": [
@@ -109,7 +109,7 @@
         "demo_recording_url": "https://borgo.abcastor.com/review/walkthrough.mp4"
       },
       "publication": {
-        "release_notes": "Borgo 0.6.2: after a comparison, three more cities that fit what you value, each one tap to add; what an answer is missing is now an invitation saying what adding it shows (your salary, what you would keep in each city; your passports, where you can already live and work); the winter daylight line names how it is worked out; the view ends with Castor's signature; and the tools describe the questions they answer (where to live, which city suits me, salary after tax)."
+        "release_notes": "Borgo 0.6.3: the listing and the tools say Borgo is general information, not immigration, tax, legal or financial advice; submit_figures and remove_figures say they write and delete, and the privacy wording names the figures a person chooses to send; cities that also fit now come from the region of the cities compared and within the person's reach first (Lisbon, Torino and Berlin with no passports given suggest European cities, not San Francisco), anywhere when asked; the reply names them in one line and leaves the chart undrawn as a table."
       }
     }
   }

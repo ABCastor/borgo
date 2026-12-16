@@ -31,6 +31,8 @@ export interface QueryArgs {
   work?: string;
   /** Criterion id -> 0..100, applied on top of the preset. */
   weights?: Record<string, number>;
+  /** Suggest cities from anywhere, not first from the regions of the cities chosen (core/suggest.ts SuggestScope). */
+  suggestAnywhere?: boolean;
   /** Score only these criteria (ids): every other line gets weight 0. Each keeps its weight from `weights`, else 100. */
   only?: string[];
   /** One entry per person moving, you first: passports (ISO 3166 alpha-2) and, for anyone after you, their own pay. */

@@ -31,7 +31,8 @@ input, select { caret-color: var(--human); accent-color: var(--human); }
 .pill-btn, .ink-btn { display: inline-flex; align-items: center; justify-content: center; gap: 6px; white-space: nowrap; margin: 6px 0; text-decoration: none; }
 .ink-btn:hover { background: color-mix(in oklab, var(--ink) 80%, var(--sheet)); }
 .seg { margin: 6px 0; }
-.seg button { min-width: 44px; }
+/* 48, not 44: a 44px button beside another loses its edge pixel to the neighbour's target ("Air" beside "Feels like"). */
+.seg button { min-width: 48px; }
 .chip-x { width: 32px; height: 32px; border-radius: 999px; }
 .chip-x:hover { background: var(--wash); }
 .vlink { border: 0; background: none; padding: 0; color: var(--machine); text-decoration: underline; text-underline-offset: .18em; text-decoration-thickness: 1px; font-size: 13px; }

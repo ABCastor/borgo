@@ -159,8 +159,12 @@ export function summaryMarkdown(r: CompareSummary, why: Record<string, string[]>
   if (r.assumptions.length) out.push("### Assumed\n" + r.assumptions.map((x) => `- ${x}`).join("\n"));
   if (r.sources.length) out.push("### Sources\n" + r.sources.map((x) => `- [${x.name}](${x.url}), ${x.licence.split(/[;(]/)[0]!.trim()}`).join("\n"));
   out.push(`Dataset ${r.dataset.version}, exchange rates of ${r.dataset.fxDate}, engine ${r.dataset.engine}, report ${r.reportVersion}. Scores use the person's weights; no ranking is objective. Ask with detail "full" for every line, tax line and source.`);
+  out.push(CHART_SHOWN);
   return out.join("\n\n");
 }
+
+/** Where the host already draws the answer, the reply must not draw it again (Haiku redrew the table, 16 Dec 2026). */
+export const CHART_SHOWN = "Where the host shows Borgo's chart (MCP Apps), do not redraw it as a table: reply in a few sentences and name the cities that also fit in one line.";
 
 export function compareMarkdown(r: CompareReport): string {
   const cur = r.displayCurrency;

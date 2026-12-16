@@ -707,21 +707,21 @@ export function privacyPage(site: Site): Page {
     ["On your own computer", "The command-line tool and the local MCP server run on your machine and send nothing to us. They read public data files and, when asked, the same open-data services."],
     ["Sharing", "Borgo sells nothing and shares nothing about you. The only other parties are the host, below, and the open-data services your browser asks directly when you add a new place."],
     ["How long it is kept", "Daily tool counts are kept as totals. A figure you send stays until you remove it with its code, or until it is withdrawn in review. The network hash for limiting is deleted after a day. Nothing else is kept, so there is nothing else to delete."],
-    ["Hosting", "The site runs on Cloudflare, which handles every request to deliver it, under Cloudflare's own privacy policy."],
+    ["Hosting", "The site runs on Cloudflare, which handles every request to deliver it, under Cloudflare's own privacy policy. Cloudflare Web Analytics counts page visits for us without cookies."],
     ["Questions", "Ask on GitHub, where Borgo's code and data are public."],
   ];
   const body = html`<article class="doc static-doc">
     <h1>Privacy</h1>
-    <p class="lede">Borgo keeps nothing about you. It needs no account, and what you tell it stays in your browser.</p>
+    <p class="lede">Borgo keeps nothing about you unless you send a figure of your own (below). It needs no account, and what you tell it stays in your browser.</p>
     ${items.map(([h, p]) => html`<h2>${h}</h2><p>${h === "Questions" ? html`Ask on <a href="${REPO}/issues/new" rel="noopener">GitHub</a>, where Borgo's code and data are public.` : p}</p>`)}
   </article>`;
   return {
     path,
     title: `Privacy | ${site.name}`,
-    description: clip("Borgo keeps nothing about you: no account, no cookies, no advertising. Your choices stay in your browser; the assistant server stores only daily counts of tool calls."),
+    description: clip("No account, no cookies, no advertising. Your choices stay in your browser; the assistant server stores daily counts of tool calls, and only the figures you choose to send."),
     section: null,
     body,
-    markdown: ["# Privacy", "", "Borgo keeps nothing about you. It needs no account, and what you tell it stays in your browser.", "", ...items.flatMap(([h, p]) => [`## ${h}`, "", h === "Questions" ? `Ask on GitHub: ${REPO}/issues/new` : p, ""])].join("\n"),
+    markdown: ["# Privacy", "", "Borgo keeps nothing about you unless you send a figure of your own (below). It needs no account, and what you tell it stays in your browser.", "", ...items.flatMap(([h, p]) => [`## ${h}`, "", h === "Questions" ? `Ask on GitHub: ${REPO}/issues/new` : p, ""])].join("\n"),
     jsonld: [{ "@context": "https://schema.org", "@type": "WebPage", "@id": abs(site, path), url: abs(site, path), name: "Privacy", isPartOf: { "@id": `${site.origin}/#website` } }],
   };
 }
