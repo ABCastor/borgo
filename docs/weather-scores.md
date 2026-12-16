@@ -44,7 +44,7 @@ Each is a count of days, per month and per year, computed from hourly ERA5 at th
 
 Why these and not others: together they say something about every season (nice and grey days, snow), summer heat by day and night (heat-stress days, hot nights), humidity (muggy days) and wind, and two activities people move cities for (beach, running and cycling). Each reads as one sentence; no two count nearly the same thing (beach days are nice days' hot, sunny subset, which is why they are opt-in).
 
-**Overlap to know about.** Nice days include a rain test, so they partly overlap "Dry days" (weight 3) and "Sunshine" (weight 4). Kept: dry days count rain only, sunshine is measured at stations, and nice days are the combination people actually feel.
+**Overlap to know about.** Nice days include a rain test, so they partly overlap "Wet days" (weight 3) and "Sunshine" (weight 4). Kept: dry days count rain only, sunshine is measured at stations, and nice days are the combination people actually feel.
 
 ## 4. Choices
 

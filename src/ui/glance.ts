@@ -15,7 +15,7 @@ const SHORT: Record<string, string> = {
   nice_days: "Nice days",
   winter_light: "Winter daylight",
   sunshine: "Sunshine",
-  dry_days: "Dry days",
+  dry_days: "Wet days",
   clean_air: "Clean air",
   safety: "Safety",
   long_life: "Long lives",

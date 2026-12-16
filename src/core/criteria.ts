@@ -469,7 +469,7 @@ export const CRITERIA: Criterion[] = [
   {
     id: "dry_days",
     metric: "wet_days",
-    label: "Dry days",
+    label: "Wet days",
     question: "How many days a year does it rain?",
     category: "climate",
     scale: () => [180, 40],
