@@ -700,7 +700,7 @@ export function sourcesPage(site: Site, data: Dataset, all: CityFacts[]): Page {
 export function privacyPage(site: Site): Page {
   const path = "/privacy/";
   const items: [string, string][] = [
-    ["No accounts, no tracking", "Borgo has no sign-in, sets no cookies and runs no analytics or advertising scripts. It does not keep request logs."],
+    ["No accounts, no cookies", "Borgo has no sign-in, sets no cookies and shows no advertising. It does not keep request logs."],
     ["The website", "Your cities, priorities, pay and household are worked out in your browser and kept in its local storage, on your device. They are never sent to us. A share link carries your choices after the # sign, a part of the address browsers do not send to any server. Adding a place Borgo does not hold asks open-data services (such as Open-Meteo and the World Bank) for its figures straight from your browser, sending the place's name or coordinates."],
     ["Assistants (the MCP server)", "When an assistant such as Claude or ChatGPT uses Borgo at borgo.abcastor.com/mcp, what it sends (city names, and pay or household if you gave them) is used to work out that one answer and is not stored. Borgo counts, per day, how many times each tool was called and whether it failed; nothing else about the call is written. Your network address is used only to limit how many requests arrive in a minute, and is not stored."],
     ["Figures you send", "If you send a figure of your own (a rent, a price), Borgo keeps the place, the figure, the amount, its currency, the day, how it was sent and a hash of a removal code that lets you delete it. To limit sending, it keeps that day's salted hash of your network address, deleted after a day. Sent figures are published as open data under CC BY 4.0."],
@@ -718,7 +718,7 @@ export function privacyPage(site: Site): Page {
   return {
     path,
     title: `Privacy | ${site.name}`,
-    description: clip("Borgo keeps nothing about you: no account, no cookies, no analytics. Your choices stay in your browser; the assistant server stores only daily counts of tool calls."),
+    description: clip("Borgo keeps nothing about you: no account, no cookies, no advertising. Your choices stay in your browser; the assistant server stores only daily counts of tool calls."),
     section: null,
     body,
     markdown: ["# Privacy", "", "Borgo keeps nothing about you. It needs no account, and what you tell it stays in your browser.", "", ...items.flatMap(([h, p]) => [`## ${h}`, "", h === "Questions" ? `Ask on GitHub: ${REPO}/issues/new` : p, ""])].join("\n"),
