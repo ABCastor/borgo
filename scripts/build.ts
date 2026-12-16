@@ -17,6 +17,7 @@ import { prerender, type PageDates } from "./prerender.ts";
 import { MARK } from "../src/ui/brand/index.ts";
 import { faviconSvg } from "../src/ui/brand/marks.ts";
 import { productHeader, serveDir } from "./site.ts";
+import { addBeacon } from "./beacon.ts";
 
 const DIST = join(ROOT, "dist");
 const serve = process.argv.includes("--serve");
@@ -74,7 +75,9 @@ const changed = Object.entries(manifest.dates).filter(([p, d]) => (JSON.parse(be
 if (after !== before) await writeFile(DATES, after);
 // The app page with each region's first screen in it, and the data split per city that the app reads.
 await writeFirstPages(DIST, published, data);
-console.log(`built dist/: the app, ${manifest.pages.length} pages, ${manifest.files.length} files; ${changed} pages changed since the last recorded build`);
+// Last of all, so every page (the app page, its regional copies, the 404) carries the analytics beacon and none is missed.
+const beaconed = await addBeacon(DIST);
+console.log(`built dist/: the app, ${manifest.pages.length} pages, ${manifest.files.length} files, the analytics beacon in ${beaconed}; ${changed} pages changed since the last recorded build`);
 
 if (serve) {
   const port = Number(process.env.PORT ?? 8794);
