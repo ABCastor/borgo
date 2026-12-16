@@ -29,7 +29,7 @@ import { AREAS, BEDROOMS, OCCUPATIONS, PRICES, type Submission } from "../commun
 export const APP_CALLABLE = ["model", "app"] as const;
 
 /** The version both servers report; package.json and server.json carry the same (test/mcp-remote.test.ts checks). */
-export const SERVER_VERSION = "0.6.3";
+export const SERVER_VERSION = "0.6.4";
 /**
  * Every tool's human name also sits in its annotations (annotations.title), where app directories read it; the
  * registered title stays the source, so the two never differ. Call once on a new server, before registering tools.
@@ -150,7 +150,7 @@ const compareInput = {
     .optional()
     .describe(`The person's kind of work, when known (one inferred rather than said is listed in \`assumed\`): ${WORK_KINDS.map((k) => `${k.id} (${k.label})`).join(", ")}. Adds what people in that work earn there and how many jobs its field holds to Work and ambition, and shares the group's weight by the kind's recipe (founder: young companies, developers, graduates); each city then says why in plain sentences (work). Leave out for the same Work and ambition as everyone`),
   weights: z.record(z.string(), z.number().min(0).max(100)).optional().describe(`Weight 0-100 per criterion, on top of the preset. Criteria: ${criteriaIds}`),
-  suggestAnywhere: z.boolean().optional().describe("true only when the person asked for places anywhere in the world: suggestions then come from every region. Default: near the cities chosen first (same region, and where the person can live: already allowed, a straightforward route, or, with no passports given, the same free-movement area as a chosen city)"),
+  suggestAnywhere: z.boolean().optional().describe("true: suggestions come from every region, for a person who wants places anywhere in the world. Default: near the cities chosen first (same region, and where the person can live: already allowed, a straightforward route, or, with no passports given, the same free-movement area as a chosen city)"),
   only: z.array(z.string()).optional().describe('Score only these criteria; every other line gets weight 0 (each listed one keeps its `weights` value, else 100). For a one-line question: only ["nice_days"] with comfort {min:20,max:28}'),
   detail: z.enum(["summary", "full"]).optional().describe('"summary" (default): verdict, ranking, weighted lines with citations, money in brief, who can move there, notes, required unknowns and next inputs. "full": every line, tax line and source, for programs'),
   limit: z.number().int().min(1).max(500).optional().describe("How many ranked cities to describe in the summary (default 10); the ranking counts the rest"),
@@ -583,7 +583,7 @@ export function registerShared(server: McpServer, data: Dataset, opts: SharedOpt
     "remove_figures",
     {
       title: "Take back a submission",
-      description: "This tool deletes data: it removes a submission the person sent with submit_figures, given the removal code it returned to them. Call it only when the person asks to take their figures back.",
+      description: "This tool deletes data: it removes a submission the person sent with submit_figures, given the removal code it returned to them.",
       inputSchema: { code: z.string().describe("The 20-character removal code") },
       outputSchema: looseOutput,
       annotations: { readOnlyHint: false, destructiveHint: true, idempotentHint: true, openWorldHint: true },

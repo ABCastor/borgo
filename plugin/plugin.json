@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "borgo",
-  "version": "0.6.3",
+  "version": "0.6.4",
   "description": "Compare cities to live in by what matters to you: take-home pay and money left after rent, nice days, safety and who may move there, each figure with its source.",
   "author": {
     "name": "Castor",
@@ -109,7 +109,7 @@
         "demo_recording_url": "https://borgo.abcastor.com/review/walkthrough.mp4"
       },
       "publication": {
-        "release_notes": "Borgo 0.6.3: the listing and the tools say Borgo is general information, not immigration, tax, legal or financial advice; submit_figures and remove_figures say they write and delete, and the privacy wording names the figures a person chooses to send; cities that also fit now come from the region of the cities compared and within the person's reach first (Lisbon, Torino and Berlin with no passports given suggest European cities, not San Francisco), anywhere when asked; the reply names them in one line and leaves the chart undrawn as a table."
+        "release_notes": "Borgo 0.6.4 (0.6.3 and a wording fix): the listing and the tools say Borgo is general information, not immigration, tax, legal or financial advice; submit_figures and remove_figures say they write and delete, and the privacy wording names the figures a person chooses to send; cities that also fit now come from the region of the cities compared and within the person's reach first (Lisbon, Torino and Berlin with no passports given suggest European cities, not San Francisco), anywhere when asked; the reply names them in one line and leaves the chart undrawn as a table."
       }
     }
   }
