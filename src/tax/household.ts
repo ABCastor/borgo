@@ -12,6 +12,8 @@ export interface EarnerInput {
   gross: number;
   tweak?: TaxTweak;
   age?: number;
+  /** This earner's citizenships, for the rules that depend on nationality (the Gulf states' pension schemes). */
+  citizenships?: Iso2[];
   /** This earner's own children: payroll rules for parents read them (both parents count). */
   children?: number[];
   /** Whether this earner claims the child credits (default true); in a household one person claims a child. */
@@ -87,7 +89,7 @@ export function earnerTax(model: TaxModel, where: { region?: string; city?: stri
   const contribution = contributionOf(e);
   const { deducted, credit, rule } = pensionRelief(model.country, contribution, e.gross, e.age, { foreigner: !!e.tweak?.noSocialContributions });
   const tweak = deducted > 0 ? { ...(e.tweak ?? {}), pretaxDeduction: deducted } : e.tweak;
-  const r = model.compute({ gross: e.gross, region: where.region, city: where.city, tweak, age: e.age, children: e.children, claimsChildren: e.claimsChildren, claimedChildren: e.claimedChildren });
+  const r = model.compute({ gross: e.gross, region: where.region, city: where.city, tweak, age: e.age, citizenships: e.citizenships, children: e.children, claimsChildren: e.claimsChildren, claimedChildren: e.claimedChildren });
   const lines = withPensionCredit([...r.lines], credit, rule);
   const caveats = [...r.caveats];
   if (contribution > 0 && rule?.source && !r.sources.some((s) => s.url === rule.source!.url)) r.sources = [...r.sources, rule.source];

@@ -2,7 +2,10 @@ import { completenessOf, finish, incomeTax, progressive, tweakCaveats, type Band
 
 // Brazil, employee under the CLT, 2026. Federal income tax (IRRF) under the monthly table in force from January 2026
 // and the reduction of Lei 15.270/2025, and the employee's INSS contribution. Pay is worked out monthly (a twelfth of
-// the annual figure) because every table is monthly.
+// the annual pay) because every table is monthly. Annual pay is taken as thirteen equal payments: twelve monthly salaries and
+// the 13th salary, which the INSS table (note 3) and Lei 15.270/2025 (art. 3-A, §3) both work out on its own, with the same
+// contribution table and the same monthly withholding table and reduction.
+const PAYMENTS = 13;
 
 /** INSS employee rates by slice of the monthly salary of contribution, 2026 (Portaria Interministerial MPS/MF 13/2026). */
 export const INSS_BANDS: Bands = [
@@ -41,30 +44,30 @@ export const brazil: TaxModel = {
   country: "BR",
   year: 2026,
   currency: "BRL",
-  scope: "Employee under the CLT, 2026: federal income tax withheld monthly (IRRF) under the 2026 table with the income-tax reduction for pay up to R$ 7,350 a month, and the employee's INSS contribution up to the ceiling.",
+  scope: "Employee under the CLT, 2026: federal income tax withheld (IRRF) under the 2026 table with the income-tax reduction for pay up to R$ 7,350 a payment, and the employee's INSS contribution up to the ceiling, on twelve monthly salaries and a 13th salary worked out separately.",
   sources: [
     { label: "Receita Federal: 2026 income tax tables, including the Lei 15.270/2025 reduction", url: "https://www.gov.br/receitafederal/pt-br/assuntos/meu-imposto-de-renda/tabelas/2026" },
     { label: "Receita Federal: worked examples of the Lei 15.270/2025 reduction", url: "https://www.gov.br/receitafederal/pt-br/assuntos/meu-imposto-de-renda/tabelas/exemplos-de-aplicacao-da-lei-15-270-2025" },
     { label: "INSS: monthly contribution table for employees, 2026", url: "https://www.gov.br/inss/pt-br/direitos-e-deveres/inscricao-e-contribuicao/tabela-de-contribuicao-mensal" },
   ],
   caveats: [
-    "Annual pay is split into twelve equal months: the 13th salary and the extra third of holiday pay are not modelled separately, and their different withholding is not applied.",
+    "Annual pay is taken as thirteen equal payments: twelve monthly salaries and the 13th salary, each worked out on its own with the INSS table and the IRRF table and reduction (INSS note 3; Lei 15.270/2025, art. 3-A, §3). A package that pays the 13th or bonuses unevenly, or that adds the holiday third, would be taxed differently.",
     "The yearly minimum tax on very high incomes (Lei 15.270/2025, from R$ 600,000 a year) and dividend withholding are not modelled.",
-    "Only the INSS contribution is deducted (or the simplified discount of R$ 607.20 a month where larger); dependants, private pension and other deductions are not in the figure. FGTS is paid by the employer.",
+    "Only the INSS contribution is deducted (or the simplified discount of R$ 607.20 a payment where larger); dependants, private pension and other deductions are not in the figure. FGTS is paid by the employer.",
   ],
   compute(input: TaxInput) {
     const g = input.gross;
-    const m = g / 12;
-    const inss = inssMonthly(m);
+    const salary = g / PAYMENTS;
+    const inss = inssMonthly(salary);
     return finish(
       this,
       g,
       [
-        { label: "Income tax (IRRF)", amount: incomeTax(g, input.tweak, (t) => 12 * irrfMonthly(t / 12, inss)) },
-        { label: "INSS", amount: 12 * inss },
+        { label: "Income tax (IRRF, salary and 13th salary)", amount: incomeTax(g, input.tweak, (t) => PAYMENTS * irrfMonthly(t / PAYMENTS, inss)) },
+        { label: "INSS", amount: PAYMENTS * inss },
       ],
       tweakCaveats(input.tweak),
-      completenessOf([], ["The 13th salary and holiday pay are spread over twelve months; the minimum tax on incomes above R$ 600,000 a year is not applied."]),
+      completenessOf([], ["Annual pay is taken as thirteen equal payments (twelve salaries and the 13th); unequal payments, the holiday third and annual-return adjustments are not modelled, and the minimum tax on incomes above R$ 600,000 a year is not applied."]),
     );
   },
 };

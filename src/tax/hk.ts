@@ -38,6 +38,8 @@ export const hongKong: TaxModel = {
   sources: [
     { label: "IRD: allowances, deductions and tax rate table (PAM 61, August 2026)", url: "https://www.ird.gov.hk/eng/pdf/pam61e.pdf" },
     { label: "IRD: a guide to Salaries Tax", url: "https://www.ird.gov.hk/eng/pdf/pam39e.pdf" },
+    { label: "IRD: salaries tax calculator, 2026/27", url: "https://www.ird.gov.hk/eng/ese/st_comp_2026_27/stc.htm" },
+    { label: "IRD: worked examples for 2026/27 (example 1: tax of HKD 21,950 on HKD 380,000 before the allowance)", url: "https://www.ird.gov.hk/eng/pdf/2026/example2627.pdf" },
     { label: "MPFA: mandatory contributions for employees", url: "https://www.mpfa.org.hk/en/mpf-system/mandatory-contributions/employees" },
   ],
   caveats: [

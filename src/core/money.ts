@@ -225,6 +225,7 @@ function income(data: Dataset, profile: Profile, city: City, local: string, over
           gross: p.gross,
           tweak: tweaks[p.pos],
           age: p.age,
+          citizenships: profile.household[p.index]?.citizenships,
           children: parent(p) ? profile.children : undefined,
           claimedChildren: parent(p) ? (claims.get(p.pos) ?? []) : undefined,
           pension: p.pay.pension,

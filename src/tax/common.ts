@@ -7,6 +7,8 @@ export interface TaxInput {
   tweak?: TaxTweak;
   /** The earner's age, for the rules that depend on it; a model states what it assumes without it. */
   age?: number;
+  /** The earner's citizenships (ISO 3166-1 alpha-2), for the rules that depend on nationality; none known means a model states what it assumes. */
+  citizenships?: Iso2[];
   /** Ages of this earner's own children, for payroll rules that depend on being a parent (both parents count). */
   children?: number[];
   /**

@@ -32,3 +32,18 @@ test("Turkey: SGK premiums stop at the monthly ceiling of TRY 297,270", () => {
   near(line(r, "SGK"), 297_270 * 12 * 0.15, 0.01);
   assert.ok(r.net > 0 && r.net < r.gross);
 });
+
+// Reviewer's cases (17 Dec 2026): the Ministry of Labour's 2026 minimum-wage payslip and the published cumulative tariff.
+test("Turkey: the minimum-wage exemption is TRY 57,881.20 a year, from the tariff and not from the 57,881.23 of an earlier comment", () => {
+  // 12 × 33,030 gross less the employee's 15% is 336,906: 28,500 + 20% of 146,906.
+  near(progressive(396_360 * 0.85, WAGE_RATES), 57_881.2, 0.005);
+  near(turkey.compute({ gross: 396_360 }).net / 12, 28_075.5, 0.005); // the payslip's net
+});
+
+test("Turkey: net a month at TRY 396,360, 1,200,000 and 4,200,000 matches the reviewer's tariff-based references", () => {
+  near(turkey.compute({ gross: 396_360 }).net / 12, 28_075.5, 0.01);
+  near(turkey.compute({ gross: 1_200_000 }).net / 12, 69_490.13, 0.01);
+  near(turkey.compute({ gross: 4_200_000 }).net / 12, 214_058.81, 0.01);
+  // The 4,200,000 case sits on the SGK ceiling: the premium is 15% of 297,270 = 44,590.50 a month at most.
+  near(line(turkey.compute({ gross: 4_200_000 }), "SGK") / 12, 44_590.5, 0.01); // 350,000 a month of pay, premium on 297,270
+});

@@ -25,6 +25,7 @@ export const southAfrica: TaxModel = {
   sources: [
     { label: "SARS: rates of tax for individuals, 2027 tax year, rebates and thresholds", url: "https://www.sars.gov.za/tax-rates/income-tax/rates-of-tax-for-individuals/" },
     { label: "SARS: Unemployment Insurance Fund contribution and ceiling", url: "https://www.sars.gov.za/types-of-tax/unemployment-insurance-fund/" },
+    { label: "SARS: monthly PAYE deduction tables for the 2027 tax year (tax of R329, R4,682 and R6,973 on monthly pay of R10,080, R30,003 and R37,704)", url: "https://www.sars.gov.za/wp-content/uploads/Docs/PAYE/Tables/tables2026/PAYE-GEN-01-G01-A03-Monthly-Tax-Deduction-Tables-2027-External-Annexure.pdf" },
   ],
   caveats: [
     "No retirement-fund, medical-scheme or other deductions, no medical tax credit: the figure is tax on the whole salary with the primary rebate only.",

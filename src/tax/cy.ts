@@ -21,7 +21,9 @@ export const cyprus: TaxModel = {
   currency: "EUR",
   scope: "Resident employee, 2026: income tax on the reformed five bands (nothing up to EUR 22,000), with the employee's Social Insurance and GESY health contributions, both deductible.",
   sources: [
-    { label: "Tax Department: FAQs on the 2026 tax reform (bands and deductions)", url: "https://www.gov.cy/media/sites/167/2026/05/FAQs-110526.pdf" },
+    { label: "Tax Department: form TD59A, 2026 income tax bands (tax-free to EUR 22,000, then 20, 25, 30 and 35%)", url: "https://www.gov.cy/media/sites/167/2026/01/TD59A-_-2026_English.pdf" },
+    { label: "Ministry of Finance: 2026 income tax calculator (bands, deduction of social insurance and GESY, GESY 2.65% up to EUR 180,000)", url: "https://taxtools.mof.gov.cy/IncomeTaxCalculator" },
+    { label: "Social Insurance Services: employee contribution rate of 8.8% from 1 January 2024", url: "https://www.gov.cy/ergasia-kai-koinonikes-asfaliseis/eisfores-koinonikon-asfaliseon-apo-tin-1i-ianouariou-2024" },
     { label: "Social Insurance Services: maximum insurable earnings for 2026", url: "https://sisweb.mlsi.gov.cy/anotato2025" },
     { label: "EURES Cyprus: employee contributions of 8.8% (Social Insurance) and 2.65% (GESY)", url: "https://eures.europa.eu/living-and-working/living-and-working-conditions-europe/living-and-working-conditions-cyprus_en" },
   ],
