@@ -81,6 +81,86 @@
         "retrieved": "2026-11-15",
         "note": "Málaga municipality, median rent of flats let as a main home in 2024, every lease declared in income tax returns (25741 flats): 9.55 €/m² × 90 m² (SERPAVI, edition 2026-03-09)"
       }
+    ],
+    "seville-es": [
+      {
+        "metric": "rent_1bed",
+        "value": 459,
+        "period": "2024",
+        "level": "city",
+        "source": "es-serpavi",
+        "retrieved": "2026-12-16",
+        "note": "Seville municipality, median rent of flats let as a main home in 2024, every lease declared in income tax returns (34668 flats): 9.17 €/m² × 50 m² (SERPAVI, edition 2026-03-09)"
+      },
+      {
+        "metric": "rent_3bed",
+        "value": 826,
+        "period": "2024",
+        "level": "city",
+        "source": "es-serpavi",
+        "retrieved": "2026-12-16",
+        "note": "Seville municipality, median rent of flats let as a main home in 2024, every lease declared in income tax returns (34668 flats): 9.17 €/m² × 90 m² (SERPAVI, edition 2026-03-09)"
+      }
+    ],
+    "bilbao-es": [
+      {
+        "metric": "rent_1bed",
+        "value": 576,
+        "period": "2024",
+        "level": "city",
+        "source": "es-serpavi",
+        "retrieved": "2026-12-16",
+        "note": "Bilbao municipality, median rent of flats let as a main home in 2024, every lease declared in income tax returns (13729 flats): 11.51 €/m² × 50 m² (SERPAVI, edition 2026-03-09)"
+      },
+      {
+        "metric": "rent_3bed",
+        "value": 1036,
+        "period": "2024",
+        "level": "city",
+        "source": "es-serpavi",
+        "retrieved": "2026-12-16",
+        "note": "Bilbao municipality, median rent of flats let as a main home in 2024, every lease declared in income tax returns (13729 flats): 11.51 €/m² × 90 m² (SERPAVI, edition 2026-03-09)"
+      }
+    ],
+    "palma-es": [
+      {
+        "metric": "rent_1bed",
+        "value": 492,
+        "period": "2024",
+        "level": "city",
+        "source": "es-serpavi",
+        "retrieved": "2026-12-16",
+        "note": "Palma municipality, median rent of flats let as a main home in 2024, every lease declared in income tax returns (31529 flats): 9.84 €/m² × 50 m² (SERPAVI, edition 2026-03-09)"
+      },
+      {
+        "metric": "rent_3bed",
+        "value": 885,
+        "period": "2024",
+        "level": "city",
+        "source": "es-serpavi",
+        "retrieved": "2026-12-16",
+        "note": "Palma municipality, median rent of flats let as a main home in 2024, every lease declared in income tax returns (31529 flats): 9.84 €/m² × 90 m² (SERPAVI, edition 2026-03-09)"
+      }
+    ],
+    "las-palmas-es": [
+      {
+        "metric": "rent_1bed",
+        "value": 405,
+        "period": "2024",
+        "level": "city",
+        "source": "es-serpavi",
+        "retrieved": "2026-12-16",
+        "note": "Las Palmas de Gran Canaria municipality, median rent of flats let as a main home in 2024, every lease declared in income tax returns (21347 flats): 8.10 €/m² × 50 m² (SERPAVI, edition 2026-03-09)"
+      },
+      {
+        "metric": "rent_3bed",
+        "value": 729,
+        "period": "2024",
+        "level": "city",
+        "source": "es-serpavi",
+        "retrieved": "2026-12-16",
+        "note": "Las Palmas de Gran Canaria municipality, median rent of flats let as a main home in 2024, every lease declared in income tax returns (21347 flats): 8.10 €/m² × 90 m² (SERPAVI, edition 2026-03-09)"
+      }
     ]
   }
 }

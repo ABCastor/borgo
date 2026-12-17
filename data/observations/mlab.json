@@ -618,6 +618,1151 @@
         "retrieved": "2026-10-27",
         "note": "median of daily median NDT download speeds, 336 days, 82,097 tests (Dubai, AE-DU)"
       }
+    ],
+    "reykjavik-is": [
+      {
+        "metric": "download_mbps",
+        "value": 77.7,
+        "period": "2023",
+        "level": "city",
+        "source": "mlab",
+        "retrieved": "2026-12-16",
+        "note": "median of daily median NDT download speeds, 336 days, 7,500 tests (Reykjavik, IS-1)"
+      }
+    ],
+    "riga-lv": [
+      {
+        "metric": "download_mbps",
+        "value": 32.9,
+        "period": "2023",
+        "level": "city",
+        "source": "mlab",
+        "retrieved": "2026-12-16",
+        "note": "median of daily median NDT download speeds, 336 days, 13,832 tests (Riga, LV-RIX)"
+      }
+    ],
+    "vilnius-lt": [
+      {
+        "metric": "download_mbps",
+        "value": 48.8,
+        "period": "2023",
+        "level": "city",
+        "source": "mlab",
+        "retrieved": "2026-12-16",
+        "note": "median of daily median NDT download speeds, 336 days, 14,920 tests (Vilnius, LT-VL)"
+      }
+    ],
+    "ljubljana-si": [
+      {
+        "metric": "download_mbps",
+        "value": 57.9,
+        "period": "2023",
+        "level": "city",
+        "source": "mlab",
+        "retrieved": "2026-12-16",
+        "note": "median of daily median NDT download speeds, 334 days, 12,257 tests (Ljubljana, SI-061)"
+      }
+    ],
+    "zagreb-hr": [
+      {
+        "metric": "download_mbps",
+        "value": 39.3,
+        "period": "2023",
+        "level": "city",
+        "source": "mlab",
+        "retrieved": "2026-12-16",
+        "note": "median of daily median NDT download speeds, 336 days, 31,495 tests (Zagreb, HR-21)"
+      }
+    ],
+    "bratislava-sk": [
+      {
+        "metric": "download_mbps",
+        "value": 51.5,
+        "period": "2023",
+        "level": "city",
+        "source": "mlab",
+        "retrieved": "2026-12-16",
+        "note": "median of daily median NDT download speeds, 334 days, 17,354 tests (Bratislava, SK-BL)"
+      }
+    ],
+    "bucharest-ro": [
+      {
+        "metric": "download_mbps",
+        "value": 66.5,
+        "period": "2023",
+        "level": "city",
+        "source": "mlab",
+        "retrieved": "2026-12-16",
+        "note": "median of daily median NDT download speeds, 336 days, 39,798 tests (Bucharest, RO-B)"
+      }
+    ],
+    "luxembourg-lu": [
+      {
+        "metric": "download_mbps",
+        "value": 31.1,
+        "period": "2023",
+        "level": "city",
+        "source": "mlab",
+        "retrieved": "2026-12-16",
+        "note": "median of daily median NDT download speeds, 336 days, 17,486 tests (Luxembourg, LU-LU)"
+      }
+    ],
+    "nicosia-cy": [
+      {
+        "metric": "download_mbps",
+        "value": 13.9,
+        "period": "2023",
+        "level": "city",
+        "source": "mlab",
+        "retrieved": "2026-12-16",
+        "note": "median of daily median NDT download speeds, 336 days, 136,713 tests (Nicosia, CY-01)"
+      }
+    ],
+    "istanbul-tr": [
+      {
+        "metric": "download_mbps",
+        "value": 15.5,
+        "period": "2023",
+        "level": "city",
+        "source": "mlab",
+        "retrieved": "2026-12-16",
+        "note": "median of daily median NDT download speeds, 336 days, 142,933 tests (Istanbul, TR-34)"
+      }
+    ],
+    "sofia-bg": [
+      {
+        "metric": "download_mbps",
+        "value": 47.8,
+        "period": "2023",
+        "level": "city",
+        "source": "mlab",
+        "retrieved": "2026-12-16",
+        "note": "median of daily median NDT download speeds, 336 days, 57,472 tests (Sofia, BG-22)"
+      }
+    ],
+    "washington-us": [
+      {
+        "metric": "download_mbps",
+        "value": 55.3,
+        "period": "2023",
+        "level": "city",
+        "source": "mlab",
+        "retrieved": "2026-12-16",
+        "note": "median of daily median NDT download speeds, 336 days, 615,554 tests (Washington, US-DC)"
+      }
+    ],
+    "philadelphia-us": [
+      {
+        "metric": "download_mbps",
+        "value": 54.9,
+        "period": "2023",
+        "level": "city",
+        "source": "mlab",
+        "retrieved": "2026-12-16",
+        "note": "median of daily median NDT download speeds, 336 days, 843,164 tests (Philadelphia, US-PA)"
+      }
+    ],
+    "atlanta-us": [
+      {
+        "metric": "download_mbps",
+        "value": 51.2,
+        "period": "2023",
+        "level": "city",
+        "source": "mlab",
+        "retrieved": "2026-12-16",
+        "note": "median of daily median NDT download speeds, 336 days, 1,481,355 tests (Atlanta, US-GA)"
+      }
+    ],
+    "dallas-us": [
+      {
+        "metric": "download_mbps",
+        "value": 49.8,
+        "period": "2023",
+        "level": "city",
+        "source": "mlab",
+        "retrieved": "2026-12-16",
+        "note": "median of daily median NDT download speeds, 336 days, 1,736,218 tests (Dallas, US-TX)"
+      }
+    ],
+    "houston-us": [
+      {
+        "metric": "download_mbps",
+        "value": 67.5,
+        "period": "2023",
+        "level": "city",
+        "source": "mlab",
+        "retrieved": "2026-12-16",
+        "note": "median of daily median NDT download speeds, 337 days, 1,487,501 tests (Houston, US-TX)"
+      }
+    ],
+    "san-diego-us": [
+      {
+        "metric": "download_mbps",
+        "value": 91.1,
+        "period": "2023",
+        "level": "city",
+        "source": "mlab",
+        "retrieved": "2026-12-16",
+        "note": "median of daily median NDT download speeds, 336 days, 745,249 tests (San Diego, US-CA)"
+      }
+    ],
+    "san-jose-us": [
+      {
+        "metric": "download_mbps",
+        "value": 86,
+        "period": "2023",
+        "level": "city",
+        "source": "mlab",
+        "retrieved": "2026-12-16",
+        "note": "median of daily median NDT download speeds, 337 days, 808,483 tests (San Jose, US-CA)"
+      }
+    ],
+    "portland-us": [
+      {
+        "metric": "download_mbps",
+        "value": 68.3,
+        "period": "2023",
+        "level": "city",
+        "source": "mlab",
+        "retrieved": "2026-12-16",
+        "note": "median of daily median NDT download speeds, 337 days, 700,552 tests (Portland, US-OR)"
+      }
+    ],
+    "phoenix-us": [
+      {
+        "metric": "download_mbps",
+        "value": 57.3,
+        "period": "2023",
+        "level": "city",
+        "source": "mlab",
+        "retrieved": "2026-12-16",
+        "note": "median of daily median NDT download speeds, 336 days, 1,168,366 tests (Phoenix, US-AZ)"
+      }
+    ],
+    "nashville-us": [
+      {
+        "metric": "download_mbps",
+        "value": 65.3,
+        "period": "2023",
+        "level": "city",
+        "source": "mlab",
+        "retrieved": "2026-12-16",
+        "note": "median of daily median NDT download speeds, 336 days, 349,645 tests (Nashville, US-TN)"
+      }
+    ],
+    "minneapolis-us": [
+      {
+        "metric": "download_mbps",
+        "value": 62.7,
+        "period": "2023",
+        "level": "city",
+        "source": "mlab",
+        "retrieved": "2026-12-16",
+        "note": "median of daily median NDT download speeds, 336 days, 764,986 tests (Minneapolis, US-MN)"
+      }
+    ],
+    "salt-lake-city-us": [
+      {
+        "metric": "download_mbps",
+        "value": 78.7,
+        "period": "2023",
+        "level": "city",
+        "source": "mlab",
+        "retrieved": "2026-12-16",
+        "note": "median of daily median NDT download speeds, 337 days, 435,250 tests (Salt Lake City, US-UT)"
+      }
+    ],
+    "raleigh-us": [
+      {
+        "metric": "download_mbps",
+        "value": 110.5,
+        "period": "2023",
+        "level": "city",
+        "source": "mlab",
+        "retrieved": "2026-12-16",
+        "note": "median of daily median NDT download speeds, 336 days, 212,060 tests (Raleigh, US-NC)"
+      }
+    ],
+    "honolulu-us": [
+      {
+        "metric": "download_mbps",
+        "value": 66.1,
+        "period": "2023",
+        "level": "city",
+        "source": "mlab",
+        "retrieved": "2026-12-16",
+        "note": "median of daily median NDT download speeds, 336 days, 167,556 tests (Honolulu, US-HI)"
+      }
+    ],
+    "ottawa-ca": [
+      {
+        "metric": "download_mbps",
+        "value": 78.7,
+        "period": "2023",
+        "level": "city",
+        "source": "mlab",
+        "retrieved": "2026-12-16",
+        "note": "median of daily median NDT download speeds, 336 days, 347,346 tests (Ottawa, CA-ON)"
+      }
+    ],
+    "calgary-ca": [
+      {
+        "metric": "download_mbps",
+        "value": 73.3,
+        "period": "2023",
+        "level": "city",
+        "source": "mlab",
+        "retrieved": "2026-12-16",
+        "note": "median of daily median NDT download speeds, 336 days, 682,463 tests (Calgary, CA-AB)"
+      }
+    ],
+    "edmonton-ca": [
+      {
+        "metric": "download_mbps",
+        "value": 84.9,
+        "period": "2023",
+        "level": "city",
+        "source": "mlab",
+        "retrieved": "2026-12-16",
+        "note": "median of daily median NDT download speeds, 336 days, 358,136 tests (Edmonton, CA-AB)"
+      }
+    ],
+    "quebec-city-ca": [
+      {
+        "metric": "download_mbps",
+        "value": 67.1,
+        "period": "2023",
+        "level": "city",
+        "source": "mlab",
+        "retrieved": "2026-12-16",
+        "note": "median of daily median NDT download speeds, 336 days, 98,083 tests (Québec, CA-QC)"
+      }
+    ],
+    "victoria-ca": [
+      {
+        "metric": "download_mbps",
+        "value": 92.3,
+        "period": "2023",
+        "level": "city",
+        "source": "mlab",
+        "retrieved": "2026-12-16",
+        "note": "median of daily median NDT download speeds, 336 days, 107,048 tests (Victoria, CA-BC)"
+      }
+    ],
+    "mexico-city-mx": [
+      {
+        "metric": "download_mbps",
+        "value": 28.4,
+        "period": "2023",
+        "level": "city",
+        "source": "mlab",
+        "retrieved": "2026-12-16",
+        "note": "median of daily median NDT download speeds, 337 days, 1,215,784 tests (Mexico City, MX-CMX)"
+      }
+    ],
+    "monterrey-mx": [
+      {
+        "metric": "download_mbps",
+        "value": 31.4,
+        "period": "2023",
+        "level": "city",
+        "source": "mlab",
+        "retrieved": "2026-12-16",
+        "note": "median of daily median NDT download speeds, 336 days, 277,331 tests (Monterrey, MX-NLE)"
+      }
+    ],
+    "merida-mx": [
+      {
+        "metric": "download_mbps",
+        "value": 17.4,
+        "period": "2023",
+        "level": "city",
+        "source": "mlab",
+        "retrieved": "2026-12-16",
+        "note": "median of daily median NDT download speeds, 336 days, 167,343 tests (Mérida, MX-YUC)"
+      }
+    ],
+    "seoul-kr": [
+      {
+        "metric": "download_mbps",
+        "value": 46.4,
+        "period": "2023",
+        "level": "city",
+        "source": "mlab",
+        "retrieved": "2026-12-16",
+        "note": "median of daily median NDT download speeds, 336 days, 45,523 tests (Seoul, KR-11)"
+      }
+    ],
+    "hong-kong-hk": [],
+    "kuala-lumpur-my": [
+      {
+        "metric": "download_mbps",
+        "value": 24,
+        "period": "2023",
+        "level": "city",
+        "source": "mlab",
+        "retrieved": "2026-12-16",
+        "note": "median of daily median NDT download speeds, 336 days, 98,218 tests (Kuala Lumpur, MY-14)"
+      }
+    ],
+    "george-town-my": [
+      {
+        "metric": "download_mbps",
+        "value": 40,
+        "period": "2023",
+        "level": "city",
+        "source": "mlab",
+        "retrieved": "2026-12-16",
+        "note": "median of daily median NDT download speeds, 336 days, 10,636 tests (George Town, MY-07)"
+      }
+    ],
+    "jakarta-id": [
+      {
+        "metric": "download_mbps",
+        "value": 12.1,
+        "period": "2023",
+        "level": "city",
+        "source": "mlab",
+        "retrieved": "2026-12-16",
+        "note": "median of daily median NDT download speeds, 337 days, 4,269,444 tests (Jakarta, ID-JK)"
+      }
+    ],
+    "denpasar-id": [
+      {
+        "metric": "download_mbps",
+        "value": 14.8,
+        "period": "2023",
+        "level": "city",
+        "source": "mlab",
+        "retrieved": "2026-12-16",
+        "note": "median of daily median NDT download speeds, 336 days, 266,655 tests (Denpasar, ID-BA)"
+      }
+    ],
+    "bangalore-in": [
+      {
+        "metric": "download_mbps",
+        "value": 30.9,
+        "period": "2023",
+        "level": "city",
+        "source": "mlab",
+        "retrieved": "2026-12-16",
+        "note": "median of daily median NDT download speeds, 336 days, 11,672,299 tests (Bengaluru, IN-KA)"
+      }
+    ],
+    "mumbai-in": [
+      {
+        "metric": "download_mbps",
+        "value": 24.1,
+        "period": "2023",
+        "level": "city",
+        "source": "mlab",
+        "retrieved": "2026-12-16",
+        "note": "median of daily median NDT download speeds, 337 days, 8,362,010 tests (Mumbai, IN-MH)"
+      }
+    ],
+    "delhi-in": [
+      {
+        "metric": "download_mbps",
+        "value": 29.3,
+        "period": "2023",
+        "level": "city",
+        "source": "mlab",
+        "retrieved": "2026-12-16",
+        "note": "median of daily median NDT download speeds, 337 days, 16,799,898 tests (Delhi, IN-DL)"
+      }
+    ],
+    "osaka-jp": [
+      {
+        "metric": "download_mbps",
+        "value": 42,
+        "period": "2023",
+        "level": "city",
+        "source": "mlab",
+        "retrieved": "2026-12-16",
+        "note": "median of daily median NDT download speeds, 336 days, 659,482 tests (Osaka, JP-27)"
+      }
+    ],
+    "kyoto-jp": [
+      {
+        "metric": "download_mbps",
+        "value": 88.3,
+        "period": "2023",
+        "level": "city",
+        "source": "mlab",
+        "retrieved": "2026-12-16",
+        "note": "median of daily median NDT download speeds, 336 days, 189,304 tests (Kyoto, JP-26)"
+      }
+    ],
+    "fukuoka-jp": [
+      {
+        "metric": "download_mbps",
+        "value": 80.5,
+        "period": "2023",
+        "level": "city",
+        "source": "mlab",
+        "retrieved": "2026-12-16",
+        "note": "median of daily median NDT download speeds, 336 days, 171,164 tests (Fukuoka, JP-40)"
+      }
+    ],
+    "shanghai-cn": [
+      {
+        "metric": "download_mbps",
+        "value": 13.6,
+        "period": "2023",
+        "level": "city",
+        "source": "mlab",
+        "retrieved": "2026-12-16",
+        "note": "median of daily median NDT download speeds, 336 days, 11,013 tests (Shanghai, CN-SH)"
+      }
+    ],
+    "beijing-cn": [
+      {
+        "metric": "download_mbps",
+        "value": 15.5,
+        "period": "2023",
+        "level": "city",
+        "source": "mlab",
+        "retrieved": "2026-12-16",
+        "note": "median of daily median NDT download speeds, 335 days, 7,190 tests (Beijing, CN-BJ)"
+      }
+    ],
+    "shenzhen-cn": [
+      {
+        "metric": "download_mbps",
+        "value": 4.7,
+        "period": "2023",
+        "level": "city",
+        "source": "mlab",
+        "retrieved": "2026-12-16",
+        "note": "median of daily median NDT download speeds, 335 days, 4,424 tests (Shenzhen, CN-GD)"
+      }
+    ],
+    "auckland-nz": [
+      {
+        "metric": "download_mbps",
+        "value": 60.2,
+        "period": "2023",
+        "level": "city",
+        "source": "mlab",
+        "retrieved": "2026-12-16",
+        "note": "median of daily median NDT download speeds, 336 days, 570,671 tests (Auckland, NZ-AUK)"
+      }
+    ],
+    "wellington-nz": [
+      {
+        "metric": "download_mbps",
+        "value": 92.6,
+        "period": "2023",
+        "level": "city",
+        "source": "mlab",
+        "retrieved": "2026-12-16",
+        "note": "median of daily median NDT download speeds, 336 days, 90,728 tests (Wellington, NZ-WGN)"
+      }
+    ],
+    "brisbane-au": [
+      {
+        "metric": "download_mbps",
+        "value": 36.8,
+        "period": "2023",
+        "level": "city",
+        "source": "mlab",
+        "retrieved": "2026-12-16",
+        "note": "median of daily median NDT download speeds, 336 days, 1,609,124 tests (Brisbane, AU-QLD)"
+      }
+    ],
+    "perth-au": [
+      {
+        "metric": "download_mbps",
+        "value": 35.1,
+        "period": "2023",
+        "level": "city",
+        "source": "mlab",
+        "retrieved": "2026-12-16",
+        "note": "median of daily median NDT download speeds, 336 days, 906,568 tests (Perth, AU-WA)"
+      }
+    ],
+    "adelaide-au": [
+      {
+        "metric": "download_mbps",
+        "value": 34.3,
+        "period": "2023",
+        "level": "city",
+        "source": "mlab",
+        "retrieved": "2026-12-16",
+        "note": "median of daily median NDT download speeds, 336 days, 612,307 tests (Adelaide, AU-SA)"
+      }
+    ],
+    "canberra-au": [
+      {
+        "metric": "download_mbps",
+        "value": 41.7,
+        "period": "2023",
+        "level": "city",
+        "source": "mlab",
+        "retrieved": "2026-12-16",
+        "note": "median of daily median NDT download speeds, 336 days, 164,231 tests (Canberra, AU-ACT)"
+      }
+    ],
+    "tel-aviv-il": [
+      {
+        "metric": "download_mbps",
+        "value": 48.9,
+        "period": "2023",
+        "level": "city",
+        "source": "mlab",
+        "retrieved": "2026-12-16",
+        "note": "median of daily median NDT download speeds, 336 days, 33,807 tests (Tel Aviv, IL-TA)"
+      }
+    ],
+    "abu-dhabi-ae": [
+      {
+        "metric": "download_mbps",
+        "value": 29.8,
+        "period": "2023",
+        "level": "city",
+        "source": "mlab",
+        "retrieved": "2026-12-16",
+        "note": "median of daily median NDT download speeds, 336 days, 33,267 tests (Abu Dhabi, AE-AZ)"
+      }
+    ],
+    "doha-qa": [
+      {
+        "metric": "download_mbps",
+        "value": 31,
+        "period": "2023",
+        "level": "city",
+        "source": "mlab",
+        "retrieved": "2026-12-16",
+        "note": "median of daily median NDT download speeds, 336 days, 32,355 tests (Doha, QA-DA)"
+      }
+    ],
+    "riyadh-sa": [
+      {
+        "metric": "download_mbps",
+        "value": 17.8,
+        "period": "2023",
+        "level": "city",
+        "source": "mlab",
+        "retrieved": "2026-12-16",
+        "note": "median of daily median NDT download speeds, 336 days, 143,098 tests (Riyadh, SA-01)"
+      }
+    ],
+    "cape-town-za": [
+      {
+        "metric": "download_mbps",
+        "value": 22.4,
+        "period": "2023",
+        "level": "city",
+        "source": "mlab",
+        "retrieved": "2026-12-16",
+        "note": "median of daily median NDT download speeds, 336 days, 1,487,739 tests (Cape Town, ZA-WC)"
+      }
+    ],
+    "johannesburg-za": [
+      {
+        "metric": "download_mbps",
+        "value": 19.9,
+        "period": "2023",
+        "level": "city",
+        "source": "mlab",
+        "retrieved": "2026-12-16",
+        "note": "median of daily median NDT download speeds, 337 days, 2,445,266 tests (Johannesburg, ZA-GP)"
+      }
+    ],
+    "sao-paulo-br": [
+      {
+        "metric": "download_mbps",
+        "value": 41.5,
+        "period": "2023",
+        "level": "city",
+        "source": "mlab",
+        "retrieved": "2026-12-16",
+        "note": "median of daily median NDT download speeds, 336 days, 4,851,555 tests (São Paulo, BR-SP)"
+      }
+    ],
+    "florianopolis-br": [
+      {
+        "metric": "download_mbps",
+        "value": 41.2,
+        "period": "2023",
+        "level": "city",
+        "source": "mlab",
+        "retrieved": "2026-12-16",
+        "note": "median of daily median NDT download speeds, 336 days, 311,607 tests (Florianópolis, BR-SC)"
+      }
+    ],
+    "quito-ec": [
+      {
+        "metric": "download_mbps",
+        "value": 21.1,
+        "period": "2023",
+        "level": "city",
+        "source": "mlab",
+        "retrieved": "2026-12-16",
+        "note": "median of daily median NDT download speeds, 336 days, 91,567 tests (Quito, EC-P)"
+      }
+    ],
+    "glasgow-gb": [
+      {
+        "metric": "download_mbps",
+        "value": 56.5,
+        "period": "2023",
+        "level": "city",
+        "source": "mlab",
+        "retrieved": "2026-12-16",
+        "note": "median of daily median NDT download speeds, 336 days, 545,778 tests (Glasgow, GB-SCT)"
+      }
+    ],
+    "birmingham-gb": [
+      {
+        "metric": "download_mbps",
+        "value": 49.5,
+        "period": "2023",
+        "level": "city",
+        "source": "mlab",
+        "retrieved": "2026-12-16",
+        "note": "median of daily median NDT download speeds, 336 days, 828,757 tests (Birmingham, GB-ENG)"
+      }
+    ],
+    "leeds-gb": [
+      {
+        "metric": "download_mbps",
+        "value": 53.2,
+        "period": "2023",
+        "level": "city",
+        "source": "mlab",
+        "retrieved": "2026-12-16",
+        "note": "median of daily median NDT download speeds, 336 days, 399,184 tests (Leeds, GB-ENG)"
+      }
+    ],
+    "belfast-gb": [
+      {
+        "metric": "download_mbps",
+        "value": 63.9,
+        "period": "2023",
+        "level": "city",
+        "source": "mlab",
+        "retrieved": "2026-12-16",
+        "note": "median of daily median NDT download speeds, 336 days, 175,608 tests (Belfast, GB-NIR)"
+      }
+    ],
+    "cardiff-gb": [
+      {
+        "metric": "download_mbps",
+        "value": 56.9,
+        "period": "2023",
+        "level": "city",
+        "source": "mlab",
+        "retrieved": "2026-12-16",
+        "note": "median of daily median NDT download speeds, 336 days, 220,333 tests (Cardiff, GB-WLS)"
+      }
+    ],
+    "marseille-fr": [
+      {
+        "metric": "download_mbps",
+        "value": 54.2,
+        "period": "2023",
+        "level": "city",
+        "source": "mlab",
+        "retrieved": "2026-12-16",
+        "note": "median of daily median NDT download speeds, 336 days, 217,970 tests (Marseille, FR-PAC)"
+      }
+    ],
+    "toulouse-fr": [
+      {
+        "metric": "download_mbps",
+        "value": 66.7,
+        "period": "2023",
+        "level": "city",
+        "source": "mlab",
+        "retrieved": "2026-12-16",
+        "note": "median of daily median NDT download speeds, 336 days, 123,501 tests (Toulouse, FR-OCC)"
+      }
+    ],
+    "nice-fr": [
+      {
+        "metric": "download_mbps",
+        "value": 60.1,
+        "period": "2023",
+        "level": "city",
+        "source": "mlab",
+        "retrieved": "2026-12-16",
+        "note": "median of daily median NDT download speeds, 336 days, 54,487 tests (Nice, FR-PAC)"
+      }
+    ],
+    "bordeaux-fr": [
+      {
+        "metric": "download_mbps",
+        "value": 70.3,
+        "period": "2023",
+        "level": "city",
+        "source": "mlab",
+        "retrieved": "2026-12-16",
+        "note": "median of daily median NDT download speeds, 336 days, 97,051 tests (Bordeaux, FR-NAQ)"
+      }
+    ],
+    "frankfurt-de": [
+      {
+        "metric": "download_mbps",
+        "value": 39,
+        "period": "2023",
+        "level": "city",
+        "source": "mlab",
+        "retrieved": "2026-12-16",
+        "note": "median of daily median NDT download speeds, 336 days, 1,290,008 tests (Frankfurt am Main, DE-HE)"
+      }
+    ],
+    "cologne-de": [
+      {
+        "metric": "download_mbps",
+        "value": 40.7,
+        "period": "2023",
+        "level": "city",
+        "source": "mlab",
+        "retrieved": "2026-12-16",
+        "note": "median of daily median NDT download speeds, 336 days, 601,729 tests (Cologne, DE-NW)"
+      }
+    ],
+    "stuttgart-de": [
+      {
+        "metric": "download_mbps",
+        "value": 41.2,
+        "period": "2023",
+        "level": "city",
+        "source": "mlab",
+        "retrieved": "2026-12-16",
+        "note": "median of daily median NDT download speeds, 336 days, 516,362 tests (Stuttgart, DE-BW)"
+      }
+    ],
+    "dusseldorf-de": [
+      {
+        "metric": "download_mbps",
+        "value": 47.1,
+        "period": "2023",
+        "level": "city",
+        "source": "mlab",
+        "retrieved": "2026-12-16",
+        "note": "median of daily median NDT download speeds, 336 days, 489,237 tests (Düsseldorf, DE-NW)"
+      }
+    ],
+    "leipzig-de": [
+      {
+        "metric": "download_mbps",
+        "value": 26.4,
+        "period": "2023",
+        "level": "city",
+        "source": "mlab",
+        "retrieved": "2026-12-16",
+        "note": "median of daily median NDT download speeds, 336 days, 424,712 tests (Leipzig, DE-SN)"
+      }
+    ],
+    "utrecht-nl": [
+      {
+        "metric": "download_mbps",
+        "value": 77.5,
+        "period": "2023",
+        "level": "city",
+        "source": "mlab",
+        "retrieved": "2026-12-16",
+        "note": "median of daily median NDT download speeds, 336 days, 61,260 tests (Utrecht, NL-UT)"
+      }
+    ],
+    "the-hague-nl": [
+      {
+        "metric": "download_mbps",
+        "value": 87,
+        "period": "2023",
+        "level": "city",
+        "source": "mlab",
+        "retrieved": "2026-12-16",
+        "note": "median of daily median NDT download speeds, 336 days, 83,979 tests (The Hague, NL-ZH)"
+      }
+    ],
+    "antwerp-be": [
+      {
+        "metric": "download_mbps",
+        "value": 63.5,
+        "period": "2023",
+        "level": "city",
+        "source": "mlab",
+        "retrieved": "2026-12-16",
+        "note": "median of daily median NDT download speeds, 336 days, 100,233 tests (Antwerp, BE-VLG)"
+      }
+    ],
+    "basel-ch": [
+      {
+        "metric": "download_mbps",
+        "value": 87.6,
+        "period": "2023",
+        "level": "city",
+        "source": "mlab",
+        "retrieved": "2026-12-16",
+        "note": "median of daily median NDT download speeds, 336 days, 11,843 tests (Basel, CH-BS)"
+      }
+    ],
+    "gothenburg-se": [
+      {
+        "metric": "download_mbps",
+        "value": 79.5,
+        "period": "2023",
+        "level": "city",
+        "source": "mlab",
+        "retrieved": "2026-12-16",
+        "note": "median of daily median NDT download speeds, 336 days, 51,036 tests (Gothenburg, SE-O)"
+      }
+    ],
+    "aarhus-dk": [
+      {
+        "metric": "download_mbps",
+        "value": 148.8,
+        "period": "2023",
+        "level": "city",
+        "source": "mlab",
+        "retrieved": "2026-12-16",
+        "note": "median of daily median NDT download speeds, 334 days, 2,514 tests (Aarhus, DK-82)"
+      }
+    ],
+    "bergen-no": [
+      {
+        "metric": "download_mbps",
+        "value": 69.5,
+        "period": "2023",
+        "level": "city",
+        "source": "mlab",
+        "retrieved": "2026-12-16",
+        "note": "median of daily median NDT download speeds, 336 days, 39,794 tests (Bergen, NO-46)"
+      }
+    ],
+    "genoa-it": [
+      {
+        "metric": "download_mbps",
+        "value": 44.2,
+        "period": "2023",
+        "level": "city",
+        "source": "mlab",
+        "retrieved": "2026-12-16",
+        "note": "median of daily median NDT download speeds, 336 days, 167,925 tests (Genoa, IT-42)"
+      }
+    ],
+    "palermo-it": [
+      {
+        "metric": "download_mbps",
+        "value": 37.2,
+        "period": "2023",
+        "level": "city",
+        "source": "mlab",
+        "retrieved": "2026-12-16",
+        "note": "median of daily median NDT download speeds, 336 days, 169,668 tests (Palermo, IT-82)"
+      }
+    ],
+    "seville-es": [
+      {
+        "metric": "download_mbps",
+        "value": 41.9,
+        "period": "2023",
+        "level": "city",
+        "source": "mlab",
+        "retrieved": "2026-12-16",
+        "note": "median of daily median NDT download speeds, 336 days, 240,620 tests (Seville, ES-AN)"
+      }
+    ],
+    "bilbao-es": [
+      {
+        "metric": "download_mbps",
+        "value": 34.3,
+        "period": "2023",
+        "level": "city",
+        "source": "mlab",
+        "retrieved": "2026-12-16",
+        "note": "median of daily median NDT download speeds, 336 days, 100,143 tests (Bilbao, ES-PV)"
+      }
+    ],
+    "palma-es": [
+      {
+        "metric": "download_mbps",
+        "value": 92.7,
+        "period": "2023",
+        "level": "city",
+        "source": "mlab",
+        "retrieved": "2026-12-16",
+        "note": "median of daily median NDT download speeds, 336 days, 73,775 tests (Palma, ES-IB)"
+      }
+    ],
+    "las-palmas-es": [
+      {
+        "metric": "download_mbps",
+        "value": 52.7,
+        "period": "2023",
+        "level": "city",
+        "source": "mlab",
+        "retrieved": "2026-12-16",
+        "note": "median of daily median NDT download speeds, 336 days, 60,774 tests (Las Palmas de Gran Canaria, ES-CN)"
+      }
+    ],
+    "wroclaw-pl": [
+      {
+        "metric": "download_mbps",
+        "value": 37.4,
+        "period": "2023",
+        "level": "city",
+        "source": "mlab",
+        "retrieved": "2026-12-16",
+        "note": "median of daily median NDT download speeds, 336 days, 30,005 tests (Wroclaw, PL-02)"
+      }
+    ],
+    "gdansk-pl": [
+      {
+        "metric": "download_mbps",
+        "value": 41.3,
+        "period": "2023",
+        "level": "city",
+        "source": "mlab",
+        "retrieved": "2026-12-16",
+        "note": "median of daily median NDT download speeds, 336 days, 14,058 tests (Gdansk, PL-22)"
+      }
+    ],
+    "thessaloniki-gr": [
+      {
+        "metric": "download_mbps",
+        "value": 37.4,
+        "period": "2023",
+        "level": "city",
+        "source": "mlab",
+        "retrieved": "2026-12-16",
+        "note": "median of daily median NDT download speeds, 336 days, 38,763 tests (Thessaloniki, GR-B)"
+      }
+    ],
+    "split-hr": [
+      {
+        "metric": "download_mbps",
+        "value": 48.5,
+        "period": "2023",
+        "level": "city",
+        "source": "mlab",
+        "retrieved": "2026-12-16",
+        "note": "median of daily median NDT download speeds, 336 days, 4,815 tests (Split, HR-17)"
+      }
+    ],
+    "funchal-pt": [
+      {
+        "metric": "download_mbps",
+        "value": 55.4,
+        "period": "2023",
+        "level": "city",
+        "source": "mlab",
+        "retrieved": "2026-12-16",
+        "note": "median of daily median NDT download speeds, 332 days, 22,195 tests (Funchal, PT-30)"
+      }
+    ],
+    "faro-pt": [
+      {
+        "metric": "download_mbps",
+        "value": 40.1,
+        "period": "2023",
+        "level": "city",
+        "source": "mlab",
+        "retrieved": "2026-12-16",
+        "note": "median of daily median NDT download speeds, 332 days, 19,194 tests (Faro, PT-08)"
+      }
+    ],
+    "limassol-cy": [
+      {
+        "metric": "download_mbps",
+        "value": 29.4,
+        "period": "2023",
+        "level": "city",
+        "source": "mlab",
+        "retrieved": "2026-12-16",
+        "note": "median of daily median NDT download speeds, 336 days, 77,512 tests (Limassol, CY-02)"
+      }
+    ],
+    "cluj-napoca-ro": [
+      {
+        "metric": "download_mbps",
+        "value": 75,
+        "period": "2023",
+        "level": "city",
+        "source": "mlab",
+        "retrieved": "2026-12-16",
+        "note": "median of daily median NDT download speeds, 336 days, 4,685 tests (Cluj-Napoca, RO-CJ)"
+      }
+    ],
+    "lausanne-ch": [
+      {
+        "metric": "download_mbps",
+        "value": 51.3,
+        "period": "2023",
+        "level": "city",
+        "source": "mlab",
+        "retrieved": "2026-12-16",
+        "note": "median of daily median NDT download speeds, 336 days, 20,854 tests (Lausanne, CH-VD)"
+      }
+    ],
+    "malmo-se": [
+      {
+        "metric": "download_mbps",
+        "value": 73.2,
+        "period": "2023",
+        "level": "city",
+        "source": "mlab",
+        "retrieved": "2026-12-16",
+        "note": "median of daily median NDT download speeds, 336 days, 30,676 tests (Malmo, SE-M)"
+      }
+    ],
+    "graz-at": [
+      {
+        "metric": "download_mbps",
+        "value": 29.3,
+        "period": "2023",
+        "level": "city",
+        "source": "mlab",
+        "retrieved": "2026-12-16",
+        "note": "median of daily median NDT download speeds, 336 days, 137,276 tests (Graz, AT-6)"
+      }
+    ],
+    "brno-cz": [
+      {
+        "metric": "download_mbps",
+        "value": 40.3,
+        "period": "2023",
+        "level": "city",
+        "source": "mlab",
+        "retrieved": "2026-12-16",
+        "note": "median of daily median NDT download speeds, 336 days, 45,227 tests (Brno, CZ-64)"
+      }
+    ],
+    "lille-fr": [
+      {
+        "metric": "download_mbps",
+        "value": 69.8,
+        "period": "2023",
+        "level": "city",
+        "source": "mlab",
+        "retrieved": "2026-12-16",
+        "note": "median of daily median NDT download speeds, 336 days, 78,760 tests (Lille, FR-HDF)"
+      }
+    ],
+    "bern-ch": [
+      {
+        "metric": "download_mbps",
+        "value": 59.4,
+        "period": "2023",
+        "level": "city",
+        "source": "mlab",
+        "retrieved": "2026-12-16",
+        "note": "median of daily median NDT download speeds, 336 days, 14,616 tests (Bern, CH-BE)"
+      }
+    ],
+    "bari-it": [
+      {
+        "metric": "download_mbps",
+        "value": 37.2,
+        "period": "2023",
+        "level": "city",
+        "source": "mlab",
+        "retrieved": "2026-12-16",
+        "note": "median of daily median NDT download speeds, 336 days, 173,681 tests (Bari, IT-75)"
+      }
     ]
   }
 }

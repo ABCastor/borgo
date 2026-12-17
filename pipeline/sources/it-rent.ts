@@ -1,4 +1,4 @@
-// Rents in the six Italian seed cities from the Agenzia delle Entrate's Osservatorio del Mercato Immobiliare (OMI):
+// Rents in the Italian seed cities (the provincial capitals among them) from the Agenzia delle Entrate's Osservatorio del Mercato Immobiliare (OMI):
 // the annex to its yearly Rapporto Immobiliare residenziale with every new residential lease registered in the year, by
 // municipality and segment. For the open market a newcomer signs, the long-term ordinary segment (ORD_L: not
 // subsidised, three years or more), the year's total rent over its total floor area gives a rent per m² a month,
@@ -15,7 +15,7 @@ import type { City, Observation } from "../../src/core/types.ts";
 
 export const CSV_URL = "https://www.agenziaentrate.gov.it/portale/documents/d/guest/dati_locazioni_capoluoghi_2018_2024-csv";
 /** The seed cities by their cadastral code (COD_NAZ), so a namesake elsewhere never matches. */
-export const CODES: Record<string, string> = { L219: "turin-it", F205: "milan-it", H501: "rome-it", F839: "naples-it", A944: "bologna-it", D612: "florence-it" };
+export const CODES: Record<string, string> = { L219: "turin-it", F205: "milan-it", H501: "rome-it", F839: "naples-it", A944: "bologna-it", D612: "florence-it", D969: "genoa-it", G273: "palermo-it", A662: "bari-it" };
 export const SEGMENT = "ORD_L";
 
 const num = (s: string | undefined) => Number(String(s ?? "").replace(/\./g, "").replace(",", "."));

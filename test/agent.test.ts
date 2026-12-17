@@ -161,7 +161,7 @@ test("cli: compare --json gives the same report agents get", () => {
 
 test("cli: errors are JSON with --json and exit non-zero", () => {
   assert.throws(
-    () => execFileSync(process.execPath, [CLI, "compare", "Atlantis", "--json"], { cwd: ROOT, encoding: "utf8", stdio: ["ignore", "pipe", "ignore"] }),
+    () => execFileSync(process.execPath, [CLI, "compare", "Zzyzx", "--json"], { cwd: ROOT, encoding: "utf8", stdio: ["ignore", "pipe", "ignore"] }),
     (e: { status: number; stdout: string }) => e.status === 1 && /No city matches/.test(JSON.parse(e.stdout).error),
   );
 });

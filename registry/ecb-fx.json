@@ -44,7 +44,7 @@
     "humanSelected": false,
     "by": "Claude (agent), under the owner's brief",
     "on": "2026-10-27",
-    "notes": "The official euro reference rates."
+    "notes": "The official euro reference rates. The ECB does not quote the Emirati dirham, Qatari riyal, Saudi riyal or Panamanian balboa; pipeline/sources/ecb.ts derives them from the US dollar rate at their official pegs (3.6725, 3.64, 3.75 and 1)."
   },
   "caveats": [
     "Currencies the ECB does not quote need another source; a country without a rate has no money figures."

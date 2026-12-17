@@ -1024,7 +1024,7 @@
       "notes": "Official census, every tenancy; each table states the Datenlizenz Deutschland attribution licence. Asking rents for German cities come from commercial portals and are not open."
     },
     "caveats": [
-      "Sitting rents on 15 May 2022, net of heating and service charges: a new lease in Berlin, Hamburg or Munich costs far more, often twice as much per m².",
+      "Sitting rents on 15 May 2022, net of heating and service charges: a new lease in these cities costs far more, often twice as much per m².",
       "The next census is years away; until then this is the latest official rent level for each city."
     ]
   },
@@ -1101,7 +1101,7 @@
       "humanSelected": false,
       "by": "Claude (agent), under the owner's brief",
       "on": "2026-10-27",
-      "notes": "The official euro reference rates."
+      "notes": "The official euro reference rates. The ECB does not quote the Emirati dirham, Qatari riyal, Saudi riyal or Panamanian balboa; pipeline/sources/ecb.ts derives them from the US dollar rate at their official pegs (3.6725, 3.64, 3.75 and 1)."
     },
     "caveats": [
       "Currencies the ECB does not quote need another source; a country without a rate has no money figures."

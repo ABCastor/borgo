@@ -1321,6 +1321,2070 @@
         "fetcher": "oecd-family-db@1",
         "period": "2025"
       }
+    ],
+    "reykjavik-is": [
+      {
+        "metric": "leave_mothers",
+        "value": 25.6,
+        "note": "Paid maternity, parental and home-care leave available to mothers, in full-rate-equivalent weeks (OECD PF2.1.A, policies in April 2026; not a current-year statutory entitlement)",
+        "level": "country",
+        "source": "oecd-family-db",
+        "retrieved": "2026-12-16T22:09:32.856Z",
+        "url": "https://webfs.oecd.org/els-com/Family_Database/PF2_1_Parental_leave_systems.xlsx",
+        "fetcher": "oecd-family-db@1",
+        "period": "2026"
+      },
+      {
+        "metric": "leave_fathers",
+        "value": 16,
+        "note": "Paid paternity leave and leave reserved for fathers, in full-rate-equivalent weeks (OECD PF2.1.B, policies in April 2026; not a current-year statutory entitlement)",
+        "level": "country",
+        "source": "oecd-family-db",
+        "retrieved": "2026-12-16T22:09:32.856Z",
+        "url": "https://webfs.oecd.org/els-com/Family_Database/PF2_1_Parental_leave_systems.xlsx",
+        "fetcher": "oecd-family-db@1",
+        "period": "2026"
+      }
+    ],
+    "riga-lv": [
+      {
+        "metric": "leave_mothers",
+        "value": 48.7,
+        "note": "Paid maternity, parental and home-care leave available to mothers, in full-rate-equivalent weeks (OECD PF2.1.A, policies in April 2026; not a current-year statutory entitlement)",
+        "level": "country",
+        "source": "oecd-family-db",
+        "retrieved": "2026-12-16T22:09:32.878Z",
+        "url": "https://webfs.oecd.org/els-com/Family_Database/PF2_1_Parental_leave_systems.xlsx",
+        "fetcher": "oecd-family-db@1",
+        "period": "2026"
+      },
+      {
+        "metric": "leave_fathers",
+        "value": 6.8,
+        "note": "Paid paternity leave and leave reserved for fathers, in full-rate-equivalent weeks (OECD PF2.1.B, policies in April 2026; not a current-year statutory entitlement)",
+        "level": "country",
+        "source": "oecd-family-db",
+        "retrieved": "2026-12-16T22:09:32.878Z",
+        "url": "https://webfs.oecd.org/els-com/Family_Database/PF2_1_Parental_leave_systems.xlsx",
+        "fetcher": "oecd-family-db@1",
+        "period": "2026"
+      }
+    ],
+    "vilnius-lt": [
+      {
+        "metric": "leave_mothers",
+        "value": 52.5,
+        "note": "Paid maternity, parental and home-care leave available to mothers, in full-rate-equivalent weeks (OECD PF2.1.A, policies in April 2026; not a current-year statutory entitlement)",
+        "level": "country",
+        "source": "oecd-family-db",
+        "retrieved": "2026-12-16T22:09:32.903Z",
+        "url": "https://webfs.oecd.org/els-com/Family_Database/PF2_1_Parental_leave_systems.xlsx",
+        "fetcher": "oecd-family-db@1",
+        "period": "2026"
+      },
+      {
+        "metric": "leave_fathers",
+        "value": 9.8,
+        "note": "Paid paternity leave and leave reserved for fathers, in full-rate-equivalent weeks (OECD PF2.1.B, policies in April 2026; not a current-year statutory entitlement)",
+        "level": "country",
+        "source": "oecd-family-db",
+        "retrieved": "2026-12-16T22:09:32.903Z",
+        "url": "https://webfs.oecd.org/els-com/Family_Database/PF2_1_Parental_leave_systems.xlsx",
+        "fetcher": "oecd-family-db@1",
+        "period": "2026"
+      }
+    ],
+    "ljubljana-si": [
+      {
+        "metric": "leave_mothers",
+        "value": 52.1,
+        "note": "Paid maternity, parental and home-care leave available to mothers, in full-rate-equivalent weeks (OECD PF2.1.A, policies in April 2026; not a current-year statutory entitlement)",
+        "level": "country",
+        "source": "oecd-family-db",
+        "retrieved": "2026-12-16T22:09:32.922Z",
+        "url": "https://webfs.oecd.org/els-com/Family_Database/PF2_1_Parental_leave_systems.xlsx",
+        "fetcher": "oecd-family-db@1",
+        "period": "2026"
+      },
+      {
+        "metric": "leave_fathers",
+        "value": 10.7,
+        "note": "Paid paternity leave and leave reserved for fathers, in full-rate-equivalent weeks (OECD PF2.1.B, policies in April 2026; not a current-year statutory entitlement)",
+        "level": "country",
+        "source": "oecd-family-db",
+        "retrieved": "2026-12-16T22:09:32.922Z",
+        "url": "https://webfs.oecd.org/els-com/Family_Database/PF2_1_Parental_leave_systems.xlsx",
+        "fetcher": "oecd-family-db@1",
+        "period": "2026"
+      }
+    ],
+    "zagreb-hr": [
+      {
+        "metric": "leave_mothers",
+        "value": 56,
+        "note": "Paid maternity, parental and home-care leave available to mothers, in full-rate-equivalent weeks (OECD PF2.1.A, policies in April 2026; not a current-year statutory entitlement)",
+        "level": "country",
+        "source": "oecd-family-db",
+        "retrieved": "2026-12-16T22:09:32.938Z",
+        "url": "https://webfs.oecd.org/els-com/Family_Database/PF2_1_Parental_leave_systems.xlsx",
+        "fetcher": "oecd-family-db@1",
+        "period": "2026"
+      },
+      {
+        "metric": "leave_fathers",
+        "value": 12.7,
+        "note": "Paid paternity leave and leave reserved for fathers, in full-rate-equivalent weeks (OECD PF2.1.B, policies in April 2026; not a current-year statutory entitlement)",
+        "level": "country",
+        "source": "oecd-family-db",
+        "retrieved": "2026-12-16T22:09:32.938Z",
+        "url": "https://webfs.oecd.org/els-com/Family_Database/PF2_1_Parental_leave_systems.xlsx",
+        "fetcher": "oecd-family-db@1",
+        "period": "2026"
+      }
+    ],
+    "bratislava-sk": [
+      {
+        "metric": "leave_mothers",
+        "value": 66.1,
+        "note": "Paid maternity, parental and home-care leave available to mothers, in full-rate-equivalent weeks (OECD PF2.1.A, policies in April 2026; not a current-year statutory entitlement)",
+        "level": "country",
+        "source": "oecd-family-db",
+        "retrieved": "2026-12-16T22:09:32.954Z",
+        "url": "https://webfs.oecd.org/els-com/Family_Database/PF2_1_Parental_leave_systems.xlsx",
+        "fetcher": "oecd-family-db@1",
+        "period": "2026"
+      },
+      {
+        "metric": "leave_fathers",
+        "value": 21,
+        "note": "Paid paternity leave and leave reserved for fathers, in full-rate-equivalent weeks (OECD PF2.1.B, policies in April 2026; not a current-year statutory entitlement)",
+        "level": "country",
+        "source": "oecd-family-db",
+        "retrieved": "2026-12-16T22:09:32.954Z",
+        "url": "https://webfs.oecd.org/els-com/Family_Database/PF2_1_Parental_leave_systems.xlsx",
+        "fetcher": "oecd-family-db@1",
+        "period": "2026"
+      }
+    ],
+    "bucharest-ro": [
+      {
+        "metric": "leave_mothers",
+        "value": 88.7,
+        "note": "Paid maternity, parental and home-care leave available to mothers, in full-rate-equivalent weeks (OECD PF2.1.A, policies in April 2026; not a current-year statutory entitlement)",
+        "level": "country",
+        "source": "oecd-family-db",
+        "retrieved": "2026-12-16T22:09:32.967Z",
+        "url": "https://webfs.oecd.org/els-com/Family_Database/PF2_1_Parental_leave_systems.xlsx",
+        "fetcher": "oecd-family-db@1",
+        "period": "2026"
+      },
+      {
+        "metric": "leave_fathers",
+        "value": 9.4,
+        "note": "Paid paternity leave and leave reserved for fathers, in full-rate-equivalent weeks (OECD PF2.1.B, policies in April 2026; not a current-year statutory entitlement)",
+        "level": "country",
+        "source": "oecd-family-db",
+        "retrieved": "2026-12-16T22:09:32.967Z",
+        "url": "https://webfs.oecd.org/els-com/Family_Database/PF2_1_Parental_leave_systems.xlsx",
+        "fetcher": "oecd-family-db@1",
+        "period": "2026"
+      }
+    ],
+    "luxembourg-lu": [
+      {
+        "metric": "leave_mothers",
+        "value": 38.1,
+        "note": "Paid maternity, parental and home-care leave available to mothers, in full-rate-equivalent weeks (OECD PF2.1.A, policies in April 2026; not a current-year statutory entitlement)",
+        "level": "country",
+        "source": "oecd-family-db",
+        "retrieved": "2026-12-16T22:09:32.983Z",
+        "url": "https://webfs.oecd.org/els-com/Family_Database/PF2_1_Parental_leave_systems.xlsx",
+        "fetcher": "oecd-family-db@1",
+        "period": "2026"
+      },
+      {
+        "metric": "leave_fathers",
+        "value": 20.1,
+        "note": "Paid paternity leave and leave reserved for fathers, in full-rate-equivalent weeks (OECD PF2.1.B, policies in April 2026; not a current-year statutory entitlement)",
+        "level": "country",
+        "source": "oecd-family-db",
+        "retrieved": "2026-12-16T22:09:32.983Z",
+        "url": "https://webfs.oecd.org/els-com/Family_Database/PF2_1_Parental_leave_systems.xlsx",
+        "fetcher": "oecd-family-db@1",
+        "period": "2026"
+      }
+    ],
+    "nicosia-cy": [
+      {
+        "metric": "leave_mothers",
+        "value": 21,
+        "note": "Paid maternity, parental and home-care leave available to mothers, in full-rate-equivalent weeks (OECD PF2.1.A, policies in April 2026; not a current-year statutory entitlement)",
+        "level": "country",
+        "source": "oecd-family-db",
+        "retrieved": "2026-12-16T22:09:32.998Z",
+        "url": "https://webfs.oecd.org/els-com/Family_Database/PF2_1_Parental_leave_systems.xlsx",
+        "fetcher": "oecd-family-db@1",
+        "period": "2026"
+      },
+      {
+        "metric": "leave_fathers",
+        "value": 1.4,
+        "note": "Paid paternity leave and leave reserved for fathers, in full-rate-equivalent weeks (OECD PF2.1.B, policies in April 2026; not a current-year statutory entitlement)",
+        "level": "country",
+        "source": "oecd-family-db",
+        "retrieved": "2026-12-16T22:09:32.998Z",
+        "url": "https://webfs.oecd.org/els-com/Family_Database/PF2_1_Parental_leave_systems.xlsx",
+        "fetcher": "oecd-family-db@1",
+        "period": "2026"
+      }
+    ],
+    "istanbul-tr": [
+      {
+        "metric": "leave_mothers",
+        "value": 14.4,
+        "note": "Paid maternity, parental and home-care leave available to mothers, in full-rate-equivalent weeks (OECD PF2.1.A, policies in April 2026; not a current-year statutory entitlement)",
+        "level": "country",
+        "source": "oecd-family-db",
+        "retrieved": "2026-12-16T22:09:33.016Z",
+        "url": "https://webfs.oecd.org/els-com/Family_Database/PF2_1_Parental_leave_systems.xlsx",
+        "fetcher": "oecd-family-db@1",
+        "period": "2026"
+      },
+      {
+        "metric": "leave_fathers",
+        "value": 1,
+        "note": "Paid paternity leave and leave reserved for fathers, in full-rate-equivalent weeks (OECD PF2.1.B, policies in April 2026; not a current-year statutory entitlement)",
+        "level": "country",
+        "source": "oecd-family-db",
+        "retrieved": "2026-12-16T22:09:33.016Z",
+        "url": "https://webfs.oecd.org/els-com/Family_Database/PF2_1_Parental_leave_systems.xlsx",
+        "fetcher": "oecd-family-db@1",
+        "period": "2026"
+      }
+    ],
+    "sofia-bg": [
+      {
+        "metric": "leave_mothers",
+        "value": 71.5,
+        "note": "Paid maternity, parental and home-care leave available to mothers, in full-rate-equivalent weeks (OECD PF2.1.A, policies in April 2026; not a current-year statutory entitlement)",
+        "level": "country",
+        "source": "oecd-family-db",
+        "retrieved": "2026-12-16T22:09:33.030Z",
+        "url": "https://webfs.oecd.org/els-com/Family_Database/PF2_1_Parental_leave_systems.xlsx",
+        "fetcher": "oecd-family-db@1",
+        "period": "2026"
+      },
+      {
+        "metric": "leave_fathers",
+        "value": 1.9,
+        "note": "Paid paternity leave and leave reserved for fathers, in full-rate-equivalent weeks (OECD PF2.1.B, policies in April 2026; not a current-year statutory entitlement)",
+        "level": "country",
+        "source": "oecd-family-db",
+        "retrieved": "2026-12-16T22:09:33.030Z",
+        "url": "https://webfs.oecd.org/els-com/Family_Database/PF2_1_Parental_leave_systems.xlsx",
+        "fetcher": "oecd-family-db@1",
+        "period": "2026"
+      }
+    ],
+    "washington-us": [
+      {
+        "metric": "leave_mothers",
+        "value": 0,
+        "note": "Paid maternity, parental and home-care leave available to mothers, in full-rate-equivalent weeks (OECD PF2.1.A, policies in April 2026; not a current-year statutory entitlement)",
+        "level": "country",
+        "source": "oecd-family-db",
+        "retrieved": "2026-12-16T22:09:33.045Z",
+        "url": "https://webfs.oecd.org/els-com/Family_Database/PF2_1_Parental_leave_systems.xlsx",
+        "fetcher": "oecd-family-db@1",
+        "period": "2026"
+      },
+      {
+        "metric": "leave_fathers",
+        "value": 0,
+        "note": "Paid paternity leave and leave reserved for fathers, in full-rate-equivalent weeks (OECD PF2.1.B, policies in April 2026; not a current-year statutory entitlement)",
+        "level": "country",
+        "source": "oecd-family-db",
+        "retrieved": "2026-12-16T22:09:33.045Z",
+        "url": "https://webfs.oecd.org/els-com/Family_Database/PF2_1_Parental_leave_systems.xlsx",
+        "fetcher": "oecd-family-db@1",
+        "period": "2026"
+      }
+    ],
+    "philadelphia-us": [
+      {
+        "metric": "leave_mothers",
+        "value": 0,
+        "note": "Paid maternity, parental and home-care leave available to mothers, in full-rate-equivalent weeks (OECD PF2.1.A, policies in April 2026; not a current-year statutory entitlement)",
+        "level": "country",
+        "source": "oecd-family-db",
+        "retrieved": "2026-12-16T22:09:33.045Z",
+        "url": "https://webfs.oecd.org/els-com/Family_Database/PF2_1_Parental_leave_systems.xlsx",
+        "fetcher": "oecd-family-db@1",
+        "period": "2026"
+      },
+      {
+        "metric": "leave_fathers",
+        "value": 0,
+        "note": "Paid paternity leave and leave reserved for fathers, in full-rate-equivalent weeks (OECD PF2.1.B, policies in April 2026; not a current-year statutory entitlement)",
+        "level": "country",
+        "source": "oecd-family-db",
+        "retrieved": "2026-12-16T22:09:33.045Z",
+        "url": "https://webfs.oecd.org/els-com/Family_Database/PF2_1_Parental_leave_systems.xlsx",
+        "fetcher": "oecd-family-db@1",
+        "period": "2026"
+      }
+    ],
+    "atlanta-us": [
+      {
+        "metric": "leave_mothers",
+        "value": 0,
+        "note": "Paid maternity, parental and home-care leave available to mothers, in full-rate-equivalent weeks (OECD PF2.1.A, policies in April 2026; not a current-year statutory entitlement)",
+        "level": "country",
+        "source": "oecd-family-db",
+        "retrieved": "2026-12-16T22:09:33.045Z",
+        "url": "https://webfs.oecd.org/els-com/Family_Database/PF2_1_Parental_leave_systems.xlsx",
+        "fetcher": "oecd-family-db@1",
+        "period": "2026"
+      },
+      {
+        "metric": "leave_fathers",
+        "value": 0,
+        "note": "Paid paternity leave and leave reserved for fathers, in full-rate-equivalent weeks (OECD PF2.1.B, policies in April 2026; not a current-year statutory entitlement)",
+        "level": "country",
+        "source": "oecd-family-db",
+        "retrieved": "2026-12-16T22:09:33.045Z",
+        "url": "https://webfs.oecd.org/els-com/Family_Database/PF2_1_Parental_leave_systems.xlsx",
+        "fetcher": "oecd-family-db@1",
+        "period": "2026"
+      }
+    ],
+    "dallas-us": [
+      {
+        "metric": "leave_mothers",
+        "value": 0,
+        "note": "Paid maternity, parental and home-care leave available to mothers, in full-rate-equivalent weeks (OECD PF2.1.A, policies in April 2026; not a current-year statutory entitlement)",
+        "level": "country",
+        "source": "oecd-family-db",
+        "retrieved": "2026-12-16T22:09:33.045Z",
+        "url": "https://webfs.oecd.org/els-com/Family_Database/PF2_1_Parental_leave_systems.xlsx",
+        "fetcher": "oecd-family-db@1",
+        "period": "2026"
+      },
+      {
+        "metric": "leave_fathers",
+        "value": 0,
+        "note": "Paid paternity leave and leave reserved for fathers, in full-rate-equivalent weeks (OECD PF2.1.B, policies in April 2026; not a current-year statutory entitlement)",
+        "level": "country",
+        "source": "oecd-family-db",
+        "retrieved": "2026-12-16T22:09:33.045Z",
+        "url": "https://webfs.oecd.org/els-com/Family_Database/PF2_1_Parental_leave_systems.xlsx",
+        "fetcher": "oecd-family-db@1",
+        "period": "2026"
+      }
+    ],
+    "houston-us": [
+      {
+        "metric": "leave_mothers",
+        "value": 0,
+        "note": "Paid maternity, parental and home-care leave available to mothers, in full-rate-equivalent weeks (OECD PF2.1.A, policies in April 2026; not a current-year statutory entitlement)",
+        "level": "country",
+        "source": "oecd-family-db",
+        "retrieved": "2026-12-16T22:09:33.045Z",
+        "url": "https://webfs.oecd.org/els-com/Family_Database/PF2_1_Parental_leave_systems.xlsx",
+        "fetcher": "oecd-family-db@1",
+        "period": "2026"
+      },
+      {
+        "metric": "leave_fathers",
+        "value": 0,
+        "note": "Paid paternity leave and leave reserved for fathers, in full-rate-equivalent weeks (OECD PF2.1.B, policies in April 2026; not a current-year statutory entitlement)",
+        "level": "country",
+        "source": "oecd-family-db",
+        "retrieved": "2026-12-16T22:09:33.045Z",
+        "url": "https://webfs.oecd.org/els-com/Family_Database/PF2_1_Parental_leave_systems.xlsx",
+        "fetcher": "oecd-family-db@1",
+        "period": "2026"
+      }
+    ],
+    "san-diego-us": [
+      {
+        "metric": "leave_mothers",
+        "value": 0,
+        "note": "Paid maternity, parental and home-care leave available to mothers, in full-rate-equivalent weeks (OECD PF2.1.A, policies in April 2026; not a current-year statutory entitlement)",
+        "level": "country",
+        "source": "oecd-family-db",
+        "retrieved": "2026-12-16T22:09:33.045Z",
+        "url": "https://webfs.oecd.org/els-com/Family_Database/PF2_1_Parental_leave_systems.xlsx",
+        "fetcher": "oecd-family-db@1",
+        "period": "2026"
+      },
+      {
+        "metric": "leave_fathers",
+        "value": 0,
+        "note": "Paid paternity leave and leave reserved for fathers, in full-rate-equivalent weeks (OECD PF2.1.B, policies in April 2026; not a current-year statutory entitlement)",
+        "level": "country",
+        "source": "oecd-family-db",
+        "retrieved": "2026-12-16T22:09:33.045Z",
+        "url": "https://webfs.oecd.org/els-com/Family_Database/PF2_1_Parental_leave_systems.xlsx",
+        "fetcher": "oecd-family-db@1",
+        "period": "2026"
+      }
+    ],
+    "san-jose-us": [
+      {
+        "metric": "leave_mothers",
+        "value": 0,
+        "note": "Paid maternity, parental and home-care leave available to mothers, in full-rate-equivalent weeks (OECD PF2.1.A, policies in April 2026; not a current-year statutory entitlement)",
+        "level": "country",
+        "source": "oecd-family-db",
+        "retrieved": "2026-12-16T22:09:33.045Z",
+        "url": "https://webfs.oecd.org/els-com/Family_Database/PF2_1_Parental_leave_systems.xlsx",
+        "fetcher": "oecd-family-db@1",
+        "period": "2026"
+      },
+      {
+        "metric": "leave_fathers",
+        "value": 0,
+        "note": "Paid paternity leave and leave reserved for fathers, in full-rate-equivalent weeks (OECD PF2.1.B, policies in April 2026; not a current-year statutory entitlement)",
+        "level": "country",
+        "source": "oecd-family-db",
+        "retrieved": "2026-12-16T22:09:33.045Z",
+        "url": "https://webfs.oecd.org/els-com/Family_Database/PF2_1_Parental_leave_systems.xlsx",
+        "fetcher": "oecd-family-db@1",
+        "period": "2026"
+      }
+    ],
+    "portland-us": [
+      {
+        "metric": "leave_mothers",
+        "value": 0,
+        "note": "Paid maternity, parental and home-care leave available to mothers, in full-rate-equivalent weeks (OECD PF2.1.A, policies in April 2026; not a current-year statutory entitlement)",
+        "level": "country",
+        "source": "oecd-family-db",
+        "retrieved": "2026-12-16T22:09:33.045Z",
+        "url": "https://webfs.oecd.org/els-com/Family_Database/PF2_1_Parental_leave_systems.xlsx",
+        "fetcher": "oecd-family-db@1",
+        "period": "2026"
+      },
+      {
+        "metric": "leave_fathers",
+        "value": 0,
+        "note": "Paid paternity leave and leave reserved for fathers, in full-rate-equivalent weeks (OECD PF2.1.B, policies in April 2026; not a current-year statutory entitlement)",
+        "level": "country",
+        "source": "oecd-family-db",
+        "retrieved": "2026-12-16T22:09:33.045Z",
+        "url": "https://webfs.oecd.org/els-com/Family_Database/PF2_1_Parental_leave_systems.xlsx",
+        "fetcher": "oecd-family-db@1",
+        "period": "2026"
+      }
+    ],
+    "phoenix-us": [
+      {
+        "metric": "leave_mothers",
+        "value": 0,
+        "note": "Paid maternity, parental and home-care leave available to mothers, in full-rate-equivalent weeks (OECD PF2.1.A, policies in April 2026; not a current-year statutory entitlement)",
+        "level": "country",
+        "source": "oecd-family-db",
+        "retrieved": "2026-12-16T22:09:33.045Z",
+        "url": "https://webfs.oecd.org/els-com/Family_Database/PF2_1_Parental_leave_systems.xlsx",
+        "fetcher": "oecd-family-db@1",
+        "period": "2026"
+      },
+      {
+        "metric": "leave_fathers",
+        "value": 0,
+        "note": "Paid paternity leave and leave reserved for fathers, in full-rate-equivalent weeks (OECD PF2.1.B, policies in April 2026; not a current-year statutory entitlement)",
+        "level": "country",
+        "source": "oecd-family-db",
+        "retrieved": "2026-12-16T22:09:33.045Z",
+        "url": "https://webfs.oecd.org/els-com/Family_Database/PF2_1_Parental_leave_systems.xlsx",
+        "fetcher": "oecd-family-db@1",
+        "period": "2026"
+      }
+    ],
+    "nashville-us": [
+      {
+        "metric": "leave_mothers",
+        "value": 0,
+        "note": "Paid maternity, parental and home-care leave available to mothers, in full-rate-equivalent weeks (OECD PF2.1.A, policies in April 2026; not a current-year statutory entitlement)",
+        "level": "country",
+        "source": "oecd-family-db",
+        "retrieved": "2026-12-16T22:09:33.045Z",
+        "url": "https://webfs.oecd.org/els-com/Family_Database/PF2_1_Parental_leave_systems.xlsx",
+        "fetcher": "oecd-family-db@1",
+        "period": "2026"
+      },
+      {
+        "metric": "leave_fathers",
+        "value": 0,
+        "note": "Paid paternity leave and leave reserved for fathers, in full-rate-equivalent weeks (OECD PF2.1.B, policies in April 2026; not a current-year statutory entitlement)",
+        "level": "country",
+        "source": "oecd-family-db",
+        "retrieved": "2026-12-16T22:09:33.045Z",
+        "url": "https://webfs.oecd.org/els-com/Family_Database/PF2_1_Parental_leave_systems.xlsx",
+        "fetcher": "oecd-family-db@1",
+        "period": "2026"
+      }
+    ],
+    "minneapolis-us": [
+      {
+        "metric": "leave_mothers",
+        "value": 0,
+        "note": "Paid maternity, parental and home-care leave available to mothers, in full-rate-equivalent weeks (OECD PF2.1.A, policies in April 2026; not a current-year statutory entitlement)",
+        "level": "country",
+        "source": "oecd-family-db",
+        "retrieved": "2026-12-16T22:09:33.045Z",
+        "url": "https://webfs.oecd.org/els-com/Family_Database/PF2_1_Parental_leave_systems.xlsx",
+        "fetcher": "oecd-family-db@1",
+        "period": "2026"
+      },
+      {
+        "metric": "leave_fathers",
+        "value": 0,
+        "note": "Paid paternity leave and leave reserved for fathers, in full-rate-equivalent weeks (OECD PF2.1.B, policies in April 2026; not a current-year statutory entitlement)",
+        "level": "country",
+        "source": "oecd-family-db",
+        "retrieved": "2026-12-16T22:09:33.045Z",
+        "url": "https://webfs.oecd.org/els-com/Family_Database/PF2_1_Parental_leave_systems.xlsx",
+        "fetcher": "oecd-family-db@1",
+        "period": "2026"
+      }
+    ],
+    "salt-lake-city-us": [
+      {
+        "metric": "leave_mothers",
+        "value": 0,
+        "note": "Paid maternity, parental and home-care leave available to mothers, in full-rate-equivalent weeks (OECD PF2.1.A, policies in April 2026; not a current-year statutory entitlement)",
+        "level": "country",
+        "source": "oecd-family-db",
+        "retrieved": "2026-12-16T22:09:33.045Z",
+        "url": "https://webfs.oecd.org/els-com/Family_Database/PF2_1_Parental_leave_systems.xlsx",
+        "fetcher": "oecd-family-db@1",
+        "period": "2026"
+      },
+      {
+        "metric": "leave_fathers",
+        "value": 0,
+        "note": "Paid paternity leave and leave reserved for fathers, in full-rate-equivalent weeks (OECD PF2.1.B, policies in April 2026; not a current-year statutory entitlement)",
+        "level": "country",
+        "source": "oecd-family-db",
+        "retrieved": "2026-12-16T22:09:33.045Z",
+        "url": "https://webfs.oecd.org/els-com/Family_Database/PF2_1_Parental_leave_systems.xlsx",
+        "fetcher": "oecd-family-db@1",
+        "period": "2026"
+      }
+    ],
+    "raleigh-us": [
+      {
+        "metric": "leave_mothers",
+        "value": 0,
+        "note": "Paid maternity, parental and home-care leave available to mothers, in full-rate-equivalent weeks (OECD PF2.1.A, policies in April 2026; not a current-year statutory entitlement)",
+        "level": "country",
+        "source": "oecd-family-db",
+        "retrieved": "2026-12-16T22:09:33.045Z",
+        "url": "https://webfs.oecd.org/els-com/Family_Database/PF2_1_Parental_leave_systems.xlsx",
+        "fetcher": "oecd-family-db@1",
+        "period": "2026"
+      },
+      {
+        "metric": "leave_fathers",
+        "value": 0,
+        "note": "Paid paternity leave and leave reserved for fathers, in full-rate-equivalent weeks (OECD PF2.1.B, policies in April 2026; not a current-year statutory entitlement)",
+        "level": "country",
+        "source": "oecd-family-db",
+        "retrieved": "2026-12-16T22:09:33.045Z",
+        "url": "https://webfs.oecd.org/els-com/Family_Database/PF2_1_Parental_leave_systems.xlsx",
+        "fetcher": "oecd-family-db@1",
+        "period": "2026"
+      }
+    ],
+    "honolulu-us": [
+      {
+        "metric": "leave_mothers",
+        "value": 0,
+        "note": "Paid maternity, parental and home-care leave available to mothers, in full-rate-equivalent weeks (OECD PF2.1.A, policies in April 2026; not a current-year statutory entitlement)",
+        "level": "country",
+        "source": "oecd-family-db",
+        "retrieved": "2026-12-16T22:09:33.045Z",
+        "url": "https://webfs.oecd.org/els-com/Family_Database/PF2_1_Parental_leave_systems.xlsx",
+        "fetcher": "oecd-family-db@1",
+        "period": "2026"
+      },
+      {
+        "metric": "leave_fathers",
+        "value": 0,
+        "note": "Paid paternity leave and leave reserved for fathers, in full-rate-equivalent weeks (OECD PF2.1.B, policies in April 2026; not a current-year statutory entitlement)",
+        "level": "country",
+        "source": "oecd-family-db",
+        "retrieved": "2026-12-16T22:09:33.045Z",
+        "url": "https://webfs.oecd.org/els-com/Family_Database/PF2_1_Parental_leave_systems.xlsx",
+        "fetcher": "oecd-family-db@1",
+        "period": "2026"
+      }
+    ],
+    "ottawa-ca": [
+      {
+        "metric": "leave_mothers",
+        "value": 19.9,
+        "note": "Paid maternity, parental and home-care leave available to mothers, in full-rate-equivalent weeks (OECD PF2.1.A, policies in April 2026; not a current-year statutory entitlement)",
+        "level": "country",
+        "source": "oecd-family-db",
+        "retrieved": "2026-12-16T22:09:33.058Z",
+        "url": "https://webfs.oecd.org/els-com/Family_Database/PF2_1_Parental_leave_systems.xlsx",
+        "fetcher": "oecd-family-db@1",
+        "period": "2026"
+      },
+      {
+        "metric": "leave_fathers",
+        "value": 2,
+        "note": "Paid paternity leave and leave reserved for fathers, in full-rate-equivalent weeks (OECD PF2.1.B, policies in April 2026; not a current-year statutory entitlement)",
+        "level": "country",
+        "source": "oecd-family-db",
+        "retrieved": "2026-12-16T22:09:33.058Z",
+        "url": "https://webfs.oecd.org/els-com/Family_Database/PF2_1_Parental_leave_systems.xlsx",
+        "fetcher": "oecd-family-db@1",
+        "period": "2026"
+      }
+    ],
+    "calgary-ca": [
+      {
+        "metric": "leave_mothers",
+        "value": 19.9,
+        "note": "Paid maternity, parental and home-care leave available to mothers, in full-rate-equivalent weeks (OECD PF2.1.A, policies in April 2026; not a current-year statutory entitlement)",
+        "level": "country",
+        "source": "oecd-family-db",
+        "retrieved": "2026-12-16T22:09:33.058Z",
+        "url": "https://webfs.oecd.org/els-com/Family_Database/PF2_1_Parental_leave_systems.xlsx",
+        "fetcher": "oecd-family-db@1",
+        "period": "2026"
+      },
+      {
+        "metric": "leave_fathers",
+        "value": 2,
+        "note": "Paid paternity leave and leave reserved for fathers, in full-rate-equivalent weeks (OECD PF2.1.B, policies in April 2026; not a current-year statutory entitlement)",
+        "level": "country",
+        "source": "oecd-family-db",
+        "retrieved": "2026-12-16T22:09:33.058Z",
+        "url": "https://webfs.oecd.org/els-com/Family_Database/PF2_1_Parental_leave_systems.xlsx",
+        "fetcher": "oecd-family-db@1",
+        "period": "2026"
+      }
+    ],
+    "edmonton-ca": [
+      {
+        "metric": "leave_mothers",
+        "value": 19.9,
+        "note": "Paid maternity, parental and home-care leave available to mothers, in full-rate-equivalent weeks (OECD PF2.1.A, policies in April 2026; not a current-year statutory entitlement)",
+        "level": "country",
+        "source": "oecd-family-db",
+        "retrieved": "2026-12-16T22:09:33.058Z",
+        "url": "https://webfs.oecd.org/els-com/Family_Database/PF2_1_Parental_leave_systems.xlsx",
+        "fetcher": "oecd-family-db@1",
+        "period": "2026"
+      },
+      {
+        "metric": "leave_fathers",
+        "value": 2,
+        "note": "Paid paternity leave and leave reserved for fathers, in full-rate-equivalent weeks (OECD PF2.1.B, policies in April 2026; not a current-year statutory entitlement)",
+        "level": "country",
+        "source": "oecd-family-db",
+        "retrieved": "2026-12-16T22:09:33.058Z",
+        "url": "https://webfs.oecd.org/els-com/Family_Database/PF2_1_Parental_leave_systems.xlsx",
+        "fetcher": "oecd-family-db@1",
+        "period": "2026"
+      }
+    ],
+    "quebec-city-ca": [
+      {
+        "metric": "leave_mothers",
+        "value": 19.9,
+        "note": "Paid maternity, parental and home-care leave available to mothers, in full-rate-equivalent weeks (OECD PF2.1.A, policies in April 2026; not a current-year statutory entitlement)",
+        "level": "country",
+        "source": "oecd-family-db",
+        "retrieved": "2026-12-16T22:09:33.058Z",
+        "url": "https://webfs.oecd.org/els-com/Family_Database/PF2_1_Parental_leave_systems.xlsx",
+        "fetcher": "oecd-family-db@1",
+        "period": "2026"
+      },
+      {
+        "metric": "leave_fathers",
+        "value": 2,
+        "note": "Paid paternity leave and leave reserved for fathers, in full-rate-equivalent weeks (OECD PF2.1.B, policies in April 2026; not a current-year statutory entitlement)",
+        "level": "country",
+        "source": "oecd-family-db",
+        "retrieved": "2026-12-16T22:09:33.058Z",
+        "url": "https://webfs.oecd.org/els-com/Family_Database/PF2_1_Parental_leave_systems.xlsx",
+        "fetcher": "oecd-family-db@1",
+        "period": "2026"
+      }
+    ],
+    "victoria-ca": [
+      {
+        "metric": "leave_mothers",
+        "value": 19.9,
+        "note": "Paid maternity, parental and home-care leave available to mothers, in full-rate-equivalent weeks (OECD PF2.1.A, policies in April 2026; not a current-year statutory entitlement)",
+        "level": "country",
+        "source": "oecd-family-db",
+        "retrieved": "2026-12-16T22:09:33.058Z",
+        "url": "https://webfs.oecd.org/els-com/Family_Database/PF2_1_Parental_leave_systems.xlsx",
+        "fetcher": "oecd-family-db@1",
+        "period": "2026"
+      },
+      {
+        "metric": "leave_fathers",
+        "value": 2,
+        "note": "Paid paternity leave and leave reserved for fathers, in full-rate-equivalent weeks (OECD PF2.1.B, policies in April 2026; not a current-year statutory entitlement)",
+        "level": "country",
+        "source": "oecd-family-db",
+        "retrieved": "2026-12-16T22:09:33.058Z",
+        "url": "https://webfs.oecd.org/els-com/Family_Database/PF2_1_Parental_leave_systems.xlsx",
+        "fetcher": "oecd-family-db@1",
+        "period": "2026"
+      }
+    ],
+    "mexico-city-mx": [
+      {
+        "metric": "leave_mothers",
+        "value": 12,
+        "note": "Paid maternity, parental and home-care leave available to mothers, in full-rate-equivalent weeks (OECD PF2.1.A, policies in April 2026; not a current-year statutory entitlement)",
+        "level": "country",
+        "source": "oecd-family-db",
+        "retrieved": "2026-12-16T22:09:33.072Z",
+        "url": "https://webfs.oecd.org/els-com/Family_Database/PF2_1_Parental_leave_systems.xlsx",
+        "fetcher": "oecd-family-db@1",
+        "period": "2026"
+      },
+      {
+        "metric": "leave_fathers",
+        "value": 1,
+        "note": "Paid paternity leave and leave reserved for fathers, in full-rate-equivalent weeks (OECD PF2.1.B, policies in April 2026; not a current-year statutory entitlement)",
+        "level": "country",
+        "source": "oecd-family-db",
+        "retrieved": "2026-12-16T22:09:33.072Z",
+        "url": "https://webfs.oecd.org/els-com/Family_Database/PF2_1_Parental_leave_systems.xlsx",
+        "fetcher": "oecd-family-db@1",
+        "period": "2026"
+      }
+    ],
+    "monterrey-mx": [
+      {
+        "metric": "leave_mothers",
+        "value": 12,
+        "note": "Paid maternity, parental and home-care leave available to mothers, in full-rate-equivalent weeks (OECD PF2.1.A, policies in April 2026; not a current-year statutory entitlement)",
+        "level": "country",
+        "source": "oecd-family-db",
+        "retrieved": "2026-12-16T22:09:33.072Z",
+        "url": "https://webfs.oecd.org/els-com/Family_Database/PF2_1_Parental_leave_systems.xlsx",
+        "fetcher": "oecd-family-db@1",
+        "period": "2026"
+      },
+      {
+        "metric": "leave_fathers",
+        "value": 1,
+        "note": "Paid paternity leave and leave reserved for fathers, in full-rate-equivalent weeks (OECD PF2.1.B, policies in April 2026; not a current-year statutory entitlement)",
+        "level": "country",
+        "source": "oecd-family-db",
+        "retrieved": "2026-12-16T22:09:33.072Z",
+        "url": "https://webfs.oecd.org/els-com/Family_Database/PF2_1_Parental_leave_systems.xlsx",
+        "fetcher": "oecd-family-db@1",
+        "period": "2026"
+      }
+    ],
+    "merida-mx": [
+      {
+        "metric": "leave_mothers",
+        "value": 12,
+        "note": "Paid maternity, parental and home-care leave available to mothers, in full-rate-equivalent weeks (OECD PF2.1.A, policies in April 2026; not a current-year statutory entitlement)",
+        "level": "country",
+        "source": "oecd-family-db",
+        "retrieved": "2026-12-16T22:09:33.072Z",
+        "url": "https://webfs.oecd.org/els-com/Family_Database/PF2_1_Parental_leave_systems.xlsx",
+        "fetcher": "oecd-family-db@1",
+        "period": "2026"
+      },
+      {
+        "metric": "leave_fathers",
+        "value": 1,
+        "note": "Paid paternity leave and leave reserved for fathers, in full-rate-equivalent weeks (OECD PF2.1.B, policies in April 2026; not a current-year statutory entitlement)",
+        "level": "country",
+        "source": "oecd-family-db",
+        "retrieved": "2026-12-16T22:09:33.072Z",
+        "url": "https://webfs.oecd.org/els-com/Family_Database/PF2_1_Parental_leave_systems.xlsx",
+        "fetcher": "oecd-family-db@1",
+        "period": "2026"
+      }
+    ],
+    "seoul-kr": [
+      {
+        "metric": "leave_mothers",
+        "value": 46.2,
+        "note": "Paid maternity, parental and home-care leave available to mothers, in full-rate-equivalent weeks (OECD PF2.1.A, policies in April 2026; not a current-year statutory entitlement)",
+        "level": "country",
+        "source": "oecd-family-db",
+        "retrieved": "2026-12-16T22:09:33.088Z",
+        "url": "https://webfs.oecd.org/els-com/Family_Database/PF2_1_Parental_leave_systems.xlsx",
+        "fetcher": "oecd-family-db@1",
+        "period": "2026"
+      },
+      {
+        "metric": "leave_fathers",
+        "value": 39.6,
+        "note": "Paid paternity leave and leave reserved for fathers, in full-rate-equivalent weeks (OECD PF2.1.B, policies in April 2026; not a current-year statutory entitlement)",
+        "level": "country",
+        "source": "oecd-family-db",
+        "retrieved": "2026-12-16T22:09:33.088Z",
+        "url": "https://webfs.oecd.org/els-com/Family_Database/PF2_1_Parental_leave_systems.xlsx",
+        "fetcher": "oecd-family-db@1",
+        "period": "2026"
+      }
+    ],
+    "osaka-jp": [
+      {
+        "metric": "leave_mothers",
+        "value": 36.3,
+        "note": "Paid maternity, parental and home-care leave available to mothers, in full-rate-equivalent weeks (OECD PF2.1.A, policies in April 2026; not a current-year statutory entitlement)",
+        "level": "country",
+        "source": "oecd-family-db",
+        "retrieved": "2026-12-16T22:09:33.103Z",
+        "url": "https://webfs.oecd.org/els-com/Family_Database/PF2_1_Parental_leave_systems.xlsx",
+        "fetcher": "oecd-family-db@1",
+        "period": "2026"
+      },
+      {
+        "metric": "leave_fathers",
+        "value": 31.6,
+        "note": "Paid paternity leave and leave reserved for fathers, in full-rate-equivalent weeks (OECD PF2.1.B, policies in April 2026; not a current-year statutory entitlement)",
+        "level": "country",
+        "source": "oecd-family-db",
+        "retrieved": "2026-12-16T22:09:33.103Z",
+        "url": "https://webfs.oecd.org/els-com/Family_Database/PF2_1_Parental_leave_systems.xlsx",
+        "fetcher": "oecd-family-db@1",
+        "period": "2026"
+      }
+    ],
+    "kyoto-jp": [
+      {
+        "metric": "leave_mothers",
+        "value": 36.3,
+        "note": "Paid maternity, parental and home-care leave available to mothers, in full-rate-equivalent weeks (OECD PF2.1.A, policies in April 2026; not a current-year statutory entitlement)",
+        "level": "country",
+        "source": "oecd-family-db",
+        "retrieved": "2026-12-16T22:09:33.103Z",
+        "url": "https://webfs.oecd.org/els-com/Family_Database/PF2_1_Parental_leave_systems.xlsx",
+        "fetcher": "oecd-family-db@1",
+        "period": "2026"
+      },
+      {
+        "metric": "leave_fathers",
+        "value": 31.6,
+        "note": "Paid paternity leave and leave reserved for fathers, in full-rate-equivalent weeks (OECD PF2.1.B, policies in April 2026; not a current-year statutory entitlement)",
+        "level": "country",
+        "source": "oecd-family-db",
+        "retrieved": "2026-12-16T22:09:33.103Z",
+        "url": "https://webfs.oecd.org/els-com/Family_Database/PF2_1_Parental_leave_systems.xlsx",
+        "fetcher": "oecd-family-db@1",
+        "period": "2026"
+      }
+    ],
+    "fukuoka-jp": [
+      {
+        "metric": "leave_mothers",
+        "value": 36.3,
+        "note": "Paid maternity, parental and home-care leave available to mothers, in full-rate-equivalent weeks (OECD PF2.1.A, policies in April 2026; not a current-year statutory entitlement)",
+        "level": "country",
+        "source": "oecd-family-db",
+        "retrieved": "2026-12-16T22:09:33.103Z",
+        "url": "https://webfs.oecd.org/els-com/Family_Database/PF2_1_Parental_leave_systems.xlsx",
+        "fetcher": "oecd-family-db@1",
+        "period": "2026"
+      },
+      {
+        "metric": "leave_fathers",
+        "value": 31.6,
+        "note": "Paid paternity leave and leave reserved for fathers, in full-rate-equivalent weeks (OECD PF2.1.B, policies in April 2026; not a current-year statutory entitlement)",
+        "level": "country",
+        "source": "oecd-family-db",
+        "retrieved": "2026-12-16T22:09:33.103Z",
+        "url": "https://webfs.oecd.org/els-com/Family_Database/PF2_1_Parental_leave_systems.xlsx",
+        "fetcher": "oecd-family-db@1",
+        "period": "2026"
+      }
+    ],
+    "auckland-nz": [
+      {
+        "metric": "leave_mothers",
+        "value": 12.8,
+        "note": "Paid maternity, parental and home-care leave available to mothers, in full-rate-equivalent weeks (OECD PF2.1.A, policies in April 2026; not a current-year statutory entitlement)",
+        "level": "country",
+        "source": "oecd-family-db",
+        "retrieved": "2026-12-16T22:09:33.117Z",
+        "url": "https://webfs.oecd.org/els-com/Family_Database/PF2_1_Parental_leave_systems.xlsx",
+        "fetcher": "oecd-family-db@1",
+        "period": "2026"
+      },
+      {
+        "metric": "leave_fathers",
+        "value": 0,
+        "note": "Paid paternity leave and leave reserved for fathers, in full-rate-equivalent weeks (OECD PF2.1.B, policies in April 2026; not a current-year statutory entitlement)",
+        "level": "country",
+        "source": "oecd-family-db",
+        "retrieved": "2026-12-16T22:09:33.117Z",
+        "url": "https://webfs.oecd.org/els-com/Family_Database/PF2_1_Parental_leave_systems.xlsx",
+        "fetcher": "oecd-family-db@1",
+        "period": "2026"
+      }
+    ],
+    "wellington-nz": [
+      {
+        "metric": "leave_mothers",
+        "value": 12.8,
+        "note": "Paid maternity, parental and home-care leave available to mothers, in full-rate-equivalent weeks (OECD PF2.1.A, policies in April 2026; not a current-year statutory entitlement)",
+        "level": "country",
+        "source": "oecd-family-db",
+        "retrieved": "2026-12-16T22:09:33.117Z",
+        "url": "https://webfs.oecd.org/els-com/Family_Database/PF2_1_Parental_leave_systems.xlsx",
+        "fetcher": "oecd-family-db@1",
+        "period": "2026"
+      },
+      {
+        "metric": "leave_fathers",
+        "value": 0,
+        "note": "Paid paternity leave and leave reserved for fathers, in full-rate-equivalent weeks (OECD PF2.1.B, policies in April 2026; not a current-year statutory entitlement)",
+        "level": "country",
+        "source": "oecd-family-db",
+        "retrieved": "2026-12-16T22:09:33.117Z",
+        "url": "https://webfs.oecd.org/els-com/Family_Database/PF2_1_Parental_leave_systems.xlsx",
+        "fetcher": "oecd-family-db@1",
+        "period": "2026"
+      }
+    ],
+    "brisbane-au": [
+      {
+        "metric": "leave_mothers",
+        "value": 9.5,
+        "note": "Paid maternity, parental and home-care leave available to mothers, in full-rate-equivalent weeks (OECD PF2.1.A, policies in April 2026; not a current-year statutory entitlement)",
+        "level": "country",
+        "source": "oecd-family-db",
+        "retrieved": "2026-12-16T22:09:33.132Z",
+        "url": "https://webfs.oecd.org/els-com/Family_Database/PF2_1_Parental_leave_systems.xlsx",
+        "fetcher": "oecd-family-db@1",
+        "period": "2026"
+      },
+      {
+        "metric": "leave_fathers",
+        "value": 1.4,
+        "note": "Paid paternity leave and leave reserved for fathers, in full-rate-equivalent weeks (OECD PF2.1.B, policies in April 2026; not a current-year statutory entitlement)",
+        "level": "country",
+        "source": "oecd-family-db",
+        "retrieved": "2026-12-16T22:09:33.132Z",
+        "url": "https://webfs.oecd.org/els-com/Family_Database/PF2_1_Parental_leave_systems.xlsx",
+        "fetcher": "oecd-family-db@1",
+        "period": "2026"
+      }
+    ],
+    "perth-au": [
+      {
+        "metric": "leave_mothers",
+        "value": 9.5,
+        "note": "Paid maternity, parental and home-care leave available to mothers, in full-rate-equivalent weeks (OECD PF2.1.A, policies in April 2026; not a current-year statutory entitlement)",
+        "level": "country",
+        "source": "oecd-family-db",
+        "retrieved": "2026-12-16T22:09:33.132Z",
+        "url": "https://webfs.oecd.org/els-com/Family_Database/PF2_1_Parental_leave_systems.xlsx",
+        "fetcher": "oecd-family-db@1",
+        "period": "2026"
+      },
+      {
+        "metric": "leave_fathers",
+        "value": 1.4,
+        "note": "Paid paternity leave and leave reserved for fathers, in full-rate-equivalent weeks (OECD PF2.1.B, policies in April 2026; not a current-year statutory entitlement)",
+        "level": "country",
+        "source": "oecd-family-db",
+        "retrieved": "2026-12-16T22:09:33.132Z",
+        "url": "https://webfs.oecd.org/els-com/Family_Database/PF2_1_Parental_leave_systems.xlsx",
+        "fetcher": "oecd-family-db@1",
+        "period": "2026"
+      }
+    ],
+    "adelaide-au": [
+      {
+        "metric": "leave_mothers",
+        "value": 9.5,
+        "note": "Paid maternity, parental and home-care leave available to mothers, in full-rate-equivalent weeks (OECD PF2.1.A, policies in April 2026; not a current-year statutory entitlement)",
+        "level": "country",
+        "source": "oecd-family-db",
+        "retrieved": "2026-12-16T22:09:33.132Z",
+        "url": "https://webfs.oecd.org/els-com/Family_Database/PF2_1_Parental_leave_systems.xlsx",
+        "fetcher": "oecd-family-db@1",
+        "period": "2026"
+      },
+      {
+        "metric": "leave_fathers",
+        "value": 1.4,
+        "note": "Paid paternity leave and leave reserved for fathers, in full-rate-equivalent weeks (OECD PF2.1.B, policies in April 2026; not a current-year statutory entitlement)",
+        "level": "country",
+        "source": "oecd-family-db",
+        "retrieved": "2026-12-16T22:09:33.132Z",
+        "url": "https://webfs.oecd.org/els-com/Family_Database/PF2_1_Parental_leave_systems.xlsx",
+        "fetcher": "oecd-family-db@1",
+        "period": "2026"
+      }
+    ],
+    "canberra-au": [
+      {
+        "metric": "leave_mothers",
+        "value": 9.5,
+        "note": "Paid maternity, parental and home-care leave available to mothers, in full-rate-equivalent weeks (OECD PF2.1.A, policies in April 2026; not a current-year statutory entitlement)",
+        "level": "country",
+        "source": "oecd-family-db",
+        "retrieved": "2026-12-16T22:09:33.132Z",
+        "url": "https://webfs.oecd.org/els-com/Family_Database/PF2_1_Parental_leave_systems.xlsx",
+        "fetcher": "oecd-family-db@1",
+        "period": "2026"
+      },
+      {
+        "metric": "leave_fathers",
+        "value": 1.4,
+        "note": "Paid paternity leave and leave reserved for fathers, in full-rate-equivalent weeks (OECD PF2.1.B, policies in April 2026; not a current-year statutory entitlement)",
+        "level": "country",
+        "source": "oecd-family-db",
+        "retrieved": "2026-12-16T22:09:33.132Z",
+        "url": "https://webfs.oecd.org/els-com/Family_Database/PF2_1_Parental_leave_systems.xlsx",
+        "fetcher": "oecd-family-db@1",
+        "period": "2026"
+      }
+    ],
+    "tel-aviv-il": [
+      {
+        "metric": "leave_mothers",
+        "value": 15,
+        "note": "Paid maternity, parental and home-care leave available to mothers, in full-rate-equivalent weeks (OECD PF2.1.A, policies in April 2026; not a current-year statutory entitlement)",
+        "level": "country",
+        "source": "oecd-family-db",
+        "retrieved": "2026-12-16T22:09:33.146Z",
+        "url": "https://webfs.oecd.org/els-com/Family_Database/PF2_1_Parental_leave_systems.xlsx",
+        "fetcher": "oecd-family-db@1",
+        "period": "2026"
+      },
+      {
+        "metric": "leave_fathers",
+        "value": 0,
+        "note": "Paid paternity leave and leave reserved for fathers, in full-rate-equivalent weeks (OECD PF2.1.B, policies in April 2026; not a current-year statutory entitlement)",
+        "level": "country",
+        "source": "oecd-family-db",
+        "retrieved": "2026-12-16T22:09:33.146Z",
+        "url": "https://webfs.oecd.org/els-com/Family_Database/PF2_1_Parental_leave_systems.xlsx",
+        "fetcher": "oecd-family-db@1",
+        "period": "2026"
+      }
+    ],
+    "glasgow-gb": [
+      {
+        "metric": "leave_mothers",
+        "value": 11.5,
+        "note": "Paid maternity, parental and home-care leave available to mothers, in full-rate-equivalent weeks (OECD PF2.1.A, policies in April 2026; not a current-year statutory entitlement)",
+        "level": "country",
+        "source": "oecd-family-db",
+        "retrieved": "2026-12-16T22:09:33.160Z",
+        "url": "https://webfs.oecd.org/els-com/Family_Database/PF2_1_Parental_leave_systems.xlsx",
+        "fetcher": "oecd-family-db@1",
+        "period": "2026"
+      },
+      {
+        "metric": "leave_fathers",
+        "value": 0.4,
+        "note": "Paid paternity leave and leave reserved for fathers, in full-rate-equivalent weeks (OECD PF2.1.B, policies in April 2026; not a current-year statutory entitlement)",
+        "level": "country",
+        "source": "oecd-family-db",
+        "retrieved": "2026-12-16T22:09:33.160Z",
+        "url": "https://webfs.oecd.org/els-com/Family_Database/PF2_1_Parental_leave_systems.xlsx",
+        "fetcher": "oecd-family-db@1",
+        "period": "2026"
+      }
+    ],
+    "birmingham-gb": [
+      {
+        "metric": "leave_mothers",
+        "value": 11.5,
+        "note": "Paid maternity, parental and home-care leave available to mothers, in full-rate-equivalent weeks (OECD PF2.1.A, policies in April 2026; not a current-year statutory entitlement)",
+        "level": "country",
+        "source": "oecd-family-db",
+        "retrieved": "2026-12-16T22:09:33.160Z",
+        "url": "https://webfs.oecd.org/els-com/Family_Database/PF2_1_Parental_leave_systems.xlsx",
+        "fetcher": "oecd-family-db@1",
+        "period": "2026"
+      },
+      {
+        "metric": "leave_fathers",
+        "value": 0.4,
+        "note": "Paid paternity leave and leave reserved for fathers, in full-rate-equivalent weeks (OECD PF2.1.B, policies in April 2026; not a current-year statutory entitlement)",
+        "level": "country",
+        "source": "oecd-family-db",
+        "retrieved": "2026-12-16T22:09:33.160Z",
+        "url": "https://webfs.oecd.org/els-com/Family_Database/PF2_1_Parental_leave_systems.xlsx",
+        "fetcher": "oecd-family-db@1",
+        "period": "2026"
+      }
+    ],
+    "leeds-gb": [
+      {
+        "metric": "leave_mothers",
+        "value": 11.5,
+        "note": "Paid maternity, parental and home-care leave available to mothers, in full-rate-equivalent weeks (OECD PF2.1.A, policies in April 2026; not a current-year statutory entitlement)",
+        "level": "country",
+        "source": "oecd-family-db",
+        "retrieved": "2026-12-16T22:09:33.160Z",
+        "url": "https://webfs.oecd.org/els-com/Family_Database/PF2_1_Parental_leave_systems.xlsx",
+        "fetcher": "oecd-family-db@1",
+        "period": "2026"
+      },
+      {
+        "metric": "leave_fathers",
+        "value": 0.4,
+        "note": "Paid paternity leave and leave reserved for fathers, in full-rate-equivalent weeks (OECD PF2.1.B, policies in April 2026; not a current-year statutory entitlement)",
+        "level": "country",
+        "source": "oecd-family-db",
+        "retrieved": "2026-12-16T22:09:33.160Z",
+        "url": "https://webfs.oecd.org/els-com/Family_Database/PF2_1_Parental_leave_systems.xlsx",
+        "fetcher": "oecd-family-db@1",
+        "period": "2026"
+      }
+    ],
+    "belfast-gb": [
+      {
+        "metric": "leave_mothers",
+        "value": 11.5,
+        "note": "Paid maternity, parental and home-care leave available to mothers, in full-rate-equivalent weeks (OECD PF2.1.A, policies in April 2026; not a current-year statutory entitlement)",
+        "level": "country",
+        "source": "oecd-family-db",
+        "retrieved": "2026-12-16T22:09:33.160Z",
+        "url": "https://webfs.oecd.org/els-com/Family_Database/PF2_1_Parental_leave_systems.xlsx",
+        "fetcher": "oecd-family-db@1",
+        "period": "2026"
+      },
+      {
+        "metric": "leave_fathers",
+        "value": 0.4,
+        "note": "Paid paternity leave and leave reserved for fathers, in full-rate-equivalent weeks (OECD PF2.1.B, policies in April 2026; not a current-year statutory entitlement)",
+        "level": "country",
+        "source": "oecd-family-db",
+        "retrieved": "2026-12-16T22:09:33.160Z",
+        "url": "https://webfs.oecd.org/els-com/Family_Database/PF2_1_Parental_leave_systems.xlsx",
+        "fetcher": "oecd-family-db@1",
+        "period": "2026"
+      }
+    ],
+    "cardiff-gb": [
+      {
+        "metric": "leave_mothers",
+        "value": 11.5,
+        "note": "Paid maternity, parental and home-care leave available to mothers, in full-rate-equivalent weeks (OECD PF2.1.A, policies in April 2026; not a current-year statutory entitlement)",
+        "level": "country",
+        "source": "oecd-family-db",
+        "retrieved": "2026-12-16T22:09:33.160Z",
+        "url": "https://webfs.oecd.org/els-com/Family_Database/PF2_1_Parental_leave_systems.xlsx",
+        "fetcher": "oecd-family-db@1",
+        "period": "2026"
+      },
+      {
+        "metric": "leave_fathers",
+        "value": 0.4,
+        "note": "Paid paternity leave and leave reserved for fathers, in full-rate-equivalent weeks (OECD PF2.1.B, policies in April 2026; not a current-year statutory entitlement)",
+        "level": "country",
+        "source": "oecd-family-db",
+        "retrieved": "2026-12-16T22:09:33.160Z",
+        "url": "https://webfs.oecd.org/els-com/Family_Database/PF2_1_Parental_leave_systems.xlsx",
+        "fetcher": "oecd-family-db@1",
+        "period": "2026"
+      }
+    ],
+    "marseille-fr": [
+      {
+        "metric": "leave_mothers",
+        "value": 20,
+        "note": "Paid maternity, parental and home-care leave available to mothers, in full-rate-equivalent weeks (OECD PF2.1.A, policies in April 2026; not a current-year statutory entitlement)",
+        "level": "country",
+        "source": "oecd-family-db",
+        "retrieved": "2026-12-16T22:09:33.173Z",
+        "url": "https://webfs.oecd.org/els-com/Family_Database/PF2_1_Parental_leave_systems.xlsx",
+        "fetcher": "oecd-family-db@1",
+        "period": "2026"
+      },
+      {
+        "metric": "leave_fathers",
+        "value": 8.1,
+        "note": "Paid paternity leave and leave reserved for fathers, in full-rate-equivalent weeks (OECD PF2.1.B, policies in April 2026; not a current-year statutory entitlement)",
+        "level": "country",
+        "source": "oecd-family-db",
+        "retrieved": "2026-12-16T22:09:33.173Z",
+        "url": "https://webfs.oecd.org/els-com/Family_Database/PF2_1_Parental_leave_systems.xlsx",
+        "fetcher": "oecd-family-db@1",
+        "period": "2026"
+      }
+    ],
+    "toulouse-fr": [
+      {
+        "metric": "leave_mothers",
+        "value": 20,
+        "note": "Paid maternity, parental and home-care leave available to mothers, in full-rate-equivalent weeks (OECD PF2.1.A, policies in April 2026; not a current-year statutory entitlement)",
+        "level": "country",
+        "source": "oecd-family-db",
+        "retrieved": "2026-12-16T22:09:33.173Z",
+        "url": "https://webfs.oecd.org/els-com/Family_Database/PF2_1_Parental_leave_systems.xlsx",
+        "fetcher": "oecd-family-db@1",
+        "period": "2026"
+      },
+      {
+        "metric": "leave_fathers",
+        "value": 8.1,
+        "note": "Paid paternity leave and leave reserved for fathers, in full-rate-equivalent weeks (OECD PF2.1.B, policies in April 2026; not a current-year statutory entitlement)",
+        "level": "country",
+        "source": "oecd-family-db",
+        "retrieved": "2026-12-16T22:09:33.173Z",
+        "url": "https://webfs.oecd.org/els-com/Family_Database/PF2_1_Parental_leave_systems.xlsx",
+        "fetcher": "oecd-family-db@1",
+        "period": "2026"
+      }
+    ],
+    "nice-fr": [
+      {
+        "metric": "leave_mothers",
+        "value": 20,
+        "note": "Paid maternity, parental and home-care leave available to mothers, in full-rate-equivalent weeks (OECD PF2.1.A, policies in April 2026; not a current-year statutory entitlement)",
+        "level": "country",
+        "source": "oecd-family-db",
+        "retrieved": "2026-12-16T22:09:33.173Z",
+        "url": "https://webfs.oecd.org/els-com/Family_Database/PF2_1_Parental_leave_systems.xlsx",
+        "fetcher": "oecd-family-db@1",
+        "period": "2026"
+      },
+      {
+        "metric": "leave_fathers",
+        "value": 8.1,
+        "note": "Paid paternity leave and leave reserved for fathers, in full-rate-equivalent weeks (OECD PF2.1.B, policies in April 2026; not a current-year statutory entitlement)",
+        "level": "country",
+        "source": "oecd-family-db",
+        "retrieved": "2026-12-16T22:09:33.173Z",
+        "url": "https://webfs.oecd.org/els-com/Family_Database/PF2_1_Parental_leave_systems.xlsx",
+        "fetcher": "oecd-family-db@1",
+        "period": "2026"
+      }
+    ],
+    "bordeaux-fr": [
+      {
+        "metric": "leave_mothers",
+        "value": 20,
+        "note": "Paid maternity, parental and home-care leave available to mothers, in full-rate-equivalent weeks (OECD PF2.1.A, policies in April 2026; not a current-year statutory entitlement)",
+        "level": "country",
+        "source": "oecd-family-db",
+        "retrieved": "2026-12-16T22:09:33.173Z",
+        "url": "https://webfs.oecd.org/els-com/Family_Database/PF2_1_Parental_leave_systems.xlsx",
+        "fetcher": "oecd-family-db@1",
+        "period": "2026"
+      },
+      {
+        "metric": "leave_fathers",
+        "value": 8.1,
+        "note": "Paid paternity leave and leave reserved for fathers, in full-rate-equivalent weeks (OECD PF2.1.B, policies in April 2026; not a current-year statutory entitlement)",
+        "level": "country",
+        "source": "oecd-family-db",
+        "retrieved": "2026-12-16T22:09:33.173Z",
+        "url": "https://webfs.oecd.org/els-com/Family_Database/PF2_1_Parental_leave_systems.xlsx",
+        "fetcher": "oecd-family-db@1",
+        "period": "2026"
+      }
+    ],
+    "frankfurt-de": [
+      {
+        "metric": "leave_mothers",
+        "value": 37.6,
+        "note": "Paid maternity, parental and home-care leave available to mothers, in full-rate-equivalent weeks (OECD PF2.1.A, policies in April 2026; not a current-year statutory entitlement)",
+        "level": "country",
+        "source": "oecd-family-db",
+        "retrieved": "2026-12-16T22:09:33.188Z",
+        "url": "https://webfs.oecd.org/els-com/Family_Database/PF2_1_Parental_leave_systems.xlsx",
+        "fetcher": "oecd-family-db@1",
+        "period": "2026"
+      },
+      {
+        "metric": "leave_fathers",
+        "value": 4.7,
+        "note": "Paid paternity leave and leave reserved for fathers, in full-rate-equivalent weeks (OECD PF2.1.B, policies in April 2026; not a current-year statutory entitlement)",
+        "level": "country",
+        "source": "oecd-family-db",
+        "retrieved": "2026-12-16T22:09:33.188Z",
+        "url": "https://webfs.oecd.org/els-com/Family_Database/PF2_1_Parental_leave_systems.xlsx",
+        "fetcher": "oecd-family-db@1",
+        "period": "2026"
+      }
+    ],
+    "cologne-de": [
+      {
+        "metric": "leave_mothers",
+        "value": 37.6,
+        "note": "Paid maternity, parental and home-care leave available to mothers, in full-rate-equivalent weeks (OECD PF2.1.A, policies in April 2026; not a current-year statutory entitlement)",
+        "level": "country",
+        "source": "oecd-family-db",
+        "retrieved": "2026-12-16T22:09:33.188Z",
+        "url": "https://webfs.oecd.org/els-com/Family_Database/PF2_1_Parental_leave_systems.xlsx",
+        "fetcher": "oecd-family-db@1",
+        "period": "2026"
+      },
+      {
+        "metric": "leave_fathers",
+        "value": 4.7,
+        "note": "Paid paternity leave and leave reserved for fathers, in full-rate-equivalent weeks (OECD PF2.1.B, policies in April 2026; not a current-year statutory entitlement)",
+        "level": "country",
+        "source": "oecd-family-db",
+        "retrieved": "2026-12-16T22:09:33.188Z",
+        "url": "https://webfs.oecd.org/els-com/Family_Database/PF2_1_Parental_leave_systems.xlsx",
+        "fetcher": "oecd-family-db@1",
+        "period": "2026"
+      }
+    ],
+    "stuttgart-de": [
+      {
+        "metric": "leave_mothers",
+        "value": 37.6,
+        "note": "Paid maternity, parental and home-care leave available to mothers, in full-rate-equivalent weeks (OECD PF2.1.A, policies in April 2026; not a current-year statutory entitlement)",
+        "level": "country",
+        "source": "oecd-family-db",
+        "retrieved": "2026-12-16T22:09:33.188Z",
+        "url": "https://webfs.oecd.org/els-com/Family_Database/PF2_1_Parental_leave_systems.xlsx",
+        "fetcher": "oecd-family-db@1",
+        "period": "2026"
+      },
+      {
+        "metric": "leave_fathers",
+        "value": 4.7,
+        "note": "Paid paternity leave and leave reserved for fathers, in full-rate-equivalent weeks (OECD PF2.1.B, policies in April 2026; not a current-year statutory entitlement)",
+        "level": "country",
+        "source": "oecd-family-db",
+        "retrieved": "2026-12-16T22:09:33.188Z",
+        "url": "https://webfs.oecd.org/els-com/Family_Database/PF2_1_Parental_leave_systems.xlsx",
+        "fetcher": "oecd-family-db@1",
+        "period": "2026"
+      }
+    ],
+    "dusseldorf-de": [
+      {
+        "metric": "leave_mothers",
+        "value": 37.6,
+        "note": "Paid maternity, parental and home-care leave available to mothers, in full-rate-equivalent weeks (OECD PF2.1.A, policies in April 2026; not a current-year statutory entitlement)",
+        "level": "country",
+        "source": "oecd-family-db",
+        "retrieved": "2026-12-16T22:09:33.188Z",
+        "url": "https://webfs.oecd.org/els-com/Family_Database/PF2_1_Parental_leave_systems.xlsx",
+        "fetcher": "oecd-family-db@1",
+        "period": "2026"
+      },
+      {
+        "metric": "leave_fathers",
+        "value": 4.7,
+        "note": "Paid paternity leave and leave reserved for fathers, in full-rate-equivalent weeks (OECD PF2.1.B, policies in April 2026; not a current-year statutory entitlement)",
+        "level": "country",
+        "source": "oecd-family-db",
+        "retrieved": "2026-12-16T22:09:33.188Z",
+        "url": "https://webfs.oecd.org/els-com/Family_Database/PF2_1_Parental_leave_systems.xlsx",
+        "fetcher": "oecd-family-db@1",
+        "period": "2026"
+      }
+    ],
+    "leipzig-de": [
+      {
+        "metric": "leave_mothers",
+        "value": 37.6,
+        "note": "Paid maternity, parental and home-care leave available to mothers, in full-rate-equivalent weeks (OECD PF2.1.A, policies in April 2026; not a current-year statutory entitlement)",
+        "level": "country",
+        "source": "oecd-family-db",
+        "retrieved": "2026-12-16T22:09:33.188Z",
+        "url": "https://webfs.oecd.org/els-com/Family_Database/PF2_1_Parental_leave_systems.xlsx",
+        "fetcher": "oecd-family-db@1",
+        "period": "2026"
+      },
+      {
+        "metric": "leave_fathers",
+        "value": 4.7,
+        "note": "Paid paternity leave and leave reserved for fathers, in full-rate-equivalent weeks (OECD PF2.1.B, policies in April 2026; not a current-year statutory entitlement)",
+        "level": "country",
+        "source": "oecd-family-db",
+        "retrieved": "2026-12-16T22:09:33.188Z",
+        "url": "https://webfs.oecd.org/els-com/Family_Database/PF2_1_Parental_leave_systems.xlsx",
+        "fetcher": "oecd-family-db@1",
+        "period": "2026"
+      }
+    ],
+    "utrecht-nl": [
+      {
+        "metric": "leave_mothers",
+        "value": 22.3,
+        "note": "Paid maternity, parental and home-care leave available to mothers, in full-rate-equivalent weeks (OECD PF2.1.A, policies in April 2026; not a current-year statutory entitlement)",
+        "level": "country",
+        "source": "oecd-family-db",
+        "retrieved": "2026-12-16T22:09:33.202Z",
+        "url": "https://webfs.oecd.org/els-com/Family_Database/PF2_1_Parental_leave_systems.xlsx",
+        "fetcher": "oecd-family-db@1",
+        "period": "2026"
+      },
+      {
+        "metric": "leave_fathers",
+        "value": 10.8,
+        "note": "Paid paternity leave and leave reserved for fathers, in full-rate-equivalent weeks (OECD PF2.1.B, policies in April 2026; not a current-year statutory entitlement)",
+        "level": "country",
+        "source": "oecd-family-db",
+        "retrieved": "2026-12-16T22:09:33.202Z",
+        "url": "https://webfs.oecd.org/els-com/Family_Database/PF2_1_Parental_leave_systems.xlsx",
+        "fetcher": "oecd-family-db@1",
+        "period": "2026"
+      }
+    ],
+    "the-hague-nl": [
+      {
+        "metric": "leave_mothers",
+        "value": 22.3,
+        "note": "Paid maternity, parental and home-care leave available to mothers, in full-rate-equivalent weeks (OECD PF2.1.A, policies in April 2026; not a current-year statutory entitlement)",
+        "level": "country",
+        "source": "oecd-family-db",
+        "retrieved": "2026-12-16T22:09:33.202Z",
+        "url": "https://webfs.oecd.org/els-com/Family_Database/PF2_1_Parental_leave_systems.xlsx",
+        "fetcher": "oecd-family-db@1",
+        "period": "2026"
+      },
+      {
+        "metric": "leave_fathers",
+        "value": 10.8,
+        "note": "Paid paternity leave and leave reserved for fathers, in full-rate-equivalent weeks (OECD PF2.1.B, policies in April 2026; not a current-year statutory entitlement)",
+        "level": "country",
+        "source": "oecd-family-db",
+        "retrieved": "2026-12-16T22:09:33.202Z",
+        "url": "https://webfs.oecd.org/els-com/Family_Database/PF2_1_Parental_leave_systems.xlsx",
+        "fetcher": "oecd-family-db@1",
+        "period": "2026"
+      }
+    ],
+    "antwerp-be": [
+      {
+        "metric": "leave_mothers",
+        "value": 15.1,
+        "note": "Paid maternity, parental and home-care leave available to mothers, in full-rate-equivalent weeks (OECD PF2.1.A, policies in April 2026; not a current-year statutory entitlement)",
+        "level": "country",
+        "source": "oecd-family-db",
+        "retrieved": "2026-12-16T22:09:33.216Z",
+        "url": "https://webfs.oecd.org/els-com/Family_Database/PF2_1_Parental_leave_systems.xlsx",
+        "fetcher": "oecd-family-db@1",
+        "period": "2026"
+      },
+      {
+        "metric": "leave_fathers",
+        "value": 6.3,
+        "note": "Paid paternity leave and leave reserved for fathers, in full-rate-equivalent weeks (OECD PF2.1.B, policies in April 2026; not a current-year statutory entitlement)",
+        "level": "country",
+        "source": "oecd-family-db",
+        "retrieved": "2026-12-16T22:09:33.216Z",
+        "url": "https://webfs.oecd.org/els-com/Family_Database/PF2_1_Parental_leave_systems.xlsx",
+        "fetcher": "oecd-family-db@1",
+        "period": "2026"
+      }
+    ],
+    "basel-ch": [
+      {
+        "metric": "leave_mothers",
+        "value": 7.9,
+        "note": "Paid maternity, parental and home-care leave available to mothers, in full-rate-equivalent weeks (OECD PF2.1.A, policies in April 2026; not a current-year statutory entitlement)",
+        "level": "country",
+        "source": "oecd-family-db",
+        "retrieved": "2026-12-16T22:09:33.229Z",
+        "url": "https://webfs.oecd.org/els-com/Family_Database/PF2_1_Parental_leave_systems.xlsx",
+        "fetcher": "oecd-family-db@1",
+        "period": "2026"
+      },
+      {
+        "metric": "leave_fathers",
+        "value": 1.1,
+        "note": "Paid paternity leave and leave reserved for fathers, in full-rate-equivalent weeks (OECD PF2.1.B, policies in April 2026; not a current-year statutory entitlement)",
+        "level": "country",
+        "source": "oecd-family-db",
+        "retrieved": "2026-12-16T22:09:33.229Z",
+        "url": "https://webfs.oecd.org/els-com/Family_Database/PF2_1_Parental_leave_systems.xlsx",
+        "fetcher": "oecd-family-db@1",
+        "period": "2026"
+      }
+    ],
+    "gothenburg-se": [
+      {
+        "metric": "leave_mothers",
+        "value": 34.3,
+        "note": "Paid maternity, parental and home-care leave available to mothers, in full-rate-equivalent weeks (OECD PF2.1.A, policies in April 2026; not a current-year statutory entitlement)",
+        "level": "country",
+        "source": "oecd-family-db",
+        "retrieved": "2026-12-16T22:09:33.241Z",
+        "url": "https://webfs.oecd.org/els-com/Family_Database/PF2_1_Parental_leave_systems.xlsx",
+        "fetcher": "oecd-family-db@1",
+        "period": "2026"
+      },
+      {
+        "metric": "leave_fathers",
+        "value": 10.9,
+        "note": "Paid paternity leave and leave reserved for fathers, in full-rate-equivalent weeks (OECD PF2.1.B, policies in April 2026; not a current-year statutory entitlement)",
+        "level": "country",
+        "source": "oecd-family-db",
+        "retrieved": "2026-12-16T22:09:33.241Z",
+        "url": "https://webfs.oecd.org/els-com/Family_Database/PF2_1_Parental_leave_systems.xlsx",
+        "fetcher": "oecd-family-db@1",
+        "period": "2026"
+      }
+    ],
+    "aarhus-dk": [
+      {
+        "metric": "leave_mothers",
+        "value": 20.2,
+        "note": "Paid maternity, parental and home-care leave available to mothers, in full-rate-equivalent weeks (OECD PF2.1.A, policies in April 2026; not a current-year statutory entitlement)",
+        "level": "country",
+        "source": "oecd-family-db",
+        "retrieved": "2026-12-16T22:09:33.255Z",
+        "url": "https://webfs.oecd.org/els-com/Family_Database/PF2_1_Parental_leave_systems.xlsx",
+        "fetcher": "oecd-family-db@1",
+        "period": "2026"
+      },
+      {
+        "metric": "leave_fathers",
+        "value": 5.4,
+        "note": "Paid paternity leave and leave reserved for fathers, in full-rate-equivalent weeks (OECD PF2.1.B, policies in April 2026; not a current-year statutory entitlement)",
+        "level": "country",
+        "source": "oecd-family-db",
+        "retrieved": "2026-12-16T22:09:33.255Z",
+        "url": "https://webfs.oecd.org/els-com/Family_Database/PF2_1_Parental_leave_systems.xlsx",
+        "fetcher": "oecd-family-db@1",
+        "period": "2026"
+      }
+    ],
+    "bergen-no": [
+      {
+        "metric": "leave_mothers",
+        "value": 39,
+        "note": "Paid maternity, parental and home-care leave available to mothers, in full-rate-equivalent weeks (OECD PF2.1.A, policies in April 2026; not a current-year statutory entitlement)",
+        "level": "country",
+        "source": "oecd-family-db",
+        "retrieved": "2026-12-16T22:09:33.269Z",
+        "url": "https://webfs.oecd.org/els-com/Family_Database/PF2_1_Parental_leave_systems.xlsx",
+        "fetcher": "oecd-family-db@1",
+        "period": "2026"
+      },
+      {
+        "metric": "leave_fathers",
+        "value": 14.6,
+        "note": "Paid paternity leave and leave reserved for fathers, in full-rate-equivalent weeks (OECD PF2.1.B, policies in April 2026; not a current-year statutory entitlement)",
+        "level": "country",
+        "source": "oecd-family-db",
+        "retrieved": "2026-12-16T22:09:33.269Z",
+        "url": "https://webfs.oecd.org/els-com/Family_Database/PF2_1_Parental_leave_systems.xlsx",
+        "fetcher": "oecd-family-db@1",
+        "period": "2026"
+      }
+    ],
+    "genoa-it": [
+      {
+        "metric": "leave_mothers",
+        "value": 31.7,
+        "note": "Paid maternity, parental and home-care leave available to mothers, in full-rate-equivalent weeks (OECD PF2.1.A, policies in April 2026; not a current-year statutory entitlement)",
+        "level": "country",
+        "source": "oecd-family-db",
+        "retrieved": "2026-12-16T22:09:33.285Z",
+        "url": "https://webfs.oecd.org/els-com/Family_Database/PF2_1_Parental_leave_systems.xlsx",
+        "fetcher": "oecd-family-db@1",
+        "period": "2026"
+      },
+      {
+        "metric": "leave_fathers",
+        "value": 5.9,
+        "note": "Paid paternity leave and leave reserved for fathers, in full-rate-equivalent weeks (OECD PF2.1.B, policies in April 2026; not a current-year statutory entitlement)",
+        "level": "country",
+        "source": "oecd-family-db",
+        "retrieved": "2026-12-16T22:09:33.285Z",
+        "url": "https://webfs.oecd.org/els-com/Family_Database/PF2_1_Parental_leave_systems.xlsx",
+        "fetcher": "oecd-family-db@1",
+        "period": "2026"
+      }
+    ],
+    "palermo-it": [
+      {
+        "metric": "leave_mothers",
+        "value": 31.7,
+        "note": "Paid maternity, parental and home-care leave available to mothers, in full-rate-equivalent weeks (OECD PF2.1.A, policies in April 2026; not a current-year statutory entitlement)",
+        "level": "country",
+        "source": "oecd-family-db",
+        "retrieved": "2026-12-16T22:09:33.285Z",
+        "url": "https://webfs.oecd.org/els-com/Family_Database/PF2_1_Parental_leave_systems.xlsx",
+        "fetcher": "oecd-family-db@1",
+        "period": "2026"
+      },
+      {
+        "metric": "leave_fathers",
+        "value": 5.9,
+        "note": "Paid paternity leave and leave reserved for fathers, in full-rate-equivalent weeks (OECD PF2.1.B, policies in April 2026; not a current-year statutory entitlement)",
+        "level": "country",
+        "source": "oecd-family-db",
+        "retrieved": "2026-12-16T22:09:33.285Z",
+        "url": "https://webfs.oecd.org/els-com/Family_Database/PF2_1_Parental_leave_systems.xlsx",
+        "fetcher": "oecd-family-db@1",
+        "period": "2026"
+      }
+    ],
+    "seville-es": [
+      {
+        "metric": "leave_mothers",
+        "value": 19,
+        "note": "Paid maternity, parental and home-care leave available to mothers, in full-rate-equivalent weeks (OECD PF2.1.A, policies in April 2026; not a current-year statutory entitlement)",
+        "level": "country",
+        "source": "oecd-family-db",
+        "retrieved": "2026-12-16T22:09:33.299Z",
+        "url": "https://webfs.oecd.org/els-com/Family_Database/PF2_1_Parental_leave_systems.xlsx",
+        "fetcher": "oecd-family-db@1",
+        "period": "2026"
+      },
+      {
+        "metric": "leave_fathers",
+        "value": 19,
+        "note": "Paid paternity leave and leave reserved for fathers, in full-rate-equivalent weeks (OECD PF2.1.B, policies in April 2026; not a current-year statutory entitlement)",
+        "level": "country",
+        "source": "oecd-family-db",
+        "retrieved": "2026-12-16T22:09:33.299Z",
+        "url": "https://webfs.oecd.org/els-com/Family_Database/PF2_1_Parental_leave_systems.xlsx",
+        "fetcher": "oecd-family-db@1",
+        "period": "2026"
+      }
+    ],
+    "bilbao-es": [
+      {
+        "metric": "leave_mothers",
+        "value": 19,
+        "note": "Paid maternity, parental and home-care leave available to mothers, in full-rate-equivalent weeks (OECD PF2.1.A, policies in April 2026; not a current-year statutory entitlement)",
+        "level": "country",
+        "source": "oecd-family-db",
+        "retrieved": "2026-12-16T22:09:33.299Z",
+        "url": "https://webfs.oecd.org/els-com/Family_Database/PF2_1_Parental_leave_systems.xlsx",
+        "fetcher": "oecd-family-db@1",
+        "period": "2026"
+      },
+      {
+        "metric": "leave_fathers",
+        "value": 19,
+        "note": "Paid paternity leave and leave reserved for fathers, in full-rate-equivalent weeks (OECD PF2.1.B, policies in April 2026; not a current-year statutory entitlement)",
+        "level": "country",
+        "source": "oecd-family-db",
+        "retrieved": "2026-12-16T22:09:33.299Z",
+        "url": "https://webfs.oecd.org/els-com/Family_Database/PF2_1_Parental_leave_systems.xlsx",
+        "fetcher": "oecd-family-db@1",
+        "period": "2026"
+      }
+    ],
+    "palma-es": [
+      {
+        "metric": "leave_mothers",
+        "value": 19,
+        "note": "Paid maternity, parental and home-care leave available to mothers, in full-rate-equivalent weeks (OECD PF2.1.A, policies in April 2026; not a current-year statutory entitlement)",
+        "level": "country",
+        "source": "oecd-family-db",
+        "retrieved": "2026-12-16T22:09:33.299Z",
+        "url": "https://webfs.oecd.org/els-com/Family_Database/PF2_1_Parental_leave_systems.xlsx",
+        "fetcher": "oecd-family-db@1",
+        "period": "2026"
+      },
+      {
+        "metric": "leave_fathers",
+        "value": 19,
+        "note": "Paid paternity leave and leave reserved for fathers, in full-rate-equivalent weeks (OECD PF2.1.B, policies in April 2026; not a current-year statutory entitlement)",
+        "level": "country",
+        "source": "oecd-family-db",
+        "retrieved": "2026-12-16T22:09:33.299Z",
+        "url": "https://webfs.oecd.org/els-com/Family_Database/PF2_1_Parental_leave_systems.xlsx",
+        "fetcher": "oecd-family-db@1",
+        "period": "2026"
+      }
+    ],
+    "las-palmas-es": [
+      {
+        "metric": "leave_mothers",
+        "value": 19,
+        "note": "Paid maternity, parental and home-care leave available to mothers, in full-rate-equivalent weeks (OECD PF2.1.A, policies in April 2026; not a current-year statutory entitlement)",
+        "level": "country",
+        "source": "oecd-family-db",
+        "retrieved": "2026-12-16T22:09:33.299Z",
+        "url": "https://webfs.oecd.org/els-com/Family_Database/PF2_1_Parental_leave_systems.xlsx",
+        "fetcher": "oecd-family-db@1",
+        "period": "2026"
+      },
+      {
+        "metric": "leave_fathers",
+        "value": 19,
+        "note": "Paid paternity leave and leave reserved for fathers, in full-rate-equivalent weeks (OECD PF2.1.B, policies in April 2026; not a current-year statutory entitlement)",
+        "level": "country",
+        "source": "oecd-family-db",
+        "retrieved": "2026-12-16T22:09:33.299Z",
+        "url": "https://webfs.oecd.org/els-com/Family_Database/PF2_1_Parental_leave_systems.xlsx",
+        "fetcher": "oecd-family-db@1",
+        "period": "2026"
+      }
+    ],
+    "wroclaw-pl": [
+      {
+        "metric": "leave_mothers",
+        "value": 40.3,
+        "note": "Paid maternity, parental and home-care leave available to mothers, in full-rate-equivalent weeks (OECD PF2.1.A, policies in April 2026; not a current-year statutory entitlement)",
+        "level": "country",
+        "source": "oecd-family-db",
+        "retrieved": "2026-12-16T22:09:33.313Z",
+        "url": "https://webfs.oecd.org/els-com/Family_Database/PF2_1_Parental_leave_systems.xlsx",
+        "fetcher": "oecd-family-db@1",
+        "period": "2026"
+      },
+      {
+        "metric": "leave_fathers",
+        "value": 8.3,
+        "note": "Paid paternity leave and leave reserved for fathers, in full-rate-equivalent weeks (OECD PF2.1.B, policies in April 2026; not a current-year statutory entitlement)",
+        "level": "country",
+        "source": "oecd-family-db",
+        "retrieved": "2026-12-16T22:09:33.313Z",
+        "url": "https://webfs.oecd.org/els-com/Family_Database/PF2_1_Parental_leave_systems.xlsx",
+        "fetcher": "oecd-family-db@1",
+        "period": "2026"
+      }
+    ],
+    "gdansk-pl": [
+      {
+        "metric": "leave_mothers",
+        "value": 40.3,
+        "note": "Paid maternity, parental and home-care leave available to mothers, in full-rate-equivalent weeks (OECD PF2.1.A, policies in April 2026; not a current-year statutory entitlement)",
+        "level": "country",
+        "source": "oecd-family-db",
+        "retrieved": "2026-12-16T22:09:33.313Z",
+        "url": "https://webfs.oecd.org/els-com/Family_Database/PF2_1_Parental_leave_systems.xlsx",
+        "fetcher": "oecd-family-db@1",
+        "period": "2026"
+      },
+      {
+        "metric": "leave_fathers",
+        "value": 8.3,
+        "note": "Paid paternity leave and leave reserved for fathers, in full-rate-equivalent weeks (OECD PF2.1.B, policies in April 2026; not a current-year statutory entitlement)",
+        "level": "country",
+        "source": "oecd-family-db",
+        "retrieved": "2026-12-16T22:09:33.313Z",
+        "url": "https://webfs.oecd.org/els-com/Family_Database/PF2_1_Parental_leave_systems.xlsx",
+        "fetcher": "oecd-family-db@1",
+        "period": "2026"
+      }
+    ],
+    "thessaloniki-gr": [
+      {
+        "metric": "leave_mothers",
+        "value": 36.8,
+        "note": "Paid maternity, parental and home-care leave available to mothers, in full-rate-equivalent weeks (OECD PF2.1.A, policies in April 2026; not a current-year statutory entitlement)",
+        "level": "country",
+        "source": "oecd-family-db",
+        "retrieved": "2026-12-16T22:09:33.326Z",
+        "url": "https://webfs.oecd.org/els-com/Family_Database/PF2_1_Parental_leave_systems.xlsx",
+        "fetcher": "oecd-family-db@1",
+        "period": "2026"
+      },
+      {
+        "metric": "leave_fathers",
+        "value": 6.4,
+        "note": "Paid paternity leave and leave reserved for fathers, in full-rate-equivalent weeks (OECD PF2.1.B, policies in April 2026; not a current-year statutory entitlement)",
+        "level": "country",
+        "source": "oecd-family-db",
+        "retrieved": "2026-12-16T22:09:33.326Z",
+        "url": "https://webfs.oecd.org/els-com/Family_Database/PF2_1_Parental_leave_systems.xlsx",
+        "fetcher": "oecd-family-db@1",
+        "period": "2026"
+      }
+    ],
+    "split-hr": [
+      {
+        "metric": "leave_mothers",
+        "value": 56,
+        "note": "Paid maternity, parental and home-care leave available to mothers, in full-rate-equivalent weeks (OECD PF2.1.A, policies in April 2026; not a current-year statutory entitlement)",
+        "level": "country",
+        "source": "oecd-family-db",
+        "retrieved": "2026-12-16T22:09:32.938Z",
+        "url": "https://webfs.oecd.org/els-com/Family_Database/PF2_1_Parental_leave_systems.xlsx",
+        "fetcher": "oecd-family-db@1",
+        "period": "2026"
+      },
+      {
+        "metric": "leave_fathers",
+        "value": 12.7,
+        "note": "Paid paternity leave and leave reserved for fathers, in full-rate-equivalent weeks (OECD PF2.1.B, policies in April 2026; not a current-year statutory entitlement)",
+        "level": "country",
+        "source": "oecd-family-db",
+        "retrieved": "2026-12-16T22:09:32.938Z",
+        "url": "https://webfs.oecd.org/els-com/Family_Database/PF2_1_Parental_leave_systems.xlsx",
+        "fetcher": "oecd-family-db@1",
+        "period": "2026"
+      }
+    ],
+    "funchal-pt": [
+      {
+        "metric": "leave_mothers",
+        "value": 22.3,
+        "note": "Paid maternity, parental and home-care leave available to mothers, in full-rate-equivalent weeks (OECD PF2.1.A, policies in April 2026; not a current-year statutory entitlement)",
+        "level": "country",
+        "source": "oecd-family-db",
+        "retrieved": "2026-12-16T22:09:33.339Z",
+        "url": "https://webfs.oecd.org/els-com/Family_Database/PF2_1_Parental_leave_systems.xlsx",
+        "fetcher": "oecd-family-db@1",
+        "period": "2026"
+      },
+      {
+        "metric": "leave_fathers",
+        "value": 14.5,
+        "note": "Paid paternity leave and leave reserved for fathers, in full-rate-equivalent weeks (OECD PF2.1.B, policies in April 2026; not a current-year statutory entitlement)",
+        "level": "country",
+        "source": "oecd-family-db",
+        "retrieved": "2026-12-16T22:09:33.339Z",
+        "url": "https://webfs.oecd.org/els-com/Family_Database/PF2_1_Parental_leave_systems.xlsx",
+        "fetcher": "oecd-family-db@1",
+        "period": "2026"
+      }
+    ],
+    "faro-pt": [
+      {
+        "metric": "leave_mothers",
+        "value": 22.3,
+        "note": "Paid maternity, parental and home-care leave available to mothers, in full-rate-equivalent weeks (OECD PF2.1.A, policies in April 2026; not a current-year statutory entitlement)",
+        "level": "country",
+        "source": "oecd-family-db",
+        "retrieved": "2026-12-16T22:09:33.339Z",
+        "url": "https://webfs.oecd.org/els-com/Family_Database/PF2_1_Parental_leave_systems.xlsx",
+        "fetcher": "oecd-family-db@1",
+        "period": "2026"
+      },
+      {
+        "metric": "leave_fathers",
+        "value": 14.5,
+        "note": "Paid paternity leave and leave reserved for fathers, in full-rate-equivalent weeks (OECD PF2.1.B, policies in April 2026; not a current-year statutory entitlement)",
+        "level": "country",
+        "source": "oecd-family-db",
+        "retrieved": "2026-12-16T22:09:33.339Z",
+        "url": "https://webfs.oecd.org/els-com/Family_Database/PF2_1_Parental_leave_systems.xlsx",
+        "fetcher": "oecd-family-db@1",
+        "period": "2026"
+      }
+    ],
+    "limassol-cy": [
+      {
+        "metric": "leave_mothers",
+        "value": 21,
+        "note": "Paid maternity, parental and home-care leave available to mothers, in full-rate-equivalent weeks (OECD PF2.1.A, policies in April 2026; not a current-year statutory entitlement)",
+        "level": "country",
+        "source": "oecd-family-db",
+        "retrieved": "2026-12-16T22:09:32.998Z",
+        "url": "https://webfs.oecd.org/els-com/Family_Database/PF2_1_Parental_leave_systems.xlsx",
+        "fetcher": "oecd-family-db@1",
+        "period": "2026"
+      },
+      {
+        "metric": "leave_fathers",
+        "value": 1.4,
+        "note": "Paid paternity leave and leave reserved for fathers, in full-rate-equivalent weeks (OECD PF2.1.B, policies in April 2026; not a current-year statutory entitlement)",
+        "level": "country",
+        "source": "oecd-family-db",
+        "retrieved": "2026-12-16T22:09:32.998Z",
+        "url": "https://webfs.oecd.org/els-com/Family_Database/PF2_1_Parental_leave_systems.xlsx",
+        "fetcher": "oecd-family-db@1",
+        "period": "2026"
+      }
+    ],
+    "cluj-napoca-ro": [
+      {
+        "metric": "leave_mothers",
+        "value": 88.7,
+        "note": "Paid maternity, parental and home-care leave available to mothers, in full-rate-equivalent weeks (OECD PF2.1.A, policies in April 2026; not a current-year statutory entitlement)",
+        "level": "country",
+        "source": "oecd-family-db",
+        "retrieved": "2026-12-16T22:09:32.967Z",
+        "url": "https://webfs.oecd.org/els-com/Family_Database/PF2_1_Parental_leave_systems.xlsx",
+        "fetcher": "oecd-family-db@1",
+        "period": "2026"
+      },
+      {
+        "metric": "leave_fathers",
+        "value": 9.4,
+        "note": "Paid paternity leave and leave reserved for fathers, in full-rate-equivalent weeks (OECD PF2.1.B, policies in April 2026; not a current-year statutory entitlement)",
+        "level": "country",
+        "source": "oecd-family-db",
+        "retrieved": "2026-12-16T22:09:32.967Z",
+        "url": "https://webfs.oecd.org/els-com/Family_Database/PF2_1_Parental_leave_systems.xlsx",
+        "fetcher": "oecd-family-db@1",
+        "period": "2026"
+      }
+    ],
+    "lausanne-ch": [
+      {
+        "metric": "leave_mothers",
+        "value": 7.9,
+        "note": "Paid maternity, parental and home-care leave available to mothers, in full-rate-equivalent weeks (OECD PF2.1.A, policies in April 2026; not a current-year statutory entitlement)",
+        "level": "country",
+        "source": "oecd-family-db",
+        "retrieved": "2026-12-16T22:09:33.229Z",
+        "url": "https://webfs.oecd.org/els-com/Family_Database/PF2_1_Parental_leave_systems.xlsx",
+        "fetcher": "oecd-family-db@1",
+        "period": "2026"
+      },
+      {
+        "metric": "leave_fathers",
+        "value": 1.1,
+        "note": "Paid paternity leave and leave reserved for fathers, in full-rate-equivalent weeks (OECD PF2.1.B, policies in April 2026; not a current-year statutory entitlement)",
+        "level": "country",
+        "source": "oecd-family-db",
+        "retrieved": "2026-12-16T22:09:33.229Z",
+        "url": "https://webfs.oecd.org/els-com/Family_Database/PF2_1_Parental_leave_systems.xlsx",
+        "fetcher": "oecd-family-db@1",
+        "period": "2026"
+      }
+    ],
+    "malmo-se": [
+      {
+        "metric": "leave_mothers",
+        "value": 34.3,
+        "note": "Paid maternity, parental and home-care leave available to mothers, in full-rate-equivalent weeks (OECD PF2.1.A, policies in April 2026; not a current-year statutory entitlement)",
+        "level": "country",
+        "source": "oecd-family-db",
+        "retrieved": "2026-12-16T22:09:33.241Z",
+        "url": "https://webfs.oecd.org/els-com/Family_Database/PF2_1_Parental_leave_systems.xlsx",
+        "fetcher": "oecd-family-db@1",
+        "period": "2026"
+      },
+      {
+        "metric": "leave_fathers",
+        "value": 10.9,
+        "note": "Paid paternity leave and leave reserved for fathers, in full-rate-equivalent weeks (OECD PF2.1.B, policies in April 2026; not a current-year statutory entitlement)",
+        "level": "country",
+        "source": "oecd-family-db",
+        "retrieved": "2026-12-16T22:09:33.241Z",
+        "url": "https://webfs.oecd.org/els-com/Family_Database/PF2_1_Parental_leave_systems.xlsx",
+        "fetcher": "oecd-family-db@1",
+        "period": "2026"
+      }
+    ],
+    "graz-at": [
+      {
+        "metric": "leave_mothers",
+        "value": 45.8,
+        "note": "Paid maternity, parental and home-care leave available to mothers, in full-rate-equivalent weeks (OECD PF2.1.A, policies in April 2026; not a current-year statutory entitlement)",
+        "level": "country",
+        "source": "oecd-family-db",
+        "retrieved": "2026-12-16T22:09:33.351Z",
+        "url": "https://webfs.oecd.org/els-com/Family_Database/PF2_1_Parental_leave_systems.xlsx",
+        "fetcher": "oecd-family-db@1",
+        "period": "2026"
+      },
+      {
+        "metric": "leave_fathers",
+        "value": 7.9,
+        "note": "Paid paternity leave and leave reserved for fathers, in full-rate-equivalent weeks (OECD PF2.1.B, policies in April 2026; not a current-year statutory entitlement)",
+        "level": "country",
+        "source": "oecd-family-db",
+        "retrieved": "2026-12-16T22:09:33.351Z",
+        "url": "https://webfs.oecd.org/els-com/Family_Database/PF2_1_Parental_leave_systems.xlsx",
+        "fetcher": "oecd-family-db@1",
+        "period": "2026"
+      }
+    ],
+    "brno-cz": [
+      {
+        "metric": "leave_mothers",
+        "value": 48.6,
+        "note": "Paid maternity, parental and home-care leave available to mothers, in full-rate-equivalent weeks (OECD PF2.1.A, policies in April 2026; not a current-year statutory entitlement)",
+        "level": "country",
+        "source": "oecd-family-db",
+        "retrieved": "2026-12-16T22:09:33.365Z",
+        "url": "https://webfs.oecd.org/els-com/Family_Database/PF2_1_Parental_leave_systems.xlsx",
+        "fetcher": "oecd-family-db@1",
+        "period": "2026"
+      },
+      {
+        "metric": "leave_fathers",
+        "value": 1.2,
+        "note": "Paid paternity leave and leave reserved for fathers, in full-rate-equivalent weeks (OECD PF2.1.B, policies in April 2026; not a current-year statutory entitlement)",
+        "level": "country",
+        "source": "oecd-family-db",
+        "retrieved": "2026-12-16T22:09:33.365Z",
+        "url": "https://webfs.oecd.org/els-com/Family_Database/PF2_1_Parental_leave_systems.xlsx",
+        "fetcher": "oecd-family-db@1",
+        "period": "2026"
+      }
+    ],
+    "lille-fr": [
+      {
+        "metric": "leave_mothers",
+        "value": 20,
+        "note": "Paid maternity, parental and home-care leave available to mothers, in full-rate-equivalent weeks (OECD PF2.1.A, policies in April 2026; not a current-year statutory entitlement)",
+        "level": "country",
+        "source": "oecd-family-db",
+        "retrieved": "2026-12-16T22:09:33.173Z",
+        "url": "https://webfs.oecd.org/els-com/Family_Database/PF2_1_Parental_leave_systems.xlsx",
+        "fetcher": "oecd-family-db@1",
+        "period": "2026"
+      },
+      {
+        "metric": "leave_fathers",
+        "value": 8.1,
+        "note": "Paid paternity leave and leave reserved for fathers, in full-rate-equivalent weeks (OECD PF2.1.B, policies in April 2026; not a current-year statutory entitlement)",
+        "level": "country",
+        "source": "oecd-family-db",
+        "retrieved": "2026-12-16T22:09:33.173Z",
+        "url": "https://webfs.oecd.org/els-com/Family_Database/PF2_1_Parental_leave_systems.xlsx",
+        "fetcher": "oecd-family-db@1",
+        "period": "2026"
+      }
+    ],
+    "bern-ch": [
+      {
+        "metric": "leave_mothers",
+        "value": 7.9,
+        "note": "Paid maternity, parental and home-care leave available to mothers, in full-rate-equivalent weeks (OECD PF2.1.A, policies in April 2026; not a current-year statutory entitlement)",
+        "level": "country",
+        "source": "oecd-family-db",
+        "retrieved": "2026-12-16T22:09:33.229Z",
+        "url": "https://webfs.oecd.org/els-com/Family_Database/PF2_1_Parental_leave_systems.xlsx",
+        "fetcher": "oecd-family-db@1",
+        "period": "2026"
+      },
+      {
+        "metric": "leave_fathers",
+        "value": 1.1,
+        "note": "Paid paternity leave and leave reserved for fathers, in full-rate-equivalent weeks (OECD PF2.1.B, policies in April 2026; not a current-year statutory entitlement)",
+        "level": "country",
+        "source": "oecd-family-db",
+        "retrieved": "2026-12-16T22:09:33.229Z",
+        "url": "https://webfs.oecd.org/els-com/Family_Database/PF2_1_Parental_leave_systems.xlsx",
+        "fetcher": "oecd-family-db@1",
+        "period": "2026"
+      }
+    ],
+    "bari-it": [
+      {
+        "metric": "leave_mothers",
+        "value": 31.7,
+        "note": "Paid maternity, parental and home-care leave available to mothers, in full-rate-equivalent weeks (OECD PF2.1.A, policies in April 2026; not a current-year statutory entitlement)",
+        "level": "country",
+        "source": "oecd-family-db",
+        "retrieved": "2026-12-16T22:09:33.285Z",
+        "url": "https://webfs.oecd.org/els-com/Family_Database/PF2_1_Parental_leave_systems.xlsx",
+        "fetcher": "oecd-family-db@1",
+        "period": "2026"
+      },
+      {
+        "metric": "leave_fathers",
+        "value": 5.9,
+        "note": "Paid paternity leave and leave reserved for fathers, in full-rate-equivalent weeks (OECD PF2.1.B, policies in April 2026; not a current-year statutory entitlement)",
+        "level": "country",
+        "source": "oecd-family-db",
+        "retrieved": "2026-12-16T22:09:33.285Z",
+        "url": "https://webfs.oecd.org/els-com/Family_Database/PF2_1_Parental_leave_systems.xlsx",
+        "fetcher": "oecd-family-db@1",
+        "period": "2026"
+      }
     ]
   }
 }

@@ -42,6 +42,8 @@ export interface SeedCity {
   country: string;
   region?: string;
   wikidataHint?: string;
+  /** False: in the published dataset but with no static page (see City.page). */
+  page?: false;
 }
 
 /** One source's output: observations by city, plus when and how they were fetched. */

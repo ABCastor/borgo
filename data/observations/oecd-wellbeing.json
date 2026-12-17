@@ -518,6 +518,641 @@
         "note": "Average answer to how satisfied people are with their life as a whole, 0 to 10"
       }
     ],
-    "dubai-ae": []
+    "dubai-ae": [],
+    "reykjavik-is": [],
+    "riga-lv": [],
+    "vilnius-lt": [],
+    "ljubljana-si": [],
+    "zagreb-hr": [],
+    "bratislava-sk": [],
+    "bucharest-ro": [],
+    "luxembourg-lu": [],
+    "nicosia-cy": [],
+    "istanbul-tr": [],
+    "sofia-bg": [],
+    "washington-us": [],
+    "philadelphia-us": [],
+    "atlanta-us": [],
+    "dallas-us": [],
+    "houston-us": [],
+    "san-diego-us": [],
+    "san-jose-us": [],
+    "portland-us": [],
+    "phoenix-us": [],
+    "nashville-us": [],
+    "minneapolis-us": [],
+    "salt-lake-city-us": [],
+    "raleigh-us": [],
+    "honolulu-us": [],
+    "ottawa-ca": [
+      {
+        "metric": "life_evaluation",
+        "value": 7.4,
+        "period": "2023",
+        "level": "country",
+        "source": "oecd-wellbeing",
+        "retrieved": "2026-12-16",
+        "note": "Average answer to how satisfied people are with their life as a whole, 0 to 10"
+      }
+    ],
+    "calgary-ca": [
+      {
+        "metric": "life_evaluation",
+        "value": 7.4,
+        "period": "2023",
+        "level": "country",
+        "source": "oecd-wellbeing",
+        "retrieved": "2026-12-16",
+        "note": "Average answer to how satisfied people are with their life as a whole, 0 to 10"
+      }
+    ],
+    "edmonton-ca": [
+      {
+        "metric": "life_evaluation",
+        "value": 7.4,
+        "period": "2023",
+        "level": "country",
+        "source": "oecd-wellbeing",
+        "retrieved": "2026-12-16",
+        "note": "Average answer to how satisfied people are with their life as a whole, 0 to 10"
+      }
+    ],
+    "quebec-city-ca": [
+      {
+        "metric": "life_evaluation",
+        "value": 7.4,
+        "period": "2023",
+        "level": "country",
+        "source": "oecd-wellbeing",
+        "retrieved": "2026-12-16",
+        "note": "Average answer to how satisfied people are with their life as a whole, 0 to 10"
+      }
+    ],
+    "victoria-ca": [
+      {
+        "metric": "life_evaluation",
+        "value": 7.4,
+        "period": "2023",
+        "level": "country",
+        "source": "oecd-wellbeing",
+        "retrieved": "2026-12-16",
+        "note": "Average answer to how satisfied people are with their life as a whole, 0 to 10"
+      }
+    ],
+    "mexico-city-mx": [],
+    "monterrey-mx": [],
+    "merida-mx": [],
+    "seoul-kr": [],
+    "hong-kong-hk": [],
+    "kuala-lumpur-my": [],
+    "george-town-my": [],
+    "jakarta-id": [],
+    "denpasar-id": [],
+    "bangalore-in": [],
+    "mumbai-in": [],
+    "delhi-in": [],
+    "osaka-jp": [
+      {
+        "metric": "life_evaluation",
+        "value": 5.89,
+        "period": "2024",
+        "level": "country",
+        "source": "oecd-wellbeing",
+        "retrieved": "2026-12-16",
+        "note": "Average answer to how satisfied people are with their life as a whole, 0 to 10"
+      }
+    ],
+    "kyoto-jp": [
+      {
+        "metric": "life_evaluation",
+        "value": 5.89,
+        "period": "2024",
+        "level": "country",
+        "source": "oecd-wellbeing",
+        "retrieved": "2026-12-16",
+        "note": "Average answer to how satisfied people are with their life as a whole, 0 to 10"
+      }
+    ],
+    "fukuoka-jp": [
+      {
+        "metric": "life_evaluation",
+        "value": 5.89,
+        "period": "2024",
+        "level": "country",
+        "source": "oecd-wellbeing",
+        "retrieved": "2026-12-16",
+        "note": "Average answer to how satisfied people are with their life as a whole, 0 to 10"
+      }
+    ],
+    "shanghai-cn": [],
+    "beijing-cn": [],
+    "shenzhen-cn": [],
+    "auckland-nz": [
+      {
+        "metric": "life_evaluation",
+        "value": 7.6,
+        "period": "2023",
+        "level": "country",
+        "source": "oecd-wellbeing",
+        "retrieved": "2026-12-16",
+        "note": "Average answer to how satisfied people are with their life as a whole, 0 to 10"
+      }
+    ],
+    "wellington-nz": [
+      {
+        "metric": "life_evaluation",
+        "value": 7.6,
+        "period": "2023",
+        "level": "country",
+        "source": "oecd-wellbeing",
+        "retrieved": "2026-12-16",
+        "note": "Average answer to how satisfied people are with their life as a whole, 0 to 10"
+      }
+    ],
+    "brisbane-au": [
+      {
+        "metric": "life_evaluation",
+        "value": 7.2,
+        "period": "2020",
+        "level": "country",
+        "source": "oecd-wellbeing",
+        "retrieved": "2026-12-16",
+        "note": "Average answer to how satisfied people are with their life as a whole, 0 to 10"
+      }
+    ],
+    "perth-au": [
+      {
+        "metric": "life_evaluation",
+        "value": 7.2,
+        "period": "2020",
+        "level": "country",
+        "source": "oecd-wellbeing",
+        "retrieved": "2026-12-16",
+        "note": "Average answer to how satisfied people are with their life as a whole, 0 to 10"
+      }
+    ],
+    "adelaide-au": [
+      {
+        "metric": "life_evaluation",
+        "value": 7.2,
+        "period": "2020",
+        "level": "country",
+        "source": "oecd-wellbeing",
+        "retrieved": "2026-12-16",
+        "note": "Average answer to how satisfied people are with their life as a whole, 0 to 10"
+      }
+    ],
+    "canberra-au": [
+      {
+        "metric": "life_evaluation",
+        "value": 7.2,
+        "period": "2020",
+        "level": "country",
+        "source": "oecd-wellbeing",
+        "retrieved": "2026-12-16",
+        "note": "Average answer to how satisfied people are with their life as a whole, 0 to 10"
+      }
+    ],
+    "tel-aviv-il": [],
+    "abu-dhabi-ae": [],
+    "doha-qa": [],
+    "riyadh-sa": [],
+    "cape-town-za": [],
+    "johannesburg-za": [],
+    "sao-paulo-br": [],
+    "florianopolis-br": [],
+    "quito-ec": [],
+    "glasgow-gb": [
+      {
+        "metric": "life_evaluation",
+        "value": 7.45,
+        "period": "2022",
+        "level": "country",
+        "source": "oecd-wellbeing",
+        "retrieved": "2026-12-16",
+        "note": "Average answer to how satisfied people are with their life as a whole, 0 to 10"
+      }
+    ],
+    "birmingham-gb": [
+      {
+        "metric": "life_evaluation",
+        "value": 7.45,
+        "period": "2022",
+        "level": "country",
+        "source": "oecd-wellbeing",
+        "retrieved": "2026-12-16",
+        "note": "Average answer to how satisfied people are with their life as a whole, 0 to 10"
+      }
+    ],
+    "leeds-gb": [
+      {
+        "metric": "life_evaluation",
+        "value": 7.45,
+        "period": "2022",
+        "level": "country",
+        "source": "oecd-wellbeing",
+        "retrieved": "2026-12-16",
+        "note": "Average answer to how satisfied people are with their life as a whole, 0 to 10"
+      }
+    ],
+    "belfast-gb": [
+      {
+        "metric": "life_evaluation",
+        "value": 7.45,
+        "period": "2022",
+        "level": "country",
+        "source": "oecd-wellbeing",
+        "retrieved": "2026-12-16",
+        "note": "Average answer to how satisfied people are with their life as a whole, 0 to 10"
+      }
+    ],
+    "cardiff-gb": [
+      {
+        "metric": "life_evaluation",
+        "value": 7.45,
+        "period": "2022",
+        "level": "country",
+        "source": "oecd-wellbeing",
+        "retrieved": "2026-12-16",
+        "note": "Average answer to how satisfied people are with their life as a whole, 0 to 10"
+      }
+    ],
+    "marseille-fr": [
+      {
+        "metric": "life_evaluation",
+        "value": 7.15,
+        "period": "2025",
+        "level": "country",
+        "source": "oecd-wellbeing",
+        "retrieved": "2026-12-16",
+        "note": "Average answer to how satisfied people are with their life as a whole, 0 to 10"
+      }
+    ],
+    "toulouse-fr": [
+      {
+        "metric": "life_evaluation",
+        "value": 7.15,
+        "period": "2025",
+        "level": "country",
+        "source": "oecd-wellbeing",
+        "retrieved": "2026-12-16",
+        "note": "Average answer to how satisfied people are with their life as a whole, 0 to 10"
+      }
+    ],
+    "nice-fr": [
+      {
+        "metric": "life_evaluation",
+        "value": 7.15,
+        "period": "2025",
+        "level": "country",
+        "source": "oecd-wellbeing",
+        "retrieved": "2026-12-16",
+        "note": "Average answer to how satisfied people are with their life as a whole, 0 to 10"
+      }
+    ],
+    "bordeaux-fr": [
+      {
+        "metric": "life_evaluation",
+        "value": 7.15,
+        "period": "2025",
+        "level": "country",
+        "source": "oecd-wellbeing",
+        "retrieved": "2026-12-16",
+        "note": "Average answer to how satisfied people are with their life as a whole, 0 to 10"
+      }
+    ],
+    "frankfurt-de": [
+      {
+        "metric": "life_evaluation",
+        "value": 7.01,
+        "period": "2025",
+        "level": "country",
+        "source": "oecd-wellbeing",
+        "retrieved": "2026-12-16",
+        "note": "Average answer to how satisfied people are with their life as a whole, 0 to 10"
+      }
+    ],
+    "cologne-de": [
+      {
+        "metric": "life_evaluation",
+        "value": 7.01,
+        "period": "2025",
+        "level": "country",
+        "source": "oecd-wellbeing",
+        "retrieved": "2026-12-16",
+        "note": "Average answer to how satisfied people are with their life as a whole, 0 to 10"
+      }
+    ],
+    "stuttgart-de": [
+      {
+        "metric": "life_evaluation",
+        "value": 7.01,
+        "period": "2025",
+        "level": "country",
+        "source": "oecd-wellbeing",
+        "retrieved": "2026-12-16",
+        "note": "Average answer to how satisfied people are with their life as a whole, 0 to 10"
+      }
+    ],
+    "dusseldorf-de": [
+      {
+        "metric": "life_evaluation",
+        "value": 7.01,
+        "period": "2025",
+        "level": "country",
+        "source": "oecd-wellbeing",
+        "retrieved": "2026-12-16",
+        "note": "Average answer to how satisfied people are with their life as a whole, 0 to 10"
+      }
+    ],
+    "leipzig-de": [
+      {
+        "metric": "life_evaluation",
+        "value": 7.01,
+        "period": "2025",
+        "level": "country",
+        "source": "oecd-wellbeing",
+        "retrieved": "2026-12-16",
+        "note": "Average answer to how satisfied people are with their life as a whole, 0 to 10"
+      }
+    ],
+    "utrecht-nl": [
+      {
+        "metric": "life_evaluation",
+        "value": 7.59,
+        "period": "2025",
+        "level": "country",
+        "source": "oecd-wellbeing",
+        "retrieved": "2026-12-16",
+        "note": "Average answer to how satisfied people are with their life as a whole, 0 to 10"
+      }
+    ],
+    "the-hague-nl": [
+      {
+        "metric": "life_evaluation",
+        "value": 7.59,
+        "period": "2025",
+        "level": "country",
+        "source": "oecd-wellbeing",
+        "retrieved": "2026-12-16",
+        "note": "Average answer to how satisfied people are with their life as a whole, 0 to 10"
+      }
+    ],
+    "antwerp-be": [
+      {
+        "metric": "life_evaluation",
+        "value": 7.55,
+        "period": "2025",
+        "level": "country",
+        "source": "oecd-wellbeing",
+        "retrieved": "2026-12-16",
+        "note": "Average answer to how satisfied people are with their life as a whole, 0 to 10"
+      }
+    ],
+    "basel-ch": [
+      {
+        "metric": "life_evaluation",
+        "value": 7.74,
+        "period": "2024",
+        "level": "country",
+        "source": "oecd-wellbeing",
+        "retrieved": "2026-12-16",
+        "note": "Average answer to how satisfied people are with their life as a whole, 0 to 10"
+      }
+    ],
+    "gothenburg-se": [
+      {
+        "metric": "life_evaluation",
+        "value": 7.44,
+        "period": "2025",
+        "level": "country",
+        "source": "oecd-wellbeing",
+        "retrieved": "2026-12-16",
+        "note": "Average answer to how satisfied people are with their life as a whole, 0 to 10"
+      }
+    ],
+    "aarhus-dk": [
+      {
+        "metric": "life_evaluation",
+        "value": 7.71,
+        "period": "2025",
+        "level": "country",
+        "source": "oecd-wellbeing",
+        "retrieved": "2026-12-16",
+        "note": "Average answer to how satisfied people are with their life as a whole, 0 to 10"
+      }
+    ],
+    "bergen-no": [
+      {
+        "metric": "life_evaluation",
+        "value": 7.68,
+        "period": "2025",
+        "level": "country",
+        "source": "oecd-wellbeing",
+        "retrieved": "2026-12-16",
+        "note": "Average answer to how satisfied people are with their life as a whole, 0 to 10"
+      }
+    ],
+    "genoa-it": [
+      {
+        "metric": "life_evaluation",
+        "value": 7.05,
+        "period": "2025",
+        "level": "country",
+        "source": "oecd-wellbeing",
+        "retrieved": "2026-12-16",
+        "note": "Average answer to how satisfied people are with their life as a whole, 0 to 10"
+      }
+    ],
+    "palermo-it": [
+      {
+        "metric": "life_evaluation",
+        "value": 7.05,
+        "period": "2025",
+        "level": "country",
+        "source": "oecd-wellbeing",
+        "retrieved": "2026-12-16",
+        "note": "Average answer to how satisfied people are with their life as a whole, 0 to 10"
+      }
+    ],
+    "seville-es": [
+      {
+        "metric": "life_evaluation",
+        "value": 7.2,
+        "period": "2025",
+        "level": "country",
+        "source": "oecd-wellbeing",
+        "retrieved": "2026-12-16",
+        "note": "Average answer to how satisfied people are with their life as a whole, 0 to 10"
+      }
+    ],
+    "bilbao-es": [
+      {
+        "metric": "life_evaluation",
+        "value": 7.2,
+        "period": "2025",
+        "level": "country",
+        "source": "oecd-wellbeing",
+        "retrieved": "2026-12-16",
+        "note": "Average answer to how satisfied people are with their life as a whole, 0 to 10"
+      }
+    ],
+    "palma-es": [
+      {
+        "metric": "life_evaluation",
+        "value": 7.2,
+        "period": "2025",
+        "level": "country",
+        "source": "oecd-wellbeing",
+        "retrieved": "2026-12-16",
+        "note": "Average answer to how satisfied people are with their life as a whole, 0 to 10"
+      }
+    ],
+    "las-palmas-es": [
+      {
+        "metric": "life_evaluation",
+        "value": 7.2,
+        "period": "2025",
+        "level": "country",
+        "source": "oecd-wellbeing",
+        "retrieved": "2026-12-16",
+        "note": "Average answer to how satisfied people are with their life as a whole, 0 to 10"
+      }
+    ],
+    "wroclaw-pl": [
+      {
+        "metric": "life_evaluation",
+        "value": 7.72,
+        "period": "2025",
+        "level": "country",
+        "source": "oecd-wellbeing",
+        "retrieved": "2026-12-16",
+        "note": "Average answer to how satisfied people are with their life as a whole, 0 to 10"
+      }
+    ],
+    "gdansk-pl": [
+      {
+        "metric": "life_evaluation",
+        "value": 7.72,
+        "period": "2025",
+        "level": "country",
+        "source": "oecd-wellbeing",
+        "retrieved": "2026-12-16",
+        "note": "Average answer to how satisfied people are with their life as a whole, 0 to 10"
+      }
+    ],
+    "thessaloniki-gr": [
+      {
+        "metric": "life_evaluation",
+        "value": 6.92,
+        "period": "2025",
+        "level": "country",
+        "source": "oecd-wellbeing",
+        "retrieved": "2026-12-16",
+        "note": "Average answer to how satisfied people are with their life as a whole, 0 to 10"
+      }
+    ],
+    "split-hr": [],
+    "funchal-pt": [
+      {
+        "metric": "life_evaluation",
+        "value": 7.32,
+        "period": "2025",
+        "level": "country",
+        "source": "oecd-wellbeing",
+        "retrieved": "2026-12-16",
+        "note": "Average answer to how satisfied people are with their life as a whole, 0 to 10"
+      }
+    ],
+    "faro-pt": [
+      {
+        "metric": "life_evaluation",
+        "value": 7.32,
+        "period": "2025",
+        "level": "country",
+        "source": "oecd-wellbeing",
+        "retrieved": "2026-12-16",
+        "note": "Average answer to how satisfied people are with their life as a whole, 0 to 10"
+      }
+    ],
+    "limassol-cy": [],
+    "cluj-napoca-ro": [],
+    "lausanne-ch": [
+      {
+        "metric": "life_evaluation",
+        "value": 7.74,
+        "period": "2024",
+        "level": "country",
+        "source": "oecd-wellbeing",
+        "retrieved": "2026-12-16",
+        "note": "Average answer to how satisfied people are with their life as a whole, 0 to 10"
+      }
+    ],
+    "malmo-se": [
+      {
+        "metric": "life_evaluation",
+        "value": 7.44,
+        "period": "2025",
+        "level": "country",
+        "source": "oecd-wellbeing",
+        "retrieved": "2026-12-16",
+        "note": "Average answer to how satisfied people are with their life as a whole, 0 to 10"
+      }
+    ],
+    "graz-at": [
+      {
+        "metric": "life_evaluation",
+        "value": 7.66,
+        "period": "2025",
+        "level": "country",
+        "source": "oecd-wellbeing",
+        "retrieved": "2026-12-16",
+        "note": "Average answer to how satisfied people are with their life as a whole, 0 to 10"
+      }
+    ],
+    "brno-cz": [
+      {
+        "metric": "life_evaluation",
+        "value": 7.44,
+        "period": "2025",
+        "level": "country",
+        "source": "oecd-wellbeing",
+        "retrieved": "2026-12-16",
+        "note": "Average answer to how satisfied people are with their life as a whole, 0 to 10"
+      }
+    ],
+    "lille-fr": [
+      {
+        "metric": "life_evaluation",
+        "value": 7.15,
+        "period": "2025",
+        "level": "country",
+        "source": "oecd-wellbeing",
+        "retrieved": "2026-12-16",
+        "note": "Average answer to how satisfied people are with their life as a whole, 0 to 10"
+      }
+    ],
+    "bern-ch": [
+      {
+        "metric": "life_evaluation",
+        "value": 7.74,
+        "period": "2024",
+        "level": "country",
+        "source": "oecd-wellbeing",
+        "retrieved": "2026-12-16",
+        "note": "Average answer to how satisfied people are with their life as a whole, 0 to 10"
+      }
+    ],
+    "bari-it": [
+      {
+        "metric": "life_evaluation",
+        "value": 7.05,
+        "period": "2025",
+        "level": "country",
+        "source": "oecd-wellbeing",
+        "retrieved": "2026-12-16",
+        "note": "Average answer to how satisfied people are with their life as a whole, 0 to 10"
+      }
+    ]
   }
 }

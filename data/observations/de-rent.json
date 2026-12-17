@@ -61,6 +61,106 @@
         "retrieved": "2026-11-15",
         "note": "Hamburg, average net cold rent (without heating and service charges) of every rented flat of 80 - 99 m² on census day 15 May 2022: 9.06 €/m² × 90 m² (Zensus 2022, table 4000W-0009)"
       }
+    ],
+    "frankfurt-de": [
+      {
+        "metric": "rent_1bed",
+        "value": 506,
+        "period": "2022",
+        "level": "city",
+        "source": "de-zensus",
+        "retrieved": "2026-12-16",
+        "note": "Frankfurt, average net cold rent (without heating and service charges) of every rented flat of 40 - 59 m² on census day 15 May 2022: 10.11 €/m² × 50 m² (Zensus 2022, table 4000W-0009)"
+      },
+      {
+        "metric": "rent_3bed",
+        "value": 889,
+        "period": "2022",
+        "level": "city",
+        "source": "de-zensus",
+        "retrieved": "2026-12-16",
+        "note": "Frankfurt, average net cold rent (without heating and service charges) of every rented flat of 80 - 99 m² on census day 15 May 2022: 9.88 €/m² × 90 m² (Zensus 2022, table 4000W-0009)"
+      }
+    ],
+    "cologne-de": [
+      {
+        "metric": "rent_1bed",
+        "value": 464,
+        "period": "2022",
+        "level": "city",
+        "source": "de-zensus",
+        "retrieved": "2026-12-16",
+        "note": "Cologne, average net cold rent (without heating and service charges) of every rented flat of 40 - 59 m² on census day 15 May 2022: 9.29 €/m² × 50 m² (Zensus 2022, table 4000W-0009)"
+      },
+      {
+        "metric": "rent_3bed",
+        "value": 795,
+        "period": "2022",
+        "level": "city",
+        "source": "de-zensus",
+        "retrieved": "2026-12-16",
+        "note": "Cologne, average net cold rent (without heating and service charges) of every rented flat of 80 - 99 m² on census day 15 May 2022: 8.83 €/m² × 90 m² (Zensus 2022, table 4000W-0009)"
+      }
+    ],
+    "stuttgart-de": [
+      {
+        "metric": "rent_1bed",
+        "value": 518,
+        "period": "2022",
+        "level": "city",
+        "source": "de-zensus",
+        "retrieved": "2026-12-16",
+        "note": "Stuttgart, average net cold rent (without heating and service charges) of every rented flat of 40 - 59 m² on census day 15 May 2022: 10.35 €/m² × 50 m² (Zensus 2022, table 4000W-0009)"
+      },
+      {
+        "metric": "rent_3bed",
+        "value": 872,
+        "period": "2022",
+        "level": "city",
+        "source": "de-zensus",
+        "retrieved": "2026-12-16",
+        "note": "Stuttgart, average net cold rent (without heating and service charges) of every rented flat of 80 - 99 m² on census day 15 May 2022: 9.69 €/m² × 90 m² (Zensus 2022, table 4000W-0009)"
+      }
+    ],
+    "dusseldorf-de": [
+      {
+        "metric": "rent_1bed",
+        "value": 451,
+        "period": "2022",
+        "level": "city",
+        "source": "de-zensus",
+        "retrieved": "2026-12-16",
+        "note": "Düsseldorf, average net cold rent (without heating and service charges) of every rented flat of 40 - 59 m² on census day 15 May 2022: 9.02 €/m² × 50 m² (Zensus 2022, table 4000W-0009)"
+      },
+      {
+        "metric": "rent_3bed",
+        "value": 805,
+        "period": "2022",
+        "level": "city",
+        "source": "de-zensus",
+        "retrieved": "2026-12-16",
+        "note": "Düsseldorf, average net cold rent (without heating and service charges) of every rented flat of 80 - 99 m² on census day 15 May 2022: 8.94 €/m² × 90 m² (Zensus 2022, table 4000W-0009)"
+      }
+    ],
+    "leipzig-de": [
+      {
+        "metric": "rent_1bed",
+        "value": 317,
+        "period": "2022",
+        "level": "city",
+        "source": "de-zensus",
+        "retrieved": "2026-12-16",
+        "note": "Leipzig, average net cold rent (without heating and service charges) of every rented flat of 40 - 59 m² on census day 15 May 2022: 6.33 €/m² × 50 m² (Zensus 2022, table 4000W-0009)"
+      },
+      {
+        "metric": "rent_3bed",
+        "value": 589,
+        "period": "2022",
+        "level": "city",
+        "source": "de-zensus",
+        "retrieved": "2026-12-16",
+        "note": "Leipzig, average net cold rent (without heating and service charges) of every rented flat of 80 - 99 m² on census day 15 May 2022: 6.54 €/m² × 90 m² (Zensus 2022, table 4000W-0009)"
+      }
     ]
   }
 }

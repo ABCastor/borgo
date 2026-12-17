@@ -27,6 +27,7 @@ for (const s of seeds) {
   const city: City = { id: s.id, name: s.name, country: s.country, lat: Number(match[4]), lon: Number(match[5]), population: Number(match[14]) };
   if (s.region) city.region = s.region;
   if (s.aliases) city.aliases = s.aliases;
+  if (s.page === false) city.page = false;
   (city as City & { geonames: string }).geonames = match[0]!;
   if (match[17]) city.tz = match[17];
   // Column 15 is the stated elevation (often empty), 16 the SRTM terrain height; either lets a station be matched by height.

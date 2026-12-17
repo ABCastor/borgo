@@ -673,6 +673,1218 @@
         "url": "https://api.github.com/search/users?q=location%3A%22Dubai%22&per_page=1",
         "note": "27,079 accounts whose location names \"Dubai\", over 3,790,000 residents"
       }
+    ],
+    "reykjavik-is": [
+      {
+        "metric": "github_developers",
+        "value": 6,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "github",
+        "retrieved": "2026-12-16",
+        "url": "https://api.github.com/search/users?q=location%3A%22Reykjavik%22&per_page=1",
+        "note": "715 accounts whose location names \"Reykjavik\", over 118,918 residents"
+      }
+    ],
+    "riga-lv": [
+      {
+        "metric": "github_developers",
+        "value": 6,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "github",
+        "retrieved": "2026-12-16",
+        "url": "https://api.github.com/search/users?q=location%3A%22Riga%22&per_page=1",
+        "note": "4,487 accounts whose location names \"Riga\", over 742,572 residents"
+      }
+    ],
+    "vilnius-lt": [
+      {
+        "metric": "github_developers",
+        "value": 12.4,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "github",
+        "retrieved": "2026-12-16",
+        "url": "https://api.github.com/search/users?q=location%3A%22Vilnius%22&per_page=1",
+        "note": "6,719 accounts whose location names \"Vilnius\", over 542,366 residents"
+      }
+    ],
+    "ljubljana-si": [
+      {
+        "metric": "github_developers",
+        "value": 9.3,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "github",
+        "retrieved": "2026-12-16",
+        "url": "https://api.github.com/search/users?q=location%3A%22Ljubljana%22&per_page=1",
+        "note": "2,527 accounts whose location names \"Ljubljana\", over 272,220 residents"
+      }
+    ],
+    "zagreb-hr": [
+      {
+        "metric": "github_developers",
+        "value": 8.9,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "github",
+        "retrieved": "2026-12-16",
+        "url": "https://api.github.com/search/users?q=location%3A%22Zagreb%22&per_page=1",
+        "note": "5,920 accounts whose location names \"Zagreb\", over 663,592 residents"
+      }
+    ],
+    "bratislava-sk": [
+      {
+        "metric": "github_developers",
+        "value": 9.5,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "github",
+        "retrieved": "2026-12-16",
+        "url": "https://api.github.com/search/users?q=location%3A%22Bratislava%22&per_page=1",
+        "note": "4,026 accounts whose location names \"Bratislava\", over 423,737 residents"
+      }
+    ],
+    "bucharest-ro": [
+      {
+        "metric": "github_developers",
+        "value": 7.9,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "github",
+        "retrieved": "2026-12-16",
+        "url": "https://api.github.com/search/users?q=location%3A%22Bucharest%22&per_page=1",
+        "note": "14,847 accounts whose location names \"Bucharest\" or \"București\", over 1,877,155 residents"
+      }
+    ],
+    "luxembourg-lu": [
+      {
+        "metric": "github_developers",
+        "value": 73,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "github",
+        "retrieved": "2026-12-16",
+        "url": "https://api.github.com/search/users?q=location%3A%22Luxembourg%22&per_page=1",
+        "note": "5,595 accounts whose location names \"Luxembourg\", over 76,684 residents"
+      }
+    ],
+    "nicosia-cy": [
+      {
+        "metric": "github_developers",
+        "value": 4,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "github",
+        "retrieved": "2026-12-16",
+        "url": "https://api.github.com/search/users?q=location%3A%22Nicosia%22&per_page=1",
+        "note": "795 accounts whose location names \"Nicosia\", over 200,452 residents"
+      }
+    ],
+    "istanbul-tr": [
+      {
+        "metric": "github_developers",
+        "value": 3.8,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "github",
+        "retrieved": "2026-12-16",
+        "url": "https://api.github.com/search/users?q=location%3A%22Istanbul%22&per_page=1",
+        "note": "58,917 accounts whose location names \"Istanbul\", over 15,701,602 residents"
+      }
+    ],
+    "sofia-bg": [
+      {
+        "metric": "github_developers",
+        "value": 12.9,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "github",
+        "retrieved": "2026-12-16",
+        "url": "https://api.github.com/search/users?q=location%3A%22Sofia%22&per_page=1",
+        "note": "14,831 accounts whose location names \"Sofia\" or \"Sofiya\", over 1,152,556 residents"
+      }
+    ],
+    "washington-us": [
+      {
+        "metric": "github_developers",
+        "value": 83.1,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "github",
+        "retrieved": "2026-12-16",
+        "url": "https://api.github.com/search/users?q=location%3A%22Washington%22&per_page=1",
+        "note": "57,275 accounts whose location names \"Washington\" or \"Washington, D.C.\" or \"Washington DC\", over 689,545 residents"
+      }
+    ],
+    "philadelphia-us": [
+      {
+        "metric": "github_developers",
+        "value": 11.1,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "github",
+        "retrieved": "2026-12-16",
+        "url": "https://api.github.com/search/users?q=location%3A%22Philadelphia%22&per_page=1",
+        "note": "17,492 accounts whose location names \"Philadelphia\", over 1,573,916 residents"
+      }
+    ],
+    "atlanta-us": [
+      {
+        "metric": "github_developers",
+        "value": 71.5,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "github",
+        "retrieved": "2026-12-16",
+        "url": "https://api.github.com/search/users?q=location%3A%22Atlanta%22&per_page=1",
+        "note": "36,549 accounts whose location names \"Atlanta\", over 510,823 residents"
+      }
+    ],
+    "dallas-us": [
+      {
+        "metric": "github_developers",
+        "value": 20.2,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "github",
+        "retrieved": "2026-12-16",
+        "url": "https://api.github.com/search/users?q=location%3A%22Dallas%22&per_page=1",
+        "note": "26,737 accounts whose location names \"Dallas\", over 1,326,087 residents"
+      }
+    ],
+    "houston-us": [
+      {
+        "metric": "github_developers",
+        "value": 10.3,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "github",
+        "retrieved": "2026-12-16",
+        "url": "https://api.github.com/search/users?q=location%3A%22Houston%22&per_page=1",
+        "note": "23,725 accounts whose location names \"Houston\", over 2,314,157 residents"
+      }
+    ],
+    "san-diego-us": [
+      {
+        "metric": "github_developers",
+        "value": 18.2,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "github",
+        "retrieved": "2026-12-16",
+        "url": "https://api.github.com/search/users?q=location%3A%22San%20Diego%22&per_page=1",
+        "note": "25,546 accounts whose location names \"San Diego\", over 1,404,452 residents"
+      }
+    ],
+    "phoenix-us": [
+      {
+        "metric": "github_developers",
+        "value": 6.9,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "github",
+        "retrieved": "2026-12-16",
+        "url": "https://api.github.com/search/users?q=location%3A%22Phoenix%22&per_page=1",
+        "note": "11,403 accounts whose location names \"Phoenix\", over 1,650,070 residents"
+      }
+    ],
+    "nashville-us": [
+      {
+        "metric": "github_developers",
+        "value": 13.7,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "github",
+        "retrieved": "2026-12-16",
+        "url": "https://api.github.com/search/users?q=location%3A%22Nashville%22&per_page=1",
+        "note": "9,477 accounts whose location names \"Nashville\" or \"Nashville-Davidson\", over 689,447 residents"
+      }
+    ],
+    "minneapolis-us": [
+      {
+        "metric": "github_developers",
+        "value": 31.3,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "github",
+        "retrieved": "2026-12-16",
+        "url": "https://api.github.com/search/users?q=location%3A%22Minneapolis%22&per_page=1",
+        "note": "12,842 accounts whose location names \"Minneapolis\", over 410,939 residents"
+      }
+    ],
+    "salt-lake-city-us": [
+      {
+        "metric": "github_developers",
+        "value": 41.1,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "github",
+        "retrieved": "2026-12-16",
+        "url": "https://api.github.com/search/users?q=location%3A%22Salt%20Lake%20City%22&per_page=1",
+        "note": "8,868 accounts whose location names \"Salt Lake City\", over 215,548 residents"
+      }
+    ],
+    "raleigh-us": [
+      {
+        "metric": "github_developers",
+        "value": 22.2,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "github",
+        "retrieved": "2026-12-16",
+        "url": "https://api.github.com/search/users?q=location%3A%22Raleigh%22&per_page=1",
+        "note": "10,692 accounts whose location names \"Raleigh\", over 482,295 residents"
+      }
+    ],
+    "honolulu-us": [
+      {
+        "metric": "github_developers",
+        "value": 7.1,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "github",
+        "retrieved": "2026-12-16",
+        "url": "https://api.github.com/search/users?q=location%3A%22Honolulu%22&per_page=1",
+        "note": "2,478 accounts whose location names \"Honolulu\", over 350,964 residents"
+      }
+    ],
+    "ottawa-ca": [
+      {
+        "metric": "github_developers",
+        "value": 15,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "github",
+        "retrieved": "2026-12-16",
+        "url": "https://api.github.com/search/users?q=location%3A%22Ottawa%22&per_page=1",
+        "note": "15,231 accounts whose location names \"Ottawa\", over 1,017,449 residents"
+      }
+    ],
+    "calgary-ca": [
+      {
+        "metric": "github_developers",
+        "value": 9.3,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "github",
+        "retrieved": "2026-12-16",
+        "url": "https://api.github.com/search/users?q=location%3A%22Calgary%22&per_page=1",
+        "note": "12,200 accounts whose location names \"Calgary\", over 1,306,784 residents"
+      }
+    ],
+    "edmonton-ca": [
+      {
+        "metric": "github_developers",
+        "value": 6.4,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "github",
+        "retrieved": "2026-12-16",
+        "url": "https://api.github.com/search/users?q=location%3A%22Edmonton%22&per_page=1",
+        "note": "6,462 accounts whose location names \"Edmonton\", over 1,010,899 residents"
+      }
+    ],
+    "quebec-city-ca": [
+      {
+        "metric": "github_developers",
+        "value": 11.2,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "github",
+        "retrieved": "2026-12-16",
+        "url": "https://api.github.com/search/users?q=location%3A%22Quebec%20City%22&per_page=1",
+        "note": "5,965 accounts whose location names \"Quebec City\" or \"Québec\", over 531,902 residents"
+      }
+    ],
+    "victoria-ca": [
+      {
+        "metric": "github_developers",
+        "value": 29.4,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "github",
+        "retrieved": "2026-12-16",
+        "url": "https://api.github.com/search/users?q=location%3A%22Victoria%22&per_page=1",
+        "note": "8,508 accounts whose location names \"Victoria\", over 289,625 residents; the count includes the few naming Victoria in HK, United States, Philippines (3% of profiles naming a country)"
+      }
+    ],
+    "mexico-city-mx": [
+      {
+        "metric": "github_developers",
+        "value": 1.2,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "github",
+        "retrieved": "2026-12-16",
+        "url": "https://api.github.com/search/users?q=location%3A%22Mexico%20City%22&per_page=1",
+        "note": "15,118 accounts whose location names \"Mexico City\" or \"Ciudad de México\", over 12,294,193 residents"
+      }
+    ],
+    "monterrey-mx": [
+      {
+        "metric": "github_developers",
+        "value": 5.2,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "github",
+        "retrieved": "2026-12-16",
+        "url": "https://api.github.com/search/users?q=location%3A%22Monterrey%22&per_page=1",
+        "note": "5,870 accounts whose location names \"Monterrey\", over 1,135,512 residents"
+      }
+    ],
+    "seoul-kr": [
+      {
+        "metric": "github_developers",
+        "value": 6.5,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "github",
+        "retrieved": "2026-12-16",
+        "url": "https://api.github.com/search/users?q=location%3A%22Seoul%22&per_page=1",
+        "note": "67,719 accounts whose location names \"Seoul\", over 10,349,312 residents"
+      }
+    ],
+    "hong-kong-hk": [
+      {
+        "metric": "github_developers",
+        "value": 3.9,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "github",
+        "retrieved": "2026-12-16",
+        "url": "https://api.github.com/search/users?q=location%3A%22Hong%20Kong%22&per_page=1",
+        "note": "28,736 accounts whose location names \"Hong Kong\", over 7,396,076 residents"
+      }
+    ],
+    "kuala-lumpur-my": [
+      {
+        "metric": "github_developers",
+        "value": 6.4,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "github",
+        "retrieved": "2026-12-16",
+        "url": "https://api.github.com/search/users?q=location%3A%22Kuala%20Lumpur%22&per_page=1",
+        "note": "9,269 accounts whose location names \"Kuala Lumpur\", over 1,453,975 residents"
+      }
+    ],
+    "george-town-my": [
+      {
+        "metric": "github_developers",
+        "value": 8.1,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "github",
+        "retrieved": "2026-12-16",
+        "url": "https://api.github.com/search/users?q=location%3A%22George%20Town%22&per_page=1",
+        "note": "1,280 accounts whose location names \"George Town\" or \"Penang\", over 158,336 residents; the count includes the few naming George Town in KY (0% of profiles naming a country)"
+      }
+    ],
+    "jakarta-id": [
+      {
+        "metric": "github_developers",
+        "value": 4.5,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "github",
+        "retrieved": "2026-12-16",
+        "url": "https://api.github.com/search/users?q=location%3A%22Jakarta%22&per_page=1",
+        "note": "38,831 accounts whose location names \"Jakarta\", over 8,540,121 residents"
+      }
+    ],
+    "denpasar-id": [
+      {
+        "metric": "github_developers",
+        "value": 8.8,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "github",
+        "retrieved": "2026-12-16",
+        "url": "https://api.github.com/search/users?q=location%3A%22Denpasar%22&per_page=1",
+        "note": "5,918 accounts whose location names \"Denpasar\" or \"Bali\", over 670,210 residents; the count includes the few naming Bali in India (0% of profiles naming a country)"
+      }
+    ],
+    "bangalore-in": [
+      {
+        "metric": "github_developers",
+        "value": 27,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "github",
+        "retrieved": "2026-12-16",
+        "url": "https://api.github.com/search/users?q=location%3A%22Bengaluru%22&per_page=1",
+        "note": "229,234 accounts whose location names \"Bengaluru\" or \"Bangalore\", over 8,495,492 residents"
+      }
+    ],
+    "mumbai-in": [
+      {
+        "metric": "github_developers",
+        "value": 6.6,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "github",
+        "retrieved": "2026-12-16",
+        "url": "https://api.github.com/search/users?q=location%3A%22Mumbai%22&per_page=1",
+        "note": "83,243 accounts whose location names \"Mumbai\", over 12,691,836 residents"
+      }
+    ],
+    "delhi-in": [
+      {
+        "metric": "github_developers",
+        "value": 13.3,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "github",
+        "retrieved": "2026-12-16",
+        "url": "https://api.github.com/search/users?q=location%3A%22New%20Delhi%22&per_page=1",
+        "note": "146,833 accounts whose location names \"New Delhi\" or \"Delhi\", over 11,034,555 residents"
+      }
+    ],
+    "osaka-jp": [
+      {
+        "metric": "github_developers",
+        "value": 2.2,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "github",
+        "retrieved": "2026-12-16",
+        "url": "https://api.github.com/search/users?q=location%3A%22Osaka%22&per_page=1",
+        "note": "6,187 accounts whose location names \"Osaka\", over 2,753,862 residents"
+      }
+    ],
+    "kyoto-jp": [
+      {
+        "metric": "github_developers",
+        "value": 2.2,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "github",
+        "retrieved": "2026-12-16",
+        "url": "https://api.github.com/search/users?q=location%3A%22Kyoto%22&per_page=1",
+        "note": "3,265 accounts whose location names \"Kyoto\", over 1,463,723 residents"
+      }
+    ],
+    "fukuoka-jp": [
+      {
+        "metric": "github_developers",
+        "value": 1.5,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "github",
+        "retrieved": "2026-12-16",
+        "url": "https://api.github.com/search/users?q=location%3A%22Fukuoka%22&per_page=1",
+        "note": "2,451 accounts whose location names \"Fukuoka\", over 1,612,392 residents"
+      }
+    ],
+    "shanghai-cn": [
+      {
+        "metric": "github_developers",
+        "value": 3,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "github",
+        "retrieved": "2026-12-16",
+        "url": "https://api.github.com/search/users?q=location%3A%22Shanghai%22&per_page=1",
+        "note": "74,315 accounts whose location names \"Shanghai\", over 24,874,500 residents"
+      }
+    ],
+    "beijing-cn": [
+      {
+        "metric": "github_developers",
+        "value": 4.9,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "github",
+        "retrieved": "2026-12-16",
+        "url": "https://api.github.com/search/users?q=location%3A%22Beijing%22&per_page=1",
+        "note": "92,673 accounts whose location names \"Beijing\", over 18,960,744 residents"
+      }
+    ],
+    "shenzhen-cn": [
+      {
+        "metric": "github_developers",
+        "value": 1.9,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "github",
+        "retrieved": "2026-12-16",
+        "url": "https://api.github.com/search/users?q=location%3A%22Shenzhen%22&per_page=1",
+        "note": "33,856 accounts whose location names \"Shenzhen\", over 17,494,398 residents"
+      }
+    ],
+    "auckland-nz": [
+      {
+        "metric": "github_developers",
+        "value": 8.3,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "github",
+        "retrieved": "2026-12-16",
+        "url": "https://api.github.com/search/users?q=location%3A%22Auckland%22&per_page=1",
+        "note": "12,766 accounts whose location names \"Auckland\", over 1,547,200 residents"
+      }
+    ],
+    "wellington-nz": [
+      {
+        "metric": "github_developers",
+        "value": 13.2,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "github",
+        "retrieved": "2026-12-16",
+        "url": "https://api.github.com/search/users?q=location%3A%22Wellington%22&per_page=1",
+        "note": "5,045 accounts whose location names \"Wellington\", over 381,900 residents; the count includes the few naming Wellington in United States, South Africa (1% of profiles naming a country)"
+      }
+    ],
+    "brisbane-au": [
+      {
+        "metric": "github_developers",
+        "value": 5.1,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "github",
+        "retrieved": "2026-12-16",
+        "url": "https://api.github.com/search/users?q=location%3A%22Brisbane%22&per_page=1",
+        "note": "14,297 accounts whose location names \"Brisbane\", over 2,780,063 residents"
+      }
+    ],
+    "perth-au": [
+      {
+        "metric": "github_developers",
+        "value": 3.7,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "github",
+        "retrieved": "2026-12-16",
+        "url": "https://api.github.com/search/users?q=location%3A%22Perth%22&per_page=1",
+        "note": "8,798 accounts whose location names \"Perth\", over 2,384,371 residents"
+      }
+    ],
+    "adelaide-au": [
+      {
+        "metric": "github_developers",
+        "value": 3.8,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "github",
+        "retrieved": "2026-12-16",
+        "url": "https://api.github.com/search/users?q=location%3A%22Adelaide%22&per_page=1",
+        "note": "5,630 accounts whose location names \"Adelaide\", over 1,469,163 residents"
+      }
+    ],
+    "canberra-au": [
+      {
+        "metric": "github_developers",
+        "value": 9.7,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "github",
+        "retrieved": "2026-12-16",
+        "url": "https://api.github.com/search/users?q=location%3A%22Canberra%22&per_page=1",
+        "note": "3,558 accounts whose location names \"Canberra\", over 367,752 residents"
+      }
+    ],
+    "tel-aviv-il": [
+      {
+        "metric": "github_developers",
+        "value": 18.8,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "github",
+        "retrieved": "2026-12-16",
+        "url": "https://api.github.com/search/users?q=location%3A%22Tel%20Aviv%22&per_page=1",
+        "note": "8,130 accounts whose location names \"Tel Aviv\" or \"Tel Aviv-Yafo\", over 432,892 residents"
+      }
+    ],
+    "abu-dhabi-ae": [
+      {
+        "metric": "github_developers",
+        "value": 2.6,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "github",
+        "retrieved": "2026-12-16",
+        "url": "https://api.github.com/search/users?q=location%3A%22Abu%20Dhabi%22&per_page=1",
+        "note": "4,769 accounts whose location names \"Abu Dhabi\", over 1,807,000 residents"
+      }
+    ],
+    "doha-qa": [
+      {
+        "metric": "github_developers",
+        "value": 5.6,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "github",
+        "retrieved": "2026-12-16",
+        "url": "https://api.github.com/search/users?q=location%3A%22Doha%22&per_page=1",
+        "note": "1,924 accounts whose location names \"Doha\", over 344,939 residents"
+      }
+    ],
+    "riyadh-sa": [
+      {
+        "metric": "github_developers",
+        "value": 2.4,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "github",
+        "retrieved": "2026-12-16",
+        "url": "https://api.github.com/search/users?q=location%3A%22Riyadh%22&per_page=1",
+        "note": "10,141 accounts whose location names \"Riyadh\", over 4,205,961 residents"
+      }
+    ],
+    "cape-town-za": [
+      {
+        "metric": "github_developers",
+        "value": 2.9,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "github",
+        "retrieved": "2026-12-16",
+        "url": "https://api.github.com/search/users?q=location%3A%22Cape%20Town%22&per_page=1",
+        "note": "14,022 accounts whose location names \"Cape Town\", over 4,772,846 residents"
+      }
+    ],
+    "johannesburg-za": [
+      {
+        "metric": "github_developers",
+        "value": 1.3,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "github",
+        "retrieved": "2026-12-16",
+        "url": "https://api.github.com/search/users?q=location%3A%22Johannesburg%22&per_page=1",
+        "note": "11,988 accounts whose location names \"Johannesburg\", over 9,418,183 residents"
+      }
+    ],
+    "sao-paulo-br": [
+      {
+        "metric": "github_developers",
+        "value": 10.5,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "github",
+        "retrieved": "2026-12-16",
+        "url": "https://api.github.com/search/users?q=location%3A%22S%C3%A3o%20Paulo%22&per_page=1",
+        "note": "130,414 accounts whose location names \"São Paulo\", over 12,400,232 residents"
+      }
+    ],
+    "florianopolis-br": [
+      {
+        "metric": "github_developers",
+        "value": 17.7,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "github",
+        "retrieved": "2026-12-16",
+        "url": "https://api.github.com/search/users?q=location%3A%22Florian%C3%B3polis%22&per_page=1",
+        "note": "9,020 accounts whose location names \"Florianópolis\", over 508,826 residents"
+      }
+    ],
+    "quito-ec": [
+      {
+        "metric": "github_developers",
+        "value": 1.6,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "github",
+        "retrieved": "2026-12-16",
+        "url": "https://api.github.com/search/users?q=location%3A%22Quito%22&per_page=1",
+        "note": "4,588 accounts whose location names \"Quito\", over 2,781,641 residents"
+      }
+    ],
+    "glasgow-gb": [
+      {
+        "metric": "github_developers",
+        "value": 13,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "github",
+        "retrieved": "2026-12-16",
+        "url": "https://api.github.com/search/users?q=location%3A%22Glasgow%22&per_page=1",
+        "note": "8,170 accounts whose location names \"Glasgow\", over 626,410 residents"
+      }
+    ],
+    "leeds-gb": [
+      {
+        "metric": "github_developers",
+        "value": 10.8,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "github",
+        "retrieved": "2026-12-16",
+        "url": "https://api.github.com/search/users?q=location%3A%22Leeds%22&per_page=1",
+        "note": "5,810 accounts whose location names \"Leeds\", over 536,280 residents"
+      }
+    ],
+    "belfast-gb": [
+      {
+        "metric": "github_developers",
+        "value": 11.8,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "github",
+        "retrieved": "2026-12-16",
+        "url": "https://api.github.com/search/users?q=location%3A%22Belfast%22&per_page=1",
+        "note": "4,106 accounts whose location names \"Belfast\", over 348,005 residents"
+      }
+    ],
+    "cardiff-gb": [
+      {
+        "metric": "github_developers",
+        "value": 7.4,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "github",
+        "retrieved": "2026-12-16",
+        "url": "https://api.github.com/search/users?q=location%3A%22Cardiff%22&per_page=1",
+        "note": "2,754 accounts whose location names \"Cardiff\", over 372,089 residents"
+      }
+    ],
+    "marseille-fr": [
+      {
+        "metric": "github_developers",
+        "value": 4.8,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "github",
+        "retrieved": "2026-12-16",
+        "url": "https://api.github.com/search/users?q=location%3A%22Marseille%22&per_page=1",
+        "note": "4,222 accounts whose location names \"Marseille\", over 877,215 residents"
+      }
+    ],
+    "toulouse-fr": [
+      {
+        "metric": "github_developers",
+        "value": 17,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "github",
+        "retrieved": "2026-12-16",
+        "url": "https://api.github.com/search/users?q=location%3A%22Toulouse%22&per_page=1",
+        "note": "8,676 accounts whose location names \"Toulouse\", over 511,684 residents"
+      }
+    ],
+    "nice-fr": [
+      {
+        "metric": "github_developers",
+        "value": 8.7,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "github",
+        "retrieved": "2026-12-16",
+        "url": "https://api.github.com/search/users?q=location%3A%22Nice%22&per_page=1",
+        "note": "2,980 accounts whose location names \"Nice\", over 342,669 residents"
+      }
+    ],
+    "bordeaux-fr": [
+      {
+        "metric": "github_developers",
+        "value": 23.4,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "github",
+        "retrieved": "2026-12-16",
+        "url": "https://api.github.com/search/users?q=location%3A%22Bordeaux%22&per_page=1",
+        "note": "6,221 accounts whose location names \"Bordeaux\", over 265,328 residents"
+      }
+    ],
+    "frankfurt-de": [
+      {
+        "metric": "github_developers",
+        "value": 21.9,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "github",
+        "retrieved": "2026-12-16",
+        "url": "https://api.github.com/search/users?q=location%3A%22Frankfurt%22&per_page=1",
+        "note": "14,231 accounts whose location names \"Frankfurt\" or \"Frankfurt am Main\", over 650,000 residents"
+      }
+    ],
+    "cologne-de": [
+      {
+        "metric": "github_developers",
+        "value": 9.1,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "github",
+        "retrieved": "2026-12-16",
+        "url": "https://api.github.com/search/users?q=location%3A%22Cologne%22&per_page=1",
+        "note": "9,365 accounts whose location names \"Cologne\" or \"Köln\", over 1,024,621 residents"
+      }
+    ],
+    "stuttgart-de": [
+      {
+        "metric": "github_developers",
+        "value": 14.1,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "github",
+        "retrieved": "2026-12-16",
+        "url": "https://api.github.com/search/users?q=location%3A%22Stuttgart%22&per_page=1",
+        "note": "8,652 accounts whose location names \"Stuttgart\", over 612,663 residents"
+      }
+    ],
+    "dusseldorf-de": [
+      {
+        "metric": "github_developers",
+        "value": 6.5,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "github",
+        "retrieved": "2026-12-16",
+        "url": "https://api.github.com/search/users?q=location%3A%22D%C3%BCsseldorf%22&per_page=1",
+        "note": "4,044 accounts whose location names \"Düsseldorf\", over 618,685 residents"
+      }
+    ],
+    "leipzig-de": [
+      {
+        "metric": "github_developers",
+        "value": 9.5,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "github",
+        "retrieved": "2026-12-16",
+        "url": "https://api.github.com/search/users?q=location%3A%22Leipzig%22&per_page=1",
+        "note": "4,780 accounts whose location names \"Leipzig\", over 504,971 residents"
+      }
+    ],
+    "utrecht-nl": [
+      {
+        "metric": "github_developers",
+        "value": 17,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "github",
+        "retrieved": "2026-12-16",
+        "url": "https://api.github.com/search/users?q=location%3A%22Utrecht%22&per_page=1",
+        "note": "6,407 accounts whose location names \"Utrecht\", over 376,435 residents"
+      }
+    ],
+    "the-hague-nl": [
+      {
+        "metric": "github_developers",
+        "value": 7.6,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "github",
+        "retrieved": "2026-12-16",
+        "url": "https://api.github.com/search/users?q=location%3A%22The%20Hague%22&per_page=1",
+        "note": "3,607 accounts whose location names \"The Hague\" or \"Den Haag\" or \"'s-Gravenhage\", over 474,292 residents"
+      }
+    ],
+    "antwerp-be": [
+      {
+        "metric": "github_developers",
+        "value": 6.3,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "github",
+        "retrieved": "2026-12-16",
+        "url": "https://api.github.com/search/users?q=location%3A%22Antwerp%22&per_page=1",
+        "note": "3,313 accounts whose location names \"Antwerp\" or \"Antwerpen\", over 529,247 residents"
+      }
+    ],
+    "basel-ch": [
+      {
+        "metric": "github_developers",
+        "value": 17.5,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "github",
+        "retrieved": "2026-12-16",
+        "url": "https://api.github.com/search/users?q=location%3A%22Basel%22&per_page=1",
+        "note": "3,116 accounts whose location names \"Basel\", over 177,595 residents"
+      }
+    ],
+    "gothenburg-se": [
+      {
+        "metric": "github_developers",
+        "value": 14.9,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "github",
+        "retrieved": "2026-12-16",
+        "url": "https://api.github.com/search/users?q=location%3A%22Gothenburg%22&per_page=1",
+        "note": "9,038 accounts whose location names \"Gothenburg\" or \"Göteborg\", over 608,462 residents"
+      }
+    ],
+    "aarhus-dk": [
+      {
+        "metric": "github_developers",
+        "value": 14,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "github",
+        "retrieved": "2026-12-16",
+        "url": "https://api.github.com/search/users?q=location%3A%22Aarhus%22&per_page=1",
+        "note": "3,990 accounts whose location names \"Aarhus\" or \"Århus\", over 285,273 residents"
+      }
+    ],
+    "bergen-no": [
+      {
+        "metric": "github_developers",
+        "value": 11.3,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "github",
+        "retrieved": "2026-12-16",
+        "url": "https://api.github.com/search/users?q=location%3A%22Bergen%22&per_page=1",
+        "note": "3,329 accounts whose location names \"Bergen\", over 294,029 residents; the count includes the few naming Bergen in The Netherlands (1% of profiles naming a country)"
+      }
+    ],
+    "genoa-it": [
+      {
+        "metric": "github_developers",
+        "value": 3.9,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "github",
+        "retrieved": "2026-12-16",
+        "url": "https://api.github.com/search/users?q=location%3A%22Genoa%22&per_page=1",
+        "note": "2,284 accounts whose location names \"Genoa\" or \"Genova\", over 580,097 residents"
+      }
+    ],
+    "palermo-it": [
+      {
+        "metric": "github_developers",
+        "value": 2.3,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "github",
+        "retrieved": "2026-12-16",
+        "url": "https://api.github.com/search/users?q=location%3A%22Palermo%22&per_page=1",
+        "note": "1,474 accounts whose location names \"Palermo\", over 648,260 residents; the count includes the few naming Palermo in Argentina (4% of profiles naming a country)"
+      }
+    ],
+    "seville-es": [
+      {
+        "metric": "github_developers",
+        "value": 10.2,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "github",
+        "retrieved": "2026-12-16",
+        "url": "https://api.github.com/search/users?q=location%3A%22Seville%22&per_page=1",
+        "note": "7,006 accounts whose location names \"Seville\" or \"Sevilla\", over 686,741 residents"
+      }
+    ],
+    "bilbao-es": [
+      {
+        "metric": "github_developers",
+        "value": 6.3,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "github",
+        "retrieved": "2026-12-16",
+        "url": "https://api.github.com/search/users?q=location%3A%22Bilbao%22&per_page=1",
+        "note": "2,175 accounts whose location names \"Bilbao\", over 347,342 residents"
+      }
+    ],
+    "palma-es": [
+      {
+        "metric": "github_developers",
+        "value": 7.6,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "github",
+        "retrieved": "2026-12-16",
+        "url": "https://api.github.com/search/users?q=location%3A%22Palma%22&per_page=1",
+        "note": "3,313 accounts whose location names \"Palma\" or \"Palma de Mallorca\", over 438,234 residents"
+      }
+    ],
+    "las-palmas-es": [
+      {
+        "metric": "github_developers",
+        "value": 6.4,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "github",
+        "retrieved": "2026-12-16",
+        "url": "https://api.github.com/search/users?q=location%3A%22Las%20Palmas%20de%20Gran%20Canaria%22&per_page=1",
+        "note": "2,449 accounts whose location names \"Las Palmas de Gran Canaria\" or \"Las Palmas\", over 383,516 residents"
+      }
+    ],
+    "wroclaw-pl": [
+      {
+        "metric": "github_developers",
+        "value": 19.1,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "github",
+        "retrieved": "2026-12-16",
+        "url": "https://api.github.com/search/users?q=location%3A%22Wroc%C5%82aw%22&per_page=1",
+        "note": "12,847 accounts whose location names \"Wrocław\" or \"Wroclaw\", over 672,545 residents"
+      }
+    ],
+    "gdansk-pl": [
+      {
+        "metric": "github_developers",
+        "value": 10.3,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "github",
+        "retrieved": "2026-12-16",
+        "url": "https://api.github.com/search/users?q=location%3A%22Gda%C5%84sk%22&per_page=1",
+        "note": "5,017 accounts whose location names \"Gdańsk\", over 487,371 residents"
+      }
+    ],
+    "thessaloniki-gr": [
+      {
+        "metric": "github_developers",
+        "value": 12.4,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "github",
+        "retrieved": "2026-12-16",
+        "url": "https://api.github.com/search/users?q=location%3A%22Thessaloniki%22&per_page=1",
+        "note": "3,934 accounts whose location names \"Thessaloniki\", over 317,778 residents"
+      }
+    ],
+    "split-hr": [
+      {
+        "metric": "github_developers",
+        "value": 7,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "github",
+        "retrieved": "2026-12-16",
+        "url": "https://api.github.com/search/users?q=location%3A%22Split%22&per_page=1",
+        "note": "1,053 accounts whose location names \"Split\", over 149,830 residents"
+      }
+    ],
+    "funchal-pt": [
+      {
+        "metric": "github_developers",
+        "value": 2.4,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "github",
+        "retrieved": "2026-12-16",
+        "url": "https://api.github.com/search/users?q=location%3A%22Funchal%22&per_page=1",
+        "note": "252 accounts whose location names \"Funchal\", over 105,795 residents"
+      }
+    ],
+    "faro-pt": [
+      {
+        "metric": "github_developers",
+        "value": 5.7,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "github",
+        "retrieved": "2026-12-16",
+        "url": "https://api.github.com/search/users?q=location%3A%22Faro%22&per_page=1",
+        "note": "398 accounts whose location names \"Faro\", over 70,347 residents; the count includes the few naming Faro in Brazil (1% of profiles naming a country)"
+      }
+    ],
+    "limassol-cy": [
+      {
+        "metric": "github_developers",
+        "value": 8.1,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "github",
+        "retrieved": "2026-12-16",
+        "url": "https://api.github.com/search/users?q=location%3A%22Limassol%22&per_page=1",
+        "note": "1,242 accounts whose location names \"Limassol\", over 154,000 residents"
+      }
+    ],
+    "cluj-napoca-ro": [
+      {
+        "metric": "github_developers",
+        "value": 22.1,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "github",
+        "retrieved": "2026-12-16",
+        "url": "https://api.github.com/search/users?q=location%3A%22Cluj-Napoca%22&per_page=1",
+        "note": "6,334 accounts whose location names \"Cluj-Napoca\", over 286,598 residents"
+      }
+    ],
+    "lausanne-ch": [
+      {
+        "metric": "github_developers",
+        "value": 34.1,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "github",
+        "retrieved": "2026-12-16",
+        "url": "https://api.github.com/search/users?q=location%3A%22Lausanne%22&per_page=1",
+        "note": "4,737 accounts whose location names \"Lausanne\", over 139,111 residents"
+      }
+    ],
+    "malmo-se": [
+      {
+        "metric": "github_developers",
+        "value": 9.4,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "github",
+        "retrieved": "2026-12-16",
+        "url": "https://api.github.com/search/users?q=location%3A%22Malm%C3%B6%22&per_page=1",
+        "note": "3,392 accounts whose location names \"Malmö\", over 362,133 residents"
+      }
+    ],
+    "graz-at": [
+      {
+        "metric": "github_developers",
+        "value": 9.7,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "github",
+        "retrieved": "2026-12-16",
+        "url": "https://api.github.com/search/users?q=location%3A%22Graz%22&per_page=1",
+        "note": "2,950 accounts whose location names \"Graz\", over 303,270 residents"
+      }
+    ],
+    "brno-cz": [
+      {
+        "metric": "github_developers",
+        "value": 17.2,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "github",
+        "retrieved": "2026-12-16",
+        "url": "https://api.github.com/search/users?q=location%3A%22Brno%22&per_page=1",
+        "note": "6,937 accounts whose location names \"Brno\", over 404,296 residents"
+      }
+    ],
+    "lille-fr": [
+      {
+        "metric": "github_developers",
+        "value": 25.2,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "github",
+        "retrieved": "2026-12-16",
+        "url": "https://api.github.com/search/users?q=location%3A%22Lille%22&per_page=1",
+        "note": "6,027 accounts whose location names \"Lille\", over 238,695 residents"
+      }
+    ],
+    "bern-ch": [
+      {
+        "metric": "github_developers",
+        "value": 31.2,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "github",
+        "retrieved": "2026-12-16",
+        "url": "https://api.github.com/search/users?q=location%3A%22Bern%22&per_page=1",
+        "note": "3,789 accounts whose location names \"Bern\" or \"Berne\", over 121,631 residents"
+      }
+    ],
+    "bari-it": [
+      {
+        "metric": "github_developers",
+        "value": 4.6,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "github",
+        "retrieved": "2026-12-16",
+        "url": "https://api.github.com/search/users?q=location%3A%22Bari%22&per_page=1",
+        "note": "1,465 accounts whose location names \"Bari\", over 316,491 residents; the count includes the few naming Bari in India (2% of profiles naming a country)"
+      }
     ]
   }
 }

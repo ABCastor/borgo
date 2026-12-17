@@ -1148,6 +1148,1930 @@
         "fetcher": "wmo-normals@1",
         "note": "Measured at DubaiIntlAirport, 19 km away at 8 m (WMO definition: direct sunlight of at least 120 W/m²)"
       }
+    ],
+    "reykjavik-is": [
+      {
+        "metric": "sunshine_monthly",
+        "value": [
+          23,
+          62,
+          110,
+          165,
+          209,
+          190,
+          183,
+          165,
+          118,
+          92,
+          40,
+          13
+        ],
+        "period": "1991-2020",
+        "level": "city",
+        "source": "wmo-normals",
+        "retrieved": "2026-12-16T21:48:33.736Z",
+        "url": "https://www.ncei.noaa.gov/data/oceans/archive/arc0216/0253808/6.6/data/0-data/data-composite-primary-parameters/wmo_normals_9120_TSUN.csv",
+        "fetcher": "wmo-normals@1",
+        "note": "Measured at Reykjavik, 1 km away at 52 m (WMO definition: direct sunlight of at least 120 W/m²)"
+      },
+      {
+        "metric": "sunshine_hours",
+        "value": 1368,
+        "period": "1991-2020",
+        "level": "city",
+        "source": "wmo-normals",
+        "retrieved": "2026-12-16T21:48:33.736Z",
+        "url": "https://www.ncei.noaa.gov/data/oceans/archive/arc0216/0253808/6.6/data/0-data/data-composite-primary-parameters/wmo_normals_9120_TSUN.csv",
+        "fetcher": "wmo-normals@1",
+        "note": "Measured at Reykjavik, 1 km away at 52 m (WMO definition: direct sunlight of at least 120 W/m²)"
+      }
+    ],
+    "riga-lv": [
+      {
+        "metric": "sunshine_monthly",
+        "value": [
+          37,
+          64,
+          141,
+          204,
+          287,
+          282,
+          291,
+          250,
+          167,
+          96,
+          36,
+          24
+        ],
+        "period": "1991-2020",
+        "level": "city",
+        "source": "wmo-normals",
+        "retrieved": "2026-12-16T21:48:33.740Z",
+        "url": "https://www.ncei.noaa.gov/data/oceans/archive/arc0216/0253808/6.6/data/0-data/data-composite-primary-parameters/wmo_normals_9120_TSUN.csv",
+        "fetcher": "wmo-normals@1",
+        "note": "Measured at RigaLu, 1 km away at 3 m (WMO definition: direct sunlight of at least 120 W/m²)"
+      },
+      {
+        "metric": "sunshine_hours",
+        "value": 1879,
+        "period": "1991-2020",
+        "level": "city",
+        "source": "wmo-normals",
+        "retrieved": "2026-12-16T21:48:33.740Z",
+        "url": "https://www.ncei.noaa.gov/data/oceans/archive/arc0216/0253808/6.6/data/0-data/data-composite-primary-parameters/wmo_normals_9120_TSUN.csv",
+        "fetcher": "wmo-normals@1",
+        "note": "Measured at RigaLu, 1 km away at 3 m (WMO definition: direct sunlight of at least 120 W/m²)"
+      }
+    ],
+    "ljubljana-si": [
+      {
+        "metric": "sunshine_monthly",
+        "value": [
+          70,
+          102,
+          155,
+          187,
+          229,
+          249,
+          285,
+          262,
+          171,
+          113,
+          52,
+          53
+        ],
+        "period": "1991-2020",
+        "level": "city",
+        "source": "wmo-normals",
+        "retrieved": "2026-12-16T21:48:34.364Z",
+        "url": "https://www.ncei.noaa.gov/data/oceans/archive/arc0216/0253808/6.6/data/0-data/data-composite-primary-parameters/wmo_normals_9120_TSUN.csv",
+        "fetcher": "wmo-normals@1",
+        "note": "Measured at LjubljanaBezigrad, 2 km away at 299 m (WMO definition: direct sunlight of at least 120 W/m²)"
+      },
+      {
+        "metric": "sunshine_hours",
+        "value": 1928,
+        "period": "1991-2020",
+        "level": "city",
+        "source": "wmo-normals",
+        "retrieved": "2026-12-16T21:48:34.364Z",
+        "url": "https://www.ncei.noaa.gov/data/oceans/archive/arc0216/0253808/6.6/data/0-data/data-composite-primary-parameters/wmo_normals_9120_TSUN.csv",
+        "fetcher": "wmo-normals@1",
+        "note": "Measured at LjubljanaBezigrad, 2 km away at 299 m (WMO definition: direct sunlight of at least 120 W/m²)"
+      }
+    ],
+    "zagreb-hr": [
+      {
+        "metric": "sunshine_monthly",
+        "value": [
+          69,
+          103,
+          150,
+          190,
+          246,
+          266,
+          294,
+          274,
+          184,
+          131,
+          66,
+          53
+        ],
+        "period": "1991-2020",
+        "level": "city",
+        "source": "wmo-normals",
+        "retrieved": "2026-12-16T21:48:34.367Z",
+        "url": "https://www.ncei.noaa.gov/data/oceans/archive/arc0216/0253808/6.6/data/0-data/data-composite-primary-parameters/wmo_normals_9120_TSUN.csv",
+        "fetcher": "wmo-normals@1",
+        "note": "Measured at ZagrebMaksimir, 4 km away at 123 m (WMO definition: direct sunlight of at least 120 W/m²)"
+      },
+      {
+        "metric": "sunshine_hours",
+        "value": 2026,
+        "period": "1991-2020",
+        "level": "city",
+        "source": "wmo-normals",
+        "retrieved": "2026-12-16T21:48:34.367Z",
+        "url": "https://www.ncei.noaa.gov/data/oceans/archive/arc0216/0253808/6.6/data/0-data/data-composite-primary-parameters/wmo_normals_9120_TSUN.csv",
+        "fetcher": "wmo-normals@1",
+        "note": "Measured at ZagrebMaksimir, 4 km away at 123 m (WMO definition: direct sunlight of at least 120 W/m²)"
+      }
+    ],
+    "bratislava-sk": [
+      {
+        "metric": "sunshine_monthly",
+        "value": [
+          64,
+          98,
+          157,
+          220,
+          265,
+          272,
+          292,
+          279,
+          195,
+          136,
+          66,
+          49
+        ],
+        "period": "1991-2020",
+        "level": "city",
+        "source": "wmo-normals",
+        "retrieved": "2026-12-16T21:48:34.370Z",
+        "url": "https://www.ncei.noaa.gov/data/oceans/archive/arc0216/0253808/6.6/data/0-data/data-composite-primary-parameters/wmo_normals_9120_TSUN.csv",
+        "fetcher": "wmo-normals@1",
+        "note": "Measured at BRATISLAVA KOLIBA, 2 km away at 286 m (WMO definition: direct sunlight of at least 120 W/m²)"
+      },
+      {
+        "metric": "sunshine_hours",
+        "value": 2094,
+        "period": "1991-2020",
+        "level": "city",
+        "source": "wmo-normals",
+        "retrieved": "2026-12-16T21:48:34.370Z",
+        "url": "https://www.ncei.noaa.gov/data/oceans/archive/arc0216/0253808/6.6/data/0-data/data-composite-primary-parameters/wmo_normals_9120_TSUN.csv",
+        "fetcher": "wmo-normals@1",
+        "note": "Measured at BRATISLAVA KOLIBA, 2 km away at 286 m (WMO definition: direct sunlight of at least 120 W/m²)"
+      }
+    ],
+    "bucharest-ro": [
+      {
+        "metric": "sunshine_monthly",
+        "value": [
+          79,
+          107,
+          157,
+          195,
+          245,
+          259,
+          293,
+          283,
+          209,
+          150,
+          85,
+          64
+        ],
+        "period": "1991-2020",
+        "level": "city",
+        "source": "wmo-normals",
+        "retrieved": "2026-12-16T21:48:34.373Z",
+        "url": "https://www.ncei.noaa.gov/data/oceans/archive/arc0216/0253808/6.6/data/0-data/data-composite-primary-parameters/wmo_normals_9120_TSUN.csv",
+        "fetcher": "wmo-normals@1",
+        "note": "Measured at BucurestiBaneasa, 9 km away at 90 m (WMO definition: direct sunlight of at least 120 W/m²)"
+      },
+      {
+        "metric": "sunshine_hours",
+        "value": 2126,
+        "period": "1991-2020",
+        "level": "city",
+        "source": "wmo-normals",
+        "retrieved": "2026-12-16T21:48:34.373Z",
+        "url": "https://www.ncei.noaa.gov/data/oceans/archive/arc0216/0253808/6.6/data/0-data/data-composite-primary-parameters/wmo_normals_9120_TSUN.csv",
+        "fetcher": "wmo-normals@1",
+        "note": "Measured at BucurestiBaneasa, 9 km away at 90 m (WMO definition: direct sunlight of at least 120 W/m²)"
+      }
+    ],
+    "luxembourg-lu": [
+      {
+        "metric": "sunshine_monthly",
+        "value": [
+          46,
+          74,
+          136,
+          183,
+          190,
+          194,
+          217,
+          211,
+          162,
+          106,
+          50,
+          39
+        ],
+        "period": "1991-2020",
+        "level": "city",
+        "source": "wmo-normals",
+        "retrieved": "2026-12-16T21:48:34.376Z",
+        "url": "https://www.ncei.noaa.gov/data/oceans/archive/arc0216/0253808/6.6/data/0-data/data-composite-primary-parameters/wmo_normals_9120_TSUN.csv",
+        "fetcher": "wmo-normals@1",
+        "note": "Measured at LuxembourgVille, 5 km away at 307 m (WMO definition: direct sunlight of at least 120 W/m²)"
+      },
+      {
+        "metric": "sunshine_hours",
+        "value": 1607,
+        "period": "1991-2020",
+        "level": "city",
+        "source": "wmo-normals",
+        "retrieved": "2026-12-16T21:48:34.376Z",
+        "url": "https://www.ncei.noaa.gov/data/oceans/archive/arc0216/0253808/6.6/data/0-data/data-composite-primary-parameters/wmo_normals_9120_TSUN.csv",
+        "fetcher": "wmo-normals@1",
+        "note": "Measured at LuxembourgVille, 5 km away at 307 m (WMO definition: direct sunlight of at least 120 W/m²)"
+      }
+    ],
+    "nicosia-cy": [
+      {
+        "metric": "sunshine_monthly",
+        "value": [
+          180,
+          191,
+          241,
+          272,
+          328,
+          368,
+          386,
+          364,
+          307,
+          269,
+          216,
+          177
+        ],
+        "period": "1991-2020",
+        "level": "city",
+        "source": "wmo-normals",
+        "retrieved": "2026-12-16T21:48:34.379Z",
+        "url": "https://www.ncei.noaa.gov/data/oceans/archive/arc0216/0253808/6.6/data/0-data/data-composite-primary-parameters/wmo_normals_9120_TSUN.csv",
+        "fetcher": "wmo-normals@1",
+        "note": "Measured at AthalassaRadiosonde, 5 km away at 162 m (WMO definition: direct sunlight of at least 120 W/m²)"
+      },
+      {
+        "metric": "sunshine_hours",
+        "value": 3298,
+        "period": "1991-2020",
+        "level": "city",
+        "source": "wmo-normals",
+        "retrieved": "2026-12-16T21:48:34.379Z",
+        "url": "https://www.ncei.noaa.gov/data/oceans/archive/arc0216/0253808/6.6/data/0-data/data-composite-primary-parameters/wmo_normals_9120_TSUN.csv",
+        "fetcher": "wmo-normals@1",
+        "note": "Measured at AthalassaRadiosonde, 5 km away at 162 m (WMO definition: direct sunlight of at least 120 W/m²)"
+      }
+    ],
+    "sofia-bg": [
+      {
+        "metric": "sunshine_monthly",
+        "value": [
+          88,
+          117,
+          169,
+          196,
+          234,
+          267,
+          313,
+          307,
+          226,
+          166,
+          107,
+          69
+        ],
+        "period": "1991-2020",
+        "level": "city",
+        "source": "wmo-normals",
+        "retrieved": "2026-12-16T21:48:34.635Z",
+        "url": "https://www.ncei.noaa.gov/data/oceans/archive/arc0216/0253808/6.6/data/0-data/data-composite-primary-parameters/wmo_normals_9120_TSUN.csv",
+        "fetcher": "wmo-normals@1",
+        "note": "Measured at Sofia, 7 km away at 586 m (WMO definition: direct sunlight of at least 120 W/m²)"
+      },
+      {
+        "metric": "sunshine_hours",
+        "value": 2259,
+        "period": "1991-2020",
+        "level": "city",
+        "source": "wmo-normals",
+        "retrieved": "2026-12-16T21:48:34.635Z",
+        "url": "https://www.ncei.noaa.gov/data/oceans/archive/arc0216/0253808/6.6/data/0-data/data-composite-primary-parameters/wmo_normals_9120_TSUN.csv",
+        "fetcher": "wmo-normals@1",
+        "note": "Measured at Sofia, 7 km away at 586 m (WMO definition: direct sunlight of at least 120 W/m²)"
+      }
+    ],
+    "mexico-city-mx": [
+      {
+        "metric": "sunshine_monthly",
+        "value": [
+          151,
+          160,
+          179,
+          159,
+          143,
+          136,
+          174,
+          178,
+          106,
+          131,
+          137,
+          153
+        ],
+        "period": "1991-2020",
+        "level": "city",
+        "source": "wmo-normals",
+        "retrieved": "2026-12-16T21:48:39.956Z",
+        "url": "https://www.ncei.noaa.gov/data/oceans/archive/arc0216/0253808/6.6/data/0-data/data-composite-primary-parameters/wmo_normals_9120_TSUN.csv",
+        "fetcher": "wmo-normals@1",
+        "note": "Measured at Tacubaya, 8 km away at 2309 m (WMO definition: direct sunlight of at least 120 W/m²)"
+      },
+      {
+        "metric": "sunshine_hours",
+        "value": 1806,
+        "period": "1991-2020",
+        "level": "city",
+        "source": "wmo-normals",
+        "retrieved": "2026-12-16T21:48:39.956Z",
+        "url": "https://www.ncei.noaa.gov/data/oceans/archive/arc0216/0253808/6.6/data/0-data/data-composite-primary-parameters/wmo_normals_9120_TSUN.csv",
+        "fetcher": "wmo-normals@1",
+        "note": "Measured at Tacubaya, 8 km away at 2309 m (WMO definition: direct sunlight of at least 120 W/m²)"
+      }
+    ],
+    "monterrey-mx": [
+      {
+        "metric": "sunshine_monthly",
+        "value": [
+          160,
+          162,
+          181,
+          188,
+          207,
+          223,
+          238,
+          259,
+          184,
+          179,
+          156,
+          139
+        ],
+        "period": "1991-2020",
+        "level": "city",
+        "source": "wmo-normals",
+        "retrieved": "2026-12-16T21:48:40.115Z",
+        "url": "https://www.ncei.noaa.gov/data/oceans/archive/arc0216/0253808/6.6/data/0-data/data-composite-primary-parameters/wmo_normals_9120_TSUN.csv",
+        "fetcher": "wmo-normals@1",
+        "note": "Measured at Monterrey, 5 km away at 500 m (WMO definition: direct sunlight of at least 120 W/m²)"
+      },
+      {
+        "metric": "sunshine_hours",
+        "value": 2276,
+        "period": "1991-2020",
+        "level": "city",
+        "source": "wmo-normals",
+        "retrieved": "2026-12-16T21:48:40.115Z",
+        "url": "https://www.ncei.noaa.gov/data/oceans/archive/arc0216/0253808/6.6/data/0-data/data-composite-primary-parameters/wmo_normals_9120_TSUN.csv",
+        "fetcher": "wmo-normals@1",
+        "note": "Measured at Monterrey, 5 km away at 500 m (WMO definition: direct sunlight of at least 120 W/m²)"
+      }
+    ],
+    "seoul-kr": [
+      {
+        "metric": "sunshine_monthly",
+        "value": [
+          170,
+          171,
+          198,
+          206,
+          223,
+          189,
+          124,
+          156,
+          180,
+          207,
+          157,
+          163
+        ],
+        "period": "1991-2020",
+        "level": "city",
+        "source": "wmo-normals",
+        "retrieved": "2026-12-16T21:48:40.490Z",
+        "url": "https://www.ncei.noaa.gov/data/oceans/archive/arc0216/0253808/6.6/data/0-data/data-composite-primary-parameters/wmo_normals_9120_TSUN.csv",
+        "fetcher": "wmo-normals@1",
+        "note": "Measured at Seoul, 1 km away at 85 m (WMO definition: direct sunlight of at least 120 W/m²)"
+      },
+      {
+        "metric": "sunshine_hours",
+        "value": 2143,
+        "period": "1991-2020",
+        "level": "city",
+        "source": "wmo-normals",
+        "retrieved": "2026-12-16T21:48:40.490Z",
+        "url": "https://www.ncei.noaa.gov/data/oceans/archive/arc0216/0253808/6.6/data/0-data/data-composite-primary-parameters/wmo_normals_9120_TSUN.csv",
+        "fetcher": "wmo-normals@1",
+        "note": "Measured at Seoul, 1 km away at 85 m (WMO definition: direct sunlight of at least 120 W/m²)"
+      }
+    ],
+    "hong-kong-hk": [
+      {
+        "metric": "sunshine_monthly",
+        "value": [
+          146,
+          102,
+          100,
+          113,
+          139,
+          144,
+          197,
+          182,
+          174,
+          198,
+          172,
+          162
+        ],
+        "period": "1991-2020",
+        "level": "city",
+        "source": "wmo-normals",
+        "retrieved": "2026-12-16T21:48:40.494Z",
+        "url": "https://www.ncei.noaa.gov/data/oceans/archive/arc0216/0253808/6.6/data/0-data/data-composite-primary-parameters/wmo_normals_9120_TSUN.csv",
+        "fetcher": "wmo-normals@1",
+        "note": "Measured at KowloonKingSPark, 4 km away at 65 m (WMO definition: direct sunlight of at least 120 W/m²)"
+      },
+      {
+        "metric": "sunshine_hours",
+        "value": 1829,
+        "period": "1991-2020",
+        "level": "city",
+        "source": "wmo-normals",
+        "retrieved": "2026-12-16T21:48:40.494Z",
+        "url": "https://www.ncei.noaa.gov/data/oceans/archive/arc0216/0253808/6.6/data/0-data/data-composite-primary-parameters/wmo_normals_9120_TSUN.csv",
+        "fetcher": "wmo-normals@1",
+        "note": "Measured at KowloonKingSPark, 4 km away at 65 m (WMO definition: direct sunlight of at least 120 W/m²)"
+      }
+    ],
+    "jakarta-id": [
+      {
+        "metric": "sunshine_monthly",
+        "value": [
+          85,
+          79,
+          120,
+          130,
+          130,
+          120,
+          149,
+          172,
+          177,
+          153,
+          103,
+          84
+        ],
+        "period": "1991-2020",
+        "level": "city",
+        "source": "wmo-normals",
+        "retrieved": "2026-12-16T21:48:40.707Z",
+        "url": "https://www.ncei.noaa.gov/data/oceans/archive/arc0216/0253808/6.6/data/0-data/data-composite-primary-parameters/wmo_normals_9120_TSUN.csv",
+        "fetcher": "wmo-normals@1",
+        "note": "Measured at StasiunMeteorologiKemayoran, 7 km away at 4 m (WMO definition: direct sunlight of at least 120 W/m²)"
+      },
+      {
+        "metric": "sunshine_hours",
+        "value": 1501,
+        "period": "1991-2020",
+        "level": "city",
+        "source": "wmo-normals",
+        "retrieved": "2026-12-16T21:48:40.707Z",
+        "url": "https://www.ncei.noaa.gov/data/oceans/archive/arc0216/0253808/6.6/data/0-data/data-composite-primary-parameters/wmo_normals_9120_TSUN.csv",
+        "fetcher": "wmo-normals@1",
+        "note": "Measured at StasiunMeteorologiKemayoran, 7 km away at 4 m (WMO definition: direct sunlight of at least 120 W/m²)"
+      }
+    ],
+    "osaka-jp": [
+      {
+        "metric": "sunshine_monthly",
+        "value": [
+          147,
+          141,
+          172,
+          193,
+          204,
+          154,
+          184,
+          222,
+          162,
+          166,
+          153,
+          152
+        ],
+        "period": "1991-2020",
+        "level": "city",
+        "source": "wmo-normals",
+        "retrieved": "2026-12-16T21:48:41.702Z",
+        "url": "https://www.ncei.noaa.gov/data/oceans/archive/arc0216/0253808/6.6/data/0-data/data-composite-primary-parameters/wmo_normals_9120_TSUN.csv",
+        "fetcher": "wmo-normals@1",
+        "note": "Measured at Osaka, 2 km away at 23 m (WMO definition: direct sunlight of at least 120 W/m²)"
+      },
+      {
+        "metric": "sunshine_hours",
+        "value": 2049,
+        "period": "1991-2020",
+        "level": "city",
+        "source": "wmo-normals",
+        "retrieved": "2026-12-16T21:48:41.702Z",
+        "url": "https://www.ncei.noaa.gov/data/oceans/archive/arc0216/0253808/6.6/data/0-data/data-composite-primary-parameters/wmo_normals_9120_TSUN.csv",
+        "fetcher": "wmo-normals@1",
+        "note": "Measured at Osaka, 2 km away at 23 m (WMO definition: direct sunlight of at least 120 W/m²)"
+      }
+    ],
+    "kyoto-jp": [
+      {
+        "metric": "sunshine_monthly",
+        "value": [
+          147,
+          141,
+          172,
+          193,
+          204,
+          154,
+          184,
+          222,
+          162,
+          166,
+          153,
+          152
+        ],
+        "period": "1991-2020",
+        "level": "city",
+        "source": "wmo-normals",
+        "retrieved": "2026-12-16T21:48:41.705Z",
+        "url": "https://www.ncei.noaa.gov/data/oceans/archive/arc0216/0253808/6.6/data/0-data/data-composite-primary-parameters/wmo_normals_9120_TSUN.csv",
+        "fetcher": "wmo-normals@1",
+        "note": "Measured at Osaka, 43 km away at 23 m (WMO definition: direct sunlight of at least 120 W/m²)"
+      },
+      {
+        "metric": "sunshine_hours",
+        "value": 2049,
+        "period": "1991-2020",
+        "level": "city",
+        "source": "wmo-normals",
+        "retrieved": "2026-12-16T21:48:41.705Z",
+        "url": "https://www.ncei.noaa.gov/data/oceans/archive/arc0216/0253808/6.6/data/0-data/data-composite-primary-parameters/wmo_normals_9120_TSUN.csv",
+        "fetcher": "wmo-normals@1",
+        "note": "Measured at Osaka, 43 km away at 23 m (WMO definition: direct sunlight of at least 120 W/m²)"
+      }
+    ],
+    "fukuoka-jp": [
+      {
+        "metric": "sunshine_monthly",
+        "value": [
+          104,
+          124,
+          161,
+          188,
+          204,
+          145,
+          172,
+          201,
+          165,
+          176,
+          137,
+          112
+        ],
+        "period": "1991-2020",
+        "level": "city",
+        "source": "wmo-normals",
+        "retrieved": "2026-12-16T21:48:41.709Z",
+        "url": "https://www.ncei.noaa.gov/data/oceans/archive/arc0216/0253808/6.6/data/0-data/data-composite-primary-parameters/wmo_normals_9120_TSUN.csv",
+        "fetcher": "wmo-normals@1",
+        "note": "Measured at Fukuoka, 4 km away at 3 m (WMO definition: direct sunlight of at least 120 W/m²)"
+      },
+      {
+        "metric": "sunshine_hours",
+        "value": 1889,
+        "period": "1991-2020",
+        "level": "city",
+        "source": "wmo-normals",
+        "retrieved": "2026-12-16T21:48:41.709Z",
+        "url": "https://www.ncei.noaa.gov/data/oceans/archive/arc0216/0253808/6.6/data/0-data/data-composite-primary-parameters/wmo_normals_9120_TSUN.csv",
+        "fetcher": "wmo-normals@1",
+        "note": "Measured at Fukuoka, 4 km away at 3 m (WMO definition: direct sunlight of at least 120 W/m²)"
+      }
+    ],
+    "shanghai-cn": [
+      {
+        "metric": "sunshine_monthly",
+        "value": [
+          110,
+          115,
+          137,
+          157,
+          170,
+          121,
+          185,
+          187,
+          161,
+          158,
+          127,
+          127
+        ],
+        "period": "1991-2020",
+        "level": "city",
+        "source": "wmo-normals",
+        "retrieved": "2026-12-16T21:48:41.713Z",
+        "url": "https://www.ncei.noaa.gov/data/oceans/archive/arc0216/0253808/6.6/data/0-data/data-composite-primary-parameters/wmo_normals_9120_TSUN.csv",
+        "fetcher": "wmo-normals@1",
+        "note": "Measured at SHANGHAI  BAOSHAN, 22 km away at 9 m (WMO definition: direct sunlight of at least 120 W/m²)"
+      },
+      {
+        "metric": "sunshine_hours",
+        "value": 1754,
+        "period": "1991-2020",
+        "level": "city",
+        "source": "wmo-normals",
+        "retrieved": "2026-12-16T21:48:41.713Z",
+        "url": "https://www.ncei.noaa.gov/data/oceans/archive/arc0216/0253808/6.6/data/0-data/data-composite-primary-parameters/wmo_normals_9120_TSUN.csv",
+        "fetcher": "wmo-normals@1",
+        "note": "Measured at SHANGHAI  BAOSHAN, 22 km away at 9 m (WMO definition: direct sunlight of at least 120 W/m²)"
+      }
+    ],
+    "beijing-cn": [
+      {
+        "metric": "sunshine_monthly",
+        "value": [
+          188,
+          189,
+          231,
+          243,
+          265,
+          222,
+          191,
+          205,
+          206,
+          200,
+          173,
+          177
+        ],
+        "period": "1991-2020",
+        "level": "city",
+        "source": "wmo-normals",
+        "retrieved": "2026-12-16T21:48:41.716Z",
+        "url": "https://www.ncei.noaa.gov/data/oceans/archive/arc0216/0253808/6.6/data/0-data/data-composite-primary-parameters/wmo_normals_9120_TSUN.csv",
+        "fetcher": "wmo-normals@1",
+        "note": "Measured at BEIJING, 10 km away at 33 m (WMO definition: direct sunlight of at least 120 W/m²)"
+      },
+      {
+        "metric": "sunshine_hours",
+        "value": 2490,
+        "period": "1991-2020",
+        "level": "city",
+        "source": "wmo-normals",
+        "retrieved": "2026-12-16T21:48:41.716Z",
+        "url": "https://www.ncei.noaa.gov/data/oceans/archive/arc0216/0253808/6.6/data/0-data/data-composite-primary-parameters/wmo_normals_9120_TSUN.csv",
+        "fetcher": "wmo-normals@1",
+        "note": "Measured at BEIJING, 10 km away at 33 m (WMO definition: direct sunlight of at least 120 W/m²)"
+      }
+    ],
+    "shenzhen-cn": [
+      {
+        "metric": "sunshine_monthly",
+        "value": [
+          146,
+          102,
+          100,
+          113,
+          139,
+          144,
+          197,
+          182,
+          174,
+          198,
+          172,
+          162
+        ],
+        "period": "1991-2020",
+        "level": "city",
+        "source": "wmo-normals",
+        "retrieved": "2026-12-16T21:48:41.720Z",
+        "url": "https://www.ncei.noaa.gov/data/oceans/archive/arc0216/0253808/6.6/data/0-data/data-composite-primary-parameters/wmo_normals_9120_TSUN.csv",
+        "fetcher": "wmo-normals@1",
+        "note": "Measured at KowloonKingSPark, 28 km away at 65 m (WMO definition: direct sunlight of at least 120 W/m²)"
+      },
+      {
+        "metric": "sunshine_hours",
+        "value": 1829,
+        "period": "1991-2020",
+        "level": "city",
+        "source": "wmo-normals",
+        "retrieved": "2026-12-16T21:48:41.720Z",
+        "url": "https://www.ncei.noaa.gov/data/oceans/archive/arc0216/0253808/6.6/data/0-data/data-composite-primary-parameters/wmo_normals_9120_TSUN.csv",
+        "fetcher": "wmo-normals@1",
+        "note": "Measured at KowloonKingSPark, 28 km away at 65 m (WMO definition: direct sunlight of at least 120 W/m²)"
+      }
+    ],
+    "wellington-nz": [
+      {
+        "metric": "sunshine_monthly",
+        "value": [
+          232,
+          211,
+          204,
+          156,
+          133,
+          101,
+          121,
+          148,
+          164,
+          193,
+          212,
+          218
+        ],
+        "period": "1991-2020",
+        "level": "city",
+        "source": "wmo-normals",
+        "retrieved": "2026-12-16T21:48:41.964Z",
+        "url": "https://www.ncei.noaa.gov/data/oceans/archive/arc0216/0253808/6.6/data/0-data/data-composite-primary-parameters/wmo_normals_9120_TSUN.csv",
+        "fetcher": "wmo-normals@1",
+        "note": "Measured at Wellington Aero AWS, 6 km away at 4 m (WMO definition: direct sunlight of at least 120 W/m²)"
+      },
+      {
+        "metric": "sunshine_hours",
+        "value": 2094,
+        "period": "1991-2020",
+        "level": "city",
+        "source": "wmo-normals",
+        "retrieved": "2026-12-16T21:48:41.964Z",
+        "url": "https://www.ncei.noaa.gov/data/oceans/archive/arc0216/0253808/6.6/data/0-data/data-composite-primary-parameters/wmo_normals_9120_TSUN.csv",
+        "fetcher": "wmo-normals@1",
+        "note": "Measured at Wellington Aero AWS, 6 km away at 4 m (WMO definition: direct sunlight of at least 120 W/m²)"
+      }
+    ],
+    "brisbane-au": [
+      {
+        "metric": "sunshine_monthly",
+        "value": [
+          268,
+          223,
+          238,
+          235,
+          226,
+          204,
+          236,
+          268,
+          266,
+          270,
+          274,
+          270
+        ],
+        "period": "1991-2020",
+        "level": "city",
+        "source": "wmo-normals",
+        "retrieved": "2026-12-16T21:48:41.966Z",
+        "url": "https://www.ncei.noaa.gov/data/oceans/archive/arc0216/0253808/6.6/data/0-data/data-composite-primary-parameters/wmo_normals_9120_TSUN.csv",
+        "fetcher": "wmo-normals@1",
+        "note": "Measured at BrisbaneAero, 13 km away at 5 m (WMO definition: direct sunlight of at least 120 W/m²)"
+      },
+      {
+        "metric": "sunshine_hours",
+        "value": 2978,
+        "period": "1991-2020",
+        "level": "city",
+        "source": "wmo-normals",
+        "retrieved": "2026-12-16T21:48:41.966Z",
+        "url": "https://www.ncei.noaa.gov/data/oceans/archive/arc0216/0253808/6.6/data/0-data/data-composite-primary-parameters/wmo_normals_9120_TSUN.csv",
+        "fetcher": "wmo-normals@1",
+        "note": "Measured at BrisbaneAero, 13 km away at 5 m (WMO definition: direct sunlight of at least 120 W/m²)"
+      }
+    ],
+    "perth-au": [
+      {
+        "metric": "sunshine_monthly",
+        "value": [
+          357,
+          309,
+          293,
+          244,
+          215,
+          179,
+          187,
+          220,
+          234,
+          297,
+          323,
+          360
+        ],
+        "period": "1991-2020",
+        "level": "city",
+        "source": "wmo-normals",
+        "retrieved": "2026-12-16T21:48:41.969Z",
+        "url": "https://www.ncei.noaa.gov/data/oceans/archive/arc0216/0253808/6.6/data/0-data/data-composite-primary-parameters/wmo_normals_9120_TSUN.csv",
+        "fetcher": "wmo-normals@1",
+        "note": "Measured at PerthAirport, 11 km away at 15 m (WMO definition: direct sunlight of at least 120 W/m²)"
+      },
+      {
+        "metric": "sunshine_hours",
+        "value": 3217,
+        "period": "1991-2020",
+        "level": "city",
+        "source": "wmo-normals",
+        "retrieved": "2026-12-16T21:48:41.969Z",
+        "url": "https://www.ncei.noaa.gov/data/oceans/archive/arc0216/0253808/6.6/data/0-data/data-composite-primary-parameters/wmo_normals_9120_TSUN.csv",
+        "fetcher": "wmo-normals@1",
+        "note": "Measured at PerthAirport, 11 km away at 15 m (WMO definition: direct sunlight of at least 120 W/m²)"
+      }
+    ],
+    "adelaide-au": [
+      {
+        "metric": "sunshine_monthly",
+        "value": [
+          327,
+          284,
+          265,
+          214,
+          171,
+          141,
+          157,
+          191,
+          214,
+          261,
+          286,
+          293
+        ],
+        "period": "1991-2020",
+        "level": "city",
+        "source": "wmo-normals",
+        "retrieved": "2026-12-16T21:48:41.971Z",
+        "url": "https://www.ncei.noaa.gov/data/oceans/archive/arc0216/0253808/6.6/data/0-data/data-composite-primary-parameters/wmo_normals_9120_TSUN.csv",
+        "fetcher": "wmo-normals@1",
+        "note": "Measured at AdelaideAirport, 8 km away at 2 m (WMO definition: direct sunlight of at least 120 W/m²)"
+      },
+      {
+        "metric": "sunshine_hours",
+        "value": 2802,
+        "period": "1991-2020",
+        "level": "city",
+        "source": "wmo-normals",
+        "retrieved": "2026-12-16T21:48:41.971Z",
+        "url": "https://www.ncei.noaa.gov/data/oceans/archive/arc0216/0253808/6.6/data/0-data/data-composite-primary-parameters/wmo_normals_9120_TSUN.csv",
+        "fetcher": "wmo-normals@1",
+        "note": "Measured at AdelaideAirport, 8 km away at 2 m (WMO definition: direct sunlight of at least 120 W/m²)"
+      }
+    ],
+    "abu-dhabi-ae": [
+      {
+        "metric": "sunshine_monthly",
+        "value": [
+          249,
+          246,
+          268,
+          295,
+          343,
+          341,
+          328,
+          324,
+          306,
+          303,
+          265,
+          254
+        ],
+        "period": "1991-2020",
+        "level": "city",
+        "source": "wmo-normals",
+        "retrieved": "2026-12-16T21:48:42.220Z",
+        "url": "https://www.ncei.noaa.gov/data/oceans/archive/arc0216/0253808/6.6/data/0-data/data-composite-primary-parameters/wmo_normals_9120_TSUN.csv",
+        "fetcher": "wmo-normals@1",
+        "note": "Measured at AbuDhabiIntlAirport, 26 km away at 27 m (WMO definition: direct sunlight of at least 120 W/m²)"
+      },
+      {
+        "metric": "sunshine_hours",
+        "value": 3522,
+        "period": "1991-2020",
+        "level": "city",
+        "source": "wmo-normals",
+        "retrieved": "2026-12-16T21:48:42.220Z",
+        "url": "https://www.ncei.noaa.gov/data/oceans/archive/arc0216/0253808/6.6/data/0-data/data-composite-primary-parameters/wmo_normals_9120_TSUN.csv",
+        "fetcher": "wmo-normals@1",
+        "note": "Measured at AbuDhabiIntlAirport, 26 km away at 27 m (WMO definition: direct sunlight of at least 120 W/m²)"
+      }
+    ],
+    "cape-town-za": [
+      {
+        "metric": "sunshine_monthly",
+        "value": [
+          352,
+          304,
+          290,
+          240,
+          197,
+          176,
+          197,
+          206,
+          228,
+          284,
+          303,
+          338
+        ],
+        "period": "1991-2020",
+        "level": "city",
+        "source": "wmo-normals",
+        "retrieved": "2026-12-16T21:48:42.487Z",
+        "url": "https://www.ncei.noaa.gov/data/oceans/archive/arc0216/0253808/6.6/data/0-data/data-composite-primary-parameters/wmo_normals_9120_TSUN.csv",
+        "fetcher": "wmo-normals@1",
+        "note": "Measured at CapeTown, 17 km away at 42 m (WMO definition: direct sunlight of at least 120 W/m²)"
+      },
+      {
+        "metric": "sunshine_hours",
+        "value": 3115,
+        "period": "1991-2020",
+        "level": "city",
+        "source": "wmo-normals",
+        "retrieved": "2026-12-16T21:48:42.487Z",
+        "url": "https://www.ncei.noaa.gov/data/oceans/archive/arc0216/0253808/6.6/data/0-data/data-composite-primary-parameters/wmo_normals_9120_TSUN.csv",
+        "fetcher": "wmo-normals@1",
+        "note": "Measured at CapeTown, 17 km away at 42 m (WMO definition: direct sunlight of at least 120 W/m²)"
+      }
+    ],
+    "belfast-gb": [
+      {
+        "metric": "sunshine_monthly",
+        "value": [
+          49,
+          72,
+          108,
+          158,
+          198,
+          168,
+          152,
+          146,
+          122,
+          91,
+          61,
+          47
+        ],
+        "period": "1991-2020",
+        "level": "city",
+        "source": "wmo-normals",
+        "retrieved": "2026-12-16T21:48:45.150Z",
+        "url": "https://www.ncei.noaa.gov/data/oceans/archive/arc0216/0253808/6.6/data/0-data/data-composite-primary-parameters/wmo_normals_9120_TSUN.csv",
+        "fetcher": "wmo-normals@1",
+        "note": "Measured at Aldergrove, 21 km away at 63 m (WMO definition: direct sunlight of at least 120 W/m²)"
+      },
+      {
+        "metric": "sunshine_hours",
+        "value": 1372,
+        "period": "1991-2020",
+        "level": "city",
+        "source": "wmo-normals",
+        "retrieved": "2026-12-16T21:48:45.150Z",
+        "url": "https://www.ncei.noaa.gov/data/oceans/archive/arc0216/0253808/6.6/data/0-data/data-composite-primary-parameters/wmo_normals_9120_TSUN.csv",
+        "fetcher": "wmo-normals@1",
+        "note": "Measured at Aldergrove, 21 km away at 63 m (WMO definition: direct sunlight of at least 120 W/m²)"
+      }
+    ],
+    "marseille-fr": [
+      {
+        "metric": "sunshine_monthly",
+        "value": [
+          147,
+          173,
+          234,
+          250,
+          298,
+          337,
+          372,
+          333,
+          263,
+          196,
+          150,
+          138
+        ],
+        "period": "1991-2020",
+        "level": "city",
+        "source": "wmo-normals",
+        "retrieved": "2026-12-16T21:48:45.281Z",
+        "url": "https://www.ncei.noaa.gov/data/oceans/archive/arc0216/0253808/6.6/data/0-data/data-composite-primary-parameters/wmo_normals_9120_TSUN.csv",
+        "fetcher": "wmo-normals@1",
+        "note": "Measured at MARIGNANE, 21 km away at 9 m (WMO definition: direct sunlight of at least 120 W/m²)"
+      },
+      {
+        "metric": "sunshine_hours",
+        "value": 2891,
+        "period": "1991-2020",
+        "level": "city",
+        "source": "wmo-normals",
+        "retrieved": "2026-12-16T21:48:45.281Z",
+        "url": "https://www.ncei.noaa.gov/data/oceans/archive/arc0216/0253808/6.6/data/0-data/data-composite-primary-parameters/wmo_normals_9120_TSUN.csv",
+        "fetcher": "wmo-normals@1",
+        "note": "Measured at MARIGNANE, 21 km away at 9 m (WMO definition: direct sunlight of at least 120 W/m²)"
+      }
+    ],
+    "toulouse-fr": [
+      {
+        "metric": "sunshine_monthly",
+        "value": [
+          89,
+          118,
+          175,
+          188,
+          212,
+          231,
+          258,
+          246,
+          210,
+          155,
+          99,
+          89
+        ],
+        "period": "1991-2020",
+        "level": "city",
+        "source": "wmo-normals",
+        "retrieved": "2026-12-16T21:48:45.283Z",
+        "url": "https://www.ncei.noaa.gov/data/oceans/archive/arc0216/0253808/6.6/data/0-data/data-composite-primary-parameters/wmo_normals_9120_TSUN.csv",
+        "fetcher": "wmo-normals@1",
+        "note": "Measured at TOULOUSE BLAGNAC, 6 km away at 151 m (WMO definition: direct sunlight of at least 120 W/m²)"
+      },
+      {
+        "metric": "sunshine_hours",
+        "value": 2070,
+        "period": "1991-2020",
+        "level": "city",
+        "source": "wmo-normals",
+        "retrieved": "2026-12-16T21:48:45.283Z",
+        "url": "https://www.ncei.noaa.gov/data/oceans/archive/arc0216/0253808/6.6/data/0-data/data-composite-primary-parameters/wmo_normals_9120_TSUN.csv",
+        "fetcher": "wmo-normals@1",
+        "note": "Measured at TOULOUSE BLAGNAC, 6 km away at 151 m (WMO definition: direct sunlight of at least 120 W/m²)"
+      }
+    ],
+    "nice-fr": [
+      {
+        "metric": "sunshine_monthly",
+        "value": [
+          156,
+          166,
+          217,
+          229,
+          270,
+          309,
+          349,
+          323,
+          249,
+          191,
+          151,
+          145
+        ],
+        "period": "1991-2020",
+        "level": "city",
+        "source": "wmo-normals",
+        "retrieved": "2026-12-16T21:48:45.285Z",
+        "url": "https://www.ncei.noaa.gov/data/oceans/archive/arc0216/0253808/6.6/data/0-data/data-composite-primary-parameters/wmo_normals_9120_TSUN.csv",
+        "fetcher": "wmo-normals@1",
+        "note": "Measured at NICE, 8 km away at 2 m (WMO definition: direct sunlight of at least 120 W/m²)"
+      },
+      {
+        "metric": "sunshine_hours",
+        "value": 2755,
+        "period": "1991-2020",
+        "level": "city",
+        "source": "wmo-normals",
+        "retrieved": "2026-12-16T21:48:45.285Z",
+        "url": "https://www.ncei.noaa.gov/data/oceans/archive/arc0216/0253808/6.6/data/0-data/data-composite-primary-parameters/wmo_normals_9120_TSUN.csv",
+        "fetcher": "wmo-normals@1",
+        "note": "Measured at NICE, 8 km away at 2 m (WMO definition: direct sunlight of at least 120 W/m²)"
+      }
+    ],
+    "bordeaux-fr": [
+      {
+        "metric": "sunshine_monthly",
+        "value": [
+          89,
+          117,
+          170,
+          186,
+          220,
+          237,
+          256,
+          248,
+          208,
+          150,
+          100,
+          84
+        ],
+        "period": "1991-2020",
+        "level": "city",
+        "source": "wmo-normals",
+        "retrieved": "2026-12-16T21:48:45.290Z",
+        "url": "https://www.ncei.noaa.gov/data/oceans/archive/arc0216/0253808/6.6/data/0-data/data-composite-primary-parameters/wmo_normals_9120_TSUN.csv",
+        "fetcher": "wmo-normals@1",
+        "note": "Measured at BORDEAUX MERIGNAC, 9 km away at 47 m (WMO definition: direct sunlight of at least 120 W/m²)"
+      },
+      {
+        "metric": "sunshine_hours",
+        "value": 2065,
+        "period": "1991-2020",
+        "level": "city",
+        "source": "wmo-normals",
+        "retrieved": "2026-12-16T21:48:45.290Z",
+        "url": "https://www.ncei.noaa.gov/data/oceans/archive/arc0216/0253808/6.6/data/0-data/data-composite-primary-parameters/wmo_normals_9120_TSUN.csv",
+        "fetcher": "wmo-normals@1",
+        "note": "Measured at BORDEAUX MERIGNAC, 9 km away at 47 m (WMO definition: direct sunlight of at least 120 W/m²)"
+      }
+    ],
+    "frankfurt-de": [
+      {
+        "metric": "sunshine_monthly",
+        "value": [
+          52,
+          79,
+          136,
+          192,
+          219,
+          228,
+          235,
+          225,
+          165,
+          104,
+          52,
+          40
+        ],
+        "period": "1991-2020",
+        "level": "city",
+        "source": "wmo-normals",
+        "retrieved": "2026-12-16T21:48:45.292Z",
+        "url": "https://www.ncei.noaa.gov/data/oceans/archive/arc0216/0253808/6.6/data/0-data/data-composite-primary-parameters/wmo_normals_9120_TSUN.csv",
+        "fetcher": "wmo-normals@1",
+        "note": "Measured at FrankfurtMain, 15 km away at 100 m (WMO definition: direct sunlight of at least 120 W/m²)"
+      },
+      {
+        "metric": "sunshine_hours",
+        "value": 1725,
+        "period": "1991-2020",
+        "level": "city",
+        "source": "wmo-normals",
+        "retrieved": "2026-12-16T21:48:45.292Z",
+        "url": "https://www.ncei.noaa.gov/data/oceans/archive/arc0216/0253808/6.6/data/0-data/data-composite-primary-parameters/wmo_normals_9120_TSUN.csv",
+        "fetcher": "wmo-normals@1",
+        "note": "Measured at FrankfurtMain, 15 km away at 100 m (WMO definition: direct sunlight of at least 120 W/m²)"
+      }
+    ],
+    "cologne-de": [
+      {
+        "metric": "sunshine_monthly",
+        "value": [
+          54,
+          75,
+          125,
+          173,
+          199,
+          201,
+          207,
+          197,
+          150,
+          105,
+          59,
+          45
+        ],
+        "period": "1991-2020",
+        "level": "city",
+        "source": "wmo-normals",
+        "retrieved": "2026-12-16T21:48:45.294Z",
+        "url": "https://www.ncei.noaa.gov/data/oceans/archive/arc0216/0253808/6.6/data/0-data/data-composite-primary-parameters/wmo_normals_9120_TSUN.csv",
+        "fetcher": "wmo-normals@1",
+        "note": "Measured at KoelnBonn, 16 km away at 91 m (WMO definition: direct sunlight of at least 120 W/m²)"
+      },
+      {
+        "metric": "sunshine_hours",
+        "value": 1589,
+        "period": "1991-2020",
+        "level": "city",
+        "source": "wmo-normals",
+        "retrieved": "2026-12-16T21:48:45.294Z",
+        "url": "https://www.ncei.noaa.gov/data/oceans/archive/arc0216/0253808/6.6/data/0-data/data-composite-primary-parameters/wmo_normals_9120_TSUN.csv",
+        "fetcher": "wmo-normals@1",
+        "note": "Measured at KoelnBonn, 16 km away at 91 m (WMO definition: direct sunlight of at least 120 W/m²)"
+      }
+    ],
+    "stuttgart-de": [
+      {
+        "metric": "sunshine_monthly",
+        "value": [
+          69,
+          91,
+          143,
+          187,
+          210,
+          225,
+          242,
+          226,
+          169,
+          116,
+          72,
+          60
+        ],
+        "period": "1991-2020",
+        "level": "city",
+        "source": "wmo-normals",
+        "retrieved": "2026-12-16T21:48:45.297Z",
+        "url": "https://www.ncei.noaa.gov/data/oceans/archive/arc0216/0253808/6.6/data/0-data/data-composite-primary-parameters/wmo_normals_9120_TSUN.csv",
+        "fetcher": "wmo-normals@1",
+        "note": "Measured at Stuttgart-Schnarrenberg, 5 km away at 314 m (WMO definition: direct sunlight of at least 120 W/m²)"
+      },
+      {
+        "metric": "sunshine_hours",
+        "value": 1809,
+        "period": "1991-2020",
+        "level": "city",
+        "source": "wmo-normals",
+        "retrieved": "2026-12-16T21:48:45.297Z",
+        "url": "https://www.ncei.noaa.gov/data/oceans/archive/arc0216/0253808/6.6/data/0-data/data-composite-primary-parameters/wmo_normals_9120_TSUN.csv",
+        "fetcher": "wmo-normals@1",
+        "note": "Measured at Stuttgart-Schnarrenberg, 5 km away at 314 m (WMO definition: direct sunlight of at least 120 W/m²)"
+      }
+    ],
+    "dusseldorf-de": [
+      {
+        "metric": "sunshine_monthly",
+        "value": [
+          57,
+          73,
+          125,
+          173,
+          202,
+          199,
+          208,
+          194,
+          150,
+          110,
+          63,
+          47
+        ],
+        "period": "1991-2020",
+        "level": "city",
+        "source": "wmo-normals",
+        "retrieved": "2026-12-16T21:48:45.299Z",
+        "url": "https://www.ncei.noaa.gov/data/oceans/archive/arc0216/0253808/6.6/data/0-data/data-composite-primary-parameters/wmo_normals_9120_TSUN.csv",
+        "fetcher": "wmo-normals@1",
+        "note": "Measured at Duesseldorf, 8 km away at 37 m (WMO definition: direct sunlight of at least 120 W/m²)"
+      },
+      {
+        "metric": "sunshine_hours",
+        "value": 1600,
+        "period": "1991-2020",
+        "level": "city",
+        "source": "wmo-normals",
+        "retrieved": "2026-12-16T21:48:45.299Z",
+        "url": "https://www.ncei.noaa.gov/data/oceans/archive/arc0216/0253808/6.6/data/0-data/data-composite-primary-parameters/wmo_normals_9120_TSUN.csv",
+        "fetcher": "wmo-normals@1",
+        "note": "Measured at Duesseldorf, 8 km away at 37 m (WMO definition: direct sunlight of at least 120 W/m²)"
+      }
+    ],
+    "leipzig-de": [
+      {
+        "metric": "sunshine_monthly",
+        "value": [
+          57,
+          76,
+          128,
+          191,
+          219,
+          222,
+          210,
+          214,
+          163,
+          110,
+          64,
+          51
+        ],
+        "period": "1991-2020",
+        "level": "city",
+        "source": "wmo-normals",
+        "retrieved": "2026-12-16T21:48:45.301Z",
+        "url": "https://www.ncei.noaa.gov/data/oceans/archive/arc0216/0253808/6.6/data/0-data/data-composite-primary-parameters/wmo_normals_9120_TSUN.csv",
+        "fetcher": "wmo-normals@1",
+        "note": "Measured at Leipzig-Holzhausen, 6 km away at 138 m (WMO definition: direct sunlight of at least 120 W/m²)"
+      },
+      {
+        "metric": "sunshine_hours",
+        "value": 1705,
+        "period": "1991-2020",
+        "level": "city",
+        "source": "wmo-normals",
+        "retrieved": "2026-12-16T21:48:45.301Z",
+        "url": "https://www.ncei.noaa.gov/data/oceans/archive/arc0216/0253808/6.6/data/0-data/data-composite-primary-parameters/wmo_normals_9120_TSUN.csv",
+        "fetcher": "wmo-normals@1",
+        "note": "Measured at Leipzig-Holzhausen, 6 km away at 138 m (WMO definition: direct sunlight of at least 120 W/m²)"
+      }
+    ],
+    "utrecht-nl": [
+      {
+        "metric": "sunshine_monthly",
+        "value": [
+          67,
+          90,
+          139,
+          189,
+          218,
+          207,
+          214,
+          196,
+          153,
+          119,
+          67,
+          56
+        ],
+        "period": "1991-2020",
+        "level": "city",
+        "source": "wmo-normals",
+        "retrieved": "2026-12-16T21:48:45.304Z",
+        "url": "https://www.ncei.noaa.gov/data/oceans/archive/arc0216/0253808/6.6/data/0-data/data-composite-primary-parameters/wmo_normals_9120_TSUN.csv",
+        "fetcher": "wmo-normals@1",
+        "note": "Measured at DeBiltAws, 4 km away at 2 m (WMO definition: direct sunlight of at least 120 W/m²)"
+      },
+      {
+        "metric": "sunshine_hours",
+        "value": 1715,
+        "period": "1991-2020",
+        "level": "city",
+        "source": "wmo-normals",
+        "retrieved": "2026-12-16T21:48:45.304Z",
+        "url": "https://www.ncei.noaa.gov/data/oceans/archive/arc0216/0253808/6.6/data/0-data/data-composite-primary-parameters/wmo_normals_9120_TSUN.csv",
+        "fetcher": "wmo-normals@1",
+        "note": "Measured at DeBiltAws, 4 km away at 2 m (WMO definition: direct sunlight of at least 120 W/m²)"
+      }
+    ],
+    "the-hague-nl": [
+      {
+        "metric": "sunshine_monthly",
+        "value": [
+          72,
+          97,
+          152,
+          207,
+          241,
+          229,
+          238,
+          213,
+          160,
+          117,
+          68,
+          57
+        ],
+        "period": "1991-2020",
+        "level": "city",
+        "source": "wmo-normals",
+        "retrieved": "2026-12-16T21:48:45.307Z",
+        "url": "https://www.ncei.noaa.gov/data/oceans/archive/arc0216/0253808/6.6/data/0-data/data-composite-primary-parameters/wmo_normals_9120_TSUN.csv",
+        "fetcher": "wmo-normals@1",
+        "note": "Measured at VoorschotenAws, 12 km away at -1 m (WMO definition: direct sunlight of at least 120 W/m²)"
+      },
+      {
+        "metric": "sunshine_hours",
+        "value": 1850,
+        "period": "1991-2020",
+        "level": "city",
+        "source": "wmo-normals",
+        "retrieved": "2026-12-16T21:48:45.307Z",
+        "url": "https://www.ncei.noaa.gov/data/oceans/archive/arc0216/0253808/6.6/data/0-data/data-composite-primary-parameters/wmo_normals_9120_TSUN.csv",
+        "fetcher": "wmo-normals@1",
+        "note": "Measured at VoorschotenAws, 12 km away at -1 m (WMO definition: direct sunlight of at least 120 W/m²)"
+      }
+    ],
+    "antwerp-be": [
+      {
+        "metric": "sunshine_monthly",
+        "value": [
+          59,
+          73,
+          126,
+          171,
+          198,
+          199,
+          203,
+          192,
+          155,
+          113,
+          66,
+          49
+        ],
+        "period": "1991-2020",
+        "level": "city",
+        "source": "wmo-normals",
+        "retrieved": "2026-12-16T21:48:45.309Z",
+        "url": "https://www.ncei.noaa.gov/data/oceans/archive/arc0216/0253808/6.6/data/0-data/data-composite-primary-parameters/wmo_normals_9120_TSUN.csv",
+        "fetcher": "wmo-normals@1",
+        "note": "Measured at UCCLE, 47 km away at 99 m (WMO definition: direct sunlight of at least 120 W/m²)"
+      },
+      {
+        "metric": "sunshine_hours",
+        "value": 1604,
+        "period": "1991-2020",
+        "level": "city",
+        "source": "wmo-normals",
+        "retrieved": "2026-12-16T21:48:45.309Z",
+        "url": "https://www.ncei.noaa.gov/data/oceans/archive/arc0216/0253808/6.6/data/0-data/data-composite-primary-parameters/wmo_normals_9120_TSUN.csv",
+        "fetcher": "wmo-normals@1",
+        "note": "Measured at UCCLE, 47 km away at 99 m (WMO definition: direct sunlight of at least 120 W/m²)"
+      }
+    ],
+    "basel-ch": [
+      {
+        "metric": "sunshine_monthly",
+        "value": [
+          65,
+          85,
+          135,
+          167,
+          186,
+          212,
+          235,
+          217,
+          160,
+          107,
+          65,
+          54
+        ],
+        "period": "1991-2020",
+        "level": "city",
+        "source": "wmo-normals",
+        "retrieved": "2026-12-16T21:48:45.312Z",
+        "url": "https://www.ncei.noaa.gov/data/oceans/archive/arc0216/0253808/6.6/data/0-data/data-composite-primary-parameters/wmo_normals_9120_TSUN.csv",
+        "fetcher": "wmo-normals@1",
+        "note": "Measured at BaselBinningen, 2 km away at 316 m (WMO definition: direct sunlight of at least 120 W/m²)"
+      },
+      {
+        "metric": "sunshine_hours",
+        "value": 1687,
+        "period": "1991-2020",
+        "level": "city",
+        "source": "wmo-normals",
+        "retrieved": "2026-12-16T21:48:45.312Z",
+        "url": "https://www.ncei.noaa.gov/data/oceans/archive/arc0216/0253808/6.6/data/0-data/data-composite-primary-parameters/wmo_normals_9120_TSUN.csv",
+        "fetcher": "wmo-normals@1",
+        "note": "Measured at BaselBinningen, 2 km away at 316 m (WMO definition: direct sunlight of at least 120 W/m²)"
+      }
+    ],
+    "gothenburg-se": [
+      {
+        "metric": "sunshine_monthly",
+        "value": [
+          47,
+          68,
+          144,
+          200,
+          252,
+          242,
+          246,
+          205,
+          150,
+          95,
+          44,
+          32
+        ],
+        "period": "1991-2020",
+        "level": "city",
+        "source": "wmo-normals",
+        "retrieved": "2026-12-16T21:48:45.314Z",
+        "url": "https://www.ncei.noaa.gov/data/oceans/archive/arc0216/0253808/6.6/data/0-data/data-composite-primary-parameters/wmo_normals_9120_TSUN.csv",
+        "fetcher": "wmo-normals@1",
+        "note": "Measured at Goteborg Sol, 2 km away at 85 m (WMO definition: direct sunlight of at least 120 W/m²)"
+      },
+      {
+        "metric": "sunshine_hours",
+        "value": 1724,
+        "period": "1991-2020",
+        "level": "city",
+        "source": "wmo-normals",
+        "retrieved": "2026-12-16T21:48:45.314Z",
+        "url": "https://www.ncei.noaa.gov/data/oceans/archive/arc0216/0253808/6.6/data/0-data/data-composite-primary-parameters/wmo_normals_9120_TSUN.csv",
+        "fetcher": "wmo-normals@1",
+        "note": "Measured at Goteborg Sol, 2 km away at 85 m (WMO definition: direct sunlight of at least 120 W/m²)"
+      }
+    ],
+    "seville-es": [
+      {
+        "metric": "sunshine_monthly",
+        "value": [
+          202,
+          212,
+          246,
+          270,
+          325,
+          357,
+          388,
+          364,
+          278,
+          244,
+          205,
+          186
+        ],
+        "period": "1991-2020",
+        "level": "city",
+        "source": "wmo-normals",
+        "retrieved": "2026-12-16T21:48:46.909Z",
+        "url": "https://www.ncei.noaa.gov/data/oceans/archive/arc0216/0253808/6.6/data/0-data/data-composite-primary-parameters/wmo_normals_9120_TSUN.csv",
+        "fetcher": "wmo-normals@1",
+        "note": "Measured at SEVILLASANPABLO, 9 km away at 34 m (WMO definition: direct sunlight of at least 120 W/m²)"
+      },
+      {
+        "metric": "sunshine_hours",
+        "value": 3279,
+        "period": "1991-2020",
+        "level": "city",
+        "source": "wmo-normals",
+        "retrieved": "2026-12-16T21:48:46.909Z",
+        "url": "https://www.ncei.noaa.gov/data/oceans/archive/arc0216/0253808/6.6/data/0-data/data-composite-primary-parameters/wmo_normals_9120_TSUN.csv",
+        "fetcher": "wmo-normals@1",
+        "note": "Measured at SEVILLASANPABLO, 9 km away at 34 m (WMO definition: direct sunlight of at least 120 W/m²)"
+      }
+    ],
+    "bilbao-es": [
+      {
+        "metric": "sunshine_monthly",
+        "value": [
+          75,
+          89,
+          127,
+          138,
+          167,
+          168,
+          177,
+          174,
+          156,
+          121,
+          78,
+          74
+        ],
+        "period": "1991-2020",
+        "level": "city",
+        "source": "wmo-normals",
+        "retrieved": "2026-12-16T21:48:46.914Z",
+        "url": "https://www.ncei.noaa.gov/data/oceans/archive/arc0216/0253808/6.6/data/0-data/data-composite-primary-parameters/wmo_normals_9120_TSUN.csv",
+        "fetcher": "wmo-normals@1",
+        "note": "Measured at BILBAOAEROPUERTO, 4 km away at 42 m (WMO definition: direct sunlight of at least 120 W/m²)"
+      },
+      {
+        "metric": "sunshine_hours",
+        "value": 1544,
+        "period": "1991-2020",
+        "level": "city",
+        "source": "wmo-normals",
+        "retrieved": "2026-12-16T21:48:46.914Z",
+        "url": "https://www.ncei.noaa.gov/data/oceans/archive/arc0216/0253808/6.6/data/0-data/data-composite-primary-parameters/wmo_normals_9120_TSUN.csv",
+        "fetcher": "wmo-normals@1",
+        "note": "Measured at BILBAOAEROPUERTO, 4 km away at 42 m (WMO definition: direct sunlight of at least 120 W/m²)"
+      }
+    ],
+    "palma-es": [
+      {
+        "metric": "sunshine_monthly",
+        "value": [
+          170,
+          176,
+          218,
+          250,
+          300,
+          329,
+          356,
+          323,
+          238,
+          211,
+          165,
+          157
+        ],
+        "period": "1991-2020",
+        "level": "city",
+        "source": "wmo-normals",
+        "retrieved": "2026-12-16T21:48:46.916Z",
+        "url": "https://www.ncei.noaa.gov/data/oceans/archive/arc0216/0253808/6.6/data/0-data/data-composite-primary-parameters/wmo_normals_9120_TSUN.csv",
+        "fetcher": "wmo-normals@1",
+        "note": "Measured at PALMAPUERTO, 3 km away at 3 m (WMO definition: direct sunlight of at least 120 W/m²)"
+      },
+      {
+        "metric": "sunshine_hours",
+        "value": 2892,
+        "period": "1991-2020",
+        "level": "city",
+        "source": "wmo-normals",
+        "retrieved": "2026-12-16T21:48:46.916Z",
+        "url": "https://www.ncei.noaa.gov/data/oceans/archive/arc0216/0253808/6.6/data/0-data/data-composite-primary-parameters/wmo_normals_9120_TSUN.csv",
+        "fetcher": "wmo-normals@1",
+        "note": "Measured at PALMAPUERTO, 3 km away at 3 m (WMO definition: direct sunlight of at least 120 W/m²)"
+      }
+    ],
+    "las-palmas-es": [
+      {
+        "metric": "sunshine_monthly",
+        "value": [
+          192,
+          195,
+          237,
+          241,
+          273,
+          277,
+          304,
+          308,
+          254,
+          221,
+          185,
+          188
+        ],
+        "period": "1991-2020",
+        "level": "city",
+        "source": "wmo-normals",
+        "retrieved": "2026-12-16T21:48:46.919Z",
+        "url": "https://www.ncei.noaa.gov/data/oceans/archive/arc0216/0253808/6.6/data/0-data/data-composite-primary-parameters/wmo_normals_9120_TSUN.csv",
+        "fetcher": "wmo-normals@1",
+        "note": "Measured at GRANCANARIAAEROPUERTO, 21 km away at 32 m (WMO definition: direct sunlight of at least 120 W/m²)"
+      },
+      {
+        "metric": "sunshine_hours",
+        "value": 2874,
+        "period": "1991-2020",
+        "level": "city",
+        "source": "wmo-normals",
+        "retrieved": "2026-12-16T21:48:46.919Z",
+        "url": "https://www.ncei.noaa.gov/data/oceans/archive/arc0216/0253808/6.6/data/0-data/data-composite-primary-parameters/wmo_normals_9120_TSUN.csv",
+        "fetcher": "wmo-normals@1",
+        "note": "Measured at GRANCANARIAAEROPUERTO, 21 km away at 32 m (WMO definition: direct sunlight of at least 120 W/m²)"
+      }
+    ],
+    "limassol-cy": [
+      {
+        "metric": "sunshine_monthly",
+        "value": [
+          180,
+          191,
+          246,
+          278,
+          337,
+          372,
+          382,
+          355,
+          312,
+          278,
+          220,
+          181
+        ],
+        "period": "1991-2020",
+        "level": "city",
+        "source": "wmo-normals",
+        "retrieved": "2026-12-16T21:48:47.843Z",
+        "url": "https://www.ncei.noaa.gov/data/oceans/archive/arc0216/0253808/6.6/data/0-data/data-composite-primary-parameters/wmo_normals_9120_TSUN.csv",
+        "fetcher": "wmo-normals@1",
+        "note": "Measured at PafosAirport, 50 km away at 9 m (WMO definition: direct sunlight of at least 120 W/m²)"
+      },
+      {
+        "metric": "sunshine_hours",
+        "value": 3331,
+        "period": "1991-2020",
+        "level": "city",
+        "source": "wmo-normals",
+        "retrieved": "2026-12-16T21:48:47.843Z",
+        "url": "https://www.ncei.noaa.gov/data/oceans/archive/arc0216/0253808/6.6/data/0-data/data-composite-primary-parameters/wmo_normals_9120_TSUN.csv",
+        "fetcher": "wmo-normals@1",
+        "note": "Measured at PafosAirport, 50 km away at 9 m (WMO definition: direct sunlight of at least 120 W/m²)"
+      }
+    ],
+    "cluj-napoca-ro": [
+      {
+        "metric": "sunshine_monthly",
+        "value": [
+          70,
+          101,
+          159,
+          189,
+          230,
+          253,
+          266,
+          261,
+          190,
+          154,
+          89,
+          55
+        ],
+        "period": "1991-2020",
+        "level": "city",
+        "source": "wmo-normals",
+        "retrieved": "2026-12-16T21:48:47.845Z",
+        "url": "https://www.ncei.noaa.gov/data/oceans/archive/arc0216/0253808/6.6/data/0-data/data-composite-primary-parameters/wmo_normals_9120_TSUN.csv",
+        "fetcher": "wmo-normals@1",
+        "note": "Measured at ClujNapoca, 3 km away at 410 m (WMO definition: direct sunlight of at least 120 W/m²)"
+      },
+      {
+        "metric": "sunshine_hours",
+        "value": 2016,
+        "period": "1991-2020",
+        "level": "city",
+        "source": "wmo-normals",
+        "retrieved": "2026-12-16T21:48:47.845Z",
+        "url": "https://www.ncei.noaa.gov/data/oceans/archive/arc0216/0253808/6.6/data/0-data/data-composite-primary-parameters/wmo_normals_9120_TSUN.csv",
+        "fetcher": "wmo-normals@1",
+        "note": "Measured at ClujNapoca, 3 km away at 410 m (WMO definition: direct sunlight of at least 120 W/m²)"
+      }
+    ],
+    "lausanne-ch": [
+      {
+        "metric": "sunshine_monthly",
+        "value": [
+          77,
+          109,
+          169,
+          193,
+          213,
+          240,
+          259,
+          241,
+          188,
+          132,
+          80,
+          58
+        ],
+        "period": "1991-2020",
+        "level": "city",
+        "source": "wmo-normals",
+        "retrieved": "2026-12-16T21:48:47.847Z",
+        "url": "https://www.ncei.noaa.gov/data/oceans/archive/arc0216/0253808/6.6/data/0-data/data-composite-primary-parameters/wmo_normals_9120_TSUN.csv",
+        "fetcher": "wmo-normals@1",
+        "note": "Measured at Pully, 3 km away at 456 m (WMO definition: direct sunlight of at least 120 W/m²)"
+      },
+      {
+        "metric": "sunshine_hours",
+        "value": 1957,
+        "period": "1991-2020",
+        "level": "city",
+        "source": "wmo-normals",
+        "retrieved": "2026-12-16T21:48:47.847Z",
+        "url": "https://www.ncei.noaa.gov/data/oceans/archive/arc0216/0253808/6.6/data/0-data/data-composite-primary-parameters/wmo_normals_9120_TSUN.csv",
+        "fetcher": "wmo-normals@1",
+        "note": "Measured at Pully, 3 km away at 456 m (WMO definition: direct sunlight of at least 120 W/m²)"
+      }
+    ],
+    "malmo-se": [
+      {
+        "metric": "sunshine_monthly",
+        "value": [
+          47,
+          64,
+          135,
+          205,
+          253,
+          243,
+          247,
+          219,
+          160,
+          100,
+          47,
+          32
+        ],
+        "period": "1991-2020",
+        "level": "city",
+        "source": "wmo-normals",
+        "retrieved": "2026-12-16T21:48:47.850Z",
+        "url": "https://www.ncei.noaa.gov/data/oceans/archive/arc0216/0253808/6.6/data/0-data/data-composite-primary-parameters/wmo_normals_9120_TSUN.csv",
+        "fetcher": "wmo-normals@1",
+        "note": "Measured at Lund Sol, 18 km away at 90 m (WMO definition: direct sunlight of at least 120 W/m²)"
+      },
+      {
+        "metric": "sunshine_hours",
+        "value": 1752,
+        "period": "1991-2020",
+        "level": "city",
+        "source": "wmo-normals",
+        "retrieved": "2026-12-16T21:48:47.850Z",
+        "url": "https://www.ncei.noaa.gov/data/oceans/archive/arc0216/0253808/6.6/data/0-data/data-composite-primary-parameters/wmo_normals_9120_TSUN.csv",
+        "fetcher": "wmo-normals@1",
+        "note": "Measured at Lund Sol, 18 km away at 90 m (WMO definition: direct sunlight of at least 120 W/m²)"
+      }
+    ],
+    "brno-cz": [
+      {
+        "metric": "sunshine_monthly",
+        "value": [
+          55,
+          85,
+          140,
+          203,
+          235,
+          245,
+          258,
+          250,
+          174,
+          112,
+          55,
+          43
+        ],
+        "period": "1991-2020",
+        "level": "city",
+        "source": "wmo-normals",
+        "retrieved": "2026-12-16T21:48:47.944Z",
+        "url": "https://www.ncei.noaa.gov/data/oceans/archive/arc0216/0253808/6.6/data/0-data/data-composite-primary-parameters/wmo_normals_9120_TSUN.csv",
+        "fetcher": "wmo-normals@1",
+        "note": "Measured at BrnoTurany, 8 km away at 241 m (WMO definition: direct sunlight of at least 120 W/m²)"
+      },
+      {
+        "metric": "sunshine_hours",
+        "value": 1855,
+        "period": "1991-2020",
+        "level": "city",
+        "source": "wmo-normals",
+        "retrieved": "2026-12-16T21:48:47.944Z",
+        "url": "https://www.ncei.noaa.gov/data/oceans/archive/arc0216/0253808/6.6/data/0-data/data-composite-primary-parameters/wmo_normals_9120_TSUN.csv",
+        "fetcher": "wmo-normals@1",
+        "note": "Measured at BrnoTurany, 8 km away at 241 m (WMO definition: direct sunlight of at least 120 W/m²)"
+      }
+    ],
+    "lille-fr": [
+      {
+        "metric": "sunshine_monthly",
+        "value": [
+          62,
+          73,
+          127,
+          175,
+          195,
+          201,
+          209,
+          196,
+          155,
+          115,
+          61,
+          52
+        ],
+        "period": "1991-2020",
+        "level": "city",
+        "source": "wmo-normals",
+        "retrieved": "2026-12-16T21:48:47.946Z",
+        "url": "https://www.ncei.noaa.gov/data/oceans/archive/arc0216/0253808/6.6/data/0-data/data-composite-primary-parameters/wmo_normals_9120_TSUN.csv",
+        "fetcher": "wmo-normals@1",
+        "note": "Measured at LILLE LESQUIN, 8 km away at 47 m (WMO definition: direct sunlight of at least 120 W/m²)"
+      },
+      {
+        "metric": "sunshine_hours",
+        "value": 1621,
+        "period": "1991-2020",
+        "level": "city",
+        "source": "wmo-normals",
+        "retrieved": "2026-12-16T21:48:47.946Z",
+        "url": "https://www.ncei.noaa.gov/data/oceans/archive/arc0216/0253808/6.6/data/0-data/data-composite-primary-parameters/wmo_normals_9120_TSUN.csv",
+        "fetcher": "wmo-normals@1",
+        "note": "Measured at LILLE LESQUIN, 8 km away at 47 m (WMO definition: direct sunlight of at least 120 W/m²)"
+      }
+    ],
+    "bern-ch": [
+      {
+        "metric": "sunshine_monthly",
+        "value": [
+          66,
+          94,
+          151,
+          179,
+          197,
+          223,
+          245,
+          228,
+          175,
+          119,
+          66,
+          53
+        ],
+        "period": "1991-2020",
+        "level": "city",
+        "source": "wmo-normals",
+        "retrieved": "2026-12-16T21:48:47.948Z",
+        "url": "https://www.ncei.noaa.gov/data/oceans/archive/arc0216/0253808/6.6/data/0-data/data-composite-primary-parameters/wmo_normals_9120_TSUN.csv",
+        "fetcher": "wmo-normals@1",
+        "note": "Measured at BernZollikofen, 5 km away at 553 m (WMO definition: direct sunlight of at least 120 W/m²)"
+      },
+      {
+        "metric": "sunshine_hours",
+        "value": 1797,
+        "period": "1991-2020",
+        "level": "city",
+        "source": "wmo-normals",
+        "retrieved": "2026-12-16T21:48:47.948Z",
+        "url": "https://www.ncei.noaa.gov/data/oceans/archive/arc0216/0253808/6.6/data/0-data/data-composite-primary-parameters/wmo_normals_9120_TSUN.csv",
+        "fetcher": "wmo-normals@1",
+        "note": "Measured at BernZollikofen, 5 km away at 553 m (WMO definition: direct sunlight of at least 120 W/m²)"
+      }
     ]
   }
 }

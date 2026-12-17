@@ -61,6 +61,106 @@
         "retrieved": "2026-11-05",
         "note": "Montréal, Quebec (census metropolitan area), three bedroom units, average rent of purpose-built rental apartments and rows, October survey (CMHC via Statistics Canada table 34-10-0133-01)"
       }
+    ],
+    "ottawa-ca": [
+      {
+        "metric": "rent_1bed",
+        "value": 1593,
+        "period": "2025-10",
+        "level": "metro",
+        "source": "cmhc-rms",
+        "retrieved": "2026-12-16",
+        "note": "Ottawa-Gatineau, Ontario part, Ontario/Quebec (census metropolitan area), one bedroom units, average rent of purpose-built rental apartments and rows, October survey (CMHC via Statistics Canada table 34-10-0133-01)"
+      },
+      {
+        "metric": "rent_3bed",
+        "value": 2090,
+        "period": "2025-10",
+        "level": "metro",
+        "source": "cmhc-rms",
+        "retrieved": "2026-12-16",
+        "note": "Ottawa-Gatineau, Ontario part, Ontario/Quebec (census metropolitan area), three bedroom units, average rent of purpose-built rental apartments and rows, October survey (CMHC via Statistics Canada table 34-10-0133-01)"
+      }
+    ],
+    "calgary-ca": [
+      {
+        "metric": "rent_1bed",
+        "value": 1581,
+        "period": "2025-10",
+        "level": "metro",
+        "source": "cmhc-rms",
+        "retrieved": "2026-12-16",
+        "note": "Calgary, Alberta (census metropolitan area), one bedroom units, average rent of purpose-built rental apartments and rows, October survey (CMHC via Statistics Canada table 34-10-0133-01)"
+      },
+      {
+        "metric": "rent_3bed",
+        "value": 2118,
+        "period": "2025-10",
+        "level": "metro",
+        "source": "cmhc-rms",
+        "retrieved": "2026-12-16",
+        "note": "Calgary, Alberta (census metropolitan area), three bedroom units, average rent of purpose-built rental apartments and rows, October survey (CMHC via Statistics Canada table 34-10-0133-01)"
+      }
+    ],
+    "edmonton-ca": [
+      {
+        "metric": "rent_1bed",
+        "value": 1301,
+        "period": "2025-10",
+        "level": "metro",
+        "source": "cmhc-rms",
+        "retrieved": "2026-12-16",
+        "note": "Edmonton, Alberta (census metropolitan area), one bedroom units, average rent of purpose-built rental apartments and rows, October survey (CMHC via Statistics Canada table 34-10-0133-01)"
+      },
+      {
+        "metric": "rent_3bed",
+        "value": 1802,
+        "period": "2025-10",
+        "level": "metro",
+        "source": "cmhc-rms",
+        "retrieved": "2026-12-16",
+        "note": "Edmonton, Alberta (census metropolitan area), three bedroom units, average rent of purpose-built rental apartments and rows, October survey (CMHC via Statistics Canada table 34-10-0133-01)"
+      }
+    ],
+    "quebec-city-ca": [
+      {
+        "metric": "rent_1bed",
+        "value": 1107,
+        "period": "2025-10",
+        "level": "metro",
+        "source": "cmhc-rms",
+        "retrieved": "2026-12-16",
+        "note": "Québec, Quebec (census metropolitan area), one bedroom units, average rent of purpose-built rental apartments and rows, October survey (CMHC via Statistics Canada table 34-10-0133-01)"
+      },
+      {
+        "metric": "rent_3bed",
+        "value": 1464,
+        "period": "2025-10",
+        "level": "metro",
+        "source": "cmhc-rms",
+        "retrieved": "2026-12-16",
+        "note": "Québec, Quebec (census metropolitan area), three bedroom units, average rent of purpose-built rental apartments and rows, October survey (CMHC via Statistics Canada table 34-10-0133-01)"
+      }
+    ],
+    "victoria-ca": [
+      {
+        "metric": "rent_1bed",
+        "value": 1624,
+        "period": "2025-10",
+        "level": "metro",
+        "source": "cmhc-rms",
+        "retrieved": "2026-12-16",
+        "note": "Victoria, British Columbia (census metropolitan area), one bedroom units, average rent of purpose-built rental apartments and rows, October survey (CMHC via Statistics Canada table 34-10-0133-01)"
+      },
+      {
+        "metric": "rent_3bed",
+        "value": 2742,
+        "period": "2025-10",
+        "level": "metro",
+        "source": "cmhc-rms",
+        "retrieved": "2026-12-16",
+        "note": "Victoria, British Columbia (census metropolitan area), three bedroom units, average rent of purpose-built rental apartments and rows, October survey (CMHC via Statistics Canada table 34-10-0133-01)"
+      }
     ]
   }
 }

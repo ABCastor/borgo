@@ -277,7 +277,12 @@ function budgetOf(data: Dataset, city: City): Budget {
   };
 }
 
-// ---------- Which pairs get a comparison page ----------
+// ---------- Which cities and pairs get a page ----------
+
+/** The dataset as the static site sees it: only the cities with a page of their own (`City.page` is not false). */
+export function pageData(data: Dataset): Dataset {
+  return data.cities.some((c) => c.page === false) ? { ...data, cities: data.cities.filter((c) => c.page !== false) } : data;
+}
 
 function km(a: City, b: City): number {
   const R = 6371;
@@ -295,7 +300,8 @@ function km(a: City, b: City): number {
  * pairs (Singapore, Sydney) gets its nearest cities until it has three. Each pair once, ids in order. Any other pair still opens
  * in the app: the site sends /compare/a-vs-b/ for a pair without a page there (src/site/worker.ts).
  */
-export function comparisonPairs(data: Dataset): [string, string][] {
+export function comparisonPairs(full: Dataset): [string, string][] {
+  const data = pageData(full);
   const keys = new Set<string>();
   const add = (a: City, b: City) => {
     if (a.id !== b.id) keys.add(a.id < b.id ? `${a.id}|${b.id}` : `${b.id}|${a.id}`);

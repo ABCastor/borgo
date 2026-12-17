@@ -12,7 +12,7 @@ It runs in the browser at https://borgo.abcastor.com with no account, and what y
 
 > **Why I built this:** I was deciding with a co-founder where to live and start a company, weighing San Francisco, London and Dublin against staying here in Torino. When I put together my own comparison, every site I pulled from answered one slice: one had price levels, another weather, another a salary calculator, and none weighted them by what mattered to me or said whether both of us could legally work there. Teleport, which once put those pieces together, is gone. So I built the comparison I wanted and made it open, for anyone (or their agent) to run with their own weights.
 
-**Status:** early. Any city can be fetched on demand; 57 have public pages, and 49 of those have an official rent. Take-home pay covers 26 countries (most of Europe, the United Kingdom, the United States with eight state modules and New York City, Canada, Australia, Singapore, Japan and the UAE), with 17 tax regimes for people moving in, their conditions and how long they last.
+**Status:** early. Any city can be fetched on demand; 57 have public pages, and 49 of those have an official rent. Another 105 cities are in the published set that suggestions and rankings draw from (162 in all, 94 with an official rent), without pages of their own yet. Take-home pay covers 26 countries (most of Europe, the United Kingdom, the United States with eight state modules and New York City, Canada, Australia, Singapore, Japan and the UAE), with 17 tax regimes for people moving in, their conditions and how long they last.
 
 **Not advice.** Borgo gives general information from public sources. It is not immigration, tax, legal or financial advice: check your own case with a qualified adviser or the official authority.
 
@@ -25,7 +25,7 @@ claude mcp add --transport http borgo https://borgo.abcastor.com/mcp    # Claude
 codex mcp add borgo --url https://borgo.abcastor.com/mcp                # Codex
 ```
 
-In Claude (web or desktop) or ChatGPT, add a custom connector with that address. It answers for the 57 published cities. It needs no account and keeps nothing about you, except figures you choose to send with `submit_figures`: those are kept without your name, published as open data, and removable with the code you are given ([privacy](https://borgo.abcastor.com/privacy/)). Apart from that it counts calls per tool, nothing more.
+In Claude (web or desktop) or ChatGPT, add a custom connector with that address. It answers for the 162 published cities. It needs no account and keeps nothing about you, except figures you choose to send with `submit_figures`: those are kept without your name, published as open data, and removable with the code you are given ([privacy](https://borgo.abcastor.com/privacy/)). Apart from that it counts calls per tool, nothing more.
 
 **Two tools write.** `submit_figures` sends figures the person gives (their rent, prices, take-home pay) to Borgo's open community data, only after they approve the exact draft. `remove_figures` deletes a submission with the removal code it returned. Every other tool only reads.
 

@@ -1,4 +1,4 @@
-// Rents in Amsterdam and Rotterdam from Statistics Netherlands (CBS StatLine 85950NED, housing costs of households by
+// Rents in Amsterdam, Rotterdam, Utrecht and The Hague from Statistics Netherlands (CBS StatLine 85950NED, housing costs of households by
 // municipality, CC BY 4.0): the median monthly rent that households renting from a private landlord (not a housing
 // corporation, whose homes go through waiting lists) pay, after any rent benefit, which few private tenants receive.
 // A one-bedroom home takes homes under 75 m², a three-bedroom home those of 75 to 100 m². The latest year CBS publishes
@@ -8,7 +8,7 @@ import type { City, Observation } from "../../src/core/types.ts";
 
 export const TABLE = "85950NED";
 /** Seed city -> CBS municipality code. */
-export const MUNICIPALITIES: Record<string, string> = { "amsterdam-nl": "GM0363", "rotterdam-nl": "GM0599" };
+export const MUNICIPALITIES: Record<string, string> = { "amsterdam-nl": "GM0363", "rotterdam-nl": "GM0599", "utrecht-nl": "GM0344", "the-hague-nl": "GM0518" };
 /** Private landlords: tenants of a landlord that is not a housing corporation. */
 export const PRIVATE = "A047048";
 export const SIZES = { rent_1bed: { key: "ZW25790", words: "homes under 75 m²" }, rent_3bed: { key: "ZW25791", words: "homes of 75 to 100 m²" } } as const;

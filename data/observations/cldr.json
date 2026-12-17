@@ -1123,6 +1123,2007 @@
         "retrieved": "2026-10-27",
         "note": "share of the population that speaks English, any level"
       }
+    ],
+    "reykjavik-is": [
+      {
+        "metric": "english_official",
+        "value": 0,
+        "period": "CLDR 49",
+        "level": "country",
+        "source": "cldr",
+        "retrieved": "2026-12-16",
+        "note": "English is not an official language"
+      }
+    ],
+    "riga-lv": [
+      {
+        "metric": "english_official",
+        "value": 0,
+        "period": "CLDR 49",
+        "level": "country",
+        "source": "cldr",
+        "retrieved": "2026-12-16",
+        "note": "English is not an official language"
+      },
+      {
+        "metric": "english_share",
+        "value": 46,
+        "period": "CLDR 49",
+        "level": "country",
+        "source": "cldr",
+        "retrieved": "2026-12-16",
+        "note": "share of the population that speaks English, any level"
+      }
+    ],
+    "vilnius-lt": [
+      {
+        "metric": "english_official",
+        "value": 0,
+        "period": "CLDR 49",
+        "level": "country",
+        "source": "cldr",
+        "retrieved": "2026-12-16",
+        "note": "English is not an official language"
+      },
+      {
+        "metric": "english_share",
+        "value": 38,
+        "period": "CLDR 49",
+        "level": "country",
+        "source": "cldr",
+        "retrieved": "2026-12-16",
+        "note": "share of the population that speaks English, any level"
+      }
+    ],
+    "ljubljana-si": [
+      {
+        "metric": "english_official",
+        "value": 0,
+        "period": "CLDR 49",
+        "level": "country",
+        "source": "cldr",
+        "retrieved": "2026-12-16",
+        "note": "English is not an official language"
+      },
+      {
+        "metric": "english_share",
+        "value": 59,
+        "period": "CLDR 49",
+        "level": "country",
+        "source": "cldr",
+        "retrieved": "2026-12-16",
+        "note": "share of the population that speaks English, any level"
+      }
+    ],
+    "zagreb-hr": [
+      {
+        "metric": "english_official",
+        "value": 0,
+        "period": "CLDR 49",
+        "level": "country",
+        "source": "cldr",
+        "retrieved": "2026-12-16",
+        "note": "English is not an official language"
+      },
+      {
+        "metric": "english_share",
+        "value": 49,
+        "period": "CLDR 49",
+        "level": "country",
+        "source": "cldr",
+        "retrieved": "2026-12-16",
+        "note": "share of the population that speaks English, any level"
+      }
+    ],
+    "bratislava-sk": [
+      {
+        "metric": "english_official",
+        "value": 0,
+        "period": "CLDR 49",
+        "level": "country",
+        "source": "cldr",
+        "retrieved": "2026-12-16",
+        "note": "English is not an official language"
+      },
+      {
+        "metric": "english_share",
+        "value": 26,
+        "period": "CLDR 49",
+        "level": "country",
+        "source": "cldr",
+        "retrieved": "2026-12-16",
+        "note": "share of the population that speaks English, any level"
+      }
+    ],
+    "bucharest-ro": [
+      {
+        "metric": "english_official",
+        "value": 0,
+        "period": "CLDR 49",
+        "level": "country",
+        "source": "cldr",
+        "retrieved": "2026-12-16",
+        "note": "English is not an official language"
+      },
+      {
+        "metric": "english_share",
+        "value": 31,
+        "period": "CLDR 49",
+        "level": "country",
+        "source": "cldr",
+        "retrieved": "2026-12-16",
+        "note": "share of the population that speaks English, any level"
+      }
+    ],
+    "luxembourg-lu": [
+      {
+        "metric": "english_official",
+        "value": 0,
+        "period": "CLDR 49",
+        "level": "country",
+        "source": "cldr",
+        "retrieved": "2026-12-16",
+        "note": "English is not an official language"
+      },
+      {
+        "metric": "english_share",
+        "value": 56,
+        "period": "CLDR 49",
+        "level": "country",
+        "source": "cldr",
+        "retrieved": "2026-12-16",
+        "note": "share of the population that speaks English, any level"
+      }
+    ],
+    "nicosia-cy": [
+      {
+        "metric": "english_official",
+        "value": 0,
+        "period": "CLDR 49",
+        "level": "country",
+        "source": "cldr",
+        "retrieved": "2026-12-16",
+        "note": "English is not an official language"
+      },
+      {
+        "metric": "english_share",
+        "value": 73,
+        "period": "CLDR 49",
+        "level": "country",
+        "source": "cldr",
+        "retrieved": "2026-12-16",
+        "note": "share of the population that speaks English, any level"
+      }
+    ],
+    "istanbul-tr": [
+      {
+        "metric": "english_official",
+        "value": 0,
+        "period": "CLDR 49",
+        "level": "country",
+        "source": "cldr",
+        "retrieved": "2026-12-16",
+        "note": "English is not an official language"
+      },
+      {
+        "metric": "english_share",
+        "value": 17,
+        "period": "CLDR 49",
+        "level": "country",
+        "source": "cldr",
+        "retrieved": "2026-12-16",
+        "note": "share of the population that speaks English, any level"
+      }
+    ],
+    "sofia-bg": [
+      {
+        "metric": "english_official",
+        "value": 0,
+        "period": "CLDR 49",
+        "level": "country",
+        "source": "cldr",
+        "retrieved": "2026-12-16",
+        "note": "English is not an official language"
+      },
+      {
+        "metric": "english_share",
+        "value": 25,
+        "period": "CLDR 49",
+        "level": "country",
+        "source": "cldr",
+        "retrieved": "2026-12-16",
+        "note": "share of the population that speaks English, any level"
+      }
+    ],
+    "washington-us": [
+      {
+        "metric": "english_official",
+        "value": 1,
+        "period": "CLDR 49",
+        "level": "country",
+        "source": "cldr",
+        "retrieved": "2026-12-16",
+        "note": "English is de facto official"
+      },
+      {
+        "metric": "english_share",
+        "value": 96,
+        "period": "CLDR 49",
+        "level": "country",
+        "source": "cldr",
+        "retrieved": "2026-12-16",
+        "note": "share of the population that speaks English, any level"
+      }
+    ],
+    "philadelphia-us": [
+      {
+        "metric": "english_official",
+        "value": 1,
+        "period": "CLDR 49",
+        "level": "country",
+        "source": "cldr",
+        "retrieved": "2026-12-16",
+        "note": "English is de facto official"
+      },
+      {
+        "metric": "english_share",
+        "value": 96,
+        "period": "CLDR 49",
+        "level": "country",
+        "source": "cldr",
+        "retrieved": "2026-12-16",
+        "note": "share of the population that speaks English, any level"
+      }
+    ],
+    "atlanta-us": [
+      {
+        "metric": "english_official",
+        "value": 1,
+        "period": "CLDR 49",
+        "level": "country",
+        "source": "cldr",
+        "retrieved": "2026-12-16",
+        "note": "English is de facto official"
+      },
+      {
+        "metric": "english_share",
+        "value": 96,
+        "period": "CLDR 49",
+        "level": "country",
+        "source": "cldr",
+        "retrieved": "2026-12-16",
+        "note": "share of the population that speaks English, any level"
+      }
+    ],
+    "dallas-us": [
+      {
+        "metric": "english_official",
+        "value": 1,
+        "period": "CLDR 49",
+        "level": "country",
+        "source": "cldr",
+        "retrieved": "2026-12-16",
+        "note": "English is de facto official"
+      },
+      {
+        "metric": "english_share",
+        "value": 96,
+        "period": "CLDR 49",
+        "level": "country",
+        "source": "cldr",
+        "retrieved": "2026-12-16",
+        "note": "share of the population that speaks English, any level"
+      }
+    ],
+    "houston-us": [
+      {
+        "metric": "english_official",
+        "value": 1,
+        "period": "CLDR 49",
+        "level": "country",
+        "source": "cldr",
+        "retrieved": "2026-12-16",
+        "note": "English is de facto official"
+      },
+      {
+        "metric": "english_share",
+        "value": 96,
+        "period": "CLDR 49",
+        "level": "country",
+        "source": "cldr",
+        "retrieved": "2026-12-16",
+        "note": "share of the population that speaks English, any level"
+      }
+    ],
+    "san-diego-us": [
+      {
+        "metric": "english_official",
+        "value": 1,
+        "period": "CLDR 49",
+        "level": "country",
+        "source": "cldr",
+        "retrieved": "2026-12-16",
+        "note": "English is de facto official"
+      },
+      {
+        "metric": "english_share",
+        "value": 96,
+        "period": "CLDR 49",
+        "level": "country",
+        "source": "cldr",
+        "retrieved": "2026-12-16",
+        "note": "share of the population that speaks English, any level"
+      }
+    ],
+    "san-jose-us": [
+      {
+        "metric": "english_official",
+        "value": 1,
+        "period": "CLDR 49",
+        "level": "country",
+        "source": "cldr",
+        "retrieved": "2026-12-16",
+        "note": "English is de facto official"
+      },
+      {
+        "metric": "english_share",
+        "value": 96,
+        "period": "CLDR 49",
+        "level": "country",
+        "source": "cldr",
+        "retrieved": "2026-12-16",
+        "note": "share of the population that speaks English, any level"
+      }
+    ],
+    "portland-us": [
+      {
+        "metric": "english_official",
+        "value": 1,
+        "period": "CLDR 49",
+        "level": "country",
+        "source": "cldr",
+        "retrieved": "2026-12-16",
+        "note": "English is de facto official"
+      },
+      {
+        "metric": "english_share",
+        "value": 96,
+        "period": "CLDR 49",
+        "level": "country",
+        "source": "cldr",
+        "retrieved": "2026-12-16",
+        "note": "share of the population that speaks English, any level"
+      }
+    ],
+    "phoenix-us": [
+      {
+        "metric": "english_official",
+        "value": 1,
+        "period": "CLDR 49",
+        "level": "country",
+        "source": "cldr",
+        "retrieved": "2026-12-16",
+        "note": "English is de facto official"
+      },
+      {
+        "metric": "english_share",
+        "value": 96,
+        "period": "CLDR 49",
+        "level": "country",
+        "source": "cldr",
+        "retrieved": "2026-12-16",
+        "note": "share of the population that speaks English, any level"
+      }
+    ],
+    "nashville-us": [
+      {
+        "metric": "english_official",
+        "value": 1,
+        "period": "CLDR 49",
+        "level": "country",
+        "source": "cldr",
+        "retrieved": "2026-12-16",
+        "note": "English is de facto official"
+      },
+      {
+        "metric": "english_share",
+        "value": 96,
+        "period": "CLDR 49",
+        "level": "country",
+        "source": "cldr",
+        "retrieved": "2026-12-16",
+        "note": "share of the population that speaks English, any level"
+      }
+    ],
+    "minneapolis-us": [
+      {
+        "metric": "english_official",
+        "value": 1,
+        "period": "CLDR 49",
+        "level": "country",
+        "source": "cldr",
+        "retrieved": "2026-12-16",
+        "note": "English is de facto official"
+      },
+      {
+        "metric": "english_share",
+        "value": 96,
+        "period": "CLDR 49",
+        "level": "country",
+        "source": "cldr",
+        "retrieved": "2026-12-16",
+        "note": "share of the population that speaks English, any level"
+      }
+    ],
+    "salt-lake-city-us": [
+      {
+        "metric": "english_official",
+        "value": 1,
+        "period": "CLDR 49",
+        "level": "country",
+        "source": "cldr",
+        "retrieved": "2026-12-16",
+        "note": "English is de facto official"
+      },
+      {
+        "metric": "english_share",
+        "value": 96,
+        "period": "CLDR 49",
+        "level": "country",
+        "source": "cldr",
+        "retrieved": "2026-12-16",
+        "note": "share of the population that speaks English, any level"
+      }
+    ],
+    "raleigh-us": [
+      {
+        "metric": "english_official",
+        "value": 1,
+        "period": "CLDR 49",
+        "level": "country",
+        "source": "cldr",
+        "retrieved": "2026-12-16",
+        "note": "English is de facto official"
+      },
+      {
+        "metric": "english_share",
+        "value": 96,
+        "period": "CLDR 49",
+        "level": "country",
+        "source": "cldr",
+        "retrieved": "2026-12-16",
+        "note": "share of the population that speaks English, any level"
+      }
+    ],
+    "honolulu-us": [
+      {
+        "metric": "english_official",
+        "value": 1,
+        "period": "CLDR 49",
+        "level": "country",
+        "source": "cldr",
+        "retrieved": "2026-12-16",
+        "note": "English is de facto official"
+      },
+      {
+        "metric": "english_share",
+        "value": 96,
+        "period": "CLDR 49",
+        "level": "country",
+        "source": "cldr",
+        "retrieved": "2026-12-16",
+        "note": "share of the population that speaks English, any level"
+      }
+    ],
+    "ottawa-ca": [
+      {
+        "metric": "english_official",
+        "value": 1,
+        "period": "CLDR 49",
+        "level": "country",
+        "source": "cldr",
+        "retrieved": "2026-12-16",
+        "note": "English is official"
+      },
+      {
+        "metric": "english_share",
+        "value": 87,
+        "period": "CLDR 49",
+        "level": "country",
+        "source": "cldr",
+        "retrieved": "2026-12-16",
+        "note": "share of the population that speaks English, any level"
+      }
+    ],
+    "calgary-ca": [
+      {
+        "metric": "english_official",
+        "value": 1,
+        "period": "CLDR 49",
+        "level": "country",
+        "source": "cldr",
+        "retrieved": "2026-12-16",
+        "note": "English is official"
+      },
+      {
+        "metric": "english_share",
+        "value": 87,
+        "period": "CLDR 49",
+        "level": "country",
+        "source": "cldr",
+        "retrieved": "2026-12-16",
+        "note": "share of the population that speaks English, any level"
+      }
+    ],
+    "edmonton-ca": [
+      {
+        "metric": "english_official",
+        "value": 1,
+        "period": "CLDR 49",
+        "level": "country",
+        "source": "cldr",
+        "retrieved": "2026-12-16",
+        "note": "English is official"
+      },
+      {
+        "metric": "english_share",
+        "value": 87,
+        "period": "CLDR 49",
+        "level": "country",
+        "source": "cldr",
+        "retrieved": "2026-12-16",
+        "note": "share of the population that speaks English, any level"
+      }
+    ],
+    "quebec-city-ca": [
+      {
+        "metric": "english_official",
+        "value": 1,
+        "period": "CLDR 49",
+        "level": "country",
+        "source": "cldr",
+        "retrieved": "2026-12-16",
+        "note": "English is official"
+      },
+      {
+        "metric": "english_share",
+        "value": 87,
+        "period": "CLDR 49",
+        "level": "country",
+        "source": "cldr",
+        "retrieved": "2026-12-16",
+        "note": "share of the population that speaks English, any level"
+      }
+    ],
+    "victoria-ca": [
+      {
+        "metric": "english_official",
+        "value": 1,
+        "period": "CLDR 49",
+        "level": "country",
+        "source": "cldr",
+        "retrieved": "2026-12-16",
+        "note": "English is official"
+      },
+      {
+        "metric": "english_share",
+        "value": 87,
+        "period": "CLDR 49",
+        "level": "country",
+        "source": "cldr",
+        "retrieved": "2026-12-16",
+        "note": "share of the population that speaks English, any level"
+      }
+    ],
+    "mexico-city-mx": [
+      {
+        "metric": "english_official",
+        "value": 0,
+        "period": "CLDR 49",
+        "level": "country",
+        "source": "cldr",
+        "retrieved": "2026-12-16",
+        "note": "English is not an official language"
+      },
+      {
+        "metric": "english_share",
+        "value": 13,
+        "period": "CLDR 49",
+        "level": "country",
+        "source": "cldr",
+        "retrieved": "2026-12-16",
+        "note": "share of the population that speaks English, any level"
+      }
+    ],
+    "monterrey-mx": [
+      {
+        "metric": "english_official",
+        "value": 0,
+        "period": "CLDR 49",
+        "level": "country",
+        "source": "cldr",
+        "retrieved": "2026-12-16",
+        "note": "English is not an official language"
+      },
+      {
+        "metric": "english_share",
+        "value": 13,
+        "period": "CLDR 49",
+        "level": "country",
+        "source": "cldr",
+        "retrieved": "2026-12-16",
+        "note": "share of the population that speaks English, any level"
+      }
+    ],
+    "merida-mx": [
+      {
+        "metric": "english_official",
+        "value": 0,
+        "period": "CLDR 49",
+        "level": "country",
+        "source": "cldr",
+        "retrieved": "2026-12-16",
+        "note": "English is not an official language"
+      },
+      {
+        "metric": "english_share",
+        "value": 13,
+        "period": "CLDR 49",
+        "level": "country",
+        "source": "cldr",
+        "retrieved": "2026-12-16",
+        "note": "share of the population that speaks English, any level"
+      }
+    ],
+    "seoul-kr": [
+      {
+        "metric": "english_official",
+        "value": 0,
+        "period": "CLDR 49",
+        "level": "country",
+        "source": "cldr",
+        "retrieved": "2026-12-16",
+        "note": "English is not an official language"
+      }
+    ],
+    "hong-kong-hk": [
+      {
+        "metric": "english_official",
+        "value": 1,
+        "period": "CLDR 49",
+        "level": "country",
+        "source": "cldr",
+        "retrieved": "2026-12-16",
+        "note": "English is official"
+      },
+      {
+        "metric": "english_share",
+        "value": 51,
+        "period": "CLDR 49",
+        "level": "country",
+        "source": "cldr",
+        "retrieved": "2026-12-16",
+        "note": "share of the population that speaks English, any level"
+      }
+    ],
+    "kuala-lumpur-my": [
+      {
+        "metric": "english_official",
+        "value": 0,
+        "period": "CLDR 49",
+        "level": "country",
+        "source": "cldr",
+        "retrieved": "2026-12-16",
+        "note": "English is not an official language"
+      },
+      {
+        "metric": "english_share",
+        "value": 21,
+        "period": "CLDR 49",
+        "level": "country",
+        "source": "cldr",
+        "retrieved": "2026-12-16",
+        "note": "share of the population that speaks English, any level"
+      }
+    ],
+    "george-town-my": [
+      {
+        "metric": "english_official",
+        "value": 0,
+        "period": "CLDR 49",
+        "level": "country",
+        "source": "cldr",
+        "retrieved": "2026-12-16",
+        "note": "English is not an official language"
+      },
+      {
+        "metric": "english_share",
+        "value": 21,
+        "period": "CLDR 49",
+        "level": "country",
+        "source": "cldr",
+        "retrieved": "2026-12-16",
+        "note": "share of the population that speaks English, any level"
+      }
+    ],
+    "jakarta-id": [
+      {
+        "metric": "english_official",
+        "value": 0,
+        "period": "CLDR 49",
+        "level": "country",
+        "source": "cldr",
+        "retrieved": "2026-12-16",
+        "note": "English is not an official language"
+      }
+    ],
+    "denpasar-id": [
+      {
+        "metric": "english_official",
+        "value": 0,
+        "period": "CLDR 49",
+        "level": "country",
+        "source": "cldr",
+        "retrieved": "2026-12-16",
+        "note": "English is not an official language"
+      }
+    ],
+    "bangalore-in": [
+      {
+        "metric": "english_official",
+        "value": 1,
+        "period": "CLDR 49",
+        "level": "country",
+        "source": "cldr",
+        "retrieved": "2026-12-16",
+        "note": "English is official"
+      },
+      {
+        "metric": "english_share",
+        "value": 19,
+        "period": "CLDR 49",
+        "level": "country",
+        "source": "cldr",
+        "retrieved": "2026-12-16",
+        "note": "share of the population that speaks English, any level"
+      }
+    ],
+    "mumbai-in": [
+      {
+        "metric": "english_official",
+        "value": 1,
+        "period": "CLDR 49",
+        "level": "country",
+        "source": "cldr",
+        "retrieved": "2026-12-16",
+        "note": "English is official"
+      },
+      {
+        "metric": "english_share",
+        "value": 19,
+        "period": "CLDR 49",
+        "level": "country",
+        "source": "cldr",
+        "retrieved": "2026-12-16",
+        "note": "share of the population that speaks English, any level"
+      }
+    ],
+    "delhi-in": [
+      {
+        "metric": "english_official",
+        "value": 1,
+        "period": "CLDR 49",
+        "level": "country",
+        "source": "cldr",
+        "retrieved": "2026-12-16",
+        "note": "English is official"
+      },
+      {
+        "metric": "english_share",
+        "value": 19,
+        "period": "CLDR 49",
+        "level": "country",
+        "source": "cldr",
+        "retrieved": "2026-12-16",
+        "note": "share of the population that speaks English, any level"
+      }
+    ],
+    "osaka-jp": [
+      {
+        "metric": "english_official",
+        "value": 0,
+        "period": "CLDR 49",
+        "level": "country",
+        "source": "cldr",
+        "retrieved": "2026-12-16",
+        "note": "English is not an official language"
+      }
+    ],
+    "kyoto-jp": [
+      {
+        "metric": "english_official",
+        "value": 0,
+        "period": "CLDR 49",
+        "level": "country",
+        "source": "cldr",
+        "retrieved": "2026-12-16",
+        "note": "English is not an official language"
+      }
+    ],
+    "fukuoka-jp": [
+      {
+        "metric": "english_official",
+        "value": 0,
+        "period": "CLDR 49",
+        "level": "country",
+        "source": "cldr",
+        "retrieved": "2026-12-16",
+        "note": "English is not an official language"
+      }
+    ],
+    "shanghai-cn": [
+      {
+        "metric": "english_official",
+        "value": 0,
+        "period": "CLDR 49",
+        "level": "country",
+        "source": "cldr",
+        "retrieved": "2026-12-16",
+        "note": "English is not an official language"
+      },
+      {
+        "metric": "english_share",
+        "value": 0.0045,
+        "period": "CLDR 49",
+        "level": "country",
+        "source": "cldr",
+        "retrieved": "2026-12-16",
+        "note": "share of the population that speaks English, any level"
+      }
+    ],
+    "beijing-cn": [
+      {
+        "metric": "english_official",
+        "value": 0,
+        "period": "CLDR 49",
+        "level": "country",
+        "source": "cldr",
+        "retrieved": "2026-12-16",
+        "note": "English is not an official language"
+      },
+      {
+        "metric": "english_share",
+        "value": 0.0045,
+        "period": "CLDR 49",
+        "level": "country",
+        "source": "cldr",
+        "retrieved": "2026-12-16",
+        "note": "share of the population that speaks English, any level"
+      }
+    ],
+    "shenzhen-cn": [
+      {
+        "metric": "english_official",
+        "value": 0,
+        "period": "CLDR 49",
+        "level": "country",
+        "source": "cldr",
+        "retrieved": "2026-12-16",
+        "note": "English is not an official language"
+      },
+      {
+        "metric": "english_share",
+        "value": 0.0045,
+        "period": "CLDR 49",
+        "level": "country",
+        "source": "cldr",
+        "retrieved": "2026-12-16",
+        "note": "share of the population that speaks English, any level"
+      }
+    ],
+    "auckland-nz": [
+      {
+        "metric": "english_official",
+        "value": 1,
+        "period": "CLDR 49",
+        "level": "country",
+        "source": "cldr",
+        "retrieved": "2026-12-16",
+        "note": "English is de facto official"
+      },
+      {
+        "metric": "english_share",
+        "value": 98,
+        "period": "CLDR 49",
+        "level": "country",
+        "source": "cldr",
+        "retrieved": "2026-12-16",
+        "note": "share of the population that speaks English, any level"
+      }
+    ],
+    "wellington-nz": [
+      {
+        "metric": "english_official",
+        "value": 1,
+        "period": "CLDR 49",
+        "level": "country",
+        "source": "cldr",
+        "retrieved": "2026-12-16",
+        "note": "English is de facto official"
+      },
+      {
+        "metric": "english_share",
+        "value": 98,
+        "period": "CLDR 49",
+        "level": "country",
+        "source": "cldr",
+        "retrieved": "2026-12-16",
+        "note": "share of the population that speaks English, any level"
+      }
+    ],
+    "brisbane-au": [
+      {
+        "metric": "english_official",
+        "value": 1,
+        "period": "CLDR 49",
+        "level": "country",
+        "source": "cldr",
+        "retrieved": "2026-12-16",
+        "note": "English is de facto official"
+      },
+      {
+        "metric": "english_share",
+        "value": 96,
+        "period": "CLDR 49",
+        "level": "country",
+        "source": "cldr",
+        "retrieved": "2026-12-16",
+        "note": "share of the population that speaks English, any level"
+      }
+    ],
+    "perth-au": [
+      {
+        "metric": "english_official",
+        "value": 1,
+        "period": "CLDR 49",
+        "level": "country",
+        "source": "cldr",
+        "retrieved": "2026-12-16",
+        "note": "English is de facto official"
+      },
+      {
+        "metric": "english_share",
+        "value": 96,
+        "period": "CLDR 49",
+        "level": "country",
+        "source": "cldr",
+        "retrieved": "2026-12-16",
+        "note": "share of the population that speaks English, any level"
+      }
+    ],
+    "adelaide-au": [
+      {
+        "metric": "english_official",
+        "value": 1,
+        "period": "CLDR 49",
+        "level": "country",
+        "source": "cldr",
+        "retrieved": "2026-12-16",
+        "note": "English is de facto official"
+      },
+      {
+        "metric": "english_share",
+        "value": 96,
+        "period": "CLDR 49",
+        "level": "country",
+        "source": "cldr",
+        "retrieved": "2026-12-16",
+        "note": "share of the population that speaks English, any level"
+      }
+    ],
+    "canberra-au": [
+      {
+        "metric": "english_official",
+        "value": 1,
+        "period": "CLDR 49",
+        "level": "country",
+        "source": "cldr",
+        "retrieved": "2026-12-16",
+        "note": "English is de facto official"
+      },
+      {
+        "metric": "english_share",
+        "value": 96,
+        "period": "CLDR 49",
+        "level": "country",
+        "source": "cldr",
+        "retrieved": "2026-12-16",
+        "note": "share of the population that speaks English, any level"
+      }
+    ],
+    "tel-aviv-il": [
+      {
+        "metric": "english_official",
+        "value": 0,
+        "period": "CLDR 49",
+        "level": "country",
+        "source": "cldr",
+        "retrieved": "2026-12-16",
+        "note": "English is not an official language"
+      },
+      {
+        "metric": "english_share",
+        "value": 85,
+        "period": "CLDR 49",
+        "level": "country",
+        "source": "cldr",
+        "retrieved": "2026-12-16",
+        "note": "share of the population that speaks English, any level"
+      }
+    ],
+    "abu-dhabi-ae": [
+      {
+        "metric": "english_official",
+        "value": 0,
+        "period": "CLDR 49",
+        "level": "country",
+        "source": "cldr",
+        "retrieved": "2026-12-16",
+        "note": "English is not an official language"
+      },
+      {
+        "metric": "english_share",
+        "value": 50,
+        "period": "CLDR 49",
+        "level": "country",
+        "source": "cldr",
+        "retrieved": "2026-12-16",
+        "note": "share of the population that speaks English, any level"
+      }
+    ],
+    "doha-qa": [
+      {
+        "metric": "english_official",
+        "value": 0,
+        "period": "CLDR 49",
+        "level": "country",
+        "source": "cldr",
+        "retrieved": "2026-12-16",
+        "note": "English is not an official language"
+      }
+    ],
+    "riyadh-sa": [
+      {
+        "metric": "english_official",
+        "value": 0,
+        "period": "CLDR 49",
+        "level": "country",
+        "source": "cldr",
+        "retrieved": "2026-12-16",
+        "note": "English is not an official language"
+      }
+    ],
+    "cape-town-za": [
+      {
+        "metric": "english_official",
+        "value": 1,
+        "period": "CLDR 49",
+        "level": "country",
+        "source": "cldr",
+        "retrieved": "2026-12-16",
+        "note": "English is official"
+      },
+      {
+        "metric": "english_share",
+        "value": 31,
+        "period": "CLDR 49",
+        "level": "country",
+        "source": "cldr",
+        "retrieved": "2026-12-16",
+        "note": "share of the population that speaks English, any level"
+      }
+    ],
+    "johannesburg-za": [
+      {
+        "metric": "english_official",
+        "value": 1,
+        "period": "CLDR 49",
+        "level": "country",
+        "source": "cldr",
+        "retrieved": "2026-12-16",
+        "note": "English is official"
+      },
+      {
+        "metric": "english_share",
+        "value": 31,
+        "period": "CLDR 49",
+        "level": "country",
+        "source": "cldr",
+        "retrieved": "2026-12-16",
+        "note": "share of the population that speaks English, any level"
+      }
+    ],
+    "sao-paulo-br": [
+      {
+        "metric": "english_official",
+        "value": 0,
+        "period": "CLDR 49",
+        "level": "country",
+        "source": "cldr",
+        "retrieved": "2026-12-16",
+        "note": "English is not an official language"
+      },
+      {
+        "metric": "english_share",
+        "value": 8,
+        "period": "CLDR 49",
+        "level": "country",
+        "source": "cldr",
+        "retrieved": "2026-12-16",
+        "note": "share of the population that speaks English, any level"
+      }
+    ],
+    "florianopolis-br": [
+      {
+        "metric": "english_official",
+        "value": 0,
+        "period": "CLDR 49",
+        "level": "country",
+        "source": "cldr",
+        "retrieved": "2026-12-16",
+        "note": "English is not an official language"
+      },
+      {
+        "metric": "english_share",
+        "value": 8,
+        "period": "CLDR 49",
+        "level": "country",
+        "source": "cldr",
+        "retrieved": "2026-12-16",
+        "note": "share of the population that speaks English, any level"
+      }
+    ],
+    "quito-ec": [
+      {
+        "metric": "english_official",
+        "value": 0,
+        "period": "CLDR 49",
+        "level": "country",
+        "source": "cldr",
+        "retrieved": "2026-12-16",
+        "note": "English is not an official language"
+      }
+    ],
+    "glasgow-gb": [
+      {
+        "metric": "english_official",
+        "value": 1,
+        "period": "CLDR 49",
+        "level": "country",
+        "source": "cldr",
+        "retrieved": "2026-12-16",
+        "note": "English is official"
+      },
+      {
+        "metric": "english_share",
+        "value": 98,
+        "period": "CLDR 49",
+        "level": "country",
+        "source": "cldr",
+        "retrieved": "2026-12-16",
+        "note": "share of the population that speaks English, any level"
+      }
+    ],
+    "birmingham-gb": [
+      {
+        "metric": "english_official",
+        "value": 1,
+        "period": "CLDR 49",
+        "level": "country",
+        "source": "cldr",
+        "retrieved": "2026-12-16",
+        "note": "English is official"
+      },
+      {
+        "metric": "english_share",
+        "value": 98,
+        "period": "CLDR 49",
+        "level": "country",
+        "source": "cldr",
+        "retrieved": "2026-12-16",
+        "note": "share of the population that speaks English, any level"
+      }
+    ],
+    "leeds-gb": [
+      {
+        "metric": "english_official",
+        "value": 1,
+        "period": "CLDR 49",
+        "level": "country",
+        "source": "cldr",
+        "retrieved": "2026-12-16",
+        "note": "English is official"
+      },
+      {
+        "metric": "english_share",
+        "value": 98,
+        "period": "CLDR 49",
+        "level": "country",
+        "source": "cldr",
+        "retrieved": "2026-12-16",
+        "note": "share of the population that speaks English, any level"
+      }
+    ],
+    "belfast-gb": [
+      {
+        "metric": "english_official",
+        "value": 1,
+        "period": "CLDR 49",
+        "level": "country",
+        "source": "cldr",
+        "retrieved": "2026-12-16",
+        "note": "English is official"
+      },
+      {
+        "metric": "english_share",
+        "value": 98,
+        "period": "CLDR 49",
+        "level": "country",
+        "source": "cldr",
+        "retrieved": "2026-12-16",
+        "note": "share of the population that speaks English, any level"
+      }
+    ],
+    "cardiff-gb": [
+      {
+        "metric": "english_official",
+        "value": 1,
+        "period": "CLDR 49",
+        "level": "country",
+        "source": "cldr",
+        "retrieved": "2026-12-16",
+        "note": "English is official"
+      },
+      {
+        "metric": "english_share",
+        "value": 98,
+        "period": "CLDR 49",
+        "level": "country",
+        "source": "cldr",
+        "retrieved": "2026-12-16",
+        "note": "share of the population that speaks English, any level"
+      }
+    ],
+    "marseille-fr": [
+      {
+        "metric": "english_official",
+        "value": 0,
+        "period": "CLDR 49",
+        "level": "country",
+        "source": "cldr",
+        "retrieved": "2026-12-16",
+        "note": "English is not an official language"
+      },
+      {
+        "metric": "english_share",
+        "value": 39,
+        "period": "CLDR 49",
+        "level": "country",
+        "source": "cldr",
+        "retrieved": "2026-12-16",
+        "note": "share of the population that speaks English, any level"
+      }
+    ],
+    "toulouse-fr": [
+      {
+        "metric": "english_official",
+        "value": 0,
+        "period": "CLDR 49",
+        "level": "country",
+        "source": "cldr",
+        "retrieved": "2026-12-16",
+        "note": "English is not an official language"
+      },
+      {
+        "metric": "english_share",
+        "value": 39,
+        "period": "CLDR 49",
+        "level": "country",
+        "source": "cldr",
+        "retrieved": "2026-12-16",
+        "note": "share of the population that speaks English, any level"
+      }
+    ],
+    "nice-fr": [
+      {
+        "metric": "english_official",
+        "value": 0,
+        "period": "CLDR 49",
+        "level": "country",
+        "source": "cldr",
+        "retrieved": "2026-12-16",
+        "note": "English is not an official language"
+      },
+      {
+        "metric": "english_share",
+        "value": 39,
+        "period": "CLDR 49",
+        "level": "country",
+        "source": "cldr",
+        "retrieved": "2026-12-16",
+        "note": "share of the population that speaks English, any level"
+      }
+    ],
+    "bordeaux-fr": [
+      {
+        "metric": "english_official",
+        "value": 0,
+        "period": "CLDR 49",
+        "level": "country",
+        "source": "cldr",
+        "retrieved": "2026-12-16",
+        "note": "English is not an official language"
+      },
+      {
+        "metric": "english_share",
+        "value": 39,
+        "period": "CLDR 49",
+        "level": "country",
+        "source": "cldr",
+        "retrieved": "2026-12-16",
+        "note": "share of the population that speaks English, any level"
+      }
+    ],
+    "frankfurt-de": [
+      {
+        "metric": "english_official",
+        "value": 0,
+        "period": "CLDR 49",
+        "level": "country",
+        "source": "cldr",
+        "retrieved": "2026-12-16",
+        "note": "English is not an official language"
+      },
+      {
+        "metric": "english_share",
+        "value": 64,
+        "period": "CLDR 49",
+        "level": "country",
+        "source": "cldr",
+        "retrieved": "2026-12-16",
+        "note": "share of the population that speaks English, any level"
+      }
+    ],
+    "cologne-de": [
+      {
+        "metric": "english_official",
+        "value": 0,
+        "period": "CLDR 49",
+        "level": "country",
+        "source": "cldr",
+        "retrieved": "2026-12-16",
+        "note": "English is not an official language"
+      },
+      {
+        "metric": "english_share",
+        "value": 64,
+        "period": "CLDR 49",
+        "level": "country",
+        "source": "cldr",
+        "retrieved": "2026-12-16",
+        "note": "share of the population that speaks English, any level"
+      }
+    ],
+    "stuttgart-de": [
+      {
+        "metric": "english_official",
+        "value": 0,
+        "period": "CLDR 49",
+        "level": "country",
+        "source": "cldr",
+        "retrieved": "2026-12-16",
+        "note": "English is not an official language"
+      },
+      {
+        "metric": "english_share",
+        "value": 64,
+        "period": "CLDR 49",
+        "level": "country",
+        "source": "cldr",
+        "retrieved": "2026-12-16",
+        "note": "share of the population that speaks English, any level"
+      }
+    ],
+    "dusseldorf-de": [
+      {
+        "metric": "english_official",
+        "value": 0,
+        "period": "CLDR 49",
+        "level": "country",
+        "source": "cldr",
+        "retrieved": "2026-12-16",
+        "note": "English is not an official language"
+      },
+      {
+        "metric": "english_share",
+        "value": 64,
+        "period": "CLDR 49",
+        "level": "country",
+        "source": "cldr",
+        "retrieved": "2026-12-16",
+        "note": "share of the population that speaks English, any level"
+      }
+    ],
+    "leipzig-de": [
+      {
+        "metric": "english_official",
+        "value": 0,
+        "period": "CLDR 49",
+        "level": "country",
+        "source": "cldr",
+        "retrieved": "2026-12-16",
+        "note": "English is not an official language"
+      },
+      {
+        "metric": "english_share",
+        "value": 64,
+        "period": "CLDR 49",
+        "level": "country",
+        "source": "cldr",
+        "retrieved": "2026-12-16",
+        "note": "share of the population that speaks English, any level"
+      }
+    ],
+    "utrecht-nl": [
+      {
+        "metric": "english_official",
+        "value": 0,
+        "period": "CLDR 49",
+        "level": "country",
+        "source": "cldr",
+        "retrieved": "2026-12-16",
+        "note": "English is not an official language"
+      },
+      {
+        "metric": "english_share",
+        "value": 90,
+        "period": "CLDR 49",
+        "level": "country",
+        "source": "cldr",
+        "retrieved": "2026-12-16",
+        "note": "share of the population that speaks English, any level"
+      }
+    ],
+    "the-hague-nl": [
+      {
+        "metric": "english_official",
+        "value": 0,
+        "period": "CLDR 49",
+        "level": "country",
+        "source": "cldr",
+        "retrieved": "2026-12-16",
+        "note": "English is not an official language"
+      },
+      {
+        "metric": "english_share",
+        "value": 90,
+        "period": "CLDR 49",
+        "level": "country",
+        "source": "cldr",
+        "retrieved": "2026-12-16",
+        "note": "share of the population that speaks English, any level"
+      }
+    ],
+    "antwerp-be": [
+      {
+        "metric": "english_official",
+        "value": 0,
+        "period": "CLDR 49",
+        "level": "country",
+        "source": "cldr",
+        "retrieved": "2026-12-16",
+        "note": "English is not an official language"
+      },
+      {
+        "metric": "english_share",
+        "value": 59,
+        "period": "CLDR 49",
+        "level": "country",
+        "source": "cldr",
+        "retrieved": "2026-12-16",
+        "note": "share of the population that speaks English, any level"
+      }
+    ],
+    "basel-ch": [
+      {
+        "metric": "english_official",
+        "value": 0,
+        "period": "CLDR 49",
+        "level": "country",
+        "source": "cldr",
+        "retrieved": "2026-12-16",
+        "note": "English is not an official language"
+      },
+      {
+        "metric": "english_share",
+        "value": 45,
+        "period": "CLDR 49",
+        "level": "country",
+        "source": "cldr",
+        "retrieved": "2026-12-16",
+        "note": "share of the population that speaks English, any level"
+      }
+    ],
+    "gothenburg-se": [
+      {
+        "metric": "english_official",
+        "value": 0,
+        "period": "CLDR 49",
+        "level": "country",
+        "source": "cldr",
+        "retrieved": "2026-12-16",
+        "note": "English is not an official language"
+      },
+      {
+        "metric": "english_share",
+        "value": 86,
+        "period": "CLDR 49",
+        "level": "country",
+        "source": "cldr",
+        "retrieved": "2026-12-16",
+        "note": "share of the population that speaks English, any level"
+      }
+    ],
+    "aarhus-dk": [
+      {
+        "metric": "english_official",
+        "value": 0,
+        "period": "CLDR 49",
+        "level": "country",
+        "source": "cldr",
+        "retrieved": "2026-12-16",
+        "note": "English is not an official language"
+      },
+      {
+        "metric": "english_share",
+        "value": 86,
+        "period": "CLDR 49",
+        "level": "country",
+        "source": "cldr",
+        "retrieved": "2026-12-16",
+        "note": "share of the population that speaks English, any level"
+      }
+    ],
+    "bergen-no": [
+      {
+        "metric": "english_official",
+        "value": 0,
+        "period": "CLDR 49",
+        "level": "country",
+        "source": "cldr",
+        "retrieved": "2026-12-16",
+        "note": "English is not an official language"
+      }
+    ],
+    "genoa-it": [
+      {
+        "metric": "english_official",
+        "value": 0,
+        "period": "CLDR 49",
+        "level": "country",
+        "source": "cldr",
+        "retrieved": "2026-12-16",
+        "note": "English is not an official language"
+      },
+      {
+        "metric": "english_share",
+        "value": 34,
+        "period": "CLDR 49",
+        "level": "country",
+        "source": "cldr",
+        "retrieved": "2026-12-16",
+        "note": "share of the population that speaks English, any level"
+      }
+    ],
+    "palermo-it": [
+      {
+        "metric": "english_official",
+        "value": 0,
+        "period": "CLDR 49",
+        "level": "country",
+        "source": "cldr",
+        "retrieved": "2026-12-16",
+        "note": "English is not an official language"
+      },
+      {
+        "metric": "english_share",
+        "value": 34,
+        "period": "CLDR 49",
+        "level": "country",
+        "source": "cldr",
+        "retrieved": "2026-12-16",
+        "note": "share of the population that speaks English, any level"
+      }
+    ],
+    "seville-es": [
+      {
+        "metric": "english_official",
+        "value": 0,
+        "period": "CLDR 49",
+        "level": "country",
+        "source": "cldr",
+        "retrieved": "2026-12-16",
+        "note": "English is not an official language"
+      },
+      {
+        "metric": "english_share",
+        "value": 24,
+        "period": "CLDR 49",
+        "level": "country",
+        "source": "cldr",
+        "retrieved": "2026-12-16",
+        "note": "share of the population that speaks English, any level"
+      }
+    ],
+    "bilbao-es": [
+      {
+        "metric": "english_official",
+        "value": 0,
+        "period": "CLDR 49",
+        "level": "country",
+        "source": "cldr",
+        "retrieved": "2026-12-16",
+        "note": "English is not an official language"
+      },
+      {
+        "metric": "english_share",
+        "value": 24,
+        "period": "CLDR 49",
+        "level": "country",
+        "source": "cldr",
+        "retrieved": "2026-12-16",
+        "note": "share of the population that speaks English, any level"
+      }
+    ],
+    "palma-es": [
+      {
+        "metric": "english_official",
+        "value": 0,
+        "period": "CLDR 49",
+        "level": "country",
+        "source": "cldr",
+        "retrieved": "2026-12-16",
+        "note": "English is not an official language"
+      },
+      {
+        "metric": "english_share",
+        "value": 24,
+        "period": "CLDR 49",
+        "level": "country",
+        "source": "cldr",
+        "retrieved": "2026-12-16",
+        "note": "share of the population that speaks English, any level"
+      }
+    ],
+    "las-palmas-es": [
+      {
+        "metric": "english_official",
+        "value": 0,
+        "period": "CLDR 49",
+        "level": "country",
+        "source": "cldr",
+        "retrieved": "2026-12-16",
+        "note": "English is not an official language"
+      },
+      {
+        "metric": "english_share",
+        "value": 24,
+        "period": "CLDR 49",
+        "level": "country",
+        "source": "cldr",
+        "retrieved": "2026-12-16",
+        "note": "share of the population that speaks English, any level"
+      }
+    ],
+    "wroclaw-pl": [
+      {
+        "metric": "english_official",
+        "value": 0,
+        "period": "CLDR 49",
+        "level": "country",
+        "source": "cldr",
+        "retrieved": "2026-12-16",
+        "note": "English is not an official language"
+      },
+      {
+        "metric": "english_share",
+        "value": 33,
+        "period": "CLDR 49",
+        "level": "country",
+        "source": "cldr",
+        "retrieved": "2026-12-16",
+        "note": "share of the population that speaks English, any level"
+      }
+    ],
+    "gdansk-pl": [
+      {
+        "metric": "english_official",
+        "value": 0,
+        "period": "CLDR 49",
+        "level": "country",
+        "source": "cldr",
+        "retrieved": "2026-12-16",
+        "note": "English is not an official language"
+      },
+      {
+        "metric": "english_share",
+        "value": 33,
+        "period": "CLDR 49",
+        "level": "country",
+        "source": "cldr",
+        "retrieved": "2026-12-16",
+        "note": "share of the population that speaks English, any level"
+      }
+    ],
+    "thessaloniki-gr": [
+      {
+        "metric": "english_official",
+        "value": 0,
+        "period": "CLDR 49",
+        "level": "country",
+        "source": "cldr",
+        "retrieved": "2026-12-16",
+        "note": "English is not an official language"
+      },
+      {
+        "metric": "english_share",
+        "value": 51,
+        "period": "CLDR 49",
+        "level": "country",
+        "source": "cldr",
+        "retrieved": "2026-12-16",
+        "note": "share of the population that speaks English, any level"
+      }
+    ],
+    "split-hr": [
+      {
+        "metric": "english_official",
+        "value": 0,
+        "period": "CLDR 49",
+        "level": "country",
+        "source": "cldr",
+        "retrieved": "2026-12-16",
+        "note": "English is not an official language"
+      },
+      {
+        "metric": "english_share",
+        "value": 49,
+        "period": "CLDR 49",
+        "level": "country",
+        "source": "cldr",
+        "retrieved": "2026-12-16",
+        "note": "share of the population that speaks English, any level"
+      }
+    ],
+    "funchal-pt": [
+      {
+        "metric": "english_official",
+        "value": 0,
+        "period": "CLDR 49",
+        "level": "country",
+        "source": "cldr",
+        "retrieved": "2026-12-16",
+        "note": "English is not an official language"
+      },
+      {
+        "metric": "english_share",
+        "value": 27,
+        "period": "CLDR 49",
+        "level": "country",
+        "source": "cldr",
+        "retrieved": "2026-12-16",
+        "note": "share of the population that speaks English, any level"
+      }
+    ],
+    "faro-pt": [
+      {
+        "metric": "english_official",
+        "value": 0,
+        "period": "CLDR 49",
+        "level": "country",
+        "source": "cldr",
+        "retrieved": "2026-12-16",
+        "note": "English is not an official language"
+      },
+      {
+        "metric": "english_share",
+        "value": 27,
+        "period": "CLDR 49",
+        "level": "country",
+        "source": "cldr",
+        "retrieved": "2026-12-16",
+        "note": "share of the population that speaks English, any level"
+      }
+    ],
+    "limassol-cy": [
+      {
+        "metric": "english_official",
+        "value": 0,
+        "period": "CLDR 49",
+        "level": "country",
+        "source": "cldr",
+        "retrieved": "2026-12-16",
+        "note": "English is not an official language"
+      },
+      {
+        "metric": "english_share",
+        "value": 73,
+        "period": "CLDR 49",
+        "level": "country",
+        "source": "cldr",
+        "retrieved": "2026-12-16",
+        "note": "share of the population that speaks English, any level"
+      }
+    ],
+    "cluj-napoca-ro": [
+      {
+        "metric": "english_official",
+        "value": 0,
+        "period": "CLDR 49",
+        "level": "country",
+        "source": "cldr",
+        "retrieved": "2026-12-16",
+        "note": "English is not an official language"
+      },
+      {
+        "metric": "english_share",
+        "value": 31,
+        "period": "CLDR 49",
+        "level": "country",
+        "source": "cldr",
+        "retrieved": "2026-12-16",
+        "note": "share of the population that speaks English, any level"
+      }
+    ],
+    "lausanne-ch": [
+      {
+        "metric": "english_official",
+        "value": 0,
+        "period": "CLDR 49",
+        "level": "country",
+        "source": "cldr",
+        "retrieved": "2026-12-16",
+        "note": "English is not an official language"
+      },
+      {
+        "metric": "english_share",
+        "value": 45,
+        "period": "CLDR 49",
+        "level": "country",
+        "source": "cldr",
+        "retrieved": "2026-12-16",
+        "note": "share of the population that speaks English, any level"
+      }
+    ],
+    "malmo-se": [
+      {
+        "metric": "english_official",
+        "value": 0,
+        "period": "CLDR 49",
+        "level": "country",
+        "source": "cldr",
+        "retrieved": "2026-12-16",
+        "note": "English is not an official language"
+      },
+      {
+        "metric": "english_share",
+        "value": 86,
+        "period": "CLDR 49",
+        "level": "country",
+        "source": "cldr",
+        "retrieved": "2026-12-16",
+        "note": "share of the population that speaks English, any level"
+      }
+    ],
+    "graz-at": [
+      {
+        "metric": "english_official",
+        "value": 0,
+        "period": "CLDR 49",
+        "level": "country",
+        "source": "cldr",
+        "retrieved": "2026-12-16",
+        "note": "English is not an official language"
+      },
+      {
+        "metric": "english_share",
+        "value": 73,
+        "period": "CLDR 49",
+        "level": "country",
+        "source": "cldr",
+        "retrieved": "2026-12-16",
+        "note": "share of the population that speaks English, any level"
+      }
+    ],
+    "brno-cz": [
+      {
+        "metric": "english_official",
+        "value": 0,
+        "period": "CLDR 49",
+        "level": "country",
+        "source": "cldr",
+        "retrieved": "2026-12-16",
+        "note": "English is not an official language"
+      },
+      {
+        "metric": "english_share",
+        "value": 27,
+        "period": "CLDR 49",
+        "level": "country",
+        "source": "cldr",
+        "retrieved": "2026-12-16",
+        "note": "share of the population that speaks English, any level"
+      }
+    ],
+    "lille-fr": [
+      {
+        "metric": "english_official",
+        "value": 0,
+        "period": "CLDR 49",
+        "level": "country",
+        "source": "cldr",
+        "retrieved": "2026-12-16",
+        "note": "English is not an official language"
+      },
+      {
+        "metric": "english_share",
+        "value": 39,
+        "period": "CLDR 49",
+        "level": "country",
+        "source": "cldr",
+        "retrieved": "2026-12-16",
+        "note": "share of the population that speaks English, any level"
+      }
+    ],
+    "bern-ch": [
+      {
+        "metric": "english_official",
+        "value": 0,
+        "period": "CLDR 49",
+        "level": "country",
+        "source": "cldr",
+        "retrieved": "2026-12-16",
+        "note": "English is not an official language"
+      },
+      {
+        "metric": "english_share",
+        "value": 45,
+        "period": "CLDR 49",
+        "level": "country",
+        "source": "cldr",
+        "retrieved": "2026-12-16",
+        "note": "share of the population that speaks English, any level"
+      }
+    ],
+    "bari-it": [
+      {
+        "metric": "english_official",
+        "value": 0,
+        "period": "CLDR 49",
+        "level": "country",
+        "source": "cldr",
+        "retrieved": "2026-12-16",
+        "note": "English is not an official language"
+      },
+      {
+        "metric": "english_share",
+        "value": 34,
+        "period": "CLDR 49",
+        "level": "country",
+        "source": "cldr",
+        "retrieved": "2026-12-16",
+        "note": "share of the population that speaks English, any level"
+      }
     ]
   }
 }

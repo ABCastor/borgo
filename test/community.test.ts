@@ -129,9 +129,9 @@ test("a figure with the wrong unit, metric or shape is refused", async () => {
   // A monthly figure takes 12 numbers.
   assert.match((await v({ ...p, target: { city: "london-gb", metric: "temp_high", source: "open-meteo-era5" }, proposed: "8 9 12", unit: "°C" })).problems.join(), /temp_high takes 12 numbers/);
   // A city with no committed figures is read live: the proposal stays an issue, with the reason.
-  const live = await v({ ...p, target: { city: "palermo-it", metric: "rent_1bed", source: "ons-pipr" }, unit: "EUR/month" });
+  const live = await v({ ...p, target: { city: "catania-it", metric: "rent_1bed", source: "ons-pipr" }, unit: "EUR/month" });
   assert.equal(live.route, "issue");
-  assert.match(live.warnings.join(), /palermo-it has no committed figures/);
+  assert.match(live.warnings.join(), /catania-it has no committed figures/);
 });
 
 test("a link-only source can never be cited, and is never fetched", async () => {

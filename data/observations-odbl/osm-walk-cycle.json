@@ -1245,6 +1245,492 @@
         "url": "https://overpass-api.de/api/interpreter",
         "note": "92 km of cycle paths and 0 km of roads with a separate cycle track, over 314 km² of land within 10 km of the centre"
       }
+    ],
+    "reykjavik-is": [
+      {
+        "metric": "walkable_share",
+        "value": 74,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "osm-walk-cycle",
+        "retrieved": "2026-12-16",
+        "url": "https://overpass-api.de/api/interpreter",
+        "note": "2,394 residential streets within 5 km of the centre; most often missing: a park (16% of streets), a pharmacy or doctor (13% of streets)"
+      },
+      {
+        "metric": "bike_network",
+        "value": 3.42,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "osm-walk-cycle",
+        "retrieved": "2026-12-16",
+        "url": "https://overpass-api.de/api/interpreter",
+        "note": "562 km of cycle paths and 1 km of roads with a separate cycle track, over 165 km² of land within 10 km of the centre"
+      }
+    ],
+    "riga-lv": [
+      {
+        "metric": "walkable_share",
+        "value": 84,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "osm-walk-cycle",
+        "retrieved": "2026-12-16",
+        "url": "https://overpass-api.de/api/interpreter",
+        "note": "3,018 residential streets within 5 km of the centre; most often missing: a park (11% of streets), a school (4% of streets)"
+      },
+      {
+        "metric": "bike_network",
+        "value": 0.6,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "osm-walk-cycle",
+        "retrieved": "2026-12-16",
+        "url": "https://overpass-api.de/api/interpreter",
+        "note": "187 km of cycle paths and 0 km of roads with a separate cycle track, over 314 km² of land within 10 km of the centre"
+      }
+    ],
+    "zagreb-hr": [
+      {
+        "metric": "walkable_share",
+        "value": 90,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "osm-walk-cycle",
+        "retrieved": "2026-12-16",
+        "url": "https://overpass-api.de/api/interpreter",
+        "note": "3,511 residential streets within 5 km of the centre; most often missing: a park (7% of streets), a pharmacy or doctor (7% of streets)"
+      },
+      {
+        "metric": "bike_network",
+        "value": 0.84,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "osm-walk-cycle",
+        "retrieved": "2026-12-16",
+        "url": "https://overpass-api.de/api/interpreter",
+        "note": "263 km of cycle paths and 2 km of roads with a separate cycle track, over 314 km² of land within 10 km of the centre"
+      }
+    ],
+    "vilnius-lt": [
+      {
+        "metric": "walkable_share",
+        "value": 84,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "osm-walk-cycle",
+        "retrieved": "2026-12-16",
+        "url": "https://overpass-api.de/api/interpreter",
+        "note": "1,648 residential streets within 5 km of the centre; most often missing: a park (11% of streets), a school (10% of streets)"
+      },
+      {
+        "metric": "bike_network",
+        "value": 0.71,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "osm-walk-cycle",
+        "retrieved": "2026-12-16",
+        "url": "https://overpass-api.de/api/interpreter",
+        "note": "209 km of cycle paths and 13 km of roads with a separate cycle track, over 314 km² of land within 10 km of the centre"
+      }
+    ],
+    "bratislava-sk": [
+      {
+        "metric": "walkable_share",
+        "value": 97,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "osm-walk-cycle",
+        "retrieved": "2026-12-16",
+        "url": "https://overpass-api.de/api/interpreter",
+        "note": "3,267 residential streets within 5 km of the centre; most often missing: a pharmacy or doctor (2% of streets), a school (2% of streets)"
+      },
+      {
+        "metric": "bike_network",
+        "value": 0.52,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "osm-walk-cycle",
+        "retrieved": "2026-12-16",
+        "url": "https://overpass-api.de/api/interpreter",
+        "note": "160 km of cycle paths and 2 km of roads with a separate cycle track, over 314 km² of land within 10 km of the centre"
+      }
+    ],
+    "ljubljana-si": [
+      {
+        "metric": "walkable_share",
+        "value": 85,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "osm-walk-cycle",
+        "retrieved": "2026-12-16",
+        "url": "https://overpass-api.de/api/interpreter",
+        "note": "2,397 residential streets within 5 km of the centre; most often missing: a pharmacy or doctor (12% of streets), a park (6% of streets)"
+      },
+      {
+        "metric": "bike_network",
+        "value": 0.86,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "osm-walk-cycle",
+        "retrieved": "2026-12-16",
+        "url": "https://overpass-api.de/api/interpreter",
+        "note": "264 km of cycle paths and 6 km of roads with a separate cycle track, over 314 km² of land within 10 km of the centre"
+      }
+    ],
+    "istanbul-tr": [
+      {
+        "metric": "walkable_share",
+        "value": 100,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "osm-walk-cycle",
+        "retrieved": "2026-12-16",
+        "url": "https://overpass-api.de/api/interpreter",
+        "note": "6,508 residential streets within 5 km of the centre; nothing missing"
+      },
+      {
+        "metric": "bike_network",
+        "value": 0.42,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "osm-walk-cycle",
+        "retrieved": "2026-12-16",
+        "url": "https://overpass-api.de/api/interpreter",
+        "note": "80 km of cycle paths and 3 km of roads with a separate cycle track, over 195 km² of land within 10 km of the centre"
+      }
+    ],
+    "minneapolis-us": [
+      {
+        "metric": "walkable_share",
+        "value": 75,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "osm-walk-cycle",
+        "retrieved": "2026-12-16",
+        "url": "https://overpass-api.de/api/interpreter",
+        "note": "2,182 residential streets within 5 km of the centre; most often missing: a pharmacy or doctor (21% of streets), a food shop (3% of streets)"
+      },
+      {
+        "metric": "bike_network",
+        "value": 1.8,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "osm-walk-cycle",
+        "retrieved": "2026-12-16",
+        "url": "https://overpass-api.de/api/interpreter",
+        "note": "560 km of cycle paths and 6 km of roads with a separate cycle track, over 314 km² of land within 10 km of the centre"
+      }
+    ],
+    "salt-lake-city-us": [
+      {
+        "metric": "walkable_share",
+        "value": 67,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "osm-walk-cycle",
+        "retrieved": "2026-12-16",
+        "url": "https://overpass-api.de/api/interpreter",
+        "note": "1,949 residential streets within 5 km of the centre; most often missing: a pharmacy or doctor (24% of streets), a school (13% of streets)"
+      },
+      {
+        "metric": "bike_network",
+        "value": 0.79,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "osm-walk-cycle",
+        "retrieved": "2026-12-16",
+        "url": "https://overpass-api.de/api/interpreter",
+        "note": "241 km of cycle paths and 9 km of roads with a separate cycle track, over 314 km² of land within 10 km of the centre"
+      }
+    ],
+    "raleigh-us": [
+      {
+        "metric": "bike_network",
+        "value": 0.52,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "osm-walk-cycle",
+        "retrieved": "2026-12-16",
+        "url": "https://overpass-api.de/api/interpreter",
+        "note": "158 km of cycle paths and 6 km of roads with a separate cycle track, over 314 km² of land within 10 km of the centre"
+      }
+    ],
+    "sofia-bg": [
+      {
+        "metric": "walkable_share",
+        "value": 99,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "osm-walk-cycle",
+        "retrieved": "2026-12-16",
+        "url": "https://overpass-api.de/api/interpreter",
+        "note": "7,432 residential streets within 5 km of the centre; most often missing: a pharmacy or doctor (1% of streets), a food shop (0% of streets)"
+      },
+      {
+        "metric": "bike_network",
+        "value": 0.2,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "osm-walk-cycle",
+        "retrieved": "2026-12-16",
+        "url": "https://overpass-api.de/api/interpreter",
+        "note": "61 km of cycle paths and 0 km of roads with a separate cycle track, over 314 km² of land within 10 km of the centre"
+      }
+    ],
+    "quebec-city-ca": [
+      {
+        "metric": "walkable_share",
+        "value": 90,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "osm-walk-cycle",
+        "retrieved": "2026-12-16",
+        "url": "https://overpass-api.de/api/interpreter",
+        "note": "2,312 residential streets within 5 km of the centre; most often missing: a school (7% of streets), a pharmacy or doctor (6% of streets)"
+      },
+      {
+        "metric": "bike_network",
+        "value": 0.96,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "osm-walk-cycle",
+        "retrieved": "2026-12-16",
+        "url": "https://overpass-api.de/api/interpreter",
+        "note": "231 km of cycle paths and 23 km of roads with a separate cycle track, over 263 km² of land within 10 km of the centre"
+      }
+    ],
+    "washington-us": [
+      {
+        "metric": "walkable_share",
+        "value": 95,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "osm-walk-cycle",
+        "retrieved": "2026-12-16",
+        "url": "https://overpass-api.de/api/interpreter",
+        "note": "2,162 residential streets within 5 km of the centre; most often missing: a pharmacy or doctor (4% of streets), a school (3% of streets)"
+      },
+      {
+        "metric": "bike_network",
+        "value": 1.16,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "osm-walk-cycle",
+        "retrieved": "2026-12-16",
+        "url": "https://overpass-api.de/api/interpreter",
+        "note": "333 km of cycle paths and 16 km of roads with a separate cycle track, over 301 km² of land within 10 km of the centre"
+      }
+    ],
+    "victoria-ca": [
+      {
+        "metric": "walkable_share",
+        "value": 86,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "osm-walk-cycle",
+        "retrieved": "2026-12-16",
+        "url": "https://overpass-api.de/api/interpreter",
+        "note": "2,663 residential streets within 5 km of the centre; most often missing: a pharmacy or doctor (12% of streets), a food shop (8% of streets)"
+      },
+      {
+        "metric": "bike_network",
+        "value": 1.23,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "osm-walk-cycle",
+        "retrieved": "2026-12-16",
+        "url": "https://overpass-api.de/api/interpreter",
+        "note": "137 km of cycle paths and 37 km of roads with a separate cycle track, over 142 km² of land within 10 km of the centre"
+      }
+    ],
+    "san-diego-us": [
+      {
+        "metric": "walkable_share",
+        "value": 45,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "osm-walk-cycle",
+        "retrieved": "2026-12-16",
+        "url": "https://overpass-api.de/api/interpreter",
+        "note": "1,542 residential streets within 5 km of the centre; most often missing: a pharmacy or doctor (49% of streets), a food shop (11% of streets)"
+      },
+      {
+        "metric": "bike_network",
+        "value": 0.67,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "osm-walk-cycle",
+        "retrieved": "2026-12-16",
+        "url": "https://overpass-api.de/api/interpreter",
+        "note": "110 km of cycle paths and 41 km of roads with a separate cycle track, over 226 km² of land within 10 km of the centre"
+      }
+    ],
+    "mexico-city-mx": [
+      {
+        "metric": "walkable_share",
+        "value": 98,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "osm-walk-cycle",
+        "retrieved": "2026-12-16",
+        "url": "https://overpass-api.de/api/interpreter",
+        "note": "5,136 residential streets within 5 km of the centre; most often missing: a stop (2% of streets), a food shop (0% of streets)"
+      },
+      {
+        "metric": "bike_network",
+        "value": 0.94,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "osm-walk-cycle",
+        "retrieved": "2026-12-16",
+        "url": "https://overpass-api.de/api/interpreter",
+        "note": "87 km of cycle paths and 210 km of roads with a separate cycle track, over 314 km² of land within 10 km of the centre"
+      }
+    ],
+    "san-jose-us": [
+      {
+        "metric": "walkable_share",
+        "value": 88,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "osm-walk-cycle",
+        "retrieved": "2026-12-16",
+        "url": "https://overpass-api.de/api/interpreter",
+        "note": "2,092 residential streets within 5 km of the centre; most often missing: a pharmacy or doctor (9% of streets), a food shop (2% of streets)"
+      },
+      {
+        "metric": "bike_network",
+        "value": 0.52,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "osm-walk-cycle",
+        "retrieved": "2026-12-16",
+        "url": "https://overpass-api.de/api/interpreter",
+        "note": "156 km of cycle paths and 9 km of roads with a separate cycle track, over 314 km² of land within 10 km of the centre"
+      }
+    ],
+    "nicosia-cy": [
+      {
+        "metric": "walkable_share",
+        "value": 94,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "osm-walk-cycle",
+        "retrieved": "2026-12-16",
+        "url": "https://overpass-api.de/api/interpreter",
+        "note": "5,996 residential streets within 5 km of the centre; most often missing: a school (4% of streets), a pharmacy or doctor (2% of streets)"
+      },
+      {
+        "metric": "bike_network",
+        "value": 0.33,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "osm-walk-cycle",
+        "retrieved": "2026-12-16",
+        "url": "https://overpass-api.de/api/interpreter",
+        "note": "102 km of cycle paths and 2 km of roads with a separate cycle track, over 314 km² of land within 10 km of the centre"
+      }
+    ],
+    "hong-kong-hk": [
+      {
+        "metric": "walkable_share",
+        "value": 92,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "osm-walk-cycle",
+        "retrieved": "2026-12-16",
+        "url": "https://overpass-api.de/api/interpreter",
+        "note": "1,139 residential streets within 5 km of the centre; most often missing: a pharmacy or doctor (7% of streets), a school (1% of streets)"
+      },
+      {
+        "metric": "bike_network",
+        "value": 0.19,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "osm-walk-cycle",
+        "retrieved": "2026-12-16",
+        "url": "https://overpass-api.de/api/interpreter",
+        "note": "32 km of cycle paths and 0 km of roads with a separate cycle track, over 167 km² of land within 10 km of the centre"
+      }
+    ],
+    "dallas-us": [
+      {
+        "metric": "walkable_share",
+        "value": 57,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "osm-walk-cycle",
+        "retrieved": "2026-12-16",
+        "url": "https://overpass-api.de/api/interpreter",
+        "note": "2,471 residential streets within 5 km of the centre; most often missing: a pharmacy or doctor (38% of streets), a food shop (7% of streets)"
+      },
+      {
+        "metric": "bike_network",
+        "value": 0.51,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "osm-walk-cycle",
+        "retrieved": "2026-12-16",
+        "url": "https://overpass-api.de/api/interpreter",
+        "note": "157 km of cycle paths and 3 km of roads with a separate cycle track, over 314 km² of land within 10 km of the centre"
+      }
+    ],
+    "luxembourg-lu": [
+      {
+        "metric": "walkable_share",
+        "value": 89,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "osm-walk-cycle",
+        "retrieved": "2026-12-16",
+        "url": "https://overpass-api.de/api/interpreter",
+        "note": "2,124 residential streets within 5 km of the centre; most often missing: a food shop (8% of streets), a pharmacy or doctor (6% of streets)"
+      },
+      {
+        "metric": "bike_network",
+        "value": 0.62,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "osm-walk-cycle",
+        "retrieved": "2026-12-16",
+        "url": "https://overpass-api.de/api/interpreter",
+        "note": "194 km of cycle paths and 2 km of roads with a separate cycle track, over 314 km² of land within 10 km of the centre"
+      }
+    ],
+    "bucharest-ro": [
+      {
+        "metric": "walkable_share",
+        "value": 100,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "osm-walk-cycle",
+        "retrieved": "2026-12-16",
+        "url": "https://overpass-api.de/api/interpreter",
+        "note": "5,625 residential streets within 5 km of the centre; most often missing: a school (0% of streets), a park (0% of streets)"
+      },
+      {
+        "metric": "bike_network",
+        "value": 0.22,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "osm-walk-cycle",
+        "retrieved": "2026-12-16",
+        "url": "https://overpass-api.de/api/interpreter",
+        "note": "56 km of cycle paths and 14 km of roads with a separate cycle track, over 314 km² of land within 10 km of the centre"
+      }
+    ],
+    "nashville-us": [
+      {
+        "metric": "bike_network",
+        "value": 0.27,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "osm-walk-cycle",
+        "retrieved": "2026-12-16",
+        "url": "https://overpass-api.de/api/interpreter",
+        "note": "61 km of cycle paths and 24 km of roads with a separate cycle track, over 314 km² of land within 10 km of the centre"
+      }
     ]
   }
 }

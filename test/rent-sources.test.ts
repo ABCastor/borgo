@@ -56,30 +56,39 @@ test("scot-prs: Edinburgh is the Lothian area's mean rent for the latest year, n
   assert.equal(scotRents(csv, "Nowhere"), null);
 });
 
-test("es-serpavi: the 2024 median rent per m² of flats, times 50 and 90 m², for the four Spanish seeds only", () => {
+test("es-serpavi: the 2024 median rent per m² of flats, times 50 and 90 m², for the Spanish seeds only", () => {
   const { rows } = fixture<{ rows: (string | number | null)[][] }>("es-serpavi");
   const rates = serpaviRates(rows, ["28079", "41091"]);
   assert.equal(rates["28079"]!.year, "2024", "the newest year's column, not 2023's");
   assert.equal(rates["28079"]!.leases, 300447);
   const file = serpaviObservations(rows, cities, DAY);
   registered("es-serpavi", file);
-  assert.deepEqual(Object.keys(file.observations).sort(), ["barcelona-es", "madrid-es", "malaga-es", "valencia-es"], "Seville is no seed city");
+  assert.deepEqual(Object.keys(file.observations).sort(), ["barcelona-es", "bilbao-es", "las-palmas-es", "madrid-es", "malaga-es", "palma-es", "seville-es", "valencia-es"], "Zaragoza is no seed city");
   assert.deepEqual(rents(file.observations["madrid-es"]), { rent_1bed: [698, "2024"], rent_3bed: [1257, "2024"] });
   assert.deepEqual(rents(file.observations["barcelona-es"]), { rent_1bed: [684, "2024"], rent_3bed: [1231, "2024"] });
   assert.deepEqual(rents(file.observations["valencia-es"]), { rent_1bed: [409, "2024"], rent_3bed: [736, "2024"] });
   assert.deepEqual(rents(file.observations["malaga-es"]), { rent_1bed: [478, "2024"], rent_3bed: [860, "2024"] });
+  assert.deepEqual(rents(file.observations["seville-es"]), { rent_1bed: [459, "2024"], rent_3bed: [826, "2024"] });
+  assert.deepEqual(rents(file.observations["bilbao-es"]), { rent_1bed: [576, "2024"], rent_3bed: [1036, "2024"] });
+  assert.deepEqual(rents(file.observations["palma-es"]), { rent_1bed: [492, "2024"], rent_3bed: [885, "2024"] });
+  assert.deepEqual(rents(file.observations["las-palmas-es"]), { rent_1bed: [405, "2024"], rent_3bed: [729, "2024"] });
   assert.match(file.observations["madrid-es"]![0]!.note!, /13\.97 €\/m² × 50 m²/);
 });
 
 test("de-zensus: the census-day net cold rent per m² of the 40-59 and 80-99 m² bands, said to be sitting rents", () => {
   const { csv } = fixture<{ csv: string }>("de-zensus");
   const rates = zensusRates(csv);
-  assert.deepEqual(Object.keys(rates).sort(), ["020000000000", "091620000000", "110000000000"]);
+  assert.deepEqual(Object.keys(rates).sort(), ["020000000000", "051110000000", "053150000000", "064120000000", "081110000000", "091620000000", "110000000000", "147130000000"]);
   const file = zensusObservations(csv, cities, DAY);
   registered("de-zensus", file);
   assert.deepEqual(rents(file.observations["berlin-de"]), { rent_1bed: [382, "2022"], rent_3bed: [677, "2022"] });
   assert.deepEqual(rents(file.observations["munich-de"]), { rent_1bed: [617, "2022"], rent_3bed: [1071, "2022"] });
   assert.deepEqual(rents(file.observations["hamburg-de"]), { rent_1bed: [453, "2022"], rent_3bed: [815, "2022"] });
+  assert.deepEqual(rents(file.observations["frankfurt-de"]), { rent_1bed: [506, "2022"], rent_3bed: [889, "2022"] });
+  assert.deepEqual(rents(file.observations["cologne-de"]), { rent_1bed: [464, "2022"], rent_3bed: [795, "2022"] });
+  assert.deepEqual(rents(file.observations["stuttgart-de"]), { rent_1bed: [518, "2022"], rent_3bed: [872, "2022"] });
+  assert.deepEqual(rents(file.observations["dusseldorf-de"]), { rent_1bed: [451, "2022"], rent_3bed: [805, "2022"] });
+  assert.deepEqual(rents(file.observations["leipzig-de"]), { rent_1bed: [317, "2022"], rent_3bed: [589, "2022"] });
   assert.match(file.observations["berlin-de"]![0]!.note!, /every rented flat of 40 - 59 m² on census day 15 May 2022/);
 });
 
@@ -97,9 +106,12 @@ test("ch-bfs-rent: a Swiss 2-room flat is a one-bedroom home and a 4-room flat a
   const { rows } = fixture<{ rows: (string | number | null)[][] }>("ch-bfs-rent");
   const file = bfsObservations(rows, cities, DAY);
   registered("ch-bfs-rent", file);
-  assert.deepEqual(Object.keys(file.observations).sort(), ["geneva-ch", "zurich-ch"]);
+  assert.deepEqual(Object.keys(file.observations).sort(), ["basel-ch", "bern-ch", "geneva-ch", "lausanne-ch", "zurich-ch"]);
   assert.deepEqual(rents(file.observations["zurich-ch"]), { rent_1bed: [1537, "2022-2024"], rent_3bed: [2085, "2022-2024"] });
   assert.deepEqual(rents(file.observations["geneva-ch"]), { rent_1bed: [1242, "2022-2024"], rent_3bed: [1773, "2022-2024"] });
+  assert.deepEqual(rents(file.observations["bern-ch"]), { rent_1bed: [1178, "2022-2024"], rent_3bed: [1750, "2022-2024"] }, "the table calls it Berne");
+  assert.deepEqual(rents(file.observations["basel-ch"]), { rent_1bed: [1157, "2022-2024"], rent_3bed: [1845, "2022-2024"] });
+  assert.deepEqual(rents(file.observations["lausanne-ch"]), { rent_1bed: [1177, "2022-2024"], rent_3bed: [1736, "2022-2024"] });
 });
 
 test("sg-ura-rentals: the contract-weighted median of project medians in the latest quarter, per sq ft to m²", () => {
@@ -156,9 +168,12 @@ test("it-omi-locazioni: new long-term open-market leases of 2025 in each Italian
   assert.equal(Math.round(r.L219!.perM2 * 100) / 100, 9.44);
   const file = omiObservations(csv, cities, DAY);
   registered("it-omi-locazioni", file, "omi");
-  assert.deepEqual(Object.keys(file.observations).sort(), ["bologna-it", "florence-it", "milan-it", "naples-it", "rome-it", "turin-it"], "Alessandria is no seed");
+  assert.deepEqual(Object.keys(file.observations).sort(), ["bari-it", "bologna-it", "florence-it", "genoa-it", "milan-it", "naples-it", "palermo-it", "rome-it", "turin-it"], "Alessandria is no seed");
   assert.deepEqual(rents(file.observations["milan-it"]), { rent_1bed: [859, "2025"], rent_3bed: [1545, "2025"] });
   assert.deepEqual(rents(file.observations["turin-it"]), { rent_1bed: [472, "2025"], rent_3bed: [850, "2025"] });
+  assert.deepEqual(rents(file.observations["genoa-it"]), { rent_1bed: [363, "2025"], rent_3bed: [653, "2025"] });
+  assert.deepEqual(rents(file.observations["palermo-it"]), { rent_1bed: [286, "2025"], rent_3bed: [514, "2025"] });
+  assert.deepEqual(rents(file.observations["bari-it"]), { rent_1bed: [396, "2025"], rent_3bed: [713, "2025"] });
   assert.match(file.observations["rome-it"]![0]!.note!, /new leases registered in 2025, long-term open-market contracts \(ORD_L.*€13\.51 per m² a month.*× 50 m²/);
   assert.equal(LICENCES["AdE-OMI"]!.part, "omi", "not CC BY: the terms forbid handing on the data");
 });

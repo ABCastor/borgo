@@ -6,11 +6,13 @@ import { after, before, test } from "node:test";
 import { prerender, PUBLIC_DOCS, type Manifest } from "../scripts/prerender.ts";
 import { SITE_ORIGIN } from "../scripts/site.ts";
 import type { Dataset } from "../src/core/types.ts";
-import { cityFacts, comparisonPairs } from "../src/site/facts.ts";
+import { cityFacts, comparisonPairs, pageData } from "../src/site/facts.ts";
 import { loadPublishedDataset } from "../src/registry/load.ts";
 
 const ROOT = join(import.meta.dirname, "..");
 const data = loadPublishedDataset(join(ROOT, "public/data/dataset.json")) as Dataset;
+// The site builds pages only for the cities that have one (City.page); the others are in the app and the MCP tools alone.
+const pages = pageData(data);
 const dist = mkdtempSync(join(tmpdir(), "wtl-prerender-"));
 let manifest: Manifest;
 
@@ -31,12 +33,12 @@ after(() => rmSync(dist, { recursive: true, force: true }));
 
 test("one page per city, per comparison pair, three hubs, the privacy, terms and film pages and the app", () => {
   const pairs = comparisonPairs(data);
-  assert.equal(manifest.pages.length, 1 + 3 + 3 + data.cities.length + pairs.length);
+  assert.equal(manifest.pages.length, 1 + 3 + 3 + pages.cities.length + pairs.length);
   assert.ok(manifest.pages.includes("/film/"), "the film page the site and the README link to");
   assert.ok(manifest.pages.includes("/privacy/"), "the privacy page app directories link to");
   assert.ok(manifest.pages.includes("/terms/"), "the terms page app directories link to");
   for (const p of manifest.pages) assert.ok(existsSync(join(dist, pageFile(p))), `missing ${p}`);
-  for (const c of data.cities) assert.ok(manifest.pages.includes(`/city/${c.id}/`));
+  for (const c of pages.cities) assert.ok(manifest.pages.includes(`/city/${c.id}/`));
   for (const p of manifest.pages) assert.ok(existsSync(join(dist, `${p.slice(1)}index.md`)), `missing markdown twin of ${p}`);
 });
 
@@ -148,12 +150,12 @@ test("llms.txt follows the format and its site links resolve", () => {
   }
   const full = read("llms-full.txt");
   assert.equal(full.split("\n").filter((l) => /^# /.test(l)).length, 1);
-  for (const c of data.cities) assert.ok(full.includes(`## Living in ${c.name}`), `${c.name} missing from llms-full.txt`);
+  for (const c of pages.cities) assert.ok(full.includes(`## Living in ${c.name}`), `${c.name} missing from llms-full.txt`);
 });
 
 test("API: cities, one file per city with provenance, sources all redistributable", () => {
   const cities = JSON.parse(read("api/cities.json"));
-  assert.equal(cities.count, data.cities.length);
+  assert.equal(cities.count, pages.cities.length);
   assert.equal(cities.dataset.licence, "CC-BY-4.0");
   const turin = JSON.parse(read("api/city/turin-it.json"));
   assert.equal(turin.name, data.cities.find((c) => c.id === "turin-it")!.name);
@@ -171,7 +173,7 @@ test("the app page keeps the app and gains metadata and links to every city", ()
   const app = read("index.html");
   assert.ok(app.includes('<div id="page"></div>'));
   assert.ok(app.includes('<link rel="canonical"'));
-  for (const c of data.cities) assert.ok(app.includes(`href="city/${c.id}/"`), `${c.id} not linked from the app page`);
+  for (const c of pages.cities) assert.ok(app.includes(`href="city/${c.id}/"`), `${c.id} not linked from the app page`);
   const types = jsonLd(app).flatMap(nodes).map((n) => n["@type"]);
   assert.ok(types.includes("WebSite") && types.includes("WebApplication"));
 });

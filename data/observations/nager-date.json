@@ -729,6 +729,1254 @@
         "fetcher": "nager-date@1",
         "note": "Public holidays on Monday to Friday in 2026, nationwide and in AU-VIC"
       }
+    ],
+    "reykjavik-is": [
+      {
+        "metric": "public_holidays",
+        "value": 13,
+        "period": "2026",
+        "level": "country",
+        "source": "nager-date",
+        "retrieved": "2026-12-16T22:09:33.581Z",
+        "url": "https://date.nager.at/api/v3/PublicHolidays/2026/IS",
+        "fetcher": "nager-date@1",
+        "note": "Public holidays on Monday to Friday in 2026, nationwide"
+      }
+    ],
+    "riga-lv": [
+      {
+        "metric": "public_holidays",
+        "value": 11,
+        "period": "2026",
+        "level": "country",
+        "source": "nager-date",
+        "retrieved": "2026-12-16T22:09:33.644Z",
+        "url": "https://date.nager.at/api/v3/PublicHolidays/2026/LV",
+        "fetcher": "nager-date@1",
+        "note": "Public holidays on Monday to Friday in 2026, nationwide"
+      }
+    ],
+    "vilnius-lt": [
+      {
+        "metric": "public_holidays",
+        "value": 10,
+        "period": "2026",
+        "level": "country",
+        "source": "nager-date",
+        "retrieved": "2026-12-16T22:09:33.678Z",
+        "url": "https://date.nager.at/api/v3/PublicHolidays/2026/LT",
+        "fetcher": "nager-date@1",
+        "note": "Public holidays on Monday to Friday in 2026, nationwide"
+      }
+    ],
+    "ljubljana-si": [
+      {
+        "metric": "public_holidays",
+        "value": 7,
+        "period": "2026",
+        "level": "country",
+        "source": "nager-date",
+        "retrieved": "2026-12-16T22:09:33.710Z",
+        "url": "https://date.nager.at/api/v3/PublicHolidays/2026/SI",
+        "fetcher": "nager-date@1",
+        "note": "Public holidays on Monday to Friday in 2026, nationwide"
+      }
+    ],
+    "zagreb-hr": [
+      {
+        "metric": "public_holidays",
+        "value": 9,
+        "period": "2026",
+        "level": "country",
+        "source": "nager-date",
+        "retrieved": "2026-12-16T22:09:33.755Z",
+        "url": "https://date.nager.at/api/v3/PublicHolidays/2026/HR",
+        "fetcher": "nager-date@1",
+        "note": "Public holidays on Monday to Friday in 2026, nationwide"
+      }
+    ],
+    "bratislava-sk": [
+      {
+        "metric": "public_holidays",
+        "value": 7,
+        "period": "2026",
+        "level": "country",
+        "source": "nager-date",
+        "retrieved": "2026-12-16T22:09:33.788Z",
+        "url": "https://date.nager.at/api/v3/PublicHolidays/2026/SK",
+        "fetcher": "nager-date@1",
+        "note": "Public holidays on Monday to Friday in 2026, nationwide"
+      }
+    ],
+    "bucharest-ro": [
+      {
+        "metric": "public_holidays",
+        "value": 11,
+        "period": "2026",
+        "level": "country",
+        "source": "nager-date",
+        "retrieved": "2026-12-16T22:09:33.818Z",
+        "url": "https://date.nager.at/api/v3/PublicHolidays/2026/RO",
+        "fetcher": "nager-date@1",
+        "note": "Public holidays on Monday to Friday in 2026, nationwide"
+      }
+    ],
+    "luxembourg-lu": [
+      {
+        "metric": "public_holidays",
+        "value": 7,
+        "period": "2026",
+        "level": "country",
+        "source": "nager-date",
+        "retrieved": "2026-12-16T22:09:33.890Z",
+        "url": "https://date.nager.at/api/v3/PublicHolidays/2026/LU",
+        "fetcher": "nager-date@1",
+        "note": "Public holidays on Monday to Friday in 2026, nationwide"
+      }
+    ],
+    "nicosia-cy": [
+      {
+        "metric": "public_holidays",
+        "value": 13,
+        "period": "2026",
+        "level": "country",
+        "source": "nager-date",
+        "retrieved": "2026-12-16T22:09:33.949Z",
+        "url": "https://date.nager.at/api/v3/PublicHolidays/2026/CY",
+        "fetcher": "nager-date@1",
+        "note": "Public holidays on Monday to Friday in 2026, nationwide"
+      }
+    ],
+    "istanbul-tr": [
+      {
+        "metric": "public_holidays",
+        "value": 10,
+        "period": "2026",
+        "level": "country",
+        "source": "nager-date",
+        "retrieved": "2026-12-16T22:09:34.003Z",
+        "url": "https://date.nager.at/api/v3/PublicHolidays/2026/TR",
+        "fetcher": "nager-date@1",
+        "note": "Public holidays on Monday to Friday in 2026, nationwide"
+      }
+    ],
+    "sofia-bg": [
+      {
+        "metric": "public_holidays",
+        "value": 12,
+        "period": "2026",
+        "level": "country",
+        "source": "nager-date",
+        "retrieved": "2026-12-16T22:09:34.067Z",
+        "url": "https://date.nager.at/api/v3/PublicHolidays/2026/BG",
+        "fetcher": "nager-date@1",
+        "note": "Public holidays on Monday to Friday in 2026, nationwide"
+      }
+    ],
+    "washington-us": [
+      {
+        "metric": "public_holidays",
+        "value": 10,
+        "period": "2026",
+        "level": "country",
+        "source": "nager-date",
+        "retrieved": "2026-12-16T22:09:34.098Z",
+        "url": "https://date.nager.at/api/v3/PublicHolidays/2026/US",
+        "fetcher": "nager-date@1",
+        "note": "Public holidays on Monday to Friday in 2026, nationwide and in US-DC"
+      }
+    ],
+    "philadelphia-us": [
+      {
+        "metric": "public_holidays",
+        "value": 11,
+        "period": "2026",
+        "level": "region",
+        "source": "nager-date",
+        "retrieved": "2026-12-16T22:09:34.127Z",
+        "url": "https://date.nager.at/api/v3/PublicHolidays/2026/US",
+        "fetcher": "nager-date@1",
+        "note": "Public holidays on Monday to Friday in 2026, nationwide and in US-PA"
+      }
+    ],
+    "atlanta-us": [
+      {
+        "metric": "public_holidays",
+        "value": 11,
+        "period": "2026",
+        "level": "region",
+        "source": "nager-date",
+        "retrieved": "2026-12-16T22:09:34.159Z",
+        "url": "https://date.nager.at/api/v3/PublicHolidays/2026/US",
+        "fetcher": "nager-date@1",
+        "note": "Public holidays on Monday to Friday in 2026, nationwide and in US-GA"
+      }
+    ],
+    "dallas-us": [
+      {
+        "metric": "public_holidays",
+        "value": 11,
+        "period": "2026",
+        "level": "region",
+        "source": "nager-date",
+        "retrieved": "2026-12-16T22:09:34.339Z",
+        "url": "https://date.nager.at/api/v3/PublicHolidays/2026/US",
+        "fetcher": "nager-date@1",
+        "note": "Public holidays on Monday to Friday in 2026, nationwide and in US-TX"
+      }
+    ],
+    "houston-us": [
+      {
+        "metric": "public_holidays",
+        "value": 11,
+        "period": "2026",
+        "level": "region",
+        "source": "nager-date",
+        "retrieved": "2026-12-16T22:09:34.339Z",
+        "url": "https://date.nager.at/api/v3/PublicHolidays/2026/US",
+        "fetcher": "nager-date@1",
+        "note": "Public holidays on Monday to Friday in 2026, nationwide and in US-TX"
+      }
+    ],
+    "san-diego-us": [
+      {
+        "metric": "public_holidays",
+        "value": 11,
+        "period": "2026",
+        "level": "region",
+        "source": "nager-date",
+        "retrieved": "2026-12-16T22:09:34.368Z",
+        "url": "https://date.nager.at/api/v3/PublicHolidays/2026/US",
+        "fetcher": "nager-date@1",
+        "note": "Public holidays on Monday to Friday in 2026, nationwide and in US-CA"
+      }
+    ],
+    "san-jose-us": [
+      {
+        "metric": "public_holidays",
+        "value": 11,
+        "period": "2026",
+        "level": "region",
+        "source": "nager-date",
+        "retrieved": "2026-12-16T22:09:34.368Z",
+        "url": "https://date.nager.at/api/v3/PublicHolidays/2026/US",
+        "fetcher": "nager-date@1",
+        "note": "Public holidays on Monday to Friday in 2026, nationwide and in US-CA"
+      }
+    ],
+    "portland-us": [
+      {
+        "metric": "public_holidays",
+        "value": 11,
+        "period": "2026",
+        "level": "region",
+        "source": "nager-date",
+        "retrieved": "2026-12-16T22:09:34.397Z",
+        "url": "https://date.nager.at/api/v3/PublicHolidays/2026/US",
+        "fetcher": "nager-date@1",
+        "note": "Public holidays on Monday to Friday in 2026, nationwide and in US-OR"
+      }
+    ],
+    "phoenix-us": [
+      {
+        "metric": "public_holidays",
+        "value": 11,
+        "period": "2026",
+        "level": "region",
+        "source": "nager-date",
+        "retrieved": "2026-12-16T22:09:34.427Z",
+        "url": "https://date.nager.at/api/v3/PublicHolidays/2026/US",
+        "fetcher": "nager-date@1",
+        "note": "Public holidays on Monday to Friday in 2026, nationwide and in US-AZ"
+      }
+    ],
+    "nashville-us": [
+      {
+        "metric": "public_holidays",
+        "value": 12,
+        "period": "2026",
+        "level": "region",
+        "source": "nager-date",
+        "retrieved": "2026-12-16T22:09:34.456Z",
+        "url": "https://date.nager.at/api/v3/PublicHolidays/2026/US",
+        "fetcher": "nager-date@1",
+        "note": "Public holidays on Monday to Friday in 2026, nationwide and in US-TN"
+      }
+    ],
+    "minneapolis-us": [
+      {
+        "metric": "public_holidays",
+        "value": 11,
+        "period": "2026",
+        "level": "region",
+        "source": "nager-date",
+        "retrieved": "2026-12-16T22:09:34.485Z",
+        "url": "https://date.nager.at/api/v3/PublicHolidays/2026/US",
+        "fetcher": "nager-date@1",
+        "note": "Public holidays on Monday to Friday in 2026, nationwide and in US-MN"
+      }
+    ],
+    "salt-lake-city-us": [
+      {
+        "metric": "public_holidays",
+        "value": 11,
+        "period": "2026",
+        "level": "region",
+        "source": "nager-date",
+        "retrieved": "2026-12-16T22:09:34.517Z",
+        "url": "https://date.nager.at/api/v3/PublicHolidays/2026/US",
+        "fetcher": "nager-date@1",
+        "note": "Public holidays on Monday to Friday in 2026, nationwide and in US-UT"
+      }
+    ],
+    "raleigh-us": [
+      {
+        "metric": "public_holidays",
+        "value": 12,
+        "period": "2026",
+        "level": "region",
+        "source": "nager-date",
+        "retrieved": "2026-12-16T22:09:34.549Z",
+        "url": "https://date.nager.at/api/v3/PublicHolidays/2026/US",
+        "fetcher": "nager-date@1",
+        "note": "Public holidays on Monday to Friday in 2026, nationwide and in US-NC"
+      }
+    ],
+    "honolulu-us": [
+      {
+        "metric": "public_holidays",
+        "value": 12,
+        "period": "2026",
+        "level": "region",
+        "source": "nager-date",
+        "retrieved": "2026-12-16T22:09:34.580Z",
+        "url": "https://date.nager.at/api/v3/PublicHolidays/2026/US",
+        "fetcher": "nager-date@1",
+        "note": "Public holidays on Monday to Friday in 2026, nationwide and in US-HI"
+      }
+    ],
+    "ottawa-ca": [
+      {
+        "metric": "public_holidays",
+        "value": 10,
+        "period": "2026",
+        "level": "region",
+        "source": "nager-date",
+        "retrieved": "2026-12-16T22:09:34.613Z",
+        "url": "https://date.nager.at/api/v3/PublicHolidays/2026/CA",
+        "fetcher": "nager-date@1",
+        "note": "Public holidays on Monday to Friday in 2026, nationwide and in CA-ON"
+      }
+    ],
+    "calgary-ca": [
+      {
+        "metric": "public_holidays",
+        "value": 12,
+        "period": "2026",
+        "level": "region",
+        "source": "nager-date",
+        "retrieved": "2026-12-16T22:09:34.642Z",
+        "url": "https://date.nager.at/api/v3/PublicHolidays/2026/CA",
+        "fetcher": "nager-date@1",
+        "note": "Public holidays on Monday to Friday in 2026, nationwide and in CA-AB"
+      }
+    ],
+    "edmonton-ca": [
+      {
+        "metric": "public_holidays",
+        "value": 12,
+        "period": "2026",
+        "level": "region",
+        "source": "nager-date",
+        "retrieved": "2026-12-16T22:09:34.642Z",
+        "url": "https://date.nager.at/api/v3/PublicHolidays/2026/CA",
+        "fetcher": "nager-date@1",
+        "note": "Public holidays on Monday to Friday in 2026, nationwide and in CA-AB"
+      }
+    ],
+    "quebec-city-ca": [
+      {
+        "metric": "public_holidays",
+        "value": 9,
+        "period": "2026",
+        "level": "region",
+        "source": "nager-date",
+        "retrieved": "2026-12-16T22:09:34.671Z",
+        "url": "https://date.nager.at/api/v3/PublicHolidays/2026/CA",
+        "fetcher": "nager-date@1",
+        "note": "Public holidays on Monday to Friday in 2026, nationwide and in CA-QC"
+      }
+    ],
+    "victoria-ca": [
+      {
+        "metric": "public_holidays",
+        "value": 11,
+        "period": "2026",
+        "level": "region",
+        "source": "nager-date",
+        "retrieved": "2026-12-16T22:09:34.704Z",
+        "url": "https://date.nager.at/api/v3/PublicHolidays/2026/CA",
+        "fetcher": "nager-date@1",
+        "note": "Public holidays on Monday to Friday in 2026, nationwide and in CA-BC"
+      }
+    ],
+    "mexico-city-mx": [
+      {
+        "metric": "public_holidays",
+        "value": 7,
+        "period": "2026",
+        "level": "country",
+        "source": "nager-date",
+        "retrieved": "2026-12-16T22:09:34.745Z",
+        "url": "https://date.nager.at/api/v3/PublicHolidays/2026/MX",
+        "fetcher": "nager-date@1",
+        "note": "Public holidays on Monday to Friday in 2026, nationwide"
+      }
+    ],
+    "monterrey-mx": [
+      {
+        "metric": "public_holidays",
+        "value": 7,
+        "period": "2026",
+        "level": "country",
+        "source": "nager-date",
+        "retrieved": "2026-12-16T22:09:34.745Z",
+        "url": "https://date.nager.at/api/v3/PublicHolidays/2026/MX",
+        "fetcher": "nager-date@1",
+        "note": "Public holidays on Monday to Friday in 2026, nationwide"
+      }
+    ],
+    "merida-mx": [
+      {
+        "metric": "public_holidays",
+        "value": 7,
+        "period": "2026",
+        "level": "country",
+        "source": "nager-date",
+        "retrieved": "2026-12-16T22:09:34.745Z",
+        "url": "https://date.nager.at/api/v3/PublicHolidays/2026/MX",
+        "fetcher": "nager-date@1",
+        "note": "Public holidays on Monday to Friday in 2026, nationwide"
+      }
+    ],
+    "seoul-kr": [
+      {
+        "metric": "public_holidays",
+        "value": 16,
+        "period": "2026",
+        "level": "country",
+        "source": "nager-date",
+        "retrieved": "2026-12-16T22:09:34.777Z",
+        "url": "https://date.nager.at/api/v3/PublicHolidays/2026/KR",
+        "fetcher": "nager-date@1",
+        "note": "Public holidays on Monday to Friday in 2026, nationwide"
+      }
+    ],
+    "hong-kong-hk": [
+      {
+        "metric": "public_holidays",
+        "value": 14,
+        "period": "2026",
+        "level": "country",
+        "source": "nager-date",
+        "retrieved": "2026-12-16T22:09:34.831Z",
+        "url": "https://date.nager.at/api/v3/PublicHolidays/2026/HK",
+        "fetcher": "nager-date@1",
+        "note": "Public holidays on Monday to Friday in 2026, nationwide"
+      }
+    ],
+    "jakarta-id": [
+      {
+        "metric": "public_holidays",
+        "value": 7,
+        "period": "2026",
+        "level": "country",
+        "source": "nager-date",
+        "retrieved": "2026-12-16T22:09:34.991Z",
+        "url": "https://date.nager.at/api/v3/PublicHolidays/2026/ID",
+        "fetcher": "nager-date@1",
+        "note": "Public holidays on Monday to Friday in 2026, nationwide"
+      }
+    ],
+    "denpasar-id": [
+      {
+        "metric": "public_holidays",
+        "value": 7,
+        "period": "2026",
+        "level": "country",
+        "source": "nager-date",
+        "retrieved": "2026-12-16T22:09:34.991Z",
+        "url": "https://date.nager.at/api/v3/PublicHolidays/2026/ID",
+        "fetcher": "nager-date@1",
+        "note": "Public holidays on Monday to Friday in 2026, nationwide"
+      }
+    ],
+    "osaka-jp": [
+      {
+        "metric": "public_holidays",
+        "value": 16,
+        "period": "2026",
+        "level": "country",
+        "source": "nager-date",
+        "retrieved": "2026-12-16T22:09:35.084Z",
+        "url": "https://date.nager.at/api/v3/PublicHolidays/2026/JP",
+        "fetcher": "nager-date@1",
+        "note": "Public holidays on Monday to Friday in 2026, nationwide"
+      }
+    ],
+    "kyoto-jp": [
+      {
+        "metric": "public_holidays",
+        "value": 16,
+        "period": "2026",
+        "level": "country",
+        "source": "nager-date",
+        "retrieved": "2026-12-16T22:09:35.084Z",
+        "url": "https://date.nager.at/api/v3/PublicHolidays/2026/JP",
+        "fetcher": "nager-date@1",
+        "note": "Public holidays on Monday to Friday in 2026, nationwide"
+      }
+    ],
+    "fukuoka-jp": [
+      {
+        "metric": "public_holidays",
+        "value": 16,
+        "period": "2026",
+        "level": "country",
+        "source": "nager-date",
+        "retrieved": "2026-12-16T22:09:35.084Z",
+        "url": "https://date.nager.at/api/v3/PublicHolidays/2026/JP",
+        "fetcher": "nager-date@1",
+        "note": "Public holidays on Monday to Friday in 2026, nationwide"
+      }
+    ],
+    "shanghai-cn": [
+      {
+        "metric": "public_holidays",
+        "value": 6,
+        "period": "2026",
+        "level": "country",
+        "source": "nager-date",
+        "retrieved": "2026-12-16T22:09:35.123Z",
+        "url": "https://date.nager.at/api/v3/PublicHolidays/2026/CN",
+        "fetcher": "nager-date@1",
+        "note": "Public holidays on Monday to Friday in 2026, nationwide"
+      }
+    ],
+    "beijing-cn": [
+      {
+        "metric": "public_holidays",
+        "value": 6,
+        "period": "2026",
+        "level": "country",
+        "source": "nager-date",
+        "retrieved": "2026-12-16T22:09:35.123Z",
+        "url": "https://date.nager.at/api/v3/PublicHolidays/2026/CN",
+        "fetcher": "nager-date@1",
+        "note": "Public holidays on Monday to Friday in 2026, nationwide"
+      }
+    ],
+    "shenzhen-cn": [
+      {
+        "metric": "public_holidays",
+        "value": 6,
+        "period": "2026",
+        "level": "country",
+        "source": "nager-date",
+        "retrieved": "2026-12-16T22:09:35.123Z",
+        "url": "https://date.nager.at/api/v3/PublicHolidays/2026/CN",
+        "fetcher": "nager-date@1",
+        "note": "Public holidays on Monday to Friday in 2026, nationwide"
+      }
+    ],
+    "auckland-nz": [
+      {
+        "metric": "public_holidays",
+        "value": 11,
+        "period": "2026",
+        "level": "country",
+        "source": "nager-date",
+        "retrieved": "2026-12-16T22:09:35.178Z",
+        "url": "https://date.nager.at/api/v3/PublicHolidays/2026/NZ",
+        "fetcher": "nager-date@1",
+        "note": "Public holidays on Monday to Friday in 2026, nationwide"
+      }
+    ],
+    "wellington-nz": [
+      {
+        "metric": "public_holidays",
+        "value": 11,
+        "period": "2026",
+        "level": "country",
+        "source": "nager-date",
+        "retrieved": "2026-12-16T22:09:35.178Z",
+        "url": "https://date.nager.at/api/v3/PublicHolidays/2026/NZ",
+        "fetcher": "nager-date@1",
+        "note": "Public holidays on Monday to Friday in 2026, nationwide"
+      }
+    ],
+    "brisbane-au": [
+      {
+        "metric": "public_holidays",
+        "value": 8,
+        "period": "2026",
+        "level": "region",
+        "source": "nager-date",
+        "retrieved": "2026-12-16T22:09:35.231Z",
+        "url": "https://date.nager.at/api/v3/PublicHolidays/2026/AU",
+        "fetcher": "nager-date@1",
+        "note": "Public holidays on Monday to Friday in 2026, nationwide and in AU-QLD"
+      }
+    ],
+    "perth-au": [
+      {
+        "metric": "public_holidays",
+        "value": 10,
+        "period": "2026",
+        "level": "region",
+        "source": "nager-date",
+        "retrieved": "2026-12-16T22:09:35.264Z",
+        "url": "https://date.nager.at/api/v3/PublicHolidays/2026/AU",
+        "fetcher": "nager-date@1",
+        "note": "Public holidays on Monday to Friday in 2026, nationwide and in AU-WA"
+      }
+    ],
+    "adelaide-au": [
+      {
+        "metric": "public_holidays",
+        "value": 9,
+        "period": "2026",
+        "level": "region",
+        "source": "nager-date",
+        "retrieved": "2026-12-16T22:09:35.293Z",
+        "url": "https://date.nager.at/api/v3/PublicHolidays/2026/AU",
+        "fetcher": "nager-date@1",
+        "note": "Public holidays on Monday to Friday in 2026, nationwide and in AU-SA"
+      }
+    ],
+    "canberra-au": [
+      {
+        "metric": "public_holidays",
+        "value": 11,
+        "period": "2026",
+        "level": "region",
+        "source": "nager-date",
+        "retrieved": "2026-12-16T22:09:35.323Z",
+        "url": "https://date.nager.at/api/v3/PublicHolidays/2026/AU",
+        "fetcher": "nager-date@1",
+        "note": "Public holidays on Monday to Friday in 2026, nationwide and in AU-ACT"
+      }
+    ],
+    "cape-town-za": [
+      {
+        "metric": "public_holidays",
+        "value": 11,
+        "period": "2026",
+        "level": "country",
+        "source": "nager-date",
+        "retrieved": "2026-12-16T22:09:35.573Z",
+        "url": "https://date.nager.at/api/v3/PublicHolidays/2026/ZA",
+        "fetcher": "nager-date@1",
+        "note": "Public holidays on Monday to Friday in 2026, nationwide"
+      }
+    ],
+    "johannesburg-za": [
+      {
+        "metric": "public_holidays",
+        "value": 11,
+        "period": "2026",
+        "level": "country",
+        "source": "nager-date",
+        "retrieved": "2026-12-16T22:09:35.573Z",
+        "url": "https://date.nager.at/api/v3/PublicHolidays/2026/ZA",
+        "fetcher": "nager-date@1",
+        "note": "Public holidays on Monday to Friday in 2026, nationwide"
+      }
+    ],
+    "sao-paulo-br": [
+      {
+        "metric": "public_holidays",
+        "value": 10,
+        "period": "2026",
+        "level": "country",
+        "source": "nager-date",
+        "retrieved": "2026-12-16T22:09:35.605Z",
+        "url": "https://date.nager.at/api/v3/PublicHolidays/2026/BR",
+        "fetcher": "nager-date@1",
+        "note": "Public holidays on Monday to Friday in 2026, nationwide"
+      }
+    ],
+    "florianopolis-br": [
+      {
+        "metric": "public_holidays",
+        "value": 10,
+        "period": "2026",
+        "level": "country",
+        "source": "nager-date",
+        "retrieved": "2026-12-16T22:09:35.605Z",
+        "url": "https://date.nager.at/api/v3/PublicHolidays/2026/BR",
+        "fetcher": "nager-date@1",
+        "note": "Public holidays on Monday to Friday in 2026, nationwide"
+      }
+    ],
+    "quito-ec": [
+      {
+        "metric": "public_holidays",
+        "value": 10,
+        "period": "2026",
+        "level": "country",
+        "source": "nager-date",
+        "retrieved": "2026-12-16T22:09:35.711Z",
+        "url": "https://date.nager.at/api/v3/PublicHolidays/2026/EC",
+        "fetcher": "nager-date@1",
+        "note": "Public holidays on Monday to Friday in 2026, nationwide"
+      }
+    ],
+    "glasgow-gb": [
+      {
+        "metric": "public_holidays",
+        "value": 10,
+        "period": "2026",
+        "level": "region",
+        "source": "nager-date",
+        "retrieved": "2026-12-16T22:09:35.743Z",
+        "url": "https://date.nager.at/api/v3/PublicHolidays/2026/GB",
+        "fetcher": "nager-date@1",
+        "note": "Public holidays on Monday to Friday in 2026, nationwide and in GB-SCT"
+      }
+    ],
+    "birmingham-gb": [
+      {
+        "metric": "public_holidays",
+        "value": 8,
+        "period": "2026",
+        "level": "region",
+        "source": "nager-date",
+        "retrieved": "2026-12-16T22:09:35.773Z",
+        "url": "https://date.nager.at/api/v3/PublicHolidays/2026/GB",
+        "fetcher": "nager-date@1",
+        "note": "Public holidays on Monday to Friday in 2026, nationwide and in GB-ENG"
+      }
+    ],
+    "leeds-gb": [
+      {
+        "metric": "public_holidays",
+        "value": 8,
+        "period": "2026",
+        "level": "region",
+        "source": "nager-date",
+        "retrieved": "2026-12-16T22:09:35.773Z",
+        "url": "https://date.nager.at/api/v3/PublicHolidays/2026/GB",
+        "fetcher": "nager-date@1",
+        "note": "Public holidays on Monday to Friday in 2026, nationwide and in GB-ENG"
+      }
+    ],
+    "belfast-gb": [
+      {
+        "metric": "public_holidays",
+        "value": 10,
+        "period": "2026",
+        "level": "region",
+        "source": "nager-date",
+        "retrieved": "2026-12-16T22:09:35.803Z",
+        "url": "https://date.nager.at/api/v3/PublicHolidays/2026/GB",
+        "fetcher": "nager-date@1",
+        "note": "Public holidays on Monday to Friday in 2026, nationwide and in GB-NIR"
+      }
+    ],
+    "cardiff-gb": [
+      {
+        "metric": "public_holidays",
+        "value": 8,
+        "period": "2026",
+        "level": "region",
+        "source": "nager-date",
+        "retrieved": "2026-12-16T22:09:35.833Z",
+        "url": "https://date.nager.at/api/v3/PublicHolidays/2026/GB",
+        "fetcher": "nager-date@1",
+        "note": "Public holidays on Monday to Friday in 2026, nationwide and in GB-WLS"
+      }
+    ],
+    "marseille-fr": [
+      {
+        "metric": "public_holidays",
+        "value": 9,
+        "period": "2026",
+        "level": "country",
+        "source": "nager-date",
+        "retrieved": "2026-12-16T22:09:35.866Z",
+        "url": "https://date.nager.at/api/v3/PublicHolidays/2026/FR",
+        "fetcher": "nager-date@1",
+        "note": "Public holidays on Monday to Friday in 2026, nationwide"
+      }
+    ],
+    "toulouse-fr": [
+      {
+        "metric": "public_holidays",
+        "value": 9,
+        "period": "2026",
+        "level": "country",
+        "source": "nager-date",
+        "retrieved": "2026-12-16T22:09:35.866Z",
+        "url": "https://date.nager.at/api/v3/PublicHolidays/2026/FR",
+        "fetcher": "nager-date@1",
+        "note": "Public holidays on Monday to Friday in 2026, nationwide"
+      }
+    ],
+    "nice-fr": [
+      {
+        "metric": "public_holidays",
+        "value": 9,
+        "period": "2026",
+        "level": "country",
+        "source": "nager-date",
+        "retrieved": "2026-12-16T22:09:35.866Z",
+        "url": "https://date.nager.at/api/v3/PublicHolidays/2026/FR",
+        "fetcher": "nager-date@1",
+        "note": "Public holidays on Monday to Friday in 2026, nationwide"
+      }
+    ],
+    "bordeaux-fr": [
+      {
+        "metric": "public_holidays",
+        "value": 9,
+        "period": "2026",
+        "level": "country",
+        "source": "nager-date",
+        "retrieved": "2026-12-16T22:09:35.866Z",
+        "url": "https://date.nager.at/api/v3/PublicHolidays/2026/FR",
+        "fetcher": "nager-date@1",
+        "note": "Public holidays on Monday to Friday in 2026, nationwide"
+      }
+    ],
+    "frankfurt-de": [
+      {
+        "metric": "public_holidays",
+        "value": 8,
+        "period": "2026",
+        "level": "region",
+        "source": "nager-date",
+        "retrieved": "2026-12-16T22:09:35.900Z",
+        "url": "https://date.nager.at/api/v3/PublicHolidays/2026/DE",
+        "fetcher": "nager-date@1",
+        "note": "Public holidays on Monday to Friday in 2026, nationwide and in DE-HE"
+      }
+    ],
+    "cologne-de": [
+      {
+        "metric": "public_holidays",
+        "value": 8,
+        "period": "2026",
+        "level": "region",
+        "source": "nager-date",
+        "retrieved": "2026-12-16T22:09:35.931Z",
+        "url": "https://date.nager.at/api/v3/PublicHolidays/2026/DE",
+        "fetcher": "nager-date@1",
+        "note": "Public holidays on Monday to Friday in 2026, nationwide and in DE-NW"
+      }
+    ],
+    "stuttgart-de": [
+      {
+        "metric": "public_holidays",
+        "value": 9,
+        "period": "2026",
+        "level": "region",
+        "source": "nager-date",
+        "retrieved": "2026-12-16T22:09:35.961Z",
+        "url": "https://date.nager.at/api/v3/PublicHolidays/2026/DE",
+        "fetcher": "nager-date@1",
+        "note": "Public holidays on Monday to Friday in 2026, nationwide and in DE-BW"
+      }
+    ],
+    "dusseldorf-de": [
+      {
+        "metric": "public_holidays",
+        "value": 8,
+        "period": "2026",
+        "level": "region",
+        "source": "nager-date",
+        "retrieved": "2026-12-16T22:09:35.931Z",
+        "url": "https://date.nager.at/api/v3/PublicHolidays/2026/DE",
+        "fetcher": "nager-date@1",
+        "note": "Public holidays on Monday to Friday in 2026, nationwide and in DE-NW"
+      }
+    ],
+    "leipzig-de": [
+      {
+        "metric": "public_holidays",
+        "value": 8,
+        "period": "2026",
+        "level": "region",
+        "source": "nager-date",
+        "retrieved": "2026-12-16T22:09:35.990Z",
+        "url": "https://date.nager.at/api/v3/PublicHolidays/2026/DE",
+        "fetcher": "nager-date@1",
+        "note": "Public holidays on Monday to Friday in 2026, nationwide and in DE-SN"
+      }
+    ],
+    "utrecht-nl": [
+      {
+        "metric": "public_holidays",
+        "value": 6,
+        "period": "2026",
+        "level": "country",
+        "source": "nager-date",
+        "retrieved": "2026-12-16T22:09:36.060Z",
+        "url": "https://date.nager.at/api/v3/PublicHolidays/2026/NL",
+        "fetcher": "nager-date@1",
+        "note": "Public holidays on Monday to Friday in 2026, nationwide"
+      }
+    ],
+    "the-hague-nl": [
+      {
+        "metric": "public_holidays",
+        "value": 6,
+        "period": "2026",
+        "level": "country",
+        "source": "nager-date",
+        "retrieved": "2026-12-16T22:09:36.060Z",
+        "url": "https://date.nager.at/api/v3/PublicHolidays/2026/NL",
+        "fetcher": "nager-date@1",
+        "note": "Public holidays on Monday to Friday in 2026, nationwide"
+      }
+    ],
+    "antwerp-be": [
+      {
+        "metric": "public_holidays",
+        "value": 8,
+        "period": "2026",
+        "level": "country",
+        "source": "nager-date",
+        "retrieved": "2026-12-16T22:09:36.123Z",
+        "url": "https://date.nager.at/api/v3/PublicHolidays/2026/BE",
+        "fetcher": "nager-date@1",
+        "note": "Public holidays on Monday to Friday in 2026, nationwide and in BE-VLG"
+      }
+    ],
+    "basel-ch": [
+      {
+        "metric": "public_holidays",
+        "value": 7,
+        "period": "2026",
+        "level": "region",
+        "source": "nager-date",
+        "retrieved": "2026-12-16T22:09:36.157Z",
+        "url": "https://date.nager.at/api/v3/PublicHolidays/2026/CH",
+        "fetcher": "nager-date@1",
+        "note": "Public holidays on Monday to Friday in 2026, nationwide and in CH-BS"
+      }
+    ],
+    "gothenburg-se": [
+      {
+        "metric": "public_holidays",
+        "value": 10,
+        "period": "2026",
+        "level": "country",
+        "source": "nager-date",
+        "retrieved": "2026-12-16T22:09:36.216Z",
+        "url": "https://date.nager.at/api/v3/PublicHolidays/2026/SE",
+        "fetcher": "nager-date@1",
+        "note": "Public holidays on Monday to Friday in 2026, nationwide"
+      }
+    ],
+    "aarhus-dk": [
+      {
+        "metric": "public_holidays",
+        "value": 7,
+        "period": "2026",
+        "level": "country",
+        "source": "nager-date",
+        "retrieved": "2026-12-16T22:09:36.248Z",
+        "url": "https://date.nager.at/api/v3/PublicHolidays/2026/DK",
+        "fetcher": "nager-date@1",
+        "note": "Public holidays on Monday to Friday in 2026, nationwide"
+      }
+    ],
+    "bergen-no": [
+      {
+        "metric": "public_holidays",
+        "value": 8,
+        "period": "2026",
+        "level": "country",
+        "source": "nager-date",
+        "retrieved": "2026-12-16T22:09:36.320Z",
+        "url": "https://date.nager.at/api/v3/PublicHolidays/2026/NO",
+        "fetcher": "nager-date@1",
+        "note": "Public holidays on Monday to Friday in 2026, nationwide"
+      }
+    ],
+    "genoa-it": [
+      {
+        "metric": "public_holidays",
+        "value": 7,
+        "period": "2026",
+        "level": "country",
+        "source": "nager-date",
+        "retrieved": "2026-12-16T22:09:36.355Z",
+        "url": "https://date.nager.at/api/v3/PublicHolidays/2026/IT",
+        "fetcher": "nager-date@1",
+        "note": "Public holidays on Monday to Friday in 2026, nationwide and in IT-42"
+      }
+    ],
+    "palermo-it": [
+      {
+        "metric": "public_holidays",
+        "value": 7,
+        "period": "2026",
+        "level": "country",
+        "source": "nager-date",
+        "retrieved": "2026-12-16T22:09:36.388Z",
+        "url": "https://date.nager.at/api/v3/PublicHolidays/2026/IT",
+        "fetcher": "nager-date@1",
+        "note": "Public holidays on Monday to Friday in 2026, nationwide and in IT-82"
+      }
+    ],
+    "seville-es": [
+      {
+        "metric": "public_holidays",
+        "value": 10,
+        "period": "2026",
+        "level": "region",
+        "source": "nager-date",
+        "retrieved": "2026-12-16T22:09:36.419Z",
+        "url": "https://date.nager.at/api/v3/PublicHolidays/2026/ES",
+        "fetcher": "nager-date@1",
+        "note": "Public holidays on Monday to Friday in 2026, nationwide and in ES-AN"
+      }
+    ],
+    "bilbao-es": [
+      {
+        "metric": "public_holidays",
+        "value": 10,
+        "period": "2026",
+        "level": "region",
+        "source": "nager-date",
+        "retrieved": "2026-12-16T22:09:36.450Z",
+        "url": "https://date.nager.at/api/v3/PublicHolidays/2026/ES",
+        "fetcher": "nager-date@1",
+        "note": "Public holidays on Monday to Friday in 2026, nationwide and in ES-PV"
+      }
+    ],
+    "palma-es": [
+      {
+        "metric": "public_holidays",
+        "value": 10,
+        "period": "2026",
+        "level": "region",
+        "source": "nager-date",
+        "retrieved": "2026-12-16T22:09:36.480Z",
+        "url": "https://date.nager.at/api/v3/PublicHolidays/2026/ES",
+        "fetcher": "nager-date@1",
+        "note": "Public holidays on Monday to Friday in 2026, nationwide and in ES-IB"
+      }
+    ],
+    "las-palmas-es": [
+      {
+        "metric": "public_holidays",
+        "value": 9,
+        "period": "2026",
+        "level": "region",
+        "source": "nager-date",
+        "retrieved": "2026-12-16T22:09:36.512Z",
+        "url": "https://date.nager.at/api/v3/PublicHolidays/2026/ES",
+        "fetcher": "nager-date@1",
+        "note": "Public holidays on Monday to Friday in 2026, nationwide and in ES-CN"
+      }
+    ],
+    "wroclaw-pl": [
+      {
+        "metric": "public_holidays",
+        "value": 8,
+        "period": "2026",
+        "level": "country",
+        "source": "nager-date",
+        "retrieved": "2026-12-16T22:09:36.547Z",
+        "url": "https://date.nager.at/api/v3/PublicHolidays/2026/PL",
+        "fetcher": "nager-date@1",
+        "note": "Public holidays on Monday to Friday in 2026, nationwide"
+      }
+    ],
+    "gdansk-pl": [
+      {
+        "metric": "public_holidays",
+        "value": 8,
+        "period": "2026",
+        "level": "country",
+        "source": "nager-date",
+        "retrieved": "2026-12-16T22:09:36.547Z",
+        "url": "https://date.nager.at/api/v3/PublicHolidays/2026/PL",
+        "fetcher": "nager-date@1",
+        "note": "Public holidays on Monday to Friday in 2026, nationwide"
+      }
+    ],
+    "thessaloniki-gr": [
+      {
+        "metric": "public_holidays",
+        "value": 10,
+        "period": "2026",
+        "level": "country",
+        "source": "nager-date",
+        "retrieved": "2026-12-16T22:09:36.611Z",
+        "url": "https://date.nager.at/api/v3/PublicHolidays/2026/GR",
+        "fetcher": "nager-date@1",
+        "note": "Public holidays on Monday to Friday in 2026, nationwide"
+      }
+    ],
+    "split-hr": [
+      {
+        "metric": "public_holidays",
+        "value": 9,
+        "period": "2026",
+        "level": "country",
+        "source": "nager-date",
+        "retrieved": "2026-12-16T22:09:33.755Z",
+        "url": "https://date.nager.at/api/v3/PublicHolidays/2026/HR",
+        "fetcher": "nager-date@1",
+        "note": "Public holidays on Monday to Friday in 2026, nationwide"
+      }
+    ],
+    "funchal-pt": [
+      {
+        "metric": "public_holidays",
+        "value": 9,
+        "period": "2026",
+        "level": "country",
+        "source": "nager-date",
+        "retrieved": "2026-12-16T22:09:36.668Z",
+        "url": "https://date.nager.at/api/v3/PublicHolidays/2026/PT",
+        "fetcher": "nager-date@1",
+        "note": "Public holidays on Monday to Friday in 2026, nationwide"
+      }
+    ],
+    "faro-pt": [
+      {
+        "metric": "public_holidays",
+        "value": 9,
+        "period": "2026",
+        "level": "country",
+        "source": "nager-date",
+        "retrieved": "2026-12-16T22:09:36.668Z",
+        "url": "https://date.nager.at/api/v3/PublicHolidays/2026/PT",
+        "fetcher": "nager-date@1",
+        "note": "Public holidays on Monday to Friday in 2026, nationwide"
+      }
+    ],
+    "limassol-cy": [
+      {
+        "metric": "public_holidays",
+        "value": 13,
+        "period": "2026",
+        "level": "country",
+        "source": "nager-date",
+        "retrieved": "2026-12-16T22:09:33.949Z",
+        "url": "https://date.nager.at/api/v3/PublicHolidays/2026/CY",
+        "fetcher": "nager-date@1",
+        "note": "Public holidays on Monday to Friday in 2026, nationwide"
+      }
+    ],
+    "cluj-napoca-ro": [
+      {
+        "metric": "public_holidays",
+        "value": 11,
+        "period": "2026",
+        "level": "country",
+        "source": "nager-date",
+        "retrieved": "2026-12-16T22:09:33.818Z",
+        "url": "https://date.nager.at/api/v3/PublicHolidays/2026/RO",
+        "fetcher": "nager-date@1",
+        "note": "Public holidays on Monday to Friday in 2026, nationwide"
+      }
+    ],
+    "lausanne-ch": [
+      {
+        "metric": "public_holidays",
+        "value": 8,
+        "period": "2026",
+        "level": "region",
+        "source": "nager-date",
+        "retrieved": "2026-12-16T22:09:36.698Z",
+        "url": "https://date.nager.at/api/v3/PublicHolidays/2026/CH",
+        "fetcher": "nager-date@1",
+        "note": "Public holidays on Monday to Friday in 2026, nationwide and in CH-VD"
+      }
+    ],
+    "malmo-se": [
+      {
+        "metric": "public_holidays",
+        "value": 10,
+        "period": "2026",
+        "level": "country",
+        "source": "nager-date",
+        "retrieved": "2026-12-16T22:09:36.216Z",
+        "url": "https://date.nager.at/api/v3/PublicHolidays/2026/SE",
+        "fetcher": "nager-date@1",
+        "note": "Public holidays on Monday to Friday in 2026, nationwide"
+      }
+    ],
+    "graz-at": [
+      {
+        "metric": "public_holidays",
+        "value": 10,
+        "period": "2026",
+        "level": "country",
+        "source": "nager-date",
+        "retrieved": "2026-12-16T22:09:36.754Z",
+        "url": "https://date.nager.at/api/v3/PublicHolidays/2026/AT",
+        "fetcher": "nager-date@1",
+        "note": "Public holidays on Monday to Friday in 2026, nationwide"
+      }
+    ],
+    "brno-cz": [
+      {
+        "metric": "public_holidays",
+        "value": 11,
+        "period": "2026",
+        "level": "country",
+        "source": "nager-date",
+        "retrieved": "2026-12-16T22:09:36.783Z",
+        "url": "https://date.nager.at/api/v3/PublicHolidays/2026/CZ",
+        "fetcher": "nager-date@1",
+        "note": "Public holidays on Monday to Friday in 2026, nationwide"
+      }
+    ],
+    "lille-fr": [
+      {
+        "metric": "public_holidays",
+        "value": 9,
+        "period": "2026",
+        "level": "country",
+        "source": "nager-date",
+        "retrieved": "2026-12-16T22:09:35.866Z",
+        "url": "https://date.nager.at/api/v3/PublicHolidays/2026/FR",
+        "fetcher": "nager-date@1",
+        "note": "Public holidays on Monday to Friday in 2026, nationwide"
+      }
+    ],
+    "bern-ch": [
+      {
+        "metric": "public_holidays",
+        "value": 7,
+        "period": "2026",
+        "level": "region",
+        "source": "nager-date",
+        "retrieved": "2026-12-16T22:09:36.812Z",
+        "url": "https://date.nager.at/api/v3/PublicHolidays/2026/CH",
+        "fetcher": "nager-date@1",
+        "note": "Public holidays on Monday to Friday in 2026, nationwide and in CH-BE"
+      }
+    ],
+    "bari-it": [
+      {
+        "metric": "public_holidays",
+        "value": 7,
+        "period": "2026",
+        "level": "country",
+        "source": "nager-date",
+        "retrieved": "2026-12-16T22:09:36.842Z",
+        "url": "https://date.nager.at/api/v3/PublicHolidays/2026/IT",
+        "fetcher": "nager-date@1",
+        "note": "Public holidays on Monday to Friday in 2026, nationwide and in IT-75"
+      }
     ]
   }
 }

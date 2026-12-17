@@ -14,6 +14,12 @@ const PLACES: Record<string, string> = {
   "san-francisco-us": "1600000US0667000", "los-angeles-us": "1600000US0644000", "new-york-us": "1600000US3651000",
   "boston-us": "1600000US2507000", "seattle-us": "1600000US5363000", "austin-us": "1600000US4805000",
   "miami-us": "1600000US1245000", "chicago-us": "1600000US1714000", "denver-us": "1600000US0820000",
+  // Added with the second set of US cities; each place's estimated population matches its GeoNames record (Urban Honolulu is the CDP).
+  "washington-us": "1600000US1150000", "philadelphia-us": "1600000US4260000", "atlanta-us": "1600000US1304000",
+  "dallas-us": "1600000US4819000", "houston-us": "1600000US4835000", "san-diego-us": "1600000US0666000",
+  "san-jose-us": "1600000US0668000", "portland-us": "1600000US4159000", "phoenix-us": "1600000US0455000",
+  "nashville-us": "1600000US4752006", "minneapolis-us": "1600000US2743000", "salt-lake-city-us": "1600000US4967000",
+  "raleigh-us": "1600000US3755000", "honolulu-us": "1600000US1571550",
 };
 
 const url = (year: number, table: string) =>

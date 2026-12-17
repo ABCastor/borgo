@@ -26,7 +26,7 @@ Non-goals: a hosted API, a crawler keeping the world up to date, reading proprie
  "San Francisco, US" ─► src/places/resolve.ts ─► src/fetch/* ─► the person's cache ─► engine (unchanged) ─► UI / CLI / MCP
                         GeoNames + Wikidata       one fetcher     provenance on          snapshot ∪ cache
                                                   per source      every figure
- data/observations/ (committed snapshot: open-licensed figures for the 57 seed cities, built by the same fetchers)
+ data/observations/ (committed snapshot: open-licensed figures for the seed cities, built by the same fetchers; 57 have pages, the rest of the published set carry `"page": false`)
 ```
 
 ### 3.1 Registry: `registry/<id>.json`
@@ -182,7 +182,7 @@ Three separate questions:
 
 | Question | Answer |
 |---|---|
-| Do public pages show numbers? | Yes, for the 57 seed cities, from sources whose terms allow it, each with source, date and the attribution its terms require. Without numbers the city pages answer nothing a search engine or an AI assistant can quote. |
+| Do public pages show numbers? | Yes, for the 57 seed cities with pages, from sources whose terms allow it, each with source, date and the attribution its terms require. Without numbers the city pages answer nothing a search engine or an AI assistant can quote. |
 | Keep a dated, validated release of those numbers? | Yes: deterministic builds, survives an upstream outage, reviewable diffs. |
 | Store it in Git? | Yes (`data/observations/`, under 1 MB): the simplest way to keep the release reviewable and reproducible. Fetching at build time and keeping the built artefact works too, at the cost of about an hour of Open-Meteo quota per build. |
 
@@ -273,5 +273,6 @@ Not promised: that a provider is up or right, that a resolved name is the place 
 ## 10. Limits and terms
 
 - **Numbeo and WeatherSpark are links for people only.** Numbeo's terms: "Automated data collection methods (such as scraping or crawling) are strictly prohibited unless you have obtained prior written permission." WeatherSpark's robots.txt blocks GPTBot, ClaudeBot and other AI agents from the whole site. An agent may only record a figure the person gives it; anything more needs the publishers' written permission.
-- **Public pages show numbers** for the 57 seed cities, from a small open-licensed snapshot only (section 5).
+- **Public pages show numbers** for the 57 seed cities with pages, from a small open-licensed snapshot only (section 5).
+- **`"page": false` cities** are published (in the dataset, the app, the MCP server, suggestions and rankings) but get no static page, no comparison pages and no sitemap entry: `pageData()` in `src/site/facts.ts` filters them before the prerender and `comparisonPairs`. Comparison pages grow with the square of a country's cities (57 cities give 220 pairs, 162 would give about 900), and Search Console had not indexed most of the first 366; removing the flag for a city means revisiting that cap in `test/search-intent.test.ts`.
 - **Open-Meteo's free API is for non-commercial use.** This project is non-commercial; a commercial use would need its paid API or another source for the snapshot.

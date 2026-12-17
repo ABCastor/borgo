@@ -9,7 +9,12 @@ import type { City } from "../../src/core/types.ts";
 
 const BASE = "https://statistics.measurementlab.net";
 const YEAR = 2023;
-const CONTINENT: Record<string, string> = { US: "NA", CA: "NA", SG: "AS", JP: "AS", AE: "AS", AU: "OC", NZ: "OC" };
+// M-Lab files countries under MaxMind's continent codes; every country not listed here is in Europe.
+const CONTINENT: Record<string, string> = {
+  US: "NA", CA: "NA", MX: "NA", PA: "NA", BR: "SA", EC: "SA",
+  SG: "AS", JP: "AS", AE: "AS", KR: "AS", HK: "AS", TH: "AS", MY: "AS", ID: "AS", PH: "AS", IN: "AS", CN: "AS", IL: "AS", QA: "AS", SA: "AS", TR: "AS",
+  AU: "OC", NZ: "OC", ZA: "AF",
+};
 
 interface Day { date: string; download_MED: number; dl_samples_day: number }
 

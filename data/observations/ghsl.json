@@ -673,6 +673,1254 @@
         "value": 9.7,
         "note": "Melbourne urban centre (4,010,658 people, 2025): nearest edge 9.7 km to the south-west; half the directions over land end within 21.3 km"
       }
+    ],
+    "riga-lv": [
+      {
+        "metric": "city_edge_km",
+        "period": "2025",
+        "level": "city",
+        "source": "ghsl-ucdb",
+        "retrieved": "2026-12-16",
+        "url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/GHSL/GHS_UCDB_GLOBE_R2024A/GHS_UCDB_THEME_GLOBE_R2024A/GHS_UCDB_THEME_GENERAL_CHARACTERISTICS_GLOBE_R2024A/V1-2/GHS_UCDB_THEME_GENERAL_CHARACTERISTICS_GLOBE_R2024A_V1_2.zip",
+        "value": 3.1,
+        "note": "Riga urban centre (516,897 people, 2025): nearest edge 3.1 km to the south-east; half the directions over land end within 6.2 km"
+      }
+    ],
+    "reykjavik-is": [
+      {
+        "metric": "city_edge_km",
+        "period": "2025",
+        "level": "city",
+        "source": "ghsl-ucdb",
+        "retrieved": "2026-12-16",
+        "url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/GHSL/GHS_UCDB_GLOBE_R2024A/GHS_UCDB_THEME_GLOBE_R2024A/GHS_UCDB_THEME_GENERAL_CHARACTERISTICS_GLOBE_R2024A/V1-2/GHS_UCDB_THEME_GENERAL_CHARACTERISTICS_GLOBE_R2024A_V1_2.zip",
+        "value": 3.7,
+        "note": "Reykjavik urban centre (206,895 people, 2025): nearest edge 3.7 km to the south-west; half the directions over land end within 5.9 km"
+      }
+    ],
+    "vilnius-lt": [
+      {
+        "metric": "city_edge_km",
+        "period": "2025",
+        "level": "city",
+        "source": "ghsl-ucdb",
+        "retrieved": "2026-12-16",
+        "url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/GHSL/GHS_UCDB_GLOBE_R2024A/GHS_UCDB_THEME_GLOBE_R2024A/GHS_UCDB_THEME_GENERAL_CHARACTERISTICS_GLOBE_R2024A/V1-2/GHS_UCDB_THEME_GENERAL_CHARACTERISTICS_GLOBE_R2024A_V1_2.zip",
+        "value": 2.7,
+        "note": "Vilnius urban centre (339,420 people, 2025): nearest edge 2.7 km to the east; half the directions over land end within 4.9 km"
+      }
+    ],
+    "ljubljana-si": [
+      {
+        "metric": "city_edge_km",
+        "period": "2025",
+        "level": "city",
+        "source": "ghsl-ucdb",
+        "retrieved": "2026-12-16",
+        "url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/GHSL/GHS_UCDB_GLOBE_R2024A/GHS_UCDB_THEME_GLOBE_R2024A/GHS_UCDB_THEME_GENERAL_CHARACTERISTICS_GLOBE_R2024A/V1-2/GHS_UCDB_THEME_GENERAL_CHARACTERISTICS_GLOBE_R2024A_V1_2.zip",
+        "value": 2.9,
+        "note": "Ljubljana urban centre (252,736 people, 2025): nearest edge 2.9 km to the south-west; half the directions over land end within 4.2 km"
+      }
+    ],
+    "zagreb-hr": [
+      {
+        "metric": "city_edge_km",
+        "period": "2025",
+        "level": "city",
+        "source": "ghsl-ucdb",
+        "retrieved": "2026-12-16",
+        "url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/GHSL/GHS_UCDB_GLOBE_R2024A/GHS_UCDB_THEME_GLOBE_R2024A/GHS_UCDB_THEME_GENERAL_CHARACTERISTICS_GLOBE_R2024A/V1-2/GHS_UCDB_THEME_GENERAL_CHARACTERISTICS_GLOBE_R2024A_V1_2.zip",
+        "value": 2.7,
+        "note": "Zagreb urban centre (643,962 people, 2025): nearest edge 2.7 km to the north; half the directions over land end within 6.7 km"
+      }
+    ],
+    "bratislava-sk": [
+      {
+        "metric": "city_edge_km",
+        "period": "2025",
+        "level": "city",
+        "source": "ghsl-ucdb",
+        "retrieved": "2026-12-16",
+        "url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/GHSL/GHS_UCDB_GLOBE_R2024A/GHS_UCDB_THEME_GLOBE_R2024A/GHS_UCDB_THEME_GENERAL_CHARACTERISTICS_GLOBE_R2024A/V1-2/GHS_UCDB_THEME_GENERAL_CHARACTERISTICS_GLOBE_R2024A_V1_2.zip",
+        "value": 1.8,
+        "note": "Bratislava urban centre (310,204 people, 2025): nearest edge 1.8 km to the south-west; half the directions over land end within 3.9 km"
+      }
+    ],
+    "bucharest-ro": [
+      {
+        "metric": "city_edge_km",
+        "period": "2025",
+        "level": "city",
+        "source": "ghsl-ucdb",
+        "retrieved": "2026-12-16",
+        "url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/GHSL/GHS_UCDB_GLOBE_R2024A/GHS_UCDB_THEME_GLOBE_R2024A/GHS_UCDB_THEME_GENERAL_CHARACTERISTICS_GLOBE_R2024A/V1-2/GHS_UCDB_THEME_GENERAL_CHARACTERISTICS_GLOBE_R2024A_V1_2.zip",
+        "value": 5.7,
+        "note": "Bucharest urban centre (1,971,350 people, 2025): nearest edge 5.7 km to the north; half the directions over land end within 9 km"
+      }
+    ],
+    "luxembourg-lu": [
+      {
+        "metric": "city_edge_km",
+        "period": "2025",
+        "level": "city",
+        "source": "ghsl-ucdb",
+        "retrieved": "2026-12-16",
+        "url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/GHSL/GHS_UCDB_GLOBE_R2024A/GHS_UCDB_THEME_GLOBE_R2024A/GHS_UCDB_THEME_GENERAL_CHARACTERISTICS_GLOBE_R2024A/V1-2/GHS_UCDB_THEME_GENERAL_CHARACTERISTICS_GLOBE_R2024A_V1_2.zip",
+        "value": 2,
+        "note": "Luxembourg urban centre (161,303 people, 2025): nearest edge 2 km to the south-east; half the directions over land end within 3.1 km"
+      }
+    ],
+    "nicosia-cy": [
+      {
+        "metric": "city_edge_km",
+        "period": "2025",
+        "level": "city",
+        "source": "ghsl-ucdb",
+        "retrieved": "2026-12-16",
+        "url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/GHSL/GHS_UCDB_GLOBE_R2024A/GHS_UCDB_THEME_GLOBE_R2024A/GHS_UCDB_THEME_GENERAL_CHARACTERISTICS_GLOBE_R2024A/V1-2/GHS_UCDB_THEME_GENERAL_CHARACTERISTICS_GLOBE_R2024A_V1_2.zip",
+        "value": 0.1,
+        "note": "Nicosia urban centre (108,410 people, 2025): nearest edge 0.1 km to the east; half the directions over land end within 2.3 km"
+      }
+    ],
+    "istanbul-tr": [
+      {
+        "metric": "city_edge_km",
+        "period": "2025",
+        "level": "city",
+        "source": "ghsl-ucdb",
+        "retrieved": "2026-12-16",
+        "url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/GHSL/GHS_UCDB_GLOBE_R2024A/GHS_UCDB_THEME_GLOBE_R2024A/GHS_UCDB_THEME_GENERAL_CHARACTERISTICS_GLOBE_R2024A/V1-2/GHS_UCDB_THEME_GENERAL_CHARACTERISTICS_GLOBE_R2024A_V1_2.zip",
+        "value": 9.5,
+        "note": "Istanbul urban centre (14,210,222 people, 2025): nearest edge 9.5 km to the north; half the directions over land end within 14.8 km"
+      }
+    ],
+    "sofia-bg": [
+      {
+        "metric": "city_edge_km",
+        "period": "2025",
+        "level": "city",
+        "source": "ghsl-ucdb",
+        "retrieved": "2026-12-16",
+        "url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/GHSL/GHS_UCDB_GLOBE_R2024A/GHS_UCDB_THEME_GLOBE_R2024A/GHS_UCDB_THEME_GENERAL_CHARACTERISTICS_GLOBE_R2024A/V1-2/GHS_UCDB_THEME_GENERAL_CHARACTERISTICS_GLOBE_R2024A_V1_2.zip",
+        "value": 4.2,
+        "note": "Sofia urban centre (1,068,057 people, 2025): nearest edge 4.2 km to the north-east; half the directions over land end within 8 km"
+      }
+    ],
+    "washington-us": [
+      {
+        "metric": "city_edge_km",
+        "period": "2025",
+        "level": "city",
+        "source": "ghsl-ucdb",
+        "retrieved": "2026-12-16",
+        "url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/GHSL/GHS_UCDB_GLOBE_R2024A/GHS_UCDB_THEME_GLOBE_R2024A/GHS_UCDB_THEME_GENERAL_CHARACTERISTICS_GLOBE_R2024A/V1-2/GHS_UCDB_THEME_GENERAL_CHARACTERISTICS_GLOBE_R2024A_V1_2.zip",
+        "value": 8.1,
+        "note": "Washington urban centre (3,471,725 people, 2025): nearest edge 8.1 km to the north-west; half the directions over land end within 16.4 km"
+      }
+    ],
+    "philadelphia-us": [
+      {
+        "metric": "city_edge_km",
+        "period": "2025",
+        "level": "city",
+        "source": "ghsl-ucdb",
+        "retrieved": "2026-12-16",
+        "url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/GHSL/GHS_UCDB_GLOBE_R2024A/GHS_UCDB_THEME_GLOBE_R2024A/GHS_UCDB_THEME_GENERAL_CHARACTERISTICS_GLOBE_R2024A/V1-2/GHS_UCDB_THEME_GENERAL_CHARACTERISTICS_GLOBE_R2024A_V1_2.zip",
+        "value": 7.3,
+        "note": "Philadelphia urban centre (2,286,396 people, 2025): nearest edge 7.3 km to the south-west; half the directions over land end within 14.7 km"
+      }
+    ],
+    "atlanta-us": [
+      {
+        "metric": "city_edge_km",
+        "period": "2025",
+        "level": "city",
+        "source": "ghsl-ucdb",
+        "retrieved": "2026-12-16",
+        "url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/GHSL/GHS_UCDB_GLOBE_R2024A/GHS_UCDB_THEME_GLOBE_R2024A/GHS_UCDB_THEME_GENERAL_CHARACTERISTICS_GLOBE_R2024A/V1-2/GHS_UCDB_THEME_GENERAL_CHARACTERISTICS_GLOBE_R2024A_V1_2.zip",
+        "value": 4.4,
+        "note": "Atlanta urban centre (602,708 people, 2025): nearest edge 4.4 km to the south-east; half the directions over land end within 6.8 km"
+      }
+    ],
+    "dallas-us": [
+      {
+        "metric": "city_edge_km",
+        "period": "2025",
+        "level": "city",
+        "source": "ghsl-ucdb",
+        "retrieved": "2026-12-16",
+        "url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/GHSL/GHS_UCDB_GLOBE_R2024A/GHS_UCDB_THEME_GLOBE_R2024A/GHS_UCDB_THEME_GENERAL_CHARACTERISTICS_GLOBE_R2024A/V1-2/GHS_UCDB_THEME_GENERAL_CHARACTERISTICS_GLOBE_R2024A_V1_2.zip",
+        "value": 2.9,
+        "note": "Dallas urban centre (2,577,308 people, 2025): nearest edge 2.9 km to the south; half the directions over land end within 10.9 km"
+      }
+    ],
+    "houston-us": [
+      {
+        "metric": "city_edge_km",
+        "period": "2025",
+        "level": "city",
+        "source": "ghsl-ucdb",
+        "retrieved": "2026-12-16",
+        "url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/GHSL/GHS_UCDB_GLOBE_R2024A/GHS_UCDB_THEME_GLOBE_R2024A/GHS_UCDB_THEME_GENERAL_CHARACTERISTICS_GLOBE_R2024A/V1-2/GHS_UCDB_THEME_GENERAL_CHARACTERISTICS_GLOBE_R2024A_V1_2.zip",
+        "value": 7.2,
+        "note": "Houston urban centre (4,301,461 people, 2025): nearest edge 7.2 km to the north-east; half the directions over land end within 21.6 km"
+      }
+    ],
+    "san-diego-us": [
+      {
+        "metric": "city_edge_km",
+        "period": "2025",
+        "level": "city",
+        "source": "ghsl-ucdb",
+        "retrieved": "2026-12-16",
+        "url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/GHSL/GHS_UCDB_GLOBE_R2024A/GHS_UCDB_THEME_GLOBE_R2024A/GHS_UCDB_THEME_GENERAL_CHARACTERISTICS_GLOBE_R2024A/V1-2/GHS_UCDB_THEME_GENERAL_CHARACTERISTICS_GLOBE_R2024A_V1_2.zip",
+        "value": 13.4,
+        "note": "San Diego urban centre (1,977,279 people, 2025): nearest edge 13.4 km to the north; half the directions over land end within 18.7 km"
+      }
+    ],
+    "san-jose-us": [
+      {
+        "metric": "city_edge_km",
+        "period": "2025",
+        "level": "city",
+        "source": "ghsl-ucdb",
+        "retrieved": "2026-12-16",
+        "url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/GHSL/GHS_UCDB_GLOBE_R2024A/GHS_UCDB_THEME_GLOBE_R2024A/GHS_UCDB_THEME_GENERAL_CHARACTERISTICS_GLOBE_R2024A/V1-2/GHS_UCDB_THEME_GENERAL_CHARACTERISTICS_GLOBE_R2024A_V1_2.zip",
+        "value": 8.4,
+        "note": "San Francisco urban centre (4,718,349 people, 2025): nearest edge 8.4 km to the north-east; half the directions over land end within 12.9 km"
+      }
+    ],
+    "portland-us": [
+      {
+        "metric": "city_edge_km",
+        "period": "2025",
+        "level": "city",
+        "source": "ghsl-ucdb",
+        "retrieved": "2026-12-16",
+        "url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/GHSL/GHS_UCDB_GLOBE_R2024A/GHS_UCDB_THEME_GLOBE_R2024A/GHS_UCDB_THEME_GENERAL_CHARACTERISTICS_GLOBE_R2024A/V1-2/GHS_UCDB_THEME_GENERAL_CHARACTERISTICS_GLOBE_R2024A_V1_2.zip",
+        "value": 2.2,
+        "note": "Portland urban centre (1,839,776 people, 2025): nearest edge 2.2 km to the west; half the directions over land end within 12.3 km"
+      }
+    ],
+    "phoenix-us": [
+      {
+        "metric": "city_edge_km",
+        "period": "2025",
+        "level": "city",
+        "source": "ghsl-ucdb",
+        "retrieved": "2026-12-16",
+        "url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/GHSL/GHS_UCDB_GLOBE_R2024A/GHS_UCDB_THEME_GLOBE_R2024A/GHS_UCDB_THEME_GENERAL_CHARACTERISTICS_GLOBE_R2024A/V1-2/GHS_UCDB_THEME_GENERAL_CHARACTERISTICS_GLOBE_R2024A_V1_2.zip",
+        "value": 2.6,
+        "note": "Phoenix urban centre (2,608,874 people, 2025): nearest edge 2.6 km to the south; half the directions over land end within 17.5 km"
+      }
+    ],
+    "nashville-us": [
+      {
+        "metric": "city_edge_km",
+        "period": "2025",
+        "level": "city",
+        "source": "ghsl-ucdb",
+        "retrieved": "2026-12-16",
+        "url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/GHSL/GHS_UCDB_GLOBE_R2024A/GHS_UCDB_THEME_GLOBE_R2024A/GHS_UCDB_THEME_GENERAL_CHARACTERISTICS_GLOBE_R2024A/V1-2/GHS_UCDB_THEME_GENERAL_CHARACTERISTICS_GLOBE_R2024A_V1_2.zip",
+        "value": 2.4,
+        "note": "Nashville urban centre (280,464 people, 2025): nearest edge 2.4 km to the north; half the directions over land end within 5.2 km"
+      }
+    ],
+    "minneapolis-us": [
+      {
+        "metric": "city_edge_km",
+        "period": "2025",
+        "level": "city",
+        "source": "ghsl-ucdb",
+        "retrieved": "2026-12-16",
+        "url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/GHSL/GHS_UCDB_GLOBE_R2024A/GHS_UCDB_THEME_GLOBE_R2024A/GHS_UCDB_THEME_GENERAL_CHARACTERISTICS_GLOBE_R2024A/V1-2/GHS_UCDB_THEME_GENERAL_CHARACTERISTICS_GLOBE_R2024A_V1_2.zip",
+        "value": 4,
+        "note": "Minneapolis [Saint Paul] urban centre (1,217,972 people, 2025): nearest edge 4 km to the west; half the directions over land end within 14.3 km"
+      }
+    ],
+    "salt-lake-city-us": [
+      {
+        "metric": "city_edge_km",
+        "period": "2025",
+        "level": "city",
+        "source": "ghsl-ucdb",
+        "retrieved": "2026-12-16",
+        "url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/GHSL/GHS_UCDB_GLOBE_R2024A/GHS_UCDB_THEME_GLOBE_R2024A/GHS_UCDB_THEME_GENERAL_CHARACTERISTICS_GLOBE_R2024A/V1-2/GHS_UCDB_THEME_GENERAL_CHARACTERISTICS_GLOBE_R2024A_V1_2.zip",
+        "value": 2.7,
+        "note": "Salt Lake City urban centre (1,108,953 people, 2025): nearest edge 2.7 km to the north; half the directions over land end within 5.6 km"
+      }
+    ],
+    "raleigh-us": [
+      {
+        "metric": "city_edge_km",
+        "period": "2025",
+        "level": "city",
+        "source": "ghsl-ucdb",
+        "retrieved": "2026-12-16",
+        "url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/GHSL/GHS_UCDB_GLOBE_R2024A/GHS_UCDB_THEME_GLOBE_R2024A/GHS_UCDB_THEME_GENERAL_CHARACTERISTICS_GLOBE_R2024A/V1-2/GHS_UCDB_THEME_GENERAL_CHARACTERISTICS_GLOBE_R2024A_V1_2.zip",
+        "value": 1.7,
+        "note": "Raleigh urban centre (152,973 people, 2025): nearest edge 1.7 km to the south-east; half the directions over land end within 4.5 km"
+      }
+    ],
+    "honolulu-us": [
+      {
+        "metric": "city_edge_km",
+        "period": "2025",
+        "level": "city",
+        "source": "ghsl-ucdb",
+        "retrieved": "2026-12-16",
+        "url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/GHSL/GHS_UCDB_GLOBE_R2024A/GHS_UCDB_THEME_GLOBE_R2024A/GHS_UCDB_THEME_GENERAL_CHARACTERISTICS_GLOBE_R2024A/V1-2/GHS_UCDB_THEME_GENERAL_CHARACTERISTICS_GLOBE_R2024A_V1_2.zip",
+        "value": 3.5,
+        "note": "Honolulu urban centre (541,957 people, 2025): nearest edge 3.5 km to the north-east; half the directions over land end within 6.1 km"
+      }
+    ],
+    "ottawa-ca": [
+      {
+        "metric": "city_edge_km",
+        "period": "2025",
+        "level": "city",
+        "source": "ghsl-ucdb",
+        "retrieved": "2026-12-16",
+        "url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/GHSL/GHS_UCDB_GLOBE_R2024A/GHS_UCDB_THEME_GLOBE_R2024A/GHS_UCDB_THEME_GENERAL_CHARACTERISTICS_GLOBE_R2024A/V1-2/GHS_UCDB_THEME_GENERAL_CHARACTERISTICS_GLOBE_R2024A_V1_2.zip",
+        "value": 3.3,
+        "note": "Ottawa urban centre (604,618 people, 2025): nearest edge 3.3 km to the north; half the directions over land end within 8 km"
+      }
+    ],
+    "calgary-ca": [
+      {
+        "metric": "city_edge_km",
+        "period": "2025",
+        "level": "city",
+        "source": "ghsl-ucdb",
+        "retrieved": "2026-12-16",
+        "url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/GHSL/GHS_UCDB_GLOBE_R2024A/GHS_UCDB_THEME_GLOBE_R2024A/GHS_UCDB_THEME_GENERAL_CHARACTERISTICS_GLOBE_R2024A/V1-2/GHS_UCDB_THEME_GENERAL_CHARACTERISTICS_GLOBE_R2024A_V1_2.zip",
+        "value": 6.9,
+        "note": "Calgary urban centre (1,524,649 people, 2025): nearest edge 6.9 km to the south-west; half the directions over land end within 11.8 km"
+      }
+    ],
+    "edmonton-ca": [
+      {
+        "metric": "city_edge_km",
+        "period": "2025",
+        "level": "city",
+        "source": "ghsl-ucdb",
+        "retrieved": "2026-12-16",
+        "url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/GHSL/GHS_UCDB_GLOBE_R2024A/GHS_UCDB_THEME_GLOBE_R2024A/GHS_UCDB_THEME_GENERAL_CHARACTERISTICS_GLOBE_R2024A/V1-2/GHS_UCDB_THEME_GENERAL_CHARACTERISTICS_GLOBE_R2024A_V1_2.zip",
+        "value": 6.2,
+        "note": "Edmonton urban centre (1,144,486 people, 2025): nearest edge 6.2 km to the east; half the directions over land end within 11.2 km"
+      }
+    ],
+    "quebec-city-ca": [
+      {
+        "metric": "city_edge_km",
+        "period": "2025",
+        "level": "city",
+        "source": "ghsl-ucdb",
+        "retrieved": "2026-12-16",
+        "url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/GHSL/GHS_UCDB_GLOBE_R2024A/GHS_UCDB_THEME_GLOBE_R2024A/GHS_UCDB_THEME_GENERAL_CHARACTERISTICS_GLOBE_R2024A/V1-2/GHS_UCDB_THEME_GENERAL_CHARACTERISTICS_GLOBE_R2024A_V1_2.zip",
+        "value": 3.1,
+        "note": "Quebec urban centre (619,036 people, 2025): nearest edge 3.1 km to the south; half the directions over land end within 8.8 km"
+      }
+    ],
+    "victoria-ca": [
+      {
+        "metric": "city_edge_km",
+        "period": "2025",
+        "level": "city",
+        "source": "ghsl-ucdb",
+        "retrieved": "2026-12-16",
+        "url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/GHSL/GHS_UCDB_GLOBE_R2024A/GHS_UCDB_THEME_GLOBE_R2024A/GHS_UCDB_THEME_GENERAL_CHARACTERISTICS_GLOBE_R2024A/V1-2/GHS_UCDB_THEME_GENERAL_CHARACTERISTICS_GLOBE_R2024A_V1_2.zip",
+        "value": 5.5,
+        "note": "Victoria urban centre (250,760 people, 2025): nearest edge 5.5 km to the north; half the directions over land end within 6.7 km"
+      }
+    ],
+    "mexico-city-mx": [
+      {
+        "metric": "city_edge_km",
+        "period": "2025",
+        "level": "city",
+        "source": "ghsl-ucdb",
+        "retrieved": "2026-12-16",
+        "url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/GHSL/GHS_UCDB_GLOBE_R2024A/GHS_UCDB_THEME_GLOBE_R2024A/GHS_UCDB_THEME_GENERAL_CHARACTERISTICS_GLOBE_R2024A/V1-2/GHS_UCDB_THEME_GENERAL_CHARACTERISTICS_GLOBE_R2024A_V1_2.zip",
+        "value": 11.7,
+        "note": "Mexico City urban centre (17,639,164 people, 2025): nearest edge 11.7 km to the east; half the directions over land end within 22.3 km"
+      }
+    ],
+    "monterrey-mx": [
+      {
+        "metric": "city_edge_km",
+        "period": "2025",
+        "level": "city",
+        "source": "ghsl-ucdb",
+        "retrieved": "2026-12-16",
+        "url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/GHSL/GHS_UCDB_GLOBE_R2024A/GHS_UCDB_THEME_GLOBE_R2024A/GHS_UCDB_THEME_GENERAL_CHARACTERISTICS_GLOBE_R2024A/V1-2/GHS_UCDB_THEME_GENERAL_CHARACTERISTICS_GLOBE_R2024A_V1_2.zip",
+        "value": 5.8,
+        "note": "Monterrey urban centre (4,011,151 people, 2025): nearest edge 5.8 km to the west; half the directions over land end within 14.3 km"
+      }
+    ],
+    "merida-mx": [
+      {
+        "metric": "city_edge_km",
+        "period": "2025",
+        "level": "city",
+        "source": "ghsl-ucdb",
+        "retrieved": "2026-12-16",
+        "url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/GHSL/GHS_UCDB_GLOBE_R2024A/GHS_UCDB_THEME_GLOBE_R2024A/GHS_UCDB_THEME_GENERAL_CHARACTERISTICS_GLOBE_R2024A/V1-2/GHS_UCDB_THEME_GENERAL_CHARACTERISTICS_GLOBE_R2024A_V1_2.zip",
+        "value": 4.6,
+        "note": "Mérida urban centre (852,926 people, 2025): nearest edge 4.6 km to the south-west; half the directions over land end within 7.6 km"
+      }
+    ],
+    "seoul-kr": [
+      {
+        "metric": "city_edge_km",
+        "period": "2025",
+        "level": "city",
+        "source": "ghsl-ucdb",
+        "retrieved": "2026-12-16",
+        "url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/GHSL/GHS_UCDB_GLOBE_R2024A/GHS_UCDB_THEME_GLOBE_R2024A/GHS_UCDB_THEME_GENERAL_CHARACTERISTICS_GLOBE_R2024A/V1-2/GHS_UCDB_THEME_GENERAL_CHARACTERISTICS_GLOBE_R2024A_V1_2.zip",
+        "value": 5.5,
+        "note": "Seoul urban centre (22,261,692 people, 2025): nearest edge 5.5 km to the north; half the directions over land end within 17.1 km"
+      }
+    ],
+    "hong-kong-hk": [
+      {
+        "metric": "city_edge_km",
+        "period": "2025",
+        "level": "city",
+        "source": "ghsl-ucdb",
+        "retrieved": "2026-12-16",
+        "url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/GHSL/GHS_UCDB_GLOBE_R2024A/GHS_UCDB_THEME_GLOBE_R2024A/GHS_UCDB_THEME_GENERAL_CHARACTERISTICS_GLOBE_R2024A/V1-2/GHS_UCDB_THEME_GENERAL_CHARACTERISTICS_GLOBE_R2024A_V1_2.zip",
+        "value": 3.3,
+        "note": "Hong Kong urban centre (4,807,599 people, 2025): nearest edge 3.3 km to the south-east; half the directions over land end within 7.6 km"
+      }
+    ],
+    "kuala-lumpur-my": [
+      {
+        "metric": "city_edge_km",
+        "period": "2025",
+        "level": "city",
+        "source": "ghsl-ucdb",
+        "retrieved": "2026-12-16",
+        "url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/GHSL/GHS_UCDB_GLOBE_R2024A/GHS_UCDB_THEME_GLOBE_R2024A/GHS_UCDB_THEME_GENERAL_CHARACTERISTICS_GLOBE_R2024A/V1-2/GHS_UCDB_THEME_GENERAL_CHARACTERISTICS_GLOBE_R2024A_V1_2.zip",
+        "value": 10.3,
+        "note": "Kuala Lumpur urban centre (8,413,206 people, 2025): nearest edge 10.3 km to the east; half the directions over land end within 15.5 km"
+      }
+    ],
+    "george-town-my": [
+      {
+        "metric": "city_edge_km",
+        "period": "2025",
+        "level": "city",
+        "source": "ghsl-ucdb",
+        "retrieved": "2026-12-16",
+        "url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/GHSL/GHS_UCDB_GLOBE_R2024A/GHS_UCDB_THEME_GLOBE_R2024A/GHS_UCDB_THEME_GENERAL_CHARACTERISTICS_GLOBE_R2024A/V1-2/GHS_UCDB_THEME_GENERAL_CHARACTERISTICS_GLOBE_R2024A_V1_2.zip",
+        "value": 4.7,
+        "note": "George Town urban centre (756,641 people, 2025): nearest edge 4.7 km to the west; half the directions over land end within 6.9 km"
+      }
+    ],
+    "jakarta-id": [
+      {
+        "metric": "city_edge_km",
+        "period": "2025",
+        "level": "city",
+        "source": "ghsl-ucdb",
+        "retrieved": "2026-12-16",
+        "url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/GHSL/GHS_UCDB_GLOBE_R2024A/GHS_UCDB_THEME_GLOBE_R2024A/GHS_UCDB_THEME_GENERAL_CHARACTERISTICS_GLOBE_R2024A/V1-2/GHS_UCDB_THEME_GENERAL_CHARACTERISTICS_GLOBE_R2024A_V1_2.zip",
+        "value": 20.4,
+        "note": "Jakarta urban centre (40,545,126 people, 2025): nearest edge 20.4 km to the north-east; half the directions over land end within 34.7 km"
+      }
+    ],
+    "denpasar-id": [
+      {
+        "metric": "city_edge_km",
+        "period": "2025",
+        "level": "city",
+        "source": "ghsl-ucdb",
+        "retrieved": "2026-12-16",
+        "url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/GHSL/GHS_UCDB_GLOBE_R2024A/GHS_UCDB_THEME_GLOBE_R2024A/GHS_UCDB_THEME_GENERAL_CHARACTERISTICS_GLOBE_R2024A/V1-2/GHS_UCDB_THEME_GENERAL_CHARACTERISTICS_GLOBE_R2024A_V1_2.zip",
+        "value": 7.9,
+        "note": "Denpasar urban centre (2,005,950 people, 2025): nearest edge 7.9 km to the north-west; half the directions over land end within 10.3 km"
+      }
+    ],
+    "bangalore-in": [
+      {
+        "metric": "city_edge_km",
+        "period": "2025",
+        "level": "city",
+        "source": "ghsl-ucdb",
+        "retrieved": "2026-12-16",
+        "url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/GHSL/GHS_UCDB_GLOBE_R2024A/GHS_UCDB_THEME_GLOBE_R2024A/GHS_UCDB_THEME_GENERAL_CHARACTERISTICS_GLOBE_R2024A/V1-2/GHS_UCDB_THEME_GENERAL_CHARACTERISTICS_GLOBE_R2024A_V1_2.zip",
+        "value": 10.2,
+        "note": "Bengaluru urban centre (15,178,533 people, 2025): nearest edge 10.2 km to the south-west; half the directions over land end within 14.1 km"
+      }
+    ],
+    "mumbai-in": [
+      {
+        "metric": "city_edge_km",
+        "period": "2025",
+        "level": "city",
+        "source": "ghsl-ucdb",
+        "retrieved": "2026-12-16",
+        "url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/GHSL/GHS_UCDB_GLOBE_R2024A/GHS_UCDB_THEME_GLOBE_R2024A/GHS_UCDB_THEME_GENERAL_CHARACTERISTICS_GLOBE_R2024A/V1-2/GHS_UCDB_THEME_GENERAL_CHARACTERISTICS_GLOBE_R2024A_V1_2.zip",
+        "value": 8,
+        "note": "Mumbai urban centre (20,453,270 people, 2025): nearest edge 8 km to the north; half the directions over land end within 19.4 km"
+      }
+    ],
+    "delhi-in": [
+      {
+        "metric": "city_edge_km",
+        "period": "2025",
+        "level": "city",
+        "source": "ghsl-ucdb",
+        "retrieved": "2026-12-16",
+        "url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/GHSL/GHS_UCDB_GLOBE_R2024A/GHS_UCDB_THEME_GLOBE_R2024A/GHS_UCDB_THEME_GENERAL_CHARACTERISTICS_GLOBE_R2024A/V1-2/GHS_UCDB_THEME_GENERAL_CHARACTERISTICS_GLOBE_R2024A_V1_2.zip",
+        "value": 13.7,
+        "note": "New Delhi urban centre (31,422,508 people, 2025): nearest edge 13.7 km to the north; half the directions over land end within 23.1 km"
+      }
+    ],
+    "osaka-jp": [
+      {
+        "metric": "city_edge_km",
+        "period": "2025",
+        "level": "city",
+        "source": "ghsl-ucdb",
+        "retrieved": "2026-12-16",
+        "url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/GHSL/GHS_UCDB_GLOBE_R2024A/GHS_UCDB_THEME_GLOBE_R2024A/GHS_UCDB_THEME_GENERAL_CHARACTERISTICS_GLOBE_R2024A/V1-2/GHS_UCDB_THEME_GENERAL_CHARACTERISTICS_GLOBE_R2024A_V1_2.zip",
+        "value": 13.7,
+        "note": "Osaka urban centre (12,653,994 people, 2025): nearest edge 13.7 km to the east; half the directions over land end within 21 km"
+      }
+    ],
+    "kyoto-jp": [
+      {
+        "metric": "city_edge_km",
+        "period": "2025",
+        "level": "city",
+        "source": "ghsl-ucdb",
+        "retrieved": "2026-12-16",
+        "url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/GHSL/GHS_UCDB_GLOBE_R2024A/GHS_UCDB_THEME_GLOBE_R2024A/GHS_UCDB_THEME_GENERAL_CHARACTERISTICS_GLOBE_R2024A/V1-2/GHS_UCDB_THEME_GENERAL_CHARACTERISTICS_GLOBE_R2024A_V1_2.zip",
+        "value": 3.9,
+        "note": "Osaka urban centre (12,653,994 people, 2025): nearest edge 3.9 km to the east; half the directions over land end within 6.4 km"
+      }
+    ],
+    "fukuoka-jp": [
+      {
+        "metric": "city_edge_km",
+        "period": "2025",
+        "level": "city",
+        "source": "ghsl-ucdb",
+        "retrieved": "2026-12-16",
+        "url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/GHSL/GHS_UCDB_GLOBE_R2024A/GHS_UCDB_THEME_GLOBE_R2024A/GHS_UCDB_THEME_GENERAL_CHARACTERISTICS_GLOBE_R2024A/V1-2/GHS_UCDB_THEME_GENERAL_CHARACTERISTICS_GLOBE_R2024A_V1_2.zip",
+        "value": 7.2,
+        "note": "Fukuoka urban centre (2,213,305 people, 2025): nearest edge 7.2 km to the north-east; half the directions over land end within 10.6 km"
+      }
+    ],
+    "shanghai-cn": [
+      {
+        "metric": "city_edge_km",
+        "period": "2025",
+        "level": "city",
+        "source": "ghsl-ucdb",
+        "retrieved": "2026-12-16",
+        "url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/GHSL/GHS_UCDB_GLOBE_R2024A/GHS_UCDB_THEME_GLOBE_R2024A/GHS_UCDB_THEME_GENERAL_CHARACTERISTICS_GLOBE_R2024A/V1-2/GHS_UCDB_THEME_GENERAL_CHARACTERISTICS_GLOBE_R2024A_V1_2.zip",
+        "value": 21.5,
+        "note": "Shanghai urban centre (30,678,616 people, 2025): nearest edge 21.5 km to the south-east; half the directions over land end within 31.1 km"
+      }
+    ],
+    "beijing-cn": [
+      {
+        "metric": "city_edge_km",
+        "period": "2025",
+        "level": "city",
+        "source": "ghsl-ucdb",
+        "retrieved": "2026-12-16",
+        "url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/GHSL/GHS_UCDB_GLOBE_R2024A/GHS_UCDB_THEME_GLOBE_R2024A/GHS_UCDB_THEME_GENERAL_CHARACTERISTICS_GLOBE_R2024A/V1-2/GHS_UCDB_THEME_GENERAL_CHARACTERISTICS_GLOBE_R2024A_V1_2.zip",
+        "value": 14.6,
+        "note": "Beijing urban centre (18,150,576 people, 2025): nearest edge 14.6 km to the south; half the directions over land end within 24.4 km"
+      }
+    ],
+    "shenzhen-cn": [
+      {
+        "metric": "city_edge_km",
+        "period": "2025",
+        "level": "city",
+        "source": "ghsl-ucdb",
+        "retrieved": "2026-12-16",
+        "url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/GHSL/GHS_UCDB_GLOBE_R2024A/GHS_UCDB_THEME_GLOBE_R2024A/GHS_UCDB_THEME_GENERAL_CHARACTERISTICS_GLOBE_R2024A/V1-2/GHS_UCDB_THEME_GENERAL_CHARACTERISTICS_GLOBE_R2024A_V1_2.zip",
+        "value": 2.9,
+        "note": "Guangzhou urban centre (42,987,704 people, 2025): nearest edge 2.9 km to the south; half the directions over land end within 4.9 km"
+      }
+    ],
+    "auckland-nz": [
+      {
+        "metric": "city_edge_km",
+        "period": "2025",
+        "level": "city",
+        "source": "ghsl-ucdb",
+        "retrieved": "2026-12-16",
+        "url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/GHSL/GHS_UCDB_GLOBE_R2024A/GHS_UCDB_THEME_GLOBE_R2024A/GHS_UCDB_THEME_GENERAL_CHARACTERISTICS_GLOBE_R2024A/V1-2/GHS_UCDB_THEME_GENERAL_CHARACTERISTICS_GLOBE_R2024A_V1_2.zip",
+        "value": 12.4,
+        "note": "Auckland urban centre (1,623,898 people, 2025): nearest edge 12.4 km to the north-west; half the directions over land end within 14.6 km"
+      }
+    ],
+    "wellington-nz": [
+      {
+        "metric": "city_edge_km",
+        "period": "2025",
+        "level": "city",
+        "source": "ghsl-ucdb",
+        "retrieved": "2026-12-16",
+        "url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/GHSL/GHS_UCDB_GLOBE_R2024A/GHS_UCDB_THEME_GLOBE_R2024A/GHS_UCDB_THEME_GENERAL_CHARACTERISTICS_GLOBE_R2024A/V1-2/GHS_UCDB_THEME_GENERAL_CHARACTERISTICS_GLOBE_R2024A_V1_2.zip",
+        "value": 1.4,
+        "note": "Wellington urban centre (154,120 people, 2025): nearest edge 1.4 km to the north-west; half the directions over land end within 2.8 km"
+      }
+    ],
+    "brisbane-au": [
+      {
+        "metric": "city_edge_km",
+        "period": "2025",
+        "level": "city",
+        "source": "ghsl-ucdb",
+        "retrieved": "2026-12-16",
+        "url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/GHSL/GHS_UCDB_GLOBE_R2024A/GHS_UCDB_THEME_GLOBE_R2024A/GHS_UCDB_THEME_GENERAL_CHARACTERISTICS_GLOBE_R2024A/V1-2/GHS_UCDB_THEME_GENERAL_CHARACTERISTICS_GLOBE_R2024A_V1_2.zip",
+        "value": 4.4,
+        "note": "Brisbane urban centre (1,359,105 people, 2025): nearest edge 4.4 km to the west; half the directions over land end within 12.3 km"
+      }
+    ],
+    "perth-au": [
+      {
+        "metric": "city_edge_km",
+        "period": "2025",
+        "level": "city",
+        "source": "ghsl-ucdb",
+        "retrieved": "2026-12-16",
+        "url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/GHSL/GHS_UCDB_GLOBE_R2024A/GHS_UCDB_THEME_GLOBE_R2024A/GHS_UCDB_THEME_GENERAL_CHARACTERISTICS_GLOBE_R2024A/V1-2/GHS_UCDB_THEME_GENERAL_CHARACTERISTICS_GLOBE_R2024A_V1_2.zip",
+        "value": 6.2,
+        "note": "Perth urban centre (1,357,382 people, 2025): nearest edge 6.2 km to the west; half the directions over land end within 13.4 km"
+      }
+    ],
+    "adelaide-au": [
+      {
+        "metric": "city_edge_km",
+        "period": "2025",
+        "level": "city",
+        "source": "ghsl-ucdb",
+        "retrieved": "2026-12-16",
+        "url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/GHSL/GHS_UCDB_GLOBE_R2024A/GHS_UCDB_THEME_GLOBE_R2024A/GHS_UCDB_THEME_GENERAL_CHARACTERISTICS_GLOBE_R2024A/V1-2/GHS_UCDB_THEME_GENERAL_CHARACTERISTICS_GLOBE_R2024A_V1_2.zip",
+        "value": 4.7,
+        "note": "Adelaide urban centre (938,328 people, 2025): nearest edge 4.7 km to the south-east; half the directions over land end within 7.7 km"
+      }
+    ],
+    "canberra-au": [
+      {
+        "metric": "city_edge_km",
+        "period": "2025",
+        "level": "city",
+        "source": "ghsl-ucdb",
+        "retrieved": "2026-12-16",
+        "url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/GHSL/GHS_UCDB_GLOBE_R2024A/GHS_UCDB_THEME_GLOBE_R2024A/GHS_UCDB_THEME_GENERAL_CHARACTERISTICS_GLOBE_R2024A/V1-2/GHS_UCDB_THEME_GENERAL_CHARACTERISTICS_GLOBE_R2024A_V1_2.zip",
+        "value": 0.3,
+        "note": "North Canberra [Canberra] urban centre (55,458 people, 2025): nearest edge 0.3 km to the south; half the directions over land end within 0.9 km"
+      }
+    ],
+    "tel-aviv-il": [
+      {
+        "metric": "city_edge_km",
+        "period": "2025",
+        "level": "city",
+        "source": "ghsl-ucdb",
+        "retrieved": "2026-12-16",
+        "url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/GHSL/GHS_UCDB_GLOBE_R2024A/GHS_UCDB_THEME_GLOBE_R2024A/GHS_UCDB_THEME_GENERAL_CHARACTERISTICS_GLOBE_R2024A/V1-2/GHS_UCDB_THEME_GENERAL_CHARACTERISTICS_GLOBE_R2024A_V1_2.zip",
+        "value": 9.6,
+        "note": "Tel Aviv urban centre (2,628,335 people, 2025): nearest edge 9.6 km to the south-east; half the directions over land end within 12.9 km"
+      }
+    ],
+    "doha-qa": [
+      {
+        "metric": "city_edge_km",
+        "period": "2025",
+        "level": "city",
+        "source": "ghsl-ucdb",
+        "retrieved": "2026-12-16",
+        "url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/GHSL/GHS_UCDB_GLOBE_R2024A/GHS_UCDB_THEME_GLOBE_R2024A/GHS_UCDB_THEME_GENERAL_CHARACTERISTICS_GLOBE_R2024A/V1-2/GHS_UCDB_THEME_GENERAL_CHARACTERISTICS_GLOBE_R2024A_V1_2.zip",
+        "value": 2.5,
+        "note": "Doha urban centre (1,980,416 people, 2025): nearest edge 2.5 km to the east; half the directions over land end within 13.3 km"
+      }
+    ],
+    "riyadh-sa": [
+      {
+        "metric": "city_edge_km",
+        "period": "2025",
+        "level": "city",
+        "source": "ghsl-ucdb",
+        "retrieved": "2026-12-16",
+        "url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/GHSL/GHS_UCDB_GLOBE_R2024A/GHS_UCDB_THEME_GLOBE_R2024A/GHS_UCDB_THEME_GENERAL_CHARACTERISTICS_GLOBE_R2024A/V1-2/GHS_UCDB_THEME_GENERAL_CHARACTERISTICS_GLOBE_R2024A_V1_2.zip",
+        "value": 9.3,
+        "note": "Riyadh urban centre (7,970,319 people, 2025): nearest edge 9.3 km to the south-west; half the directions over land end within 18.1 km"
+      }
+    ],
+    "cape-town-za": [
+      {
+        "metric": "city_edge_km",
+        "period": "2025",
+        "level": "city",
+        "source": "ghsl-ucdb",
+        "retrieved": "2026-12-16",
+        "url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/GHSL/GHS_UCDB_GLOBE_R2024A/GHS_UCDB_THEME_GLOBE_R2024A/GHS_UCDB_THEME_GENERAL_CHARACTERISTICS_GLOBE_R2024A/V1-2/GHS_UCDB_THEME_GENERAL_CHARACTERISTICS_GLOBE_R2024A_V1_2.zip",
+        "value": 1.3,
+        "note": "Cape Town urban centre (4,338,251 people, 2025): nearest edge 1.3 km to the south-east; half the directions over land end within 2.4 km"
+      }
+    ],
+    "johannesburg-za": [
+      {
+        "metric": "city_edge_km",
+        "period": "2025",
+        "level": "city",
+        "source": "ghsl-ucdb",
+        "retrieved": "2026-12-16",
+        "url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/GHSL/GHS_UCDB_GLOBE_R2024A/GHS_UCDB_THEME_GLOBE_R2024A/GHS_UCDB_THEME_GENERAL_CHARACTERISTICS_GLOBE_R2024A/V1-2/GHS_UCDB_THEME_GENERAL_CHARACTERISTICS_GLOBE_R2024A_V1_2.zip",
+        "value": 9.2,
+        "note": "Johannesburg urban centre (8,592,843 people, 2025): nearest edge 9.2 km to the south; half the directions over land end within 22.6 km"
+      }
+    ],
+    "sao-paulo-br": [
+      {
+        "metric": "city_edge_km",
+        "period": "2025",
+        "level": "city",
+        "source": "ghsl-ucdb",
+        "retrieved": "2026-12-16",
+        "url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/GHSL/GHS_UCDB_GLOBE_R2024A/GHS_UCDB_THEME_GLOBE_R2024A/GHS_UCDB_THEME_GENERAL_CHARACTERISTICS_GLOBE_R2024A/V1-2/GHS_UCDB_THEME_GENERAL_CHARACTERISTICS_GLOBE_R2024A_V1_2.zip",
+        "value": 11.1,
+        "note": "São Paulo urban centre (19,485,158 people, 2025): nearest edge 11.1 km to the north; half the directions over land end within 24.9 km"
+      }
+    ],
+    "florianopolis-br": [
+      {
+        "metric": "city_edge_km",
+        "period": "2025",
+        "level": "city",
+        "source": "ghsl-ucdb",
+        "retrieved": "2026-12-16",
+        "url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/GHSL/GHS_UCDB_GLOBE_R2024A/GHS_UCDB_THEME_GLOBE_R2024A/GHS_UCDB_THEME_GENERAL_CHARACTERISTICS_GLOBE_R2024A/V1-2/GHS_UCDB_THEME_GENERAL_CHARACTERISTICS_GLOBE_R2024A_V1_2.zip",
+        "value": 3.9,
+        "note": "Florianópolis urban centre (685,025 people, 2025): nearest edge 3.9 km to the south-east; half the directions over land end within 5.8 km"
+      }
+    ],
+    "quito-ec": [
+      {
+        "metric": "city_edge_km",
+        "period": "2025",
+        "level": "city",
+        "source": "ghsl-ucdb",
+        "retrieved": "2026-12-16",
+        "url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/GHSL/GHS_UCDB_GLOBE_R2024A/GHS_UCDB_THEME_GLOBE_R2024A/GHS_UCDB_THEME_GENERAL_CHARACTERISTICS_GLOBE_R2024A/V1-2/GHS_UCDB_THEME_GENERAL_CHARACTERISTICS_GLOBE_R2024A_V1_2.zip",
+        "value": 1.2,
+        "note": "Quito urban centre (2,605,678 people, 2025): nearest edge 1.2 km to the west; half the directions over land end within 5.7 km"
+      }
+    ],
+    "glasgow-gb": [
+      {
+        "metric": "city_edge_km",
+        "period": "2025",
+        "level": "city",
+        "source": "ghsl-ucdb",
+        "retrieved": "2026-12-16",
+        "url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/GHSL/GHS_UCDB_GLOBE_R2024A/GHS_UCDB_THEME_GLOBE_R2024A/GHS_UCDB_THEME_GENERAL_CHARACTERISTICS_GLOBE_R2024A/V1-2/GHS_UCDB_THEME_GENERAL_CHARACTERISTICS_GLOBE_R2024A_V1_2.zip",
+        "value": 4.3,
+        "note": "Glasgow urban centre (992,059 people, 2025): nearest edge 4.3 km to the north; half the directions over land end within 9.2 km"
+      }
+    ],
+    "birmingham-gb": [
+      {
+        "metric": "city_edge_km",
+        "period": "2025",
+        "level": "city",
+        "source": "ghsl-ucdb",
+        "retrieved": "2026-12-16",
+        "url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/GHSL/GHS_UCDB_GLOBE_R2024A/GHS_UCDB_THEME_GLOBE_R2024A/GHS_UCDB_THEME_GENERAL_CHARACTERISTICS_GLOBE_R2024A/V1-2/GHS_UCDB_THEME_GENERAL_CHARACTERISTICS_GLOBE_R2024A_V1_2.zip",
+        "value": 9.3,
+        "note": "Birmingham urban centre (2,617,211 people, 2025): nearest edge 9.3 km to the south-west; half the directions over land end within 12.6 km"
+      }
+    ],
+    "leeds-gb": [
+      {
+        "metric": "city_edge_km",
+        "period": "2025",
+        "level": "city",
+        "source": "ghsl-ucdb",
+        "retrieved": "2026-12-16",
+        "url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/GHSL/GHS_UCDB_GLOBE_R2024A/GHS_UCDB_THEME_GLOBE_R2024A/GHS_UCDB_THEME_GENERAL_CHARACTERISTICS_GLOBE_R2024A/V1-2/GHS_UCDB_THEME_GENERAL_CHARACTERISTICS_GLOBE_R2024A_V1_2.zip",
+        "value": 6.5,
+        "note": "Leeds urban centre (1,053,955 people, 2025): nearest edge 6.5 km to the east; half the directions over land end within 7.8 km"
+      }
+    ],
+    "belfast-gb": [
+      {
+        "metric": "city_edge_km",
+        "period": "2025",
+        "level": "city",
+        "source": "ghsl-ucdb",
+        "retrieved": "2026-12-16",
+        "url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/GHSL/GHS_UCDB_GLOBE_R2024A/GHS_UCDB_THEME_GLOBE_R2024A/GHS_UCDB_THEME_GENERAL_CHARACTERISTICS_GLOBE_R2024A/V1-2/GHS_UCDB_THEME_GENERAL_CHARACTERISTICS_GLOBE_R2024A_V1_2.zip",
+        "value": 3.9,
+        "note": "Belfast urban centre (437,125 people, 2025): nearest edge 3.9 km to the west; half the directions over land end within 5.6 km"
+      }
+    ],
+    "cardiff-gb": [
+      {
+        "metric": "city_edge_km",
+        "period": "2025",
+        "level": "city",
+        "source": "ghsl-ucdb",
+        "retrieved": "2026-12-16",
+        "url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/GHSL/GHS_UCDB_GLOBE_R2024A/GHS_UCDB_THEME_GLOBE_R2024A/GHS_UCDB_THEME_GENERAL_CHARACTERISTICS_GLOBE_R2024A/V1-2/GHS_UCDB_THEME_GENERAL_CHARACTERISTICS_GLOBE_R2024A_V1_2.zip",
+        "value": 3.9,
+        "note": "Cardiff urban centre (388,460 people, 2025): nearest edge 3.9 km to the south-west; half the directions over land end within 6.4 km"
+      }
+    ],
+    "marseille-fr": [
+      {
+        "metric": "city_edge_km",
+        "period": "2025",
+        "level": "city",
+        "source": "ghsl-ucdb",
+        "retrieved": "2026-12-16",
+        "url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/GHSL/GHS_UCDB_GLOBE_R2024A/GHS_UCDB_THEME_GLOBE_R2024A/GHS_UCDB_THEME_GENERAL_CHARACTERISTICS_GLOBE_R2024A/V1-2/GHS_UCDB_THEME_GENERAL_CHARACTERISTICS_GLOBE_R2024A_V1_2.zip",
+        "value": 5,
+        "note": "Marseille urban centre (911,934 people, 2025): nearest edge 5 km to the south-east; half the directions over land end within 7.8 km"
+      }
+    ],
+    "toulouse-fr": [
+      {
+        "metric": "city_edge_km",
+        "period": "2025",
+        "level": "city",
+        "source": "ghsl-ucdb",
+        "retrieved": "2026-12-16",
+        "url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/GHSL/GHS_UCDB_GLOBE_R2024A/GHS_UCDB_THEME_GLOBE_R2024A/GHS_UCDB_THEME_GENERAL_CHARACTERISTICS_GLOBE_R2024A/V1-2/GHS_UCDB_THEME_GENERAL_CHARACTERISTICS_GLOBE_R2024A_V1_2.zip",
+        "value": 4.6,
+        "note": "Toulouse urban centre (712,882 people, 2025): nearest edge 4.6 km to the east; half the directions over land end within 8.3 km"
+      }
+    ],
+    "nice-fr": [
+      {
+        "metric": "city_edge_km",
+        "period": "2025",
+        "level": "city",
+        "source": "ghsl-ucdb",
+        "retrieved": "2026-12-16",
+        "url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/GHSL/GHS_UCDB_GLOBE_R2024A/GHS_UCDB_THEME_GLOBE_R2024A/GHS_UCDB_THEME_GENERAL_CHARACTERISTICS_GLOBE_R2024A/V1-2/GHS_UCDB_THEME_GENERAL_CHARACTERISTICS_GLOBE_R2024A_V1_2.zip",
+        "value": 3.1,
+        "note": "Nice urban centre (393,492 people, 2025): nearest edge 3.1 km to the east; half the directions over land end within 4.9 km"
+      }
+    ],
+    "bordeaux-fr": [
+      {
+        "metric": "city_edge_km",
+        "period": "2025",
+        "level": "city",
+        "source": "ghsl-ucdb",
+        "retrieved": "2026-12-16",
+        "url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/GHSL/GHS_UCDB_GLOBE_R2024A/GHS_UCDB_THEME_GLOBE_R2024A/GHS_UCDB_THEME_GENERAL_CHARACTERISTICS_GLOBE_R2024A/V1-2/GHS_UCDB_THEME_GENERAL_CHARACTERISTICS_GLOBE_R2024A_V1_2.zip",
+        "value": 4.5,
+        "note": "Bordeaux urban centre (642,756 people, 2025): nearest edge 4.5 km to the south-east; half the directions over land end within 8 km"
+      }
+    ],
+    "frankfurt-de": [
+      {
+        "metric": "city_edge_km",
+        "period": "2025",
+        "level": "city",
+        "source": "ghsl-ucdb",
+        "retrieved": "2026-12-16",
+        "url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/GHSL/GHS_UCDB_GLOBE_R2024A/GHS_UCDB_THEME_GLOBE_R2024A/GHS_UCDB_THEME_GENERAL_CHARACTERISTICS_GLOBE_R2024A/V1-2/GHS_UCDB_THEME_GENERAL_CHARACTERISTICS_GLOBE_R2024A_V1_2.zip",
+        "value": 3,
+        "note": "Frankfurt urban centre (916,259 people, 2025): nearest edge 3 km to the south-east; half the directions over land end within 7.4 km"
+      }
+    ],
+    "cologne-de": [
+      {
+        "metric": "city_edge_km",
+        "period": "2025",
+        "level": "city",
+        "source": "ghsl-ucdb",
+        "retrieved": "2026-12-16",
+        "url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/GHSL/GHS_UCDB_GLOBE_R2024A/GHS_UCDB_THEME_GLOBE_R2024A/GHS_UCDB_THEME_GENERAL_CHARACTERISTICS_GLOBE_R2024A/V1-2/GHS_UCDB_THEME_GENERAL_CHARACTERISTICS_GLOBE_R2024A_V1_2.zip",
+        "value": 3.7,
+        "note": "Cologne urban centre (1,156,303 people, 2025): nearest edge 3.7 km to the south-west; half the directions over land end within 8.3 km"
+      }
+    ],
+    "stuttgart-de": [
+      {
+        "metric": "city_edge_km",
+        "period": "2025",
+        "level": "city",
+        "source": "ghsl-ucdb",
+        "retrieved": "2026-12-16",
+        "url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/GHSL/GHS_UCDB_GLOBE_R2024A/GHS_UCDB_THEME_GLOBE_R2024A/GHS_UCDB_THEME_GENERAL_CHARACTERISTICS_GLOBE_R2024A/V1-2/GHS_UCDB_THEME_GENERAL_CHARACTERISTICS_GLOBE_R2024A_V1_2.zip",
+        "value": 2.3,
+        "note": "Stuttgart urban centre (909,232 people, 2025): nearest edge 2.3 km to the south-east; half the directions over land end within 7.5 km"
+      }
+    ],
+    "dusseldorf-de": [
+      {
+        "metric": "city_edge_km",
+        "period": "2025",
+        "level": "city",
+        "source": "ghsl-ucdb",
+        "retrieved": "2026-12-16",
+        "url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/GHSL/GHS_UCDB_GLOBE_R2024A/GHS_UCDB_THEME_GLOBE_R2024A/GHS_UCDB_THEME_GENERAL_CHARACTERISTICS_GLOBE_R2024A/V1-2/GHS_UCDB_THEME_GENERAL_CHARACTERISTICS_GLOBE_R2024A_V1_2.zip",
+        "value": 5,
+        "note": "Dusseldorf urban centre (921,669 people, 2025): nearest edge 5 km to the north-east; half the directions over land end within 8.3 km"
+      }
+    ],
+    "leipzig-de": [
+      {
+        "metric": "city_edge_km",
+        "period": "2025",
+        "level": "city",
+        "source": "ghsl-ucdb",
+        "retrieved": "2026-12-16",
+        "url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/GHSL/GHS_UCDB_GLOBE_R2024A/GHS_UCDB_THEME_GLOBE_R2024A/GHS_UCDB_THEME_GENERAL_CHARACTERISTICS_GLOBE_R2024A/V1-2/GHS_UCDB_THEME_GENERAL_CHARACTERISTICS_GLOBE_R2024A_V1_2.zip",
+        "value": 5.9,
+        "note": "Leipzig urban centre (585,335 people, 2025): nearest edge 5.9 km to the north-east; half the directions over land end within 7.4 km"
+      }
+    ],
+    "utrecht-nl": [
+      {
+        "metric": "city_edge_km",
+        "period": "2025",
+        "level": "city",
+        "source": "ghsl-ucdb",
+        "retrieved": "2026-12-16",
+        "url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/GHSL/GHS_UCDB_GLOBE_R2024A/GHS_UCDB_THEME_GLOBE_R2024A/GHS_UCDB_THEME_GENERAL_CHARACTERISTICS_GLOBE_R2024A/V1-2/GHS_UCDB_THEME_GENERAL_CHARACTERISTICS_GLOBE_R2024A_V1_2.zip",
+        "value": 2.7,
+        "note": "Utrecht urban centre (519,237 people, 2025): nearest edge 2.7 km to the north-east; half the directions over land end within 4.2 km"
+      }
+    ],
+    "the-hague-nl": [
+      {
+        "metric": "city_edge_km",
+        "period": "2025",
+        "level": "city",
+        "source": "ghsl-ucdb",
+        "retrieved": "2026-12-16",
+        "url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/GHSL/GHS_UCDB_GLOBE_R2024A/GHS_UCDB_THEME_GLOBE_R2024A/GHS_UCDB_THEME_GENERAL_CHARACTERISTICS_GLOBE_R2024A/V1-2/GHS_UCDB_THEME_GENERAL_CHARACTERISTICS_GLOBE_R2024A_V1_2.zip",
+        "value": 3.7,
+        "note": "Rotterdam [The Hague] urban centre (2,173,754 people, 2025): nearest edge 3.7 km to the north-east; half the directions over land end within 11.1 km"
+      }
+    ],
+    "antwerp-be": [
+      {
+        "metric": "city_edge_km",
+        "period": "2025",
+        "level": "city",
+        "source": "ghsl-ucdb",
+        "retrieved": "2026-12-16",
+        "url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/GHSL/GHS_UCDB_GLOBE_R2024A/GHS_UCDB_THEME_GLOBE_R2024A/GHS_UCDB_THEME_GENERAL_CHARACTERISTICS_GLOBE_R2024A/V1-2/GHS_UCDB_THEME_GENERAL_CHARACTERISTICS_GLOBE_R2024A_V1_2.zip",
+        "value": 2.1,
+        "note": "Antwerp urban centre (767,652 people, 2025): nearest edge 2.1 km to the west; half the directions over land end within 9.1 km"
+      }
+    ],
+    "basel-ch": [
+      {
+        "metric": "city_edge_km",
+        "period": "2025",
+        "level": "city",
+        "source": "ghsl-ucdb",
+        "retrieved": "2026-12-16",
+        "url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/GHSL/GHS_UCDB_GLOBE_R2024A/GHS_UCDB_THEME_GLOBE_R2024A/GHS_UCDB_THEME_GENERAL_CHARACTERISTICS_GLOBE_R2024A/V1-2/GHS_UCDB_THEME_GENERAL_CHARACTERISTICS_GLOBE_R2024A_V1_2.zip",
+        "value": 1.1,
+        "note": "Basel urban centre (285,823 people, 2025): nearest edge 1.1 km to the north-west; half the directions over land end within 3.5 km"
+      }
+    ],
+    "gothenburg-se": [
+      {
+        "metric": "city_edge_km",
+        "period": "2025",
+        "level": "city",
+        "source": "ghsl-ucdb",
+        "retrieved": "2026-12-16",
+        "url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/GHSL/GHS_UCDB_GLOBE_R2024A/GHS_UCDB_THEME_GLOBE_R2024A/GHS_UCDB_THEME_GENERAL_CHARACTERISTICS_GLOBE_R2024A/V1-2/GHS_UCDB_THEME_GENERAL_CHARACTERISTICS_GLOBE_R2024A_V1_2.zip",
+        "value": 3.2,
+        "note": "Gothenburg urban centre (599,675 people, 2025): nearest edge 3.2 km to the south-east; half the directions over land end within 5.6 km"
+      }
+    ],
+    "aarhus-dk": [
+      {
+        "metric": "city_edge_km",
+        "period": "2025",
+        "level": "city",
+        "source": "ghsl-ucdb",
+        "retrieved": "2026-12-16",
+        "url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/GHSL/GHS_UCDB_GLOBE_R2024A/GHS_UCDB_THEME_GLOBE_R2024A/GHS_UCDB_THEME_GENERAL_CHARACTERISTICS_GLOBE_R2024A/V1-2/GHS_UCDB_THEME_GENERAL_CHARACTERISTICS_GLOBE_R2024A_V1_2.zip",
+        "value": 2.5,
+        "note": "Aarhus urban centre (252,649 people, 2025): nearest edge 2.5 km to the south; half the directions over land end within 6 km"
+      }
+    ],
+    "bergen-no": [
+      {
+        "metric": "city_edge_km",
+        "period": "2025",
+        "level": "city",
+        "source": "ghsl-ucdb",
+        "retrieved": "2026-12-16",
+        "url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/GHSL/GHS_UCDB_GLOBE_R2024A/GHS_UCDB_THEME_GLOBE_R2024A/GHS_UCDB_THEME_GENERAL_CHARACTERISTICS_GLOBE_R2024A/V1-2/GHS_UCDB_THEME_GENERAL_CHARACTERISTICS_GLOBE_R2024A_V1_2.zip",
+        "value": 1,
+        "note": "Bergen urban centre (138,237 people, 2025): nearest edge 1 km to the north; half the directions over land end within 2.3 km"
+      }
+    ],
+    "genoa-it": [
+      {
+        "metric": "city_edge_km",
+        "period": "2025",
+        "level": "city",
+        "source": "ghsl-ucdb",
+        "retrieved": "2026-12-16",
+        "url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/GHSL/GHS_UCDB_GLOBE_R2024A/GHS_UCDB_THEME_GLOBE_R2024A/GHS_UCDB_THEME_GENERAL_CHARACTERISTICS_GLOBE_R2024A/V1-2/GHS_UCDB_THEME_GENERAL_CHARACTERISTICS_GLOBE_R2024A_V1_2.zip",
+        "value": 2.5,
+        "note": "Genoa urban centre (523,194 people, 2025): nearest edge 2.5 km to the north; half the directions over land end within 4.8 km"
+      }
+    ],
+    "palermo-it": [
+      {
+        "metric": "city_edge_km",
+        "period": "2025",
+        "level": "city",
+        "source": "ghsl-ucdb",
+        "retrieved": "2026-12-16",
+        "url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/GHSL/GHS_UCDB_GLOBE_R2024A/GHS_UCDB_THEME_GLOBE_R2024A/GHS_UCDB_THEME_GENERAL_CHARACTERISTICS_GLOBE_R2024A/V1-2/GHS_UCDB_THEME_GENERAL_CHARACTERISTICS_GLOBE_R2024A_V1_2.zip",
+        "value": 3.4,
+        "note": "Palermo urban centre (666,321 people, 2025): nearest edge 3.4 km to the south-east; half the directions over land end within 6.2 km"
+      }
+    ],
+    "seville-es": [
+      {
+        "metric": "city_edge_km",
+        "period": "2025",
+        "level": "city",
+        "source": "ghsl-ucdb",
+        "retrieved": "2026-12-16",
+        "url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/GHSL/GHS_UCDB_GLOBE_R2024A/GHS_UCDB_THEME_GLOBE_R2024A/GHS_UCDB_THEME_GENERAL_CHARACTERISTICS_GLOBE_R2024A/V1-2/GHS_UCDB_THEME_GENERAL_CHARACTERISTICS_GLOBE_R2024A_V1_2.zip",
+        "value": 2.8,
+        "note": "Seville urban centre (696,193 people, 2025): nearest edge 2.8 km to the south-east; half the directions over land end within 4.5 km"
+      }
+    ],
+    "bilbao-es": [
+      {
+        "metric": "city_edge_km",
+        "period": "2025",
+        "level": "city",
+        "source": "ghsl-ucdb",
+        "retrieved": "2026-12-16",
+        "url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/GHSL/GHS_UCDB_GLOBE_R2024A/GHS_UCDB_THEME_GLOBE_R2024A/GHS_UCDB_THEME_GENERAL_CHARACTERISTICS_GLOBE_R2024A/V1-2/GHS_UCDB_THEME_GENERAL_CHARACTERISTICS_GLOBE_R2024A_V1_2.zip",
+        "value": 1.3,
+        "note": "Bilbao urban centre (729,222 people, 2025): nearest edge 1.3 km to the north; half the directions over land end within 2.6 km"
+      }
+    ],
+    "palma-es": [
+      {
+        "metric": "city_edge_km",
+        "period": "2025",
+        "level": "city",
+        "source": "ghsl-ucdb",
+        "retrieved": "2026-12-16",
+        "url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/GHSL/GHS_UCDB_GLOBE_R2024A/GHS_UCDB_THEME_GLOBE_R2024A/GHS_UCDB_THEME_GENERAL_CHARACTERISTICS_GLOBE_R2024A/V1-2/GHS_UCDB_THEME_GENERAL_CHARACTERISTICS_GLOBE_R2024A_V1_2.zip",
+        "value": 4,
+        "note": "Palma de Mallorca urban centre (467,468 people, 2025): nearest edge 4 km to the west; half the directions over land end within 5 km"
+      }
+    ],
+    "las-palmas-es": [
+      {
+        "metric": "city_edge_km",
+        "period": "2025",
+        "level": "city",
+        "source": "ghsl-ucdb",
+        "retrieved": "2026-12-16",
+        "url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/GHSL/GHS_UCDB_GLOBE_R2024A/GHS_UCDB_THEME_GLOBE_R2024A/GHS_UCDB_THEME_GENERAL_CHARACTERISTICS_GLOBE_R2024A/V1-2/GHS_UCDB_THEME_GENERAL_CHARACTERISTICS_GLOBE_R2024A_V1_2.zip",
+        "value": 3,
+        "note": "Las Palmas de Gran Canaria urban centre (378,494 people, 2025): nearest edge 3 km to the south-west; half the directions over land end within 4.6 km"
+      }
+    ],
+    "wroclaw-pl": [
+      {
+        "metric": "city_edge_km",
+        "period": "2025",
+        "level": "city",
+        "source": "ghsl-ucdb",
+        "retrieved": "2026-12-16",
+        "url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/GHSL/GHS_UCDB_GLOBE_R2024A/GHS_UCDB_THEME_GLOBE_R2024A/GHS_UCDB_THEME_GENERAL_CHARACTERISTICS_GLOBE_R2024A/V1-2/GHS_UCDB_THEME_GENERAL_CHARACTERISTICS_GLOBE_R2024A_V1_2.zip",
+        "value": 4.1,
+        "note": "Wrocław urban centre (531,845 people, 2025): nearest edge 4.1 km to the south-east; half the directions over land end within 6.1 km"
+      }
+    ],
+    "gdansk-pl": [
+      {
+        "metric": "city_edge_km",
+        "period": "2025",
+        "level": "city",
+        "source": "ghsl-ucdb",
+        "retrieved": "2026-12-16",
+        "url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/GHSL/GHS_UCDB_GLOBE_R2024A/GHS_UCDB_THEME_GLOBE_R2024A/GHS_UCDB_THEME_GENERAL_CHARACTERISTICS_GLOBE_R2024A/V1-2/GHS_UCDB_THEME_GENERAL_CHARACTERISTICS_GLOBE_R2024A_V1_2.zip",
+        "value": 1.9,
+        "note": "Gdansk urban centre (398,019 people, 2025): nearest edge 1.9 km to the north-east; half the directions over land end within 3.7 km"
+      }
+    ],
+    "thessaloniki-gr": [
+      {
+        "metric": "city_edge_km",
+        "period": "2025",
+        "level": "city",
+        "source": "ghsl-ucdb",
+        "retrieved": "2026-12-16",
+        "url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/GHSL/GHS_UCDB_GLOBE_R2024A/GHS_UCDB_THEME_GLOBE_R2024A/GHS_UCDB_THEME_GENERAL_CHARACTERISTICS_GLOBE_R2024A/V1-2/GHS_UCDB_THEME_GENERAL_CHARACTERISTICS_GLOBE_R2024A_V1_2.zip",
+        "value": 3.7,
+        "note": "Thessaloniki urban centre (783,450 people, 2025): nearest edge 3.7 km to the east; half the directions over land end within 6.9 km"
+      }
+    ],
+    "split-hr": [
+      {
+        "metric": "city_edge_km",
+        "period": "2025",
+        "level": "city",
+        "source": "ghsl-ucdb",
+        "retrieved": "2026-12-16",
+        "url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/GHSL/GHS_UCDB_GLOBE_R2024A/GHS_UCDB_THEME_GLOBE_R2024A/GHS_UCDB_THEME_GENERAL_CHARACTERISTICS_GLOBE_R2024A/V1-2/GHS_UCDB_THEME_GENERAL_CHARACTERISTICS_GLOBE_R2024A_V1_2.zip",
+        "value": 4.3,
+        "note": "Split urban centre (215,968 people, 2025): nearest edge 4.3 km to the north; half the directions over land end within 6.3 km"
+      }
+    ],
+    "funchal-pt": [
+      {
+        "metric": "city_edge_km",
+        "period": "2025",
+        "level": "city",
+        "source": "ghsl-ucdb",
+        "retrieved": "2026-12-16",
+        "url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/GHSL/GHS_UCDB_GLOBE_R2024A/GHS_UCDB_THEME_GLOBE_R2024A/GHS_UCDB_THEME_GENERAL_CHARACTERISTICS_GLOBE_R2024A/V1-2/GHS_UCDB_THEME_GENERAL_CHARACTERISTICS_GLOBE_R2024A_V1_2.zip",
+        "value": 1.7,
+        "note": "Funchal urban centre (135,362 people, 2025): nearest edge 1.7 km to the north; half the directions over land end within 2.1 km"
+      }
+    ],
+    "faro-pt": [
+      {
+        "metric": "city_edge_km",
+        "period": "2025",
+        "level": "city",
+        "source": "ghsl-ucdb",
+        "retrieved": "2026-12-16",
+        "url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/GHSL/GHS_UCDB_GLOBE_R2024A/GHS_UCDB_THEME_GLOBE_R2024A/GHS_UCDB_THEME_GENERAL_CHARACTERISTICS_GLOBE_R2024A/V1-2/GHS_UCDB_THEME_GENERAL_CHARACTERISTICS_GLOBE_R2024A_V1_2.zip",
+        "value": 0,
+        "note": "the centre point lies outside any GHSL urban centre (a dense cluster of at least 50,000 people), so the dense city is already behind you"
+      }
+    ],
+    "limassol-cy": [
+      {
+        "metric": "city_edge_km",
+        "period": "2025",
+        "level": "city",
+        "source": "ghsl-ucdb",
+        "retrieved": "2026-12-16",
+        "url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/GHSL/GHS_UCDB_GLOBE_R2024A/GHS_UCDB_THEME_GLOBE_R2024A/GHS_UCDB_THEME_GENERAL_CHARACTERISTICS_GLOBE_R2024A/V1-2/GHS_UCDB_THEME_GENERAL_CHARACTERISTICS_GLOBE_R2024A_V1_2.zip",
+        "value": 3.8,
+        "note": "Limassol urban centre (191,161 people, 2025): nearest edge 3.8 km to the south-west; half the directions over land end within 4.7 km"
+      }
+    ],
+    "cluj-napoca-ro": [
+      {
+        "metric": "city_edge_km",
+        "period": "2025",
+        "level": "city",
+        "source": "ghsl-ucdb",
+        "retrieved": "2026-12-16",
+        "url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/GHSL/GHS_UCDB_GLOBE_R2024A/GHS_UCDB_THEME_GLOBE_R2024A/GHS_UCDB_THEME_GENERAL_CHARACTERISTICS_GLOBE_R2024A/V1-2/GHS_UCDB_THEME_GENERAL_CHARACTERISTICS_GLOBE_R2024A_V1_2.zip",
+        "value": 2.3,
+        "note": "Cluj-Napoca urban centre (321,095 people, 2025): nearest edge 2.3 km to the south-east; half the directions over land end within 3.8 km"
+      }
+    ],
+    "lausanne-ch": [
+      {
+        "metric": "city_edge_km",
+        "period": "2025",
+        "level": "city",
+        "source": "ghsl-ucdb",
+        "retrieved": "2026-12-16",
+        "url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/GHSL/GHS_UCDB_GLOBE_R2024A/GHS_UCDB_THEME_GLOBE_R2024A/GHS_UCDB_THEME_GENERAL_CHARACTERISTICS_GLOBE_R2024A/V1-2/GHS_UCDB_THEME_GENERAL_CHARACTERISTICS_GLOBE_R2024A_V1_2.zip",
+        "value": 3.3,
+        "note": "Lausanne urban centre (288,888 people, 2025): nearest edge 3.3 km to the north; half the directions over land end within 4.7 km"
+      }
+    ],
+    "malmo-se": [
+      {
+        "metric": "city_edge_km",
+        "period": "2025",
+        "level": "city",
+        "source": "ghsl-ucdb",
+        "retrieved": "2026-12-16",
+        "url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/GHSL/GHS_UCDB_GLOBE_R2024A/GHS_UCDB_THEME_GLOBE_R2024A/GHS_UCDB_THEME_GENERAL_CHARACTERISTICS_GLOBE_R2024A/V1-2/GHS_UCDB_THEME_GENERAL_CHARACTERISTICS_GLOBE_R2024A_V1_2.zip",
+        "value": 4.6,
+        "note": "Malmo urban centre (339,007 people, 2025): nearest edge 4.6 km to the east; half the directions over land end within 5.9 km"
+      }
+    ],
+    "graz-at": [
+      {
+        "metric": "city_edge_km",
+        "period": "2025",
+        "level": "city",
+        "source": "ghsl-ucdb",
+        "retrieved": "2026-12-16",
+        "url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/GHSL/GHS_UCDB_GLOBE_R2024A/GHS_UCDB_THEME_GLOBE_R2024A/GHS_UCDB_THEME_GENERAL_CHARACTERISTICS_GLOBE_R2024A/V1-2/GHS_UCDB_THEME_GENERAL_CHARACTERISTICS_GLOBE_R2024A_V1_2.zip",
+        "value": 2.9,
+        "note": "Graz urban centre (306,742 people, 2025): nearest edge 2.9 km to the north-east; half the directions over land end within 4.5 km"
+      }
+    ],
+    "brno-cz": [
+      {
+        "metric": "city_edge_km",
+        "period": "2025",
+        "level": "city",
+        "source": "ghsl-ucdb",
+        "retrieved": "2026-12-16",
+        "url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/GHSL/GHS_UCDB_GLOBE_R2024A/GHS_UCDB_THEME_GLOBE_R2024A/GHS_UCDB_THEME_GENERAL_CHARACTERISTICS_GLOBE_R2024A/V1-2/GHS_UCDB_THEME_GENERAL_CHARACTERISTICS_GLOBE_R2024A_V1_2.zip",
+        "value": 3.1,
+        "note": "Brno urban centre (313,582 people, 2025): nearest edge 3.1 km to the south; half the directions over land end within 4.8 km"
+      }
+    ],
+    "lille-fr": [
+      {
+        "metric": "city_edge_km",
+        "period": "2025",
+        "level": "city",
+        "source": "ghsl-ucdb",
+        "retrieved": "2026-12-16",
+        "url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/GHSL/GHS_UCDB_GLOBE_R2024A/GHS_UCDB_THEME_GLOBE_R2024A/GHS_UCDB_THEME_GENERAL_CHARACTERISTICS_GLOBE_R2024A/V1-2/GHS_UCDB_THEME_GENERAL_CHARACTERISTICS_GLOBE_R2024A_V1_2.zip",
+        "value": 4.3,
+        "note": "Lille urban centre (907,123 people, 2025): nearest edge 4.3 km to the north-west; half the directions over land end within 6.8 km"
+      }
+    ],
+    "bern-ch": [
+      {
+        "metric": "city_edge_km",
+        "period": "2025",
+        "level": "city",
+        "source": "ghsl-ucdb",
+        "retrieved": "2026-12-16",
+        "url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/GHSL/GHS_UCDB_GLOBE_R2024A/GHS_UCDB_THEME_GLOBE_R2024A/GHS_UCDB_THEME_GENERAL_CHARACTERISTICS_GLOBE_R2024A/V1-2/GHS_UCDB_THEME_GENERAL_CHARACTERISTICS_GLOBE_R2024A_V1_2.zip",
+        "value": 2.2,
+        "note": "Bern urban centre (193,474 people, 2025): nearest edge 2.2 km to the north-west; half the directions over land end within 4.1 km"
+      }
+    ],
+    "bari-it": [
+      {
+        "metric": "city_edge_km",
+        "period": "2025",
+        "level": "city",
+        "source": "ghsl-ucdb",
+        "retrieved": "2026-12-16",
+        "url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/GHSL/GHS_UCDB_GLOBE_R2024A/GHS_UCDB_THEME_GLOBE_R2024A/GHS_UCDB_THEME_GENERAL_CHARACTERISTICS_GLOBE_R2024A/V1-2/GHS_UCDB_THEME_GENERAL_CHARACTERISTICS_GLOBE_R2024A_V1_2.zip",
+        "value": 3,
+        "note": "Bari urban centre (311,280 people, 2025): nearest edge 3 km to the south-east; half the directions over land end within 4.9 km"
+      }
     ]
   }
 }

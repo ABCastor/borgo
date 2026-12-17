@@ -1,4 +1,4 @@
-// Rents in Madrid, Barcelona, Valencia and Málaga from the housing ministry's state rent reference system (SERPAVI,
+// Rents in the seed cities of Spain (Madrid, Barcelona, Valencia, Málaga, Seville, Bilbao, Palma, Las Palmas) from the housing ministry's state rent reference system (SERPAVI,
 // Ministerio de Vivienda y Agenda Urbana), built from income tax returns: the median monthly rent per m² of flats
 // (collective dwellings) let as someone's main home, every lease declared that year, so sitting tenants as well as new
 // ones. Reused under the general conditions for public-sector information (Real Decreto 1495/2011): source and update
@@ -16,7 +16,7 @@ import { join } from "node:path";
 export const FILE = "https://cdn.mivau.gob.es/portal-web-mivau/vivienda/serpavi/2026-03_09_bd_SERPAVI_2011-2024%20-%20DEFINITIVO%20WEB_v2.xlsx";
 export const EDITION = "2026-03-09";
 /** Seed city -> INE municipality code. */
-export const MUNICIPALITIES: Record<string, string> = { "madrid-es": "28079", "barcelona-es": "08019", "valencia-es": "46250", "malaga-es": "29067" };
+export const MUNICIPALITIES: Record<string, string> = { "madrid-es": "28079", "barcelona-es": "08019", "valencia-es": "46250", "malaga-es": "29067", "seville-es": "41091", "bilbao-es": "48020", "palma-es": "07040", "las-palmas-es": "35016" };
 
 type Row = (string | number | null)[];
 

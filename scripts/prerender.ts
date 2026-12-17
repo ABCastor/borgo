@@ -9,7 +9,7 @@ import { dirname, join } from "node:path";
 import { ROOT } from "../pipeline/lib.ts";
 import { CRITERIA } from "../src/core/criteria.ts";
 import type { Dataset } from "../src/core/types.ts";
-import { cityFacts, compareFacts, comparisonPairs, levelText, appQuery, referenceProfile, standing, summaryLine, type CityFacts } from "../src/site/facts.ts";
+import { cityFacts, compareFacts, comparisonPairs, levelText, appQuery, pageData, referenceProfile, standing, summaryLine, type CityFacts } from "../src/site/facts.ts";
 import { assumptionsText, citiesPage, cityPage, comparePage, comparisonsPage, homeJsonLd, mainDataset, shell, siteFooter, sourcesPage, privacyPage, termsPage, filmPage, toRoot, type Page, type Site } from "../src/site/render.ts";
 import { TAX_MODELS } from "../src/tax/index.ts";
 import { html } from "../src/ui/dom.ts";
@@ -63,7 +63,8 @@ export const WELCOME_BOTS = [
   "Google-Extended", "Applebot-Extended", "CCBot", "Amazonbot", "MistralAI-User",
 ];
 
-export async function prerender(dist: string, data: Dataset, opts: PrerenderOptions = {}): Promise<Manifest> {
+export async function prerender(dist: string, everything: Dataset, opts: PrerenderOptions = {}): Promise<Manifest> {
+  const data = pageData(everything);
   const today = opts.today ?? new Date().toISOString().slice(0, 10);
   const hashes: Record<string, string> = {};
   const site: Site = { origin: SITE_ORIGIN, name: SITE_NAME, creator: { ...CREATOR }, dataLicence: { ...DATA_LICENCE }, version: data.version, signature: SIGNATURE };

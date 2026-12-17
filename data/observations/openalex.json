@@ -1141,6 +1141,2106 @@
         "retrieved": "2026-10-27",
         "note": "log scale: 100 works per 100k residents = 0, 30,000 = 100"
       }
+    ],
+    "reykjavik-is": [
+      {
+        "metric": "research_output",
+        "value": 4322,
+        "period": "2025",
+        "level": "city",
+        "source": "openalex",
+        "retrieved": "2026-12-16",
+        "note": "5,140 works by 36 institutions in Reykjavik"
+      },
+      {
+        "metric": "builder_density",
+        "value": 66,
+        "period": "2025",
+        "level": "city",
+        "source": "openalex",
+        "retrieved": "2026-12-16",
+        "note": "log scale: 100 works per 100k residents = 0, 30,000 = 100"
+      }
+    ],
+    "riga-lv": [
+      {
+        "metric": "research_output",
+        "value": 1110,
+        "period": "2025",
+        "level": "city",
+        "source": "openalex",
+        "retrieved": "2026-12-16",
+        "note": "8,244 works by 78 institutions in Riga"
+      },
+      {
+        "metric": "builder_density",
+        "value": 42,
+        "period": "2025",
+        "level": "city",
+        "source": "openalex",
+        "retrieved": "2026-12-16",
+        "note": "log scale: 100 works per 100k residents = 0, 30,000 = 100"
+      }
+    ],
+    "vilnius-lt": [
+      {
+        "metric": "research_output",
+        "value": 1016,
+        "period": "2025",
+        "level": "city",
+        "source": "openalex",
+        "retrieved": "2026-12-16",
+        "note": "5,511 works by 59 institutions in Vilnius"
+      },
+      {
+        "metric": "builder_density",
+        "value": 41,
+        "period": "2025",
+        "level": "city",
+        "source": "openalex",
+        "retrieved": "2026-12-16",
+        "note": "log scale: 100 works per 100k residents = 0, 30,000 = 100"
+      }
+    ],
+    "ljubljana-si": [
+      {
+        "metric": "research_output",
+        "value": 6587,
+        "period": "2025",
+        "level": "city",
+        "source": "openalex",
+        "retrieved": "2026-12-16",
+        "note": "17,931 works by 204 institutions in Ljubljana"
+      },
+      {
+        "metric": "builder_density",
+        "value": 73,
+        "period": "2025",
+        "level": "city",
+        "source": "openalex",
+        "retrieved": "2026-12-16",
+        "note": "log scale: 100 works per 100k residents = 0, 30,000 = 100"
+      }
+    ],
+    "zagreb-hr": [
+      {
+        "metric": "research_output",
+        "value": 2199,
+        "period": "2025",
+        "level": "city",
+        "source": "openalex",
+        "retrieved": "2026-12-16",
+        "note": "14,591 works by 108 institutions in Zagreb"
+      },
+      {
+        "metric": "builder_density",
+        "value": 54,
+        "period": "2025",
+        "level": "city",
+        "source": "openalex",
+        "retrieved": "2026-12-16",
+        "note": "log scale: 100 works per 100k residents = 0, 30,000 = 100"
+      }
+    ],
+    "bratislava-sk": [
+      {
+        "metric": "research_output",
+        "value": 1849,
+        "period": "2025",
+        "level": "city",
+        "source": "openalex",
+        "retrieved": "2026-12-16",
+        "note": "7,833 works by 214 institutions in Bratislava"
+      },
+      {
+        "metric": "builder_density",
+        "value": 51,
+        "period": "2025",
+        "level": "city",
+        "source": "openalex",
+        "retrieved": "2026-12-16",
+        "note": "log scale: 100 works per 100k residents = 0, 30,000 = 100"
+      }
+    ],
+    "bucharest-ro": [
+      {
+        "metric": "research_output",
+        "value": 990,
+        "period": "2025",
+        "level": "city",
+        "source": "openalex",
+        "retrieved": "2026-12-16",
+        "note": "18,581 works by 138 institutions in Bucharest"
+      },
+      {
+        "metric": "builder_density",
+        "value": 40,
+        "period": "2025",
+        "level": "city",
+        "source": "openalex",
+        "retrieved": "2026-12-16",
+        "note": "log scale: 100 works per 100k residents = 0, 30,000 = 100"
+      }
+    ],
+    "luxembourg-lu": [
+      {
+        "metric": "research_output",
+        "value": 6539,
+        "period": "2025",
+        "level": "city",
+        "source": "openalex",
+        "retrieved": "2026-12-16",
+        "note": "5,014 works by 54 institutions in Luxembourg"
+      },
+      {
+        "metric": "builder_density",
+        "value": 73,
+        "period": "2025",
+        "level": "city",
+        "source": "openalex",
+        "retrieved": "2026-12-16",
+        "note": "log scale: 100 works per 100k residents = 0, 30,000 = 100"
+      }
+    ],
+    "nicosia-cy": [
+      {
+        "metric": "research_output",
+        "value": 3864,
+        "period": "2025",
+        "level": "city",
+        "source": "openalex",
+        "retrieved": "2026-12-16",
+        "note": "7,746 works by 74 institutions in Nicosia"
+      },
+      {
+        "metric": "builder_density",
+        "value": 64,
+        "period": "2025",
+        "level": "city",
+        "source": "openalex",
+        "retrieved": "2026-12-16",
+        "note": "log scale: 100 works per 100k residents = 0, 30,000 = 100"
+      }
+    ],
+    "istanbul-tr": [
+      {
+        "metric": "research_output",
+        "value": 407,
+        "period": "2025",
+        "level": "city",
+        "source": "openalex",
+        "retrieved": "2026-12-16",
+        "note": "63,913 works by 181 institutions in Istanbul"
+      },
+      {
+        "metric": "builder_density",
+        "value": 25,
+        "period": "2025",
+        "level": "city",
+        "source": "openalex",
+        "retrieved": "2026-12-16",
+        "note": "log scale: 100 works per 100k residents = 0, 30,000 = 100"
+      }
+    ],
+    "sofia-bg": [
+      {
+        "metric": "research_output",
+        "value": 922,
+        "period": "2025",
+        "level": "city",
+        "source": "openalex",
+        "retrieved": "2026-12-16",
+        "note": "10,628 works by 165 institutions in Sofia"
+      },
+      {
+        "metric": "builder_density",
+        "value": 39,
+        "period": "2025",
+        "level": "city",
+        "source": "openalex",
+        "retrieved": "2026-12-16",
+        "note": "log scale: 100 works per 100k residents = 0, 30,000 = 100"
+      }
+    ],
+    "washington-us": [
+      {
+        "metric": "research_output",
+        "value": 4614,
+        "period": "2025",
+        "level": "city",
+        "source": "openalex",
+        "retrieved": "2026-12-16",
+        "note": "31,819 works by 1164 institutions in Washington"
+      },
+      {
+        "metric": "builder_density",
+        "value": 67,
+        "period": "2025",
+        "level": "city",
+        "source": "openalex",
+        "retrieved": "2026-12-16",
+        "note": "log scale: 100 works per 100k residents = 0, 30,000 = 100"
+      }
+    ],
+    "philadelphia-us": [
+      {
+        "metric": "research_output",
+        "value": 3055,
+        "period": "2025",
+        "level": "city",
+        "source": "openalex",
+        "retrieved": "2026-12-16",
+        "note": "48,084 works by 307 institutions in Philadelphia"
+      },
+      {
+        "metric": "builder_density",
+        "value": 60,
+        "period": "2025",
+        "level": "city",
+        "source": "openalex",
+        "retrieved": "2026-12-16",
+        "note": "log scale: 100 works per 100k residents = 0, 30,000 = 100"
+      }
+    ],
+    "atlanta-us": [
+      {
+        "metric": "research_output",
+        "value": 6644,
+        "period": "2025",
+        "level": "city",
+        "source": "openalex",
+        "retrieved": "2026-12-16",
+        "note": "33,940 works by 297 institutions in Atlanta"
+      },
+      {
+        "metric": "builder_density",
+        "value": 74,
+        "period": "2025",
+        "level": "city",
+        "source": "openalex",
+        "retrieved": "2026-12-16",
+        "note": "log scale: 100 works per 100k residents = 0, 30,000 = 100"
+      }
+    ],
+    "dallas-us": [
+      {
+        "metric": "research_output",
+        "value": 1080,
+        "period": "2025",
+        "level": "city",
+        "source": "openalex",
+        "retrieved": "2026-12-16",
+        "note": "14,316 works by 192 institutions in Dallas"
+      },
+      {
+        "metric": "builder_density",
+        "value": 42,
+        "period": "2025",
+        "level": "city",
+        "source": "openalex",
+        "retrieved": "2026-12-16",
+        "note": "log scale: 100 works per 100k residents = 0, 30,000 = 100"
+      }
+    ],
+    "houston-us": [
+      {
+        "metric": "research_output",
+        "value": 1780,
+        "period": "2025",
+        "level": "city",
+        "source": "openalex",
+        "retrieved": "2026-12-16",
+        "note": "41,193 works by 318 institutions in Houston"
+      },
+      {
+        "metric": "builder_density",
+        "value": 50,
+        "period": "2025",
+        "level": "city",
+        "source": "openalex",
+        "retrieved": "2026-12-16",
+        "note": "log scale: 100 works per 100k residents = 0, 30,000 = 100"
+      }
+    ],
+    "san-diego-us": [
+      {
+        "metric": "research_output",
+        "value": 2161,
+        "period": "2025",
+        "level": "city",
+        "source": "openalex",
+        "retrieved": "2026-12-16",
+        "note": "30,356 works by 492 institutions in San Diego"
+      },
+      {
+        "metric": "builder_density",
+        "value": 54,
+        "period": "2025",
+        "level": "city",
+        "source": "openalex",
+        "retrieved": "2026-12-16",
+        "note": "log scale: 100 works per 100k residents = 0, 30,000 = 100"
+      }
+    ],
+    "san-jose-us": [
+      {
+        "metric": "research_output",
+        "value": 329,
+        "period": "2025",
+        "level": "city",
+        "source": "openalex",
+        "retrieved": "2026-12-16",
+        "note": "3,278 works by 136 institutions in San Jose"
+      },
+      {
+        "metric": "builder_density",
+        "value": 21,
+        "period": "2025",
+        "level": "city",
+        "source": "openalex",
+        "retrieved": "2026-12-16",
+        "note": "log scale: 100 works per 100k residents = 0, 30,000 = 100"
+      }
+    ],
+    "portland-us": [
+      {
+        "metric": "research_output",
+        "value": 2363,
+        "period": "2025",
+        "level": "city",
+        "source": "openalex",
+        "retrieved": "2026-12-16",
+        "note": "15,421 works by 227 institutions in Portland"
+      },
+      {
+        "metric": "builder_density",
+        "value": 55,
+        "period": "2025",
+        "level": "city",
+        "source": "openalex",
+        "retrieved": "2026-12-16",
+        "note": "log scale: 100 works per 100k residents = 0, 30,000 = 100"
+      }
+    ],
+    "phoenix-us": [
+      {
+        "metric": "research_output",
+        "value": 301,
+        "period": "2025",
+        "level": "city",
+        "source": "openalex",
+        "retrieved": "2026-12-16",
+        "note": "4,970 works by 121 institutions in Phoenix"
+      },
+      {
+        "metric": "builder_density",
+        "value": 19,
+        "period": "2025",
+        "level": "city",
+        "source": "openalex",
+        "retrieved": "2026-12-16",
+        "note": "log scale: 100 works per 100k residents = 0, 30,000 = 100"
+      }
+    ],
+    "nashville-us": [
+      {
+        "metric": "research_output",
+        "value": 2525,
+        "period": "2025",
+        "level": "city",
+        "source": "openalex",
+        "retrieved": "2026-12-16",
+        "note": "17,407 works by 103 institutions in Nashville"
+      },
+      {
+        "metric": "builder_density",
+        "value": 57,
+        "period": "2025",
+        "level": "city",
+        "source": "openalex",
+        "retrieved": "2026-12-16",
+        "note": "log scale: 100 works per 100k residents = 0, 30,000 = 100"
+      }
+    ],
+    "minneapolis-us": [
+      {
+        "metric": "research_output",
+        "value": 5262,
+        "period": "2025",
+        "level": "city",
+        "source": "openalex",
+        "retrieved": "2026-12-16",
+        "note": "21,622 works by 175 institutions in Minneapolis"
+      },
+      {
+        "metric": "builder_density",
+        "value": 69,
+        "period": "2025",
+        "level": "city",
+        "source": "openalex",
+        "retrieved": "2026-12-16",
+        "note": "log scale: 100 works per 100k residents = 0, 30,000 = 100"
+      }
+    ],
+    "salt-lake-city-us": [
+      {
+        "metric": "research_output",
+        "value": 6429,
+        "period": "2025",
+        "level": "city",
+        "source": "openalex",
+        "retrieved": "2026-12-16",
+        "note": "13,858 works by 141 institutions in Salt Lake City"
+      },
+      {
+        "metric": "builder_density",
+        "value": 73,
+        "period": "2025",
+        "level": "city",
+        "source": "openalex",
+        "retrieved": "2026-12-16",
+        "note": "log scale: 100 works per 100k residents = 0, 30,000 = 100"
+      }
+    ],
+    "raleigh-us": [
+      {
+        "metric": "research_output",
+        "value": 1883,
+        "period": "2025",
+        "level": "city",
+        "source": "openalex",
+        "retrieved": "2026-12-16",
+        "note": "9,083 works by 119 institutions in Raleigh"
+      },
+      {
+        "metric": "builder_density",
+        "value": 51,
+        "period": "2025",
+        "level": "city",
+        "source": "openalex",
+        "retrieved": "2026-12-16",
+        "note": "log scale: 100 works per 100k residents = 0, 30,000 = 100"
+      }
+    ],
+    "honolulu-us": [
+      {
+        "metric": "research_output",
+        "value": 2088,
+        "period": "2025",
+        "level": "city",
+        "source": "openalex",
+        "retrieved": "2026-12-16",
+        "note": "7,329 works by 105 institutions in Honolulu"
+      },
+      {
+        "metric": "builder_density",
+        "value": 53,
+        "period": "2025",
+        "level": "city",
+        "source": "openalex",
+        "retrieved": "2026-12-16",
+        "note": "log scale: 100 works per 100k residents = 0, 30,000 = 100"
+      }
+    ],
+    "ottawa-ca": [
+      {
+        "metric": "research_output",
+        "value": 2012,
+        "period": "2025",
+        "level": "city",
+        "source": "openalex",
+        "retrieved": "2026-12-16",
+        "note": "20,470 works by 499 institutions in Ottawa"
+      },
+      {
+        "metric": "builder_density",
+        "value": 53,
+        "period": "2025",
+        "level": "city",
+        "source": "openalex",
+        "retrieved": "2026-12-16",
+        "note": "log scale: 100 works per 100k residents = 0, 30,000 = 100"
+      }
+    ],
+    "calgary-ca": [
+      {
+        "metric": "research_output",
+        "value": 1113,
+        "period": "2025",
+        "level": "city",
+        "source": "openalex",
+        "retrieved": "2026-12-16",
+        "note": "14,546 works by 247 institutions in Calgary"
+      },
+      {
+        "metric": "builder_density",
+        "value": 42,
+        "period": "2025",
+        "level": "city",
+        "source": "openalex",
+        "retrieved": "2026-12-16",
+        "note": "log scale: 100 works per 100k residents = 0, 30,000 = 100"
+      }
+    ],
+    "edmonton-ca": [
+      {
+        "metric": "research_output",
+        "value": 1587,
+        "period": "2025",
+        "level": "city",
+        "source": "openalex",
+        "retrieved": "2026-12-16",
+        "note": "16,038 works by 211 institutions in Edmonton"
+      },
+      {
+        "metric": "builder_density",
+        "value": 48,
+        "period": "2025",
+        "level": "city",
+        "source": "openalex",
+        "retrieved": "2026-12-16",
+        "note": "log scale: 100 works per 100k residents = 0, 30,000 = 100"
+      }
+    ],
+    "quebec-city-ca": [
+      {
+        "metric": "research_output",
+        "value": 2323,
+        "period": "2025",
+        "level": "city",
+        "source": "openalex",
+        "retrieved": "2026-12-16",
+        "note": "12,356 works by 213 institutions in Québec"
+      },
+      {
+        "metric": "builder_density",
+        "value": 55,
+        "period": "2025",
+        "level": "city",
+        "source": "openalex",
+        "retrieved": "2026-12-16",
+        "note": "log scale: 100 works per 100k residents = 0, 30,000 = 100"
+      }
+    ],
+    "victoria-ca": [
+      {
+        "metric": "research_output",
+        "value": 1597,
+        "period": "2025",
+        "level": "city",
+        "source": "openalex",
+        "retrieved": "2026-12-16",
+        "note": "4,626 works by 78 institutions in Victoria"
+      },
+      {
+        "metric": "builder_density",
+        "value": 49,
+        "period": "2025",
+        "level": "city",
+        "source": "openalex",
+        "retrieved": "2026-12-16",
+        "note": "log scale: 100 works per 100k residents = 0, 30,000 = 100"
+      }
+    ],
+    "mexico-city-mx": [
+      {
+        "metric": "research_output",
+        "value": 284,
+        "period": "2025",
+        "level": "city",
+        "source": "openalex",
+        "retrieved": "2026-12-16",
+        "note": "34,944 works by 195 institutions in Mexico City"
+      },
+      {
+        "metric": "builder_density",
+        "value": 18,
+        "period": "2025",
+        "level": "city",
+        "source": "openalex",
+        "retrieved": "2026-12-16",
+        "note": "log scale: 100 works per 100k residents = 0, 30,000 = 100"
+      }
+    ],
+    "monterrey-mx": [
+      {
+        "metric": "research_output",
+        "value": 382,
+        "period": "2025",
+        "level": "city",
+        "source": "openalex",
+        "retrieved": "2026-12-16",
+        "note": "4,335 works by 25 institutions in Monterrey"
+      },
+      {
+        "metric": "builder_density",
+        "value": 23,
+        "period": "2025",
+        "level": "city",
+        "source": "openalex",
+        "retrieved": "2026-12-16",
+        "note": "log scale: 100 works per 100k residents = 0, 30,000 = 100"
+      }
+    ],
+    "merida-mx": [
+      {
+        "metric": "research_output",
+        "value": 117,
+        "period": "2025",
+        "level": "city",
+        "source": "openalex",
+        "retrieved": "2026-12-16",
+        "note": "1,401 works by 18 institutions in Mérida"
+      },
+      {
+        "metric": "builder_density",
+        "value": 3,
+        "period": "2025",
+        "level": "city",
+        "source": "openalex",
+        "retrieved": "2026-12-16",
+        "note": "log scale: 100 works per 100k residents = 0, 30,000 = 100"
+      }
+    ],
+    "seoul-kr": [
+      {
+        "metric": "research_output",
+        "value": 1225,
+        "period": "2025",
+        "level": "city",
+        "source": "openalex",
+        "retrieved": "2026-12-16",
+        "note": "126,815 works by 1186 institutions in Seoul"
+      },
+      {
+        "metric": "builder_density",
+        "value": 44,
+        "period": "2025",
+        "level": "city",
+        "source": "openalex",
+        "retrieved": "2026-12-16",
+        "note": "log scale: 100 works per 100k residents = 0, 30,000 = 100"
+      }
+    ],
+    "hong-kong-hk": [
+      {
+        "metric": "research_output",
+        "value": 589,
+        "period": "2025",
+        "level": "city",
+        "source": "openalex",
+        "retrieved": "2026-12-16",
+        "note": "43,578 works by 66 institutions in Hong Kong"
+      },
+      {
+        "metric": "builder_density",
+        "value": 31,
+        "period": "2025",
+        "level": "city",
+        "source": "openalex",
+        "retrieved": "2026-12-16",
+        "note": "log scale: 100 works per 100k residents = 0, 30,000 = 100"
+      }
+    ],
+    "kuala-lumpur-my": [
+      {
+        "metric": "research_output",
+        "value": 1442,
+        "period": "2025",
+        "level": "city",
+        "source": "openalex",
+        "retrieved": "2026-12-16",
+        "note": "20,963 works by 155 institutions in Kuala Lumpur"
+      },
+      {
+        "metric": "builder_density",
+        "value": 47,
+        "period": "2025",
+        "level": "city",
+        "source": "openalex",
+        "retrieved": "2026-12-16",
+        "note": "log scale: 100 works per 100k residents = 0, 30,000 = 100"
+      }
+    ],
+    "george-town-my": [
+      {
+        "metric": "research_output",
+        "value": 5469,
+        "period": "2025",
+        "level": "city",
+        "source": "openalex",
+        "retrieved": "2026-12-16",
+        "note": "8,659 works by 21 institutions in George Town"
+      },
+      {
+        "metric": "builder_density",
+        "value": 70,
+        "period": "2025",
+        "level": "city",
+        "source": "openalex",
+        "retrieved": "2026-12-16",
+        "note": "log scale: 100 works per 100k residents = 0, 30,000 = 100"
+      }
+    ],
+    "jakarta-id": [
+      {
+        "metric": "research_output",
+        "value": 776,
+        "period": "2025",
+        "level": "city",
+        "source": "openalex",
+        "retrieved": "2026-12-16",
+        "note": "66,260 works by 244 institutions in Jakarta"
+      },
+      {
+        "metric": "builder_density",
+        "value": 36,
+        "period": "2025",
+        "level": "city",
+        "source": "openalex",
+        "retrieved": "2026-12-16",
+        "note": "log scale: 100 works per 100k residents = 0, 30,000 = 100"
+      }
+    ],
+    "denpasar-id": [
+      {
+        "metric": "research_output",
+        "value": 1975,
+        "period": "2025",
+        "level": "city",
+        "source": "openalex",
+        "retrieved": "2026-12-16",
+        "note": "13,237 works by 31 institutions in Denpasar"
+      },
+      {
+        "metric": "builder_density",
+        "value": 52,
+        "period": "2025",
+        "level": "city",
+        "source": "openalex",
+        "retrieved": "2026-12-16",
+        "note": "log scale: 100 works per 100k residents = 0, 30,000 = 100"
+      }
+    ],
+    "bangalore-in": [
+      {
+        "metric": "research_output",
+        "value": 479,
+        "period": "2025",
+        "level": "city",
+        "source": "openalex",
+        "retrieved": "2026-12-16",
+        "note": "40,687 works by 309 institutions in Bengaluru"
+      },
+      {
+        "metric": "builder_density",
+        "value": 27,
+        "period": "2025",
+        "level": "city",
+        "source": "openalex",
+        "retrieved": "2026-12-16",
+        "note": "log scale: 100 works per 100k residents = 0, 30,000 = 100"
+      }
+    ],
+    "mumbai-in": [
+      {
+        "metric": "research_output",
+        "value": 200,
+        "period": "2025",
+        "level": "city",
+        "source": "openalex",
+        "retrieved": "2026-12-16",
+        "note": "25,444 works by 266 institutions in Mumbai"
+      },
+      {
+        "metric": "builder_density",
+        "value": 12,
+        "period": "2025",
+        "level": "city",
+        "source": "openalex",
+        "retrieved": "2026-12-16",
+        "note": "log scale: 100 works per 100k residents = 0, 30,000 = 100"
+      }
+    ],
+    "delhi-in": [
+      {
+        "metric": "research_output",
+        "value": 380,
+        "period": "2025",
+        "level": "city",
+        "source": "openalex",
+        "retrieved": "2026-12-16",
+        "note": "41,898 works by 302 institutions in New Delhi"
+      },
+      {
+        "metric": "builder_density",
+        "value": 23,
+        "period": "2025",
+        "level": "city",
+        "source": "openalex",
+        "retrieved": "2026-12-16",
+        "note": "log scale: 100 works per 100k residents = 0, 30,000 = 100"
+      }
+    ],
+    "osaka-jp": [
+      {
+        "metric": "research_output",
+        "value": 846,
+        "period": "2025",
+        "level": "city",
+        "source": "openalex",
+        "retrieved": "2026-12-16",
+        "note": "23,288 works by 534 institutions in Osaka"
+      },
+      {
+        "metric": "builder_density",
+        "value": 37,
+        "period": "2025",
+        "level": "city",
+        "source": "openalex",
+        "retrieved": "2026-12-16",
+        "note": "log scale: 100 works per 100k residents = 0, 30,000 = 100"
+      }
+    ],
+    "kyoto-jp": [
+      {
+        "metric": "research_output",
+        "value": 1536,
+        "period": "2025",
+        "level": "city",
+        "source": "openalex",
+        "retrieved": "2026-12-16",
+        "note": "22,482 works by 293 institutions in Kyoto"
+      },
+      {
+        "metric": "builder_density",
+        "value": 48,
+        "period": "2025",
+        "level": "city",
+        "source": "openalex",
+        "retrieved": "2026-12-16",
+        "note": "log scale: 100 works per 100k residents = 0, 30,000 = 100"
+      }
+    ],
+    "fukuoka-jp": [
+      {
+        "metric": "research_output",
+        "value": 773,
+        "period": "2025",
+        "level": "city",
+        "source": "openalex",
+        "retrieved": "2026-12-16",
+        "note": "12,465 works by 179 institutions in Fukuoka"
+      },
+      {
+        "metric": "builder_density",
+        "value": 36,
+        "period": "2025",
+        "level": "city",
+        "source": "openalex",
+        "retrieved": "2026-12-16",
+        "note": "log scale: 100 works per 100k residents = 0, 30,000 = 100"
+      }
+    ],
+    "shanghai-cn": [
+      {
+        "metric": "research_output",
+        "value": 724,
+        "period": "2025",
+        "level": "city",
+        "source": "openalex",
+        "retrieved": "2026-12-16",
+        "note": "180,131 works by 451 institutions in Shanghai"
+      },
+      {
+        "metric": "builder_density",
+        "value": 35,
+        "period": "2025",
+        "level": "city",
+        "source": "openalex",
+        "retrieved": "2026-12-16",
+        "note": "log scale: 100 works per 100k residents = 0, 30,000 = 100"
+      }
+    ],
+    "beijing-cn": [
+      {
+        "metric": "research_output",
+        "value": 1872,
+        "period": "2025",
+        "level": "city",
+        "source": "openalex",
+        "retrieved": "2026-12-16",
+        "note": "354,902 works by 1014 institutions in Beijing"
+      },
+      {
+        "metric": "builder_density",
+        "value": 51,
+        "period": "2025",
+        "level": "city",
+        "source": "openalex",
+        "retrieved": "2026-12-16",
+        "note": "log scale: 100 works per 100k residents = 0, 30,000 = 100"
+      }
+    ],
+    "shenzhen-cn": [
+      {
+        "metric": "research_output",
+        "value": 313,
+        "period": "2025",
+        "level": "city",
+        "source": "openalex",
+        "retrieved": "2026-12-16",
+        "note": "54,682 works by 173 institutions in Shenzhen"
+      },
+      {
+        "metric": "builder_density",
+        "value": 20,
+        "period": "2025",
+        "level": "city",
+        "source": "openalex",
+        "retrieved": "2026-12-16",
+        "note": "log scale: 100 works per 100k residents = 0, 30,000 = 100"
+      }
+    ],
+    "auckland-nz": [
+      {
+        "metric": "research_output",
+        "value": 846,
+        "period": "2025",
+        "level": "city",
+        "source": "openalex",
+        "retrieved": "2026-12-16",
+        "note": "13,094 works by 111 institutions in Auckland"
+      },
+      {
+        "metric": "builder_density",
+        "value": 37,
+        "period": "2025",
+        "level": "city",
+        "source": "openalex",
+        "retrieved": "2026-12-16",
+        "note": "log scale: 100 works per 100k residents = 0, 30,000 = 100"
+      }
+    ],
+    "wellington-nz": [
+      {
+        "metric": "research_output",
+        "value": 1194,
+        "period": "2025",
+        "level": "city",
+        "source": "openalex",
+        "retrieved": "2026-12-16",
+        "note": "4,558 works by 69 institutions in Wellington"
+      },
+      {
+        "metric": "builder_density",
+        "value": 43,
+        "period": "2025",
+        "level": "city",
+        "source": "openalex",
+        "retrieved": "2026-12-16",
+        "note": "log scale: 100 works per 100k residents = 0, 30,000 = 100"
+      }
+    ],
+    "brisbane-au": [
+      {
+        "metric": "research_output",
+        "value": 1300,
+        "period": "2025",
+        "level": "city",
+        "source": "openalex",
+        "retrieved": "2026-12-16",
+        "note": "36,146 works by 249 institutions in Brisbane"
+      },
+      {
+        "metric": "builder_density",
+        "value": 45,
+        "period": "2025",
+        "level": "city",
+        "source": "openalex",
+        "retrieved": "2026-12-16",
+        "note": "log scale: 100 works per 100k residents = 0, 30,000 = 100"
+      }
+    ],
+    "perth-au": [
+      {
+        "metric": "research_output",
+        "value": 922,
+        "period": "2025",
+        "level": "city",
+        "source": "openalex",
+        "retrieved": "2026-12-16",
+        "note": "21,979 works by 102 institutions in Perth"
+      },
+      {
+        "metric": "builder_density",
+        "value": 39,
+        "period": "2025",
+        "level": "city",
+        "source": "openalex",
+        "retrieved": "2026-12-16",
+        "note": "log scale: 100 works per 100k residents = 0, 30,000 = 100"
+      }
+    ],
+    "adelaide-au": [
+      {
+        "metric": "research_output",
+        "value": 1291,
+        "period": "2025",
+        "level": "city",
+        "source": "openalex",
+        "retrieved": "2026-12-16",
+        "note": "18,969 works by 148 institutions in Adelaide"
+      },
+      {
+        "metric": "builder_density",
+        "value": 45,
+        "period": "2025",
+        "level": "city",
+        "source": "openalex",
+        "retrieved": "2026-12-16",
+        "note": "log scale: 100 works per 100k residents = 0, 30,000 = 100"
+      }
+    ],
+    "canberra-au": [
+      {
+        "metric": "research_output",
+        "value": 3320,
+        "period": "2025",
+        "level": "city",
+        "source": "openalex",
+        "retrieved": "2026-12-16",
+        "note": "12,209 works by 156 institutions in Canberra"
+      },
+      {
+        "metric": "builder_density",
+        "value": 61,
+        "period": "2025",
+        "level": "city",
+        "source": "openalex",
+        "retrieved": "2026-12-16",
+        "note": "log scale: 100 works per 100k residents = 0, 30,000 = 100"
+      }
+    ],
+    "tel-aviv-il": [
+      {
+        "metric": "research_output",
+        "value": 2715,
+        "period": "2025",
+        "level": "city",
+        "source": "openalex",
+        "retrieved": "2026-12-16",
+        "note": "11,752 works by 81 institutions in Tel Aviv"
+      },
+      {
+        "metric": "builder_density",
+        "value": 58,
+        "period": "2025",
+        "level": "city",
+        "source": "openalex",
+        "retrieved": "2026-12-16",
+        "note": "log scale: 100 works per 100k residents = 0, 30,000 = 100"
+      }
+    ],
+    "abu-dhabi-ae": [
+      {
+        "metric": "research_output",
+        "value": 667,
+        "period": "2025",
+        "level": "city",
+        "source": "openalex",
+        "retrieved": "2026-12-16",
+        "note": "12,054 works by 52 institutions in Abu Dhabi"
+      },
+      {
+        "metric": "builder_density",
+        "value": 33,
+        "period": "2025",
+        "level": "city",
+        "source": "openalex",
+        "retrieved": "2026-12-16",
+        "note": "log scale: 100 works per 100k residents = 0, 30,000 = 100"
+      }
+    ],
+    "doha-qa": [
+      {
+        "metric": "research_output",
+        "value": 3512,
+        "period": "2025",
+        "level": "city",
+        "source": "openalex",
+        "retrieved": "2026-12-16",
+        "note": "12,115 works by 102 institutions in Doha"
+      },
+      {
+        "metric": "builder_density",
+        "value": 62,
+        "period": "2025",
+        "level": "city",
+        "source": "openalex",
+        "retrieved": "2026-12-16",
+        "note": "log scale: 100 works per 100k residents = 0, 30,000 = 100"
+      }
+    ],
+    "riyadh-sa": [
+      {
+        "metric": "research_output",
+        "value": 1017,
+        "period": "2025",
+        "level": "city",
+        "source": "openalex",
+        "retrieved": "2026-12-16",
+        "note": "42,786 works by 64 institutions in Riyadh"
+      },
+      {
+        "metric": "builder_density",
+        "value": 41,
+        "period": "2025",
+        "level": "city",
+        "source": "openalex",
+        "retrieved": "2026-12-16",
+        "note": "log scale: 100 works per 100k residents = 0, 30,000 = 100"
+      }
+    ],
+    "cape-town-za": [
+      {
+        "metric": "research_output",
+        "value": 137,
+        "period": "2025",
+        "level": "city",
+        "source": "openalex",
+        "retrieved": "2026-12-16",
+        "note": "6,549 works by 106 institutions in Cape Town"
+      },
+      {
+        "metric": "builder_density",
+        "value": 6,
+        "period": "2025",
+        "level": "city",
+        "source": "openalex",
+        "retrieved": "2026-12-16",
+        "note": "log scale: 100 works per 100k residents = 0, 30,000 = 100"
+      }
+    ],
+    "johannesburg-za": [
+      {
+        "metric": "research_output",
+        "value": 157,
+        "period": "2025",
+        "level": "city",
+        "source": "openalex",
+        "retrieved": "2026-12-16",
+        "note": "14,802 works by 135 institutions in Johannesburg"
+      },
+      {
+        "metric": "builder_density",
+        "value": 8,
+        "period": "2025",
+        "level": "city",
+        "source": "openalex",
+        "retrieved": "2026-12-16",
+        "note": "log scale: 100 works per 100k residents = 0, 30,000 = 100"
+      }
+    ],
+    "sao-paulo-br": [
+      {
+        "metric": "research_output",
+        "value": 539,
+        "period": "2025",
+        "level": "city",
+        "source": "openalex",
+        "retrieved": "2026-12-16",
+        "note": "66,819 works by 487 institutions in São Paulo"
+      },
+      {
+        "metric": "builder_density",
+        "value": 30,
+        "period": "2025",
+        "level": "city",
+        "source": "openalex",
+        "retrieved": "2026-12-16",
+        "note": "log scale: 100 works per 100k residents = 0, 30,000 = 100"
+      }
+    ],
+    "florianopolis-br": [
+      {
+        "metric": "research_output",
+        "value": 2450,
+        "period": "2025",
+        "level": "city",
+        "source": "openalex",
+        "retrieved": "2026-12-16",
+        "note": "12,467 works by 24 institutions in Florianópolis"
+      },
+      {
+        "metric": "builder_density",
+        "value": 56,
+        "period": "2025",
+        "level": "city",
+        "source": "openalex",
+        "retrieved": "2026-12-16",
+        "note": "log scale: 100 works per 100k residents = 0, 30,000 = 100"
+      }
+    ],
+    "quito-ec": [
+      {
+        "metric": "research_output",
+        "value": 379,
+        "period": "2025",
+        "level": "city",
+        "source": "openalex",
+        "retrieved": "2026-12-16",
+        "note": "10,536 works by 68 institutions in Quito"
+      },
+      {
+        "metric": "builder_density",
+        "value": 23,
+        "period": "2025",
+        "level": "city",
+        "source": "openalex",
+        "retrieved": "2026-12-16",
+        "note": "log scale: 100 works per 100k residents = 0, 30,000 = 100"
+      }
+    ],
+    "glasgow-gb": [
+      {
+        "metric": "research_output",
+        "value": 2963,
+        "period": "2025",
+        "level": "city",
+        "source": "openalex",
+        "retrieved": "2026-12-16",
+        "note": "18,560 works by 146 institutions in Glasgow"
+      },
+      {
+        "metric": "builder_density",
+        "value": 59,
+        "period": "2025",
+        "level": "city",
+        "source": "openalex",
+        "retrieved": "2026-12-16",
+        "note": "log scale: 100 works per 100k residents = 0, 30,000 = 100"
+      }
+    ],
+    "birmingham-gb": [
+      {
+        "metric": "research_output",
+        "value": 1568,
+        "period": "2025",
+        "level": "city",
+        "source": "openalex",
+        "retrieved": "2026-12-16",
+        "note": "18,156 works by 129 institutions in Birmingham"
+      },
+      {
+        "metric": "builder_density",
+        "value": 48,
+        "period": "2025",
+        "level": "city",
+        "source": "openalex",
+        "retrieved": "2026-12-16",
+        "note": "log scale: 100 works per 100k residents = 0, 30,000 = 100"
+      }
+    ],
+    "leeds-gb": [
+      {
+        "metric": "research_output",
+        "value": 2496,
+        "period": "2025",
+        "level": "city",
+        "source": "openalex",
+        "retrieved": "2026-12-16",
+        "note": "13,385 works by 75 institutions in Leeds"
+      },
+      {
+        "metric": "builder_density",
+        "value": 56,
+        "period": "2025",
+        "level": "city",
+        "source": "openalex",
+        "retrieved": "2026-12-16",
+        "note": "log scale: 100 works per 100k residents = 0, 30,000 = 100"
+      }
+    ],
+    "belfast-gb": [
+      {
+        "metric": "research_output",
+        "value": 1753,
+        "period": "2025",
+        "level": "city",
+        "source": "openalex",
+        "retrieved": "2026-12-16",
+        "note": "6,100 works by 72 institutions in Belfast"
+      },
+      {
+        "metric": "builder_density",
+        "value": 50,
+        "period": "2025",
+        "level": "city",
+        "source": "openalex",
+        "retrieved": "2026-12-16",
+        "note": "log scale: 100 works per 100k residents = 0, 30,000 = 100"
+      }
+    ],
+    "cardiff-gb": [
+      {
+        "metric": "research_output",
+        "value": 2492,
+        "period": "2025",
+        "level": "city",
+        "source": "openalex",
+        "retrieved": "2026-12-16",
+        "note": "9,274 works by 78 institutions in Cardiff"
+      },
+      {
+        "metric": "builder_density",
+        "value": 56,
+        "period": "2025",
+        "level": "city",
+        "source": "openalex",
+        "retrieved": "2026-12-16",
+        "note": "log scale: 100 works per 100k residents = 0, 30,000 = 100"
+      }
+    ],
+    "marseille-fr": [
+      {
+        "metric": "research_output",
+        "value": 2912,
+        "period": "2025",
+        "level": "city",
+        "source": "openalex",
+        "retrieved": "2026-12-16",
+        "note": "25,542 works by 146 institutions in Marseille"
+      },
+      {
+        "metric": "builder_density",
+        "value": 59,
+        "period": "2025",
+        "level": "city",
+        "source": "openalex",
+        "retrieved": "2026-12-16",
+        "note": "log scale: 100 works per 100k residents = 0, 30,000 = 100"
+      }
+    ],
+    "toulouse-fr": [
+      {
+        "metric": "research_output",
+        "value": 8147,
+        "period": "2025",
+        "level": "city",
+        "source": "openalex",
+        "retrieved": "2026-12-16",
+        "note": "41,688 works by 214 institutions in Toulouse"
+      },
+      {
+        "metric": "builder_density",
+        "value": 77,
+        "period": "2025",
+        "level": "city",
+        "source": "openalex",
+        "retrieved": "2026-12-16",
+        "note": "log scale: 100 works per 100k residents = 0, 30,000 = 100"
+      }
+    ],
+    "nice-fr": [
+      {
+        "metric": "research_output",
+        "value": 3229,
+        "period": "2025",
+        "level": "city",
+        "source": "openalex",
+        "retrieved": "2026-12-16",
+        "note": "11,065 works by 63 institutions in Nice"
+      },
+      {
+        "metric": "builder_density",
+        "value": 61,
+        "period": "2025",
+        "level": "city",
+        "source": "openalex",
+        "retrieved": "2026-12-16",
+        "note": "log scale: 100 works per 100k residents = 0, 30,000 = 100"
+      }
+    ],
+    "bordeaux-fr": [
+      {
+        "metric": "research_output",
+        "value": 6449,
+        "period": "2025",
+        "level": "city",
+        "source": "openalex",
+        "retrieved": "2026-12-16",
+        "note": "17,112 works by 64 institutions in Bordeaux"
+      },
+      {
+        "metric": "builder_density",
+        "value": 73,
+        "period": "2025",
+        "level": "city",
+        "source": "openalex",
+        "retrieved": "2026-12-16",
+        "note": "log scale: 100 works per 100k residents = 0, 30,000 = 100"
+      }
+    ],
+    "frankfurt-de": [
+      {
+        "metric": "research_output",
+        "value": 2472,
+        "period": "2025",
+        "level": "city",
+        "source": "openalex",
+        "retrieved": "2026-12-16",
+        "note": "16,068 works by 189 institutions in Frankfurt am Main"
+      },
+      {
+        "metric": "builder_density",
+        "value": 56,
+        "period": "2025",
+        "level": "city",
+        "source": "openalex",
+        "retrieved": "2026-12-16",
+        "note": "log scale: 100 works per 100k residents = 0, 30,000 = 100"
+      }
+    ],
+    "cologne-de": [
+      {
+        "metric": "research_output",
+        "value": 1699,
+        "period": "2025",
+        "level": "city",
+        "source": "openalex",
+        "retrieved": "2026-12-16",
+        "note": "17,407 works by 136 institutions in Cologne"
+      },
+      {
+        "metric": "builder_density",
+        "value": 50,
+        "period": "2025",
+        "level": "city",
+        "source": "openalex",
+        "retrieved": "2026-12-16",
+        "note": "log scale: 100 works per 100k residents = 0, 30,000 = 100"
+      }
+    ],
+    "stuttgart-de": [
+      {
+        "metric": "research_output",
+        "value": 1758,
+        "period": "2025",
+        "level": "city",
+        "source": "openalex",
+        "retrieved": "2026-12-16",
+        "note": "10,773 works by 122 institutions in Stuttgart"
+      },
+      {
+        "metric": "builder_density",
+        "value": 50,
+        "period": "2025",
+        "level": "city",
+        "source": "openalex",
+        "retrieved": "2026-12-16",
+        "note": "log scale: 100 works per 100k residents = 0, 30,000 = 100"
+      }
+    ],
+    "dusseldorf-de": [
+      {
+        "metric": "research_output",
+        "value": 1319,
+        "period": "2025",
+        "level": "city",
+        "source": "openalex",
+        "retrieved": "2026-12-16",
+        "note": "8,158 works by 98 institutions in Düsseldorf"
+      },
+      {
+        "metric": "builder_density",
+        "value": 45,
+        "period": "2025",
+        "level": "city",
+        "source": "openalex",
+        "retrieved": "2026-12-16",
+        "note": "log scale: 100 works per 100k residents = 0, 30,000 = 100"
+      }
+    ],
+    "leipzig-de": [
+      {
+        "metric": "research_output",
+        "value": 3019,
+        "period": "2025",
+        "level": "city",
+        "source": "openalex",
+        "retrieved": "2026-12-16",
+        "note": "15,244 works by 69 institutions in Leipzig"
+      },
+      {
+        "metric": "builder_density",
+        "value": 60,
+        "period": "2025",
+        "level": "city",
+        "source": "openalex",
+        "retrieved": "2026-12-16",
+        "note": "log scale: 100 works per 100k residents = 0, 30,000 = 100"
+      }
+    ],
+    "utrecht-nl": [
+      {
+        "metric": "research_output",
+        "value": 5198,
+        "period": "2025",
+        "level": "city",
+        "source": "openalex",
+        "retrieved": "2026-12-16",
+        "note": "19,566 works by 186 institutions in Utrecht"
+      },
+      {
+        "metric": "builder_density",
+        "value": 69,
+        "period": "2025",
+        "level": "city",
+        "source": "openalex",
+        "retrieved": "2026-12-16",
+        "note": "log scale: 100 works per 100k residents = 0, 30,000 = 100"
+      }
+    ],
+    "the-hague-nl": [
+      {
+        "metric": "research_output",
+        "value": 618,
+        "period": "2025",
+        "level": "city",
+        "source": "openalex",
+        "retrieved": "2026-12-16",
+        "note": "2,929 works by 122 institutions in The Hague"
+      },
+      {
+        "metric": "builder_density",
+        "value": 32,
+        "period": "2025",
+        "level": "city",
+        "source": "openalex",
+        "retrieved": "2026-12-16",
+        "note": "log scale: 100 works per 100k residents = 0, 30,000 = 100"
+      }
+    ],
+    "antwerp-be": [
+      {
+        "metric": "research_output",
+        "value": 1563,
+        "period": "2025",
+        "level": "city",
+        "source": "openalex",
+        "retrieved": "2026-12-16",
+        "note": "8,271 works by 47 institutions in Antwerp"
+      },
+      {
+        "metric": "builder_density",
+        "value": 48,
+        "period": "2025",
+        "level": "city",
+        "source": "openalex",
+        "retrieved": "2026-12-16",
+        "note": "log scale: 100 works per 100k residents = 0, 30,000 = 100"
+      }
+    ],
+    "basel-ch": [
+      {
+        "metric": "research_output",
+        "value": 7100,
+        "period": "2025",
+        "level": "city",
+        "source": "openalex",
+        "retrieved": "2026-12-16",
+        "note": "12,610 works by 128 institutions in Basel"
+      },
+      {
+        "metric": "builder_density",
+        "value": 75,
+        "period": "2025",
+        "level": "city",
+        "source": "openalex",
+        "retrieved": "2026-12-16",
+        "note": "log scale: 100 works per 100k residents = 0, 30,000 = 100"
+      }
+    ],
+    "gothenburg-se": [
+      {
+        "metric": "research_output",
+        "value": 2686,
+        "period": "2025",
+        "level": "city",
+        "source": "openalex",
+        "retrieved": "2026-12-16",
+        "note": "16,346 works by 190 institutions in Gothenburg"
+      },
+      {
+        "metric": "builder_density",
+        "value": 58,
+        "period": "2025",
+        "level": "city",
+        "source": "openalex",
+        "retrieved": "2026-12-16",
+        "note": "log scale: 100 works per 100k residents = 0, 30,000 = 100"
+      }
+    ],
+    "aarhus-dk": [
+      {
+        "metric": "research_output",
+        "value": 5891,
+        "period": "2025",
+        "level": "city",
+        "source": "openalex",
+        "retrieved": "2026-12-16",
+        "note": "16,805 works by 48 institutions in Aarhus"
+      },
+      {
+        "metric": "builder_density",
+        "value": 71,
+        "period": "2025",
+        "level": "city",
+        "source": "openalex",
+        "retrieved": "2026-12-16",
+        "note": "log scale: 100 works per 100k residents = 0, 30,000 = 100"
+      }
+    ],
+    "bergen-no": [
+      {
+        "metric": "research_output",
+        "value": 4240,
+        "period": "2025",
+        "level": "city",
+        "source": "openalex",
+        "retrieved": "2026-12-16",
+        "note": "12,467 works by 131 institutions in Bergen"
+      },
+      {
+        "metric": "builder_density",
+        "value": 66,
+        "period": "2025",
+        "level": "city",
+        "source": "openalex",
+        "retrieved": "2026-12-16",
+        "note": "log scale: 100 works per 100k residents = 0, 30,000 = 100"
+      }
+    ],
+    "genoa-it": [
+      {
+        "metric": "research_output",
+        "value": 2041,
+        "period": "2025",
+        "level": "city",
+        "source": "openalex",
+        "retrieved": "2026-12-16",
+        "note": "11,841 works by 57 institutions in Genoa"
+      },
+      {
+        "metric": "builder_density",
+        "value": 53,
+        "period": "2025",
+        "level": "city",
+        "source": "openalex",
+        "retrieved": "2026-12-16",
+        "note": "log scale: 100 works per 100k residents = 0, 30,000 = 100"
+      }
+    ],
+    "palermo-it": [
+      {
+        "metric": "research_output",
+        "value": 1048,
+        "period": "2025",
+        "level": "city",
+        "source": "openalex",
+        "retrieved": "2026-12-16",
+        "note": "6,795 works by 26 institutions in Palermo"
+      },
+      {
+        "metric": "builder_density",
+        "value": 41,
+        "period": "2025",
+        "level": "city",
+        "source": "openalex",
+        "retrieved": "2026-12-16",
+        "note": "log scale: 100 works per 100k residents = 0, 30,000 = 100"
+      }
+    ],
+    "seville-es": [
+      {
+        "metric": "research_output",
+        "value": 2615,
+        "period": "2025",
+        "level": "city",
+        "source": "openalex",
+        "retrieved": "2026-12-16",
+        "note": "17,955 works by 63 institutions in Seville"
+      },
+      {
+        "metric": "builder_density",
+        "value": 57,
+        "period": "2025",
+        "level": "city",
+        "source": "openalex",
+        "retrieved": "2026-12-16",
+        "note": "log scale: 100 works per 100k residents = 0, 30,000 = 100"
+      }
+    ],
+    "bilbao-es": [
+      {
+        "metric": "research_output",
+        "value": 1002,
+        "period": "2025",
+        "level": "city",
+        "source": "openalex",
+        "retrieved": "2026-12-16",
+        "note": "3,480 works by 32 institutions in Bilbao"
+      },
+      {
+        "metric": "builder_density",
+        "value": 40,
+        "period": "2025",
+        "level": "city",
+        "source": "openalex",
+        "retrieved": "2026-12-16",
+        "note": "log scale: 100 works per 100k residents = 0, 30,000 = 100"
+      }
+    ],
+    "palma-es": [
+      {
+        "metric": "research_output",
+        "value": 864,
+        "period": "2025",
+        "level": "city",
+        "source": "openalex",
+        "retrieved": "2026-12-16",
+        "note": "3,788 works by 18 institutions in Palma"
+      },
+      {
+        "metric": "builder_density",
+        "value": 38,
+        "period": "2025",
+        "level": "city",
+        "source": "openalex",
+        "retrieved": "2026-12-16",
+        "note": "log scale: 100 works per 100k residents = 0, 30,000 = 100"
+      }
+    ],
+    "las-palmas-es": [
+      {
+        "metric": "research_output",
+        "value": 1406,
+        "period": "2025",
+        "level": "city",
+        "source": "openalex",
+        "retrieved": "2026-12-16",
+        "note": "5,394 works by 11 institutions in Las Palmas de Gran Canaria"
+      },
+      {
+        "metric": "builder_density",
+        "value": 46,
+        "period": "2025",
+        "level": "city",
+        "source": "openalex",
+        "retrieved": "2026-12-16",
+        "note": "log scale: 100 works per 100k residents = 0, 30,000 = 100"
+      }
+    ],
+    "wroclaw-pl": [
+      {
+        "metric": "research_output",
+        "value": 1584,
+        "period": "2025",
+        "level": "city",
+        "source": "openalex",
+        "retrieved": "2026-12-16",
+        "note": "10,651 works by 74 institutions in Wroclaw"
+      },
+      {
+        "metric": "builder_density",
+        "value": 48,
+        "period": "2025",
+        "level": "city",
+        "source": "openalex",
+        "retrieved": "2026-12-16",
+        "note": "log scale: 100 works per 100k residents = 0, 30,000 = 100"
+      }
+    ],
+    "gdansk-pl": [
+      {
+        "metric": "research_output",
+        "value": 1394,
+        "period": "2025",
+        "level": "city",
+        "source": "openalex",
+        "retrieved": "2026-12-16",
+        "note": "6,792 works by 45 institutions in Gdansk"
+      },
+      {
+        "metric": "builder_density",
+        "value": 46,
+        "period": "2025",
+        "level": "city",
+        "source": "openalex",
+        "retrieved": "2026-12-16",
+        "note": "log scale: 100 works per 100k residents = 0, 30,000 = 100"
+      }
+    ],
+    "thessaloniki-gr": [
+      {
+        "metric": "research_output",
+        "value": 3697,
+        "period": "2025",
+        "level": "city",
+        "source": "openalex",
+        "retrieved": "2026-12-16",
+        "note": "11,747 works by 60 institutions in Thessaloniki"
+      },
+      {
+        "metric": "builder_density",
+        "value": 63,
+        "period": "2025",
+        "level": "city",
+        "source": "openalex",
+        "retrieved": "2026-12-16",
+        "note": "log scale: 100 works per 100k residents = 0, 30,000 = 100"
+      }
+    ],
+    "split-hr": [
+      {
+        "metric": "research_output",
+        "value": 1469,
+        "period": "2025",
+        "level": "city",
+        "source": "openalex",
+        "retrieved": "2026-12-16",
+        "note": "2,201 works by 11 institutions in Split"
+      },
+      {
+        "metric": "builder_density",
+        "value": 47,
+        "period": "2025",
+        "level": "city",
+        "source": "openalex",
+        "retrieved": "2026-12-16",
+        "note": "log scale: 100 works per 100k residents = 0, 30,000 = 100"
+      }
+    ],
+    "funchal-pt": [
+      {
+        "metric": "research_output",
+        "value": 854,
+        "period": "2025",
+        "level": "city",
+        "source": "openalex",
+        "retrieved": "2026-12-16",
+        "note": "903 works by 27 institutions in Funchal"
+      },
+      {
+        "metric": "builder_density",
+        "value": 38,
+        "period": "2025",
+        "level": "city",
+        "source": "openalex",
+        "retrieved": "2026-12-16",
+        "note": "log scale: 100 works per 100k residents = 0, 30,000 = 100"
+      }
+    ],
+    "faro-pt": [
+      {
+        "metric": "research_output",
+        "value": 3723,
+        "period": "2025",
+        "level": "city",
+        "source": "openalex",
+        "retrieved": "2026-12-16",
+        "note": "2,619 works by 22 institutions in Faro"
+      },
+      {
+        "metric": "builder_density",
+        "value": 63,
+        "period": "2025",
+        "level": "city",
+        "source": "openalex",
+        "retrieved": "2026-12-16",
+        "note": "log scale: 100 works per 100k residents = 0, 30,000 = 100"
+      }
+    ],
+    "limassol-cy": [
+      {
+        "metric": "research_output",
+        "value": 668,
+        "period": "2025",
+        "level": "city",
+        "source": "openalex",
+        "retrieved": "2026-12-16",
+        "note": "1,029 works by 19 institutions in Limassol"
+      },
+      {
+        "metric": "builder_density",
+        "value": 33,
+        "period": "2025",
+        "level": "city",
+        "source": "openalex",
+        "retrieved": "2026-12-16",
+        "note": "log scale: 100 works per 100k residents = 0, 30,000 = 100"
+      }
+    ],
+    "cluj-napoca-ro": [
+      {
+        "metric": "research_output",
+        "value": 2385,
+        "period": "2025",
+        "level": "city",
+        "source": "openalex",
+        "retrieved": "2026-12-16",
+        "note": "6,836 works by 31 institutions in Cluj-Napoca"
+      },
+      {
+        "metric": "builder_density",
+        "value": 56,
+        "period": "2025",
+        "level": "city",
+        "source": "openalex",
+        "retrieved": "2026-12-16",
+        "note": "log scale: 100 works per 100k residents = 0, 30,000 = 100"
+      }
+    ],
+    "lausanne-ch": [
+      {
+        "metric": "research_output",
+        "value": 15099,
+        "period": "2025",
+        "level": "city",
+        "source": "openalex",
+        "retrieved": "2026-12-16",
+        "note": "21,005 works by 122 institutions in Lausanne"
+      },
+      {
+        "metric": "builder_density",
+        "value": 88,
+        "period": "2025",
+        "level": "city",
+        "source": "openalex",
+        "retrieved": "2026-12-16",
+        "note": "log scale: 100 works per 100k residents = 0, 30,000 = 100"
+      }
+    ],
+    "malmo-se": [
+      {
+        "metric": "research_output",
+        "value": 869,
+        "period": "2025",
+        "level": "city",
+        "source": "openalex",
+        "retrieved": "2026-12-16",
+        "note": "3,148 works by 61 institutions in Malmo"
+      },
+      {
+        "metric": "builder_density",
+        "value": 38,
+        "period": "2025",
+        "level": "city",
+        "source": "openalex",
+        "retrieved": "2026-12-16",
+        "note": "log scale: 100 works per 100k residents = 0, 30,000 = 100"
+      }
+    ],
+    "graz-at": [
+      {
+        "metric": "research_output",
+        "value": 3705,
+        "period": "2025",
+        "level": "city",
+        "source": "openalex",
+        "retrieved": "2026-12-16",
+        "note": "11,237 works by 59 institutions in Graz"
+      },
+      {
+        "metric": "builder_density",
+        "value": 63,
+        "period": "2025",
+        "level": "city",
+        "source": "openalex",
+        "retrieved": "2026-12-16",
+        "note": "log scale: 100 works per 100k residents = 0, 30,000 = 100"
+      }
+    ],
+    "brno-cz": [
+      {
+        "metric": "research_output",
+        "value": 3508,
+        "period": "2025",
+        "level": "city",
+        "source": "openalex",
+        "retrieved": "2026-12-16",
+        "note": "14,181 works by 332 institutions in Brno"
+      },
+      {
+        "metric": "builder_density",
+        "value": 62,
+        "period": "2025",
+        "level": "city",
+        "source": "openalex",
+        "retrieved": "2026-12-16",
+        "note": "log scale: 100 works per 100k residents = 0, 30,000 = 100"
+      }
+    ],
+    "lille-fr": [
+      {
+        "metric": "research_output",
+        "value": 7936,
+        "period": "2025",
+        "level": "city",
+        "source": "openalex",
+        "retrieved": "2026-12-16",
+        "note": "18,943 works by 79 institutions in Lille"
+      },
+      {
+        "metric": "builder_density",
+        "value": 77,
+        "period": "2025",
+        "level": "city",
+        "source": "openalex",
+        "retrieved": "2026-12-16",
+        "note": "log scale: 100 works per 100k residents = 0, 30,000 = 100"
+      }
+    ],
+    "bern-ch": [
+      {
+        "metric": "research_output",
+        "value": 12910,
+        "period": "2025",
+        "level": "city",
+        "source": "openalex",
+        "retrieved": "2026-12-16",
+        "note": "15,703 works by 158 institutions in Bern"
+      },
+      {
+        "metric": "builder_density",
+        "value": 85,
+        "period": "2025",
+        "level": "city",
+        "source": "openalex",
+        "retrieved": "2026-12-16",
+        "note": "log scale: 100 works per 100k residents = 0, 30,000 = 100"
+      }
+    ],
+    "bari-it": [
+      {
+        "metric": "research_output",
+        "value": 2869,
+        "period": "2025",
+        "level": "city",
+        "source": "openalex",
+        "retrieved": "2026-12-16",
+        "note": "9,080 works by 27 institutions in Bari"
+      },
+      {
+        "metric": "builder_density",
+        "value": 59,
+        "period": "2025",
+        "level": "city",
+        "source": "openalex",
+        "retrieved": "2026-12-16",
+        "note": "log scale: 100 works per 100k residents = 0, 30,000 = 100"
+      }
     ]
   }
 }
