@@ -175,3 +175,5 @@ Full-rate equivalents depend on wage benchmarks, earnings caps, payment rates, s
 The automated checks cover pension caps, age cutoffs, Czech qualifying payments, Spain's net-income ceiling, non-refundable credit boundaries, joint IRS credit capping, Hungary's non-cash fund transfer, Italian INPS ceiling, Irish PRSI credit, Swedish fee floor/base/rounding, UK holiday valuation, Swiss age uplift, and consistency between the statutory table and committed city observations. Pension sources propagate into the computed tax result.
 
 The source comparison uses the live official workbook separately from the offline unit suite. Personal tax-return calculations, the five unresolved source checks and certification of parental leave as 2026 law are outside what this audit verifies.
+
+**Added after this audit (17 December 2026).** The pension-relief and annual-leave entries for Brazil, Cyprus, Hong Kong, India, Lithuania, Mexico, New Zealand, Qatar, Romania, Saudi Arabia, South Africa and Turkey were written from the cited official pages and are not part of the 126 audited entries above; the 26-country figures describe the audited set only.

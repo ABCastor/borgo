@@ -1600,6 +1600,279 @@
         "fetcher": "labour-law@1",
         "note": "4 weeks (D.Lgs. 66/2003, art. 10)"
       }
+    ],
+    "vilnius-lt": [
+      {
+        "metric": "annual_leave",
+        "value": 20,
+        "period": "2026",
+        "level": "country",
+        "source": "labour-law",
+        "retrieved": "2026-12-17T02:13:27.520Z",
+        "url": "https://vdi.lrv.lt/lt/darbo-teise/darbdaviams/kasmetines-minimaliosios-mokamos-atostogos",
+        "fetcher": "labour-law@1",
+        "note": "20 working days on a five-day week, 24 on a six-day week (Labour Code art. 126) (State Labour Inspectorate: minimum annual paid leave)"
+      }
+    ],
+    "nicosia-cy": [
+      {
+        "metric": "annual_leave",
+        "value": 20,
+        "period": "2026",
+        "level": "country",
+        "source": "labour-law",
+        "retrieved": "2026-12-17T02:13:27.521Z",
+        "url": "https://www.mlsi.gov.cy/mlsi/dlr/dlr.nsf/All/41C9AFE72E7CCBD9C22586E10038B097",
+        "fetcher": "labour-law@1",
+        "note": "4 weeks: 20 working days on a five-day week, 24 on a six-day week (Department of Labour Relations: minimum paid annual holidays)"
+      }
+    ],
+    "mexico-city-mx": [
+      {
+        "metric": "annual_leave",
+        "value": 12,
+        "period": "2026",
+        "level": "country",
+        "source": "labour-law",
+        "retrieved": "2026-12-17T02:13:27.521Z",
+        "url": "https://www.gob.mx/profedet/articulos/la-ley-federal-del-trabajo-es-tu-aliada-en-tu-derecho-a-recibir-vacaciones",
+        "fetcher": "labour-law@1",
+        "note": "12 working days after one year of service, plus 2 more for each of the next four years, up to 20 (PROFEDET: Ley Federal del Trabajo, art. 76 (vacations))"
+      }
+    ],
+    "monterrey-mx": [
+      {
+        "metric": "annual_leave",
+        "value": 12,
+        "period": "2026",
+        "level": "country",
+        "source": "labour-law",
+        "retrieved": "2026-12-17T02:13:27.521Z",
+        "url": "https://www.gob.mx/profedet/articulos/la-ley-federal-del-trabajo-es-tu-aliada-en-tu-derecho-a-recibir-vacaciones",
+        "fetcher": "labour-law@1",
+        "note": "12 working days after one year of service, plus 2 more for each of the next four years, up to 20 (PROFEDET: Ley Federal del Trabajo, art. 76 (vacations))"
+      }
+    ],
+    "merida-mx": [
+      {
+        "metric": "annual_leave",
+        "value": 12,
+        "period": "2026",
+        "level": "country",
+        "source": "labour-law",
+        "retrieved": "2026-12-17T02:13:27.521Z",
+        "url": "https://www.gob.mx/profedet/articulos/la-ley-federal-del-trabajo-es-tu-aliada-en-tu-derecho-a-recibir-vacaciones",
+        "fetcher": "labour-law@1",
+        "note": "12 working days after one year of service, plus 2 more for each of the next four years, up to 20 (PROFEDET: Ley Federal del Trabajo, art. 76 (vacations))"
+      }
+    ],
+    "hong-kong-hk": [
+      {
+        "metric": "annual_leave",
+        "value": 7,
+        "period": "2026",
+        "level": "country",
+        "source": "labour-law",
+        "retrieved": "2026-12-17T02:13:27.521Z",
+        "url": "https://www.labour.gov.hk/eng/faq/cap57i_whole.htm",
+        "fetcher": "labour-law@1",
+        "note": "7 days after 12 months of continuous service, rising by a day a year to 14 (Labour Department: Employment Ordinance (Cap. 57), annual leave)"
+      }
+    ],
+    "bangalore-in": [
+      {
+        "metric": "annual_leave",
+        "value": 13,
+        "period": "2026",
+        "level": "country",
+        "source": "labour-law",
+        "retrieved": "2026-12-17T02:13:27.521Z",
+        "url": "https://www.labour.gov.in/static/uploads/2025/06/31f533eb2e1e68f9375df159350ed4a7.pdf",
+        "fetcher": "labour-law@1",
+        "note": "one day of leave with wages for every 20 days worked (Occupational Safety, Health and Working Conditions Code 2020, s. 32, in force from 21 November 2025), after 180 days worked in the year; 13 days is 260 working days over 20, and state shops and establishments rules can give more (Ministry of Labour and Employment: OSH Code 2020, s. 32 (Gazette text))"
+      }
+    ],
+    "mumbai-in": [
+      {
+        "metric": "annual_leave",
+        "value": 13,
+        "period": "2026",
+        "level": "country",
+        "source": "labour-law",
+        "retrieved": "2026-12-17T02:13:27.521Z",
+        "url": "https://www.labour.gov.in/static/uploads/2025/06/31f533eb2e1e68f9375df159350ed4a7.pdf",
+        "fetcher": "labour-law@1",
+        "note": "one day of leave with wages for every 20 days worked (Occupational Safety, Health and Working Conditions Code 2020, s. 32, in force from 21 November 2025), after 180 days worked in the year; 13 days is 260 working days over 20, and state shops and establishments rules can give more (Ministry of Labour and Employment: OSH Code 2020, s. 32 (Gazette text))"
+      }
+    ],
+    "delhi-in": [
+      {
+        "metric": "annual_leave",
+        "value": 13,
+        "period": "2026",
+        "level": "country",
+        "source": "labour-law",
+        "retrieved": "2026-12-17T02:13:27.521Z",
+        "url": "https://www.labour.gov.in/static/uploads/2025/06/31f533eb2e1e68f9375df159350ed4a7.pdf",
+        "fetcher": "labour-law@1",
+        "note": "one day of leave with wages for every 20 days worked (Occupational Safety, Health and Working Conditions Code 2020, s. 32, in force from 21 November 2025), after 180 days worked in the year; 13 days is 260 working days over 20, and state shops and establishments rules can give more (Ministry of Labour and Employment: OSH Code 2020, s. 32 (Gazette text))"
+      }
+    ],
+    "auckland-nz": [
+      {
+        "metric": "annual_leave",
+        "value": 20,
+        "period": "2026",
+        "level": "country",
+        "source": "labour-law",
+        "retrieved": "2026-12-17T02:13:27.521Z",
+        "url": "https://www.employment.govt.nz/leave-and-holidays/annual-holidays",
+        "fetcher": "labour-law@1",
+        "note": "4 weeks after 12 months of continuous employment (Employment New Zealand: annual holidays)"
+      }
+    ],
+    "wellington-nz": [
+      {
+        "metric": "annual_leave",
+        "value": 20,
+        "period": "2026",
+        "level": "country",
+        "source": "labour-law",
+        "retrieved": "2026-12-17T02:13:27.521Z",
+        "url": "https://www.employment.govt.nz/leave-and-holidays/annual-holidays",
+        "fetcher": "labour-law@1",
+        "note": "4 weeks after 12 months of continuous employment (Employment New Zealand: annual holidays)"
+      }
+    ],
+    "doha-qa": [
+      {
+        "metric": "annual_leave",
+        "value": 15,
+        "period": "2026",
+        "level": "country",
+        "source": "labour-law",
+        "retrieved": "2026-12-17T02:13:27.521Z",
+        "url": "https://www.almeezan.qa/LawArticles.aspx?LawArticleID=51873&LawId=3961&language=en",
+        "fetcher": "labour-law@1",
+        "note": "not less than 3 weeks, 4 after five years of service (Labour Law art. 79), represented as 21 × 5/7 five-day-week equivalent days, not an exact workday entitlement (Al Meezan: Labour Law No. 14 of 2004, art. 79)"
+      }
+    ],
+    "riyadh-sa": [
+      {
+        "metric": "annual_leave",
+        "value": 15,
+        "period": "2026",
+        "level": "country",
+        "source": "labour-law",
+        "retrieved": "2026-12-17T02:13:27.521Z",
+        "url": "https://www.hrsd.gov.sa/en/knowledge-centre/articles/321",
+        "fetcher": "labour-law@1",
+        "note": "not less than 21 days a year, 30 after five consecutive years of service (Labor Law art. 109), represented as 21 × 5/7 five-day-week equivalent days, not an exact workday entitlement (Ministry of Human Resources and Social Development: annual leave, Labor Law art. 109)"
+      }
+    ],
+    "cape-town-za": [
+      {
+        "metric": "annual_leave",
+        "value": 15,
+        "period": "2026",
+        "level": "country",
+        "source": "labour-law",
+        "retrieved": "2026-12-17T02:13:27.521Z",
+        "url": "https://www.labour.gov.za/DocumentCenter/Pages/Basic-Guide-to-Annual-Leave.aspx",
+        "fetcher": "labour-law@1",
+        "note": "21 consecutive days of paid annual leave a year, which is 15 working days on a five-day week (Basic Conditions of Employment Act, s. 20) (Department of Employment and Labour: Basic Guide to Annual Leave)"
+      }
+    ],
+    "johannesburg-za": [
+      {
+        "metric": "annual_leave",
+        "value": 15,
+        "period": "2026",
+        "level": "country",
+        "source": "labour-law",
+        "retrieved": "2026-12-17T02:13:27.521Z",
+        "url": "https://www.labour.gov.za/DocumentCenter/Pages/Basic-Guide-to-Annual-Leave.aspx",
+        "fetcher": "labour-law@1",
+        "note": "21 consecutive days of paid annual leave a year, which is 15 working days on a five-day week (Basic Conditions of Employment Act, s. 20) (Department of Employment and Labour: Basic Guide to Annual Leave)"
+      }
+    ],
+    "limassol-cy": [
+      {
+        "metric": "annual_leave",
+        "value": 20,
+        "period": "2026",
+        "level": "country",
+        "source": "labour-law",
+        "retrieved": "2026-12-17T02:13:27.521Z",
+        "url": "https://www.mlsi.gov.cy/mlsi/dlr/dlr.nsf/All/41C9AFE72E7CCBD9C22586E10038B097",
+        "fetcher": "labour-law@1",
+        "note": "4 weeks: 20 working days on a five-day week, 24 on a six-day week (Department of Labour Relations: minimum paid annual holidays)"
+      }
+    ],
+    "sao-paulo-br": [
+      {
+        "metric": "annual_leave",
+        "value": 21.428571428571427,
+        "period": "2026",
+        "level": "country",
+        "source": "labour-law",
+        "retrieved": "2026-12-17T02:16:56.641Z",
+        "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del5452.htm",
+        "fetcher": "labour-law@1",
+        "note": "30 calendar days after each 12 months of service (CLT art. 130), represented as 30 × 5/7 five-day-week equivalent days, not an exact workday entitlement (Planalto: Consolidação das Leis do Trabalho, art. 130)"
+      }
+    ],
+    "florianopolis-br": [
+      {
+        "metric": "annual_leave",
+        "value": 21.428571428571427,
+        "period": "2026",
+        "level": "country",
+        "source": "labour-law",
+        "retrieved": "2026-12-17T02:16:56.642Z",
+        "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del5452.htm",
+        "fetcher": "labour-law@1",
+        "note": "30 calendar days after each 12 months of service (CLT art. 130), represented as 30 × 5/7 five-day-week equivalent days, not an exact workday entitlement (Planalto: Consolidação das Leis do Trabalho, art. 130)"
+      }
+    ],
+    "istanbul-tr": [
+      {
+        "metric": "annual_leave",
+        "value": 11.666666666666666,
+        "period": "2026",
+        "level": "country",
+        "source": "labour-law",
+        "retrieved": "2026-12-17T02:20:16.698Z",
+        "url": "https://www.mevzuat.gov.tr/mevzuatmetin/1.5.4857.pdf",
+        "fetcher": "labour-law@1",
+        "note": "14 days after one to five years of service, 20 to fifteen years, 26 after (Labour Law 4857, art. 53), counted without rest days and public holidays, represented as 14 × 5/6 five-day-week equivalent days, not an exact workday entitlement (Labour Law No. 4857, art. 53: annual paid leave)"
+      }
+    ],
+    "bucharest-ro": [
+      {
+        "metric": "annual_leave",
+        "value": 20,
+        "period": "2026",
+        "level": "country",
+        "source": "labour-law",
+        "retrieved": "2026-12-17T02:22:10.016Z",
+        "url": "https://legislatie.just.ro/Public/DetaliiDocument/213153",
+        "fetcher": "labour-law@1",
+        "note": "20 working days minimum (Labour Code art. 145) (Labour Code (Law 53/2003), art. 145)"
+      }
+    ],
+    "cluj-napoca-ro": [
+      {
+        "metric": "annual_leave",
+        "value": 20,
+        "period": "2026",
+        "level": "country",
+        "source": "labour-law",
+        "retrieved": "2026-12-17T02:22:10.016Z",
+        "url": "https://legislatie.just.ro/Public/DetaliiDocument/213153",
+        "fetcher": "labour-law@1",
+        "note": "20 working days minimum (Labour Code art. 145) (Labour Code (Law 53/2003), art. 145)"
+      }
     ]
   }
 }

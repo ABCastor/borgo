@@ -6081,6 +6081,71 @@
         "note": "share of the land within 10 km of the centre that is park, woodland or other public green space"
       }
     ],
+    "houston-us": [
+      {
+        "metric": "coworking",
+        "value": 7,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "climbing_gyms",
+        "value": 2,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "swimming_pools",
+        "value": 34,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "hackerspaces",
+        "value": 1,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "rail_stations",
+        "value": 45,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "cycle_paths_km",
+        "value": 207,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "green_space_10km",
+        "value": 6.5,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "share of the land within 10 km of the centre that is park, woodland or other public green space"
+      }
+    ],
     "san-diego-us": [
       {
         "metric": "walkable_share",
@@ -6248,6 +6313,136 @@
         "level": "city",
         "source": "osm",
         "retrieved": "2026-12-16",
+        "note": "share of the land within 10 km of the centre that is park, woodland or other public green space"
+      }
+    ],
+    "portland-us": [
+      {
+        "metric": "coworking",
+        "value": 9,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "climbing_gyms",
+        "value": 7,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "swimming_pools",
+        "value": 10,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "hackerspaces",
+        "value": 2,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "rail_stations",
+        "value": 65,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "cycle_paths_km",
+        "value": 205,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "green_space_10km",
+        "value": 17.6,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "share of the land within 10 km of the centre that is park, woodland or other public green space"
+      }
+    ],
+    "phoenix-us": [
+      {
+        "metric": "coworking",
+        "value": 10,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "climbing_gyms",
+        "value": 0,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "swimming_pools",
+        "value": 39,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "hackerspaces",
+        "value": 1,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "rail_stations",
+        "value": 43,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "cycle_paths_km",
+        "value": 155,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "green_space_10km",
+        "value": 3.4,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
         "note": "share of the land within 10 km of the centre that is park, woodland or other public green space"
       }
     ],
@@ -6571,6 +6766,266 @@
         "note": "share of the land within 10 km of the centre that is park, woodland or other public green space"
       }
     ],
+    "honolulu-us": [
+      {
+        "metric": "coworking",
+        "value": 2,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "climbing_gyms",
+        "value": 1,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "swimming_pools",
+        "value": 11,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "hackerspaces",
+        "value": 0,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "rail_stations",
+        "value": 4,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "cycle_paths_km",
+        "value": 30,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "green_space_10km",
+        "value": 47.2,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "share of the land within 10 km of the centre that is park, woodland or other public green space"
+      }
+    ],
+    "ottawa-ca": [
+      {
+        "metric": "coworking",
+        "value": 6,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "climbing_gyms",
+        "value": 4,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "swimming_pools",
+        "value": 13,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "hackerspaces",
+        "value": 1,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "rail_stations",
+        "value": 33,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "cycle_paths_km",
+        "value": 372,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "green_space_10km",
+        "value": 25,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "share of the land within 10 km of the centre that is park, woodland or other public green space"
+      }
+    ],
+    "calgary-ca": [
+      {
+        "metric": "coworking",
+        "value": 0,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "climbing_gyms",
+        "value": 4,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "swimming_pools",
+        "value": 20,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "hackerspaces",
+        "value": 1,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "rail_stations",
+        "value": 43,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "cycle_paths_km",
+        "value": 530,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "green_space_10km",
+        "value": 17.9,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "share of the land within 10 km of the centre that is park, woodland or other public green space"
+      }
+    ],
+    "edmonton-ca": [
+      {
+        "metric": "coworking",
+        "value": 4,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "climbing_gyms",
+        "value": 2,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "swimming_pools",
+        "value": 15,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "hackerspaces",
+        "value": 0,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "rail_stations",
+        "value": 35,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "cycle_paths_km",
+        "value": 611,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "green_space_10km",
+        "value": 11.4,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "share of the land within 10 km of the centre that is park, woodland or other public green space"
+      }
+    ],
     "quebec-city-ca": [
       {
         "metric": "walkable_share",
@@ -6826,6 +7281,201 @@
         "note": "share of the land within 10 km of the centre that is park, woodland or other public green space"
       }
     ],
+    "monterrey-mx": [
+      {
+        "metric": "coworking",
+        "value": 1,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "climbing_gyms",
+        "value": 0,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "swimming_pools",
+        "value": 17,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "hackerspaces",
+        "value": 0,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "rail_stations",
+        "value": 49,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "cycle_paths_km",
+        "value": 25,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "green_space_10km",
+        "value": 25.2,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "share of the land within 10 km of the centre that is park, woodland or other public green space"
+      }
+    ],
+    "merida-mx": [
+      {
+        "metric": "coworking",
+        "value": 0,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "climbing_gyms",
+        "value": 1,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "swimming_pools",
+        "value": 13,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "hackerspaces",
+        "value": 0,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "rail_stations",
+        "value": 0,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "cycle_paths_km",
+        "value": 129,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "green_space_10km",
+        "value": 10.2,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "share of the land within 10 km of the centre that is park, woodland or other public green space"
+      }
+    ],
+    "seoul-kr": [
+      {
+        "metric": "coworking",
+        "value": 11,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "climbing_gyms",
+        "value": 4,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "swimming_pools",
+        "value": 13,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "hackerspaces",
+        "value": 2,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "rail_stations",
+        "value": 240,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "cycle_paths_km",
+        "value": 361,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "green_space_10km",
+        "value": 26.6,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "share of the land within 10 km of the centre that is park, woodland or other public green space"
+      }
+    ],
     "hong-kong-hk": [
       {
         "metric": "walkable_share",
@@ -6908,6 +7558,4796 @@
         "level": "city",
         "source": "osm",
         "retrieved": "2026-12-16",
+        "note": "share of the land within 10 km of the centre that is park, woodland or other public green space"
+      }
+    ],
+    "kuala-lumpur-my": [
+      {
+        "metric": "coworking",
+        "value": 19,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "climbing_gyms",
+        "value": 6,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "swimming_pools",
+        "value": 12,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "hackerspaces",
+        "value": 3,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "rail_stations",
+        "value": 5,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "cycle_paths_km",
+        "value": 41,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "green_space_10km",
+        "value": 12.4,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "share of the land within 10 km of the centre that is park, woodland or other public green space"
+      }
+    ],
+    "george-town-my": [
+      {
+        "metric": "coworking",
+        "value": 2,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "climbing_gyms",
+        "value": 1,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "swimming_pools",
+        "value": 5,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "hackerspaces",
+        "value": 0,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "rail_stations",
+        "value": 9,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "cycle_paths_km",
+        "value": 43,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "green_space_10km",
+        "value": 33.7,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "share of the land within 10 km of the centre that is park, woodland or other public green space"
+      }
+    ],
+    "jakarta-id": [
+      {
+        "metric": "coworking",
+        "value": 7,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "climbing_gyms",
+        "value": 3,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "swimming_pools",
+        "value": 5,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "hackerspaces",
+        "value": 0,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "rail_stations",
+        "value": 68,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "cycle_paths_km",
+        "value": 13,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "green_space_10km",
+        "value": 2.7,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "share of the land within 10 km of the centre that is park, woodland or other public green space"
+      }
+    ],
+    "denpasar-id": [
+      {
+        "metric": "coworking",
+        "value": 10,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "climbing_gyms",
+        "value": 3,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "swimming_pools",
+        "value": 3,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "hackerspaces",
+        "value": 1,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "rail_stations",
+        "value": 0,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "cycle_paths_km",
+        "value": 0,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "green_space_10km",
+        "value": 1.3,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "share of the land within 10 km of the centre that is park, woodland or other public green space"
+      }
+    ],
+    "bangalore-in": [
+      {
+        "metric": "coworking",
+        "value": 104,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "climbing_gyms",
+        "value": 2,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "swimming_pools",
+        "value": 8,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "hackerspaces",
+        "value": 4,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "rail_stations",
+        "value": 64,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "cycle_paths_km",
+        "value": 15,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "green_space_10km",
+        "value": 9.6,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "share of the land within 10 km of the centre that is park, woodland or other public green space"
+      }
+    ],
+    "mumbai-in": [
+      {
+        "metric": "coworking",
+        "value": 14,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "climbing_gyms",
+        "value": 0,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "swimming_pools",
+        "value": 8,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "hackerspaces",
+        "value": 0,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "rail_stations",
+        "value": 77,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "cycle_paths_km",
+        "value": 12,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "green_space_10km",
+        "value": 8.7,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "share of the land within 10 km of the centre that is park, woodland or other public green space"
+      }
+    ],
+    "delhi-in": [
+      {
+        "metric": "coworking",
+        "value": 0,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "climbing_gyms",
+        "value": 2,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "swimming_pools",
+        "value": 7,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "hackerspaces",
+        "value": 0,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "rail_stations",
+        "value": 152,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "cycle_paths_km",
+        "value": 44,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "green_space_10km",
+        "value": 11.7,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "share of the land within 10 km of the centre that is park, woodland or other public green space"
+      }
+    ],
+    "osaka-jp": [
+      {
+        "metric": "coworking",
+        "value": 35,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "climbing_gyms",
+        "value": 9,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "swimming_pools",
+        "value": 19,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "hackerspaces",
+        "value": 0,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "rail_stations",
+        "value": 275,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "cycle_paths_km",
+        "value": 232,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "green_space_10km",
+        "value": 4.9,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "share of the land within 10 km of the centre that is park, woodland or other public green space"
+      }
+    ],
+    "kyoto-jp": [
+      {
+        "metric": "coworking",
+        "value": 8,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "climbing_gyms",
+        "value": 1,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "swimming_pools",
+        "value": 9,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "hackerspaces",
+        "value": 2,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "rail_stations",
+        "value": 134,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "cycle_paths_km",
+        "value": 105,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "green_space_10km",
+        "value": 50.3,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "share of the land within 10 km of the centre that is park, woodland or other public green space"
+      }
+    ],
+    "fukuoka-jp": [
+      {
+        "metric": "coworking",
+        "value": 9,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "climbing_gyms",
+        "value": 3,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "swimming_pools",
+        "value": 6,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "hackerspaces",
+        "value": 1,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "rail_stations",
+        "value": 85,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "cycle_paths_km",
+        "value": 121,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "green_space_10km",
+        "value": 15.5,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "share of the land within 10 km of the centre that is park, woodland or other public green space"
+      }
+    ],
+    "shanghai-cn": [
+      {
+        "metric": "coworking",
+        "value": 4,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "climbing_gyms",
+        "value": 4,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "swimming_pools",
+        "value": 7,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "hackerspaces",
+        "value": 1,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "rail_stations",
+        "value": 179,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "cycle_paths_km",
+        "value": 207,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "green_space_10km",
+        "value": 5.7,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "share of the land within 10 km of the centre that is park, woodland or other public green space"
+      }
+    ],
+    "beijing-cn": [
+      {
+        "metric": "coworking",
+        "value": 4,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "climbing_gyms",
+        "value": 5,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "swimming_pools",
+        "value": 7,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "hackerspaces",
+        "value": 0,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "rail_stations",
+        "value": 201,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "cycle_paths_km",
+        "value": 245,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "green_space_10km",
+        "value": 10,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "share of the land within 10 km of the centre that is park, woodland or other public green space"
+      }
+    ],
+    "shenzhen-cn": [
+      {
+        "metric": "coworking",
+        "value": 0,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "climbing_gyms",
+        "value": 0,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "swimming_pools",
+        "value": 19,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "hackerspaces",
+        "value": 0,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "rail_stations",
+        "value": 140,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "cycle_paths_km",
+        "value": 165,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "green_space_10km",
+        "value": 38.9,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "share of the land within 10 km of the centre that is park, woodland or other public green space"
+      }
+    ],
+    "auckland-nz": [
+      {
+        "metric": "coworking",
+        "value": 15,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "climbing_gyms",
+        "value": 4,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "swimming_pools",
+        "value": 11,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "hackerspaces",
+        "value": 3,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "rail_stations",
+        "value": 1,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "cycle_paths_km",
+        "value": 211,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "green_space_10km",
+        "value": 11.8,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "share of the land within 10 km of the centre that is park, woodland or other public green space"
+      }
+    ],
+    "wellington-nz": [
+      {
+        "metric": "coworking",
+        "value": 2,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "climbing_gyms",
+        "value": 1,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "swimming_pools",
+        "value": 5,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "hackerspaces",
+        "value": 0,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "rail_stations",
+        "value": 9,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "cycle_paths_km",
+        "value": 147,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "green_space_10km",
+        "value": 51,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "share of the land within 10 km of the centre that is park, woodland or other public green space"
+      }
+    ],
+    "brisbane-au": [
+      {
+        "metric": "coworking",
+        "value": 9,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "climbing_gyms",
+        "value": 7,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "swimming_pools",
+        "value": 26,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "hackerspaces",
+        "value": 2,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "rail_stations",
+        "value": 49,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "cycle_paths_km",
+        "value": 358,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "green_space_10km",
+        "value": 22.3,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "share of the land within 10 km of the centre that is park, woodland or other public green space"
+      }
+    ],
+    "perth-au": [
+      {
+        "metric": "coworking",
+        "value": 8,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "climbing_gyms",
+        "value": 4,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "swimming_pools",
+        "value": 9,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "hackerspaces",
+        "value": 3,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "rail_stations",
+        "value": 37,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "cycle_paths_km",
+        "value": 460,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "green_space_10km",
+        "value": 25.4,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "share of the land within 10 km of the centre that is park, woodland or other public green space"
+      }
+    ],
+    "adelaide-au": [
+      {
+        "metric": "coworking",
+        "value": 6,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "climbing_gyms",
+        "value": 4,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "swimming_pools",
+        "value": 11,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "hackerspaces",
+        "value": 2,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "rail_stations",
+        "value": 36,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "cycle_paths_km",
+        "value": 240,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "green_space_10km",
+        "value": 14.4,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "share of the land within 10 km of the centre that is park, woodland or other public green space"
+      }
+    ],
+    "canberra-au": [
+      {
+        "metric": "coworking",
+        "value": 5,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "climbing_gyms",
+        "value": 3,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "swimming_pools",
+        "value": 8,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "hackerspaces",
+        "value": 2,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "rail_stations",
+        "value": 12,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "cycle_paths_km",
+        "value": 614,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "green_space_10km",
+        "value": 30.8,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "share of the land within 10 km of the centre that is park, woodland or other public green space"
+      }
+    ],
+    "tel-aviv-il": [
+      {
+        "metric": "coworking",
+        "value": 11,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "climbing_gyms",
+        "value": 3,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "swimming_pools",
+        "value": 23,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "hackerspaces",
+        "value": 2,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "rail_stations",
+        "value": 44,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "cycle_paths_km",
+        "value": 329,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "green_space_10km",
+        "value": 10.9,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "share of the land within 10 km of the centre that is park, woodland or other public green space"
+      }
+    ],
+    "abu-dhabi-ae": [
+      {
+        "metric": "coworking",
+        "value": 1,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "climbing_gyms",
+        "value": 1,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "swimming_pools",
+        "value": 4,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "hackerspaces",
+        "value": 0,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "rail_stations",
+        "value": 0,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "cycle_paths_km",
+        "value": 90,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "green_space_10km",
+        "value": 16.6,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "share of the land within 10 km of the centre that is park, woodland or other public green space"
+      }
+    ],
+    "doha-qa": [
+      {
+        "metric": "coworking",
+        "value": 0,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "climbing_gyms",
+        "value": 0,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "swimming_pools",
+        "value": 6,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "hackerspaces",
+        "value": 0,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "rail_stations",
+        "value": 18,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "cycle_paths_km",
+        "value": 210,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "green_space_10km",
+        "value": 2.1,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "share of the land within 10 km of the centre that is park, woodland or other public green space"
+      }
+    ],
+    "riyadh-sa": [
+      {
+        "metric": "coworking",
+        "value": 1,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "climbing_gyms",
+        "value": 0,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "swimming_pools",
+        "value": 33,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "hackerspaces",
+        "value": 0,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "rail_stations",
+        "value": 87,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "cycle_paths_km",
+        "value": 1,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "green_space_10km",
+        "value": 5.8,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "share of the land within 10 km of the centre that is park, woodland or other public green space"
+      }
+    ],
+    "cape-town-za": [
+      {
+        "metric": "coworking",
+        "value": 5,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "climbing_gyms",
+        "value": 2,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "swimming_pools",
+        "value": 17,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "hackerspaces",
+        "value": 1,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "rail_stations",
+        "value": 28,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "cycle_paths_km",
+        "value": 60,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "green_space_10km",
+        "value": 30.9,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "share of the land within 10 km of the centre that is park, woodland or other public green space"
+      }
+    ],
+    "johannesburg-za": [
+      {
+        "metric": "coworking",
+        "value": 1,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "climbing_gyms",
+        "value": 0,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "swimming_pools",
+        "value": 25,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "hackerspaces",
+        "value": 0,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "rail_stations",
+        "value": 31,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "cycle_paths_km",
+        "value": 24,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "green_space_10km",
+        "value": 6.6,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "share of the land within 10 km of the centre that is park, woodland or other public green space"
+      }
+    ],
+    "sao-paulo-br": [
+      {
+        "metric": "coworking",
+        "value": 12,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "climbing_gyms",
+        "value": 3,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "swimming_pools",
+        "value": 15,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "hackerspaces",
+        "value": 2,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "rail_stations",
+        "value": 65,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "cycle_paths_km",
+        "value": 188,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "green_space_10km",
+        "value": 4.8,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "share of the land within 10 km of the centre that is park, woodland or other public green space"
+      }
+    ],
+    "florianopolis-br": [
+      {
+        "metric": "coworking",
+        "value": 7,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "climbing_gyms",
+        "value": 0,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "swimming_pools",
+        "value": 2,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "hackerspaces",
+        "value": 0,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "rail_stations",
+        "value": 0,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "cycle_paths_km",
+        "value": 56,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "green_space_10km",
+        "value": 39.1,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "share of the land within 10 km of the centre that is park, woodland or other public green space"
+      }
+    ],
+    "quito-ec": [
+      {
+        "metric": "coworking",
+        "value": 3,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "climbing_gyms",
+        "value": 3,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "swimming_pools",
+        "value": 5,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "hackerspaces",
+        "value": 0,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "rail_stations",
+        "value": 30,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "cycle_paths_km",
+        "value": 69,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "green_space_10km",
+        "value": 15,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "share of the land within 10 km of the centre that is park, woodland or other public green space"
+      }
+    ],
+    "glasgow-gb": [
+      {
+        "metric": "coworking",
+        "value": 8,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "climbing_gyms",
+        "value": 4,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "swimming_pools",
+        "value": 14,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "hackerspaces",
+        "value": 1,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "rail_stations",
+        "value": 99,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "cycle_paths_km",
+        "value": 260,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "green_space_10km",
+        "value": 19.9,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "share of the land within 10 km of the centre that is park, woodland or other public green space"
+      }
+    ],
+    "birmingham-gb": [
+      {
+        "metric": "coworking",
+        "value": 13,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "climbing_gyms",
+        "value": 5,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "swimming_pools",
+        "value": 15,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "hackerspaces",
+        "value": 2,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "rail_stations",
+        "value": 43,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "cycle_paths_km",
+        "value": 366,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "green_space_10km",
+        "value": 14.4,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "share of the land within 10 km of the centre that is park, woodland or other public green space"
+      }
+    ],
+    "leeds-gb": [
+      {
+        "metric": "coworking",
+        "value": 9,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "climbing_gyms",
+        "value": 7,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "swimming_pools",
+        "value": 4,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "hackerspaces",
+        "value": 1,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "rail_stations",
+        "value": 15,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "cycle_paths_km",
+        "value": 264,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "green_space_10km",
+        "value": 17.1,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "share of the land within 10 km of the centre that is park, woodland or other public green space"
+      }
+    ],
+    "belfast-gb": [
+      {
+        "metric": "coworking",
+        "value": 13,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "climbing_gyms",
+        "value": 4,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "swimming_pools",
+        "value": 8,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "hackerspaces",
+        "value": 1,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "rail_stations",
+        "value": 16,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "cycle_paths_km",
+        "value": 153,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "green_space_10km",
+        "value": 16.9,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "share of the land within 10 km of the centre that is park, woodland or other public green space"
+      }
+    ],
+    "cardiff-gb": [
+      {
+        "metric": "coworking",
+        "value": 8,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "climbing_gyms",
+        "value": 3,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "swimming_pools",
+        "value": 6,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "hackerspaces",
+        "value": 1,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "rail_stations",
+        "value": 28,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "cycle_paths_km",
+        "value": 174,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "green_space_10km",
+        "value": 22.1,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "share of the land within 10 km of the centre that is park, woodland or other public green space"
+      }
+    ],
+    "marseille-fr": [
+      {
+        "metric": "coworking",
+        "value": 19,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "climbing_gyms",
+        "value": 11,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "swimming_pools",
+        "value": 25,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "hackerspaces",
+        "value": 5,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "rail_stations",
+        "value": 12,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "cycle_paths_km",
+        "value": 121,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "green_space_10km",
+        "value": 33.5,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "share of the land within 10 km of the centre that is park, woodland or other public green space"
+      }
+    ],
+    "toulouse-fr": [
+      {
+        "metric": "coworking",
+        "value": 16,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "climbing_gyms",
+        "value": 17,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "swimming_pools",
+        "value": 107,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "hackerspaces",
+        "value": 15,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "rail_stations",
+        "value": 51,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "cycle_paths_km",
+        "value": 649,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "green_space_10km",
+        "value": 14.5,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "share of the land within 10 km of the centre that is park, woodland or other public green space"
+      }
+    ],
+    "nice-fr": [
+      {
+        "metric": "coworking",
+        "value": 7,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "climbing_gyms",
+        "value": 3,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "swimming_pools",
+        "value": 18,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "hackerspaces",
+        "value": 0,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "rail_stations",
+        "value": 25,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "cycle_paths_km",
+        "value": 71,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "green_space_10km",
+        "value": 37,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "share of the land within 10 km of the centre that is park, woodland or other public green space"
+      }
+    ],
+    "bordeaux-fr": [
+      {
+        "metric": "coworking",
+        "value": 81,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "climbing_gyms",
+        "value": 8,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "swimming_pools",
+        "value": 34,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "hackerspaces",
+        "value": 10,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "rail_stations",
+        "value": 14,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "cycle_paths_km",
+        "value": 432,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "green_space_10km",
+        "value": 14.4,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "share of the land within 10 km of the centre that is park, woodland or other public green space"
+      }
+    ],
+    "frankfurt-de": [
+      {
+        "metric": "coworking",
+        "value": 27,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "climbing_gyms",
+        "value": 8,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "swimming_pools",
+        "value": 17,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "hackerspaces",
+        "value": 2,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "rail_stations",
+        "value": 117,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "cycle_paths_km",
+        "value": 429,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "green_space_10km",
+        "value": 30.3,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "share of the land within 10 km of the centre that is park, woodland or other public green space"
+      }
+    ],
+    "cologne-de": [
+      {
+        "metric": "coworking",
+        "value": 18,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "climbing_gyms",
+        "value": 10,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "swimming_pools",
+        "value": 11,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "hackerspaces",
+        "value": 3,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "rail_stations",
+        "value": 37,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "cycle_paths_km",
+        "value": 652,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "green_space_10km",
+        "value": 20.7,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "share of the land within 10 km of the centre that is park, woodland or other public green space"
+      }
+    ],
+    "stuttgart-de": [
+      {
+        "metric": "coworking",
+        "value": 12,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "climbing_gyms",
+        "value": 5,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "swimming_pools",
+        "value": 15,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "hackerspaces",
+        "value": 3,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "rail_stations",
+        "value": 232,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "cycle_paths_km",
+        "value": 219,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "green_space_10km",
+        "value": 27.3,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "share of the land within 10 km of the centre that is park, woodland or other public green space"
+      }
+    ],
+    "dusseldorf-de": [
+      {
+        "metric": "coworking",
+        "value": 17,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "climbing_gyms",
+        "value": 3,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "swimming_pools",
+        "value": 10,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "hackerspaces",
+        "value": 4,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "rail_stations",
+        "value": 170,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "cycle_paths_km",
+        "value": 586,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "green_space_10km",
+        "value": 22.6,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "share of the land within 10 km of the centre that is park, woodland or other public green space"
+      }
+    ],
+    "leipzig-de": [
+      {
+        "metric": "coworking",
+        "value": 21,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "climbing_gyms",
+        "value": 7,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "swimming_pools",
+        "value": 15,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "hackerspaces",
+        "value": 3,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "rail_stations",
+        "value": 54,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "cycle_paths_km",
+        "value": 400,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "green_space_10km",
+        "value": 20.9,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "share of the land within 10 km of the centre that is park, woodland or other public green space"
+      }
+    ],
+    "utrecht-nl": [
+      {
+        "metric": "coworking",
+        "value": 12,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "climbing_gyms",
+        "value": 9,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "swimming_pools",
+        "value": 16,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "hackerspaces",
+        "value": 3,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "rail_stations",
+        "value": 47,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "cycle_paths_km",
+        "value": 763,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "green_space_10km",
+        "value": 23.1,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "share of the land within 10 km of the centre that is park, woodland or other public green space"
+      }
+    ],
+    "the-hague-nl": [
+      {
+        "metric": "coworking",
+        "value": 15,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "climbing_gyms",
+        "value": 9,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "swimming_pools",
+        "value": 17,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "hackerspaces",
+        "value": 1,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "rail_stations",
+        "value": 19,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "cycle_paths_km",
+        "value": 842,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "green_space_10km",
+        "value": 27.7,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "share of the land within 10 km of the centre that is park, woodland or other public green space"
+      }
+    ],
+    "antwerp-be": [
+      {
+        "metric": "coworking",
+        "value": 11,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "climbing_gyms",
+        "value": 5,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "swimming_pools",
+        "value": 11,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "hackerspaces",
+        "value": 1,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "rail_stations",
+        "value": 29,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "cycle_paths_km",
+        "value": 776,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "green_space_10km",
+        "value": 15.2,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "share of the land within 10 km of the centre that is park, woodland or other public green space"
+      }
+    ],
+    "basel-ch": [
+      {
+        "metric": "coworking",
+        "value": 5,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "climbing_gyms",
+        "value": 3,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "swimming_pools",
+        "value": 26,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "hackerspaces",
+        "value": 3,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "rail_stations",
+        "value": 28,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "cycle_paths_km",
+        "value": 198,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "green_space_10km",
+        "value": 22.8,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "share of the land within 10 km of the centre that is park, woodland or other public green space"
+      }
+    ],
+    "gothenburg-se": [
+      {
+        "metric": "coworking",
+        "value": 6,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "climbing_gyms",
+        "value": 6,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "swimming_pools",
+        "value": 11,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "hackerspaces",
+        "value": 2,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "rail_stations",
+        "value": 6,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "cycle_paths_km",
+        "value": 880,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "green_space_10km",
+        "value": 42.3,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "share of the land within 10 km of the centre that is park, woodland or other public green space"
+      }
+    ],
+    "aarhus-dk": [
+      {
+        "metric": "coworking",
+        "value": 19,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "climbing_gyms",
+        "value": 6,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "swimming_pools",
+        "value": 8,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "hackerspaces",
+        "value": 1,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "rail_stations",
+        "value": 25,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "cycle_paths_km",
+        "value": 429,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "green_space_10km",
+        "value": 17.3,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "share of the land within 10 km of the centre that is park, woodland or other public green space"
+      }
+    ],
+    "bergen-no": [
+      {
+        "metric": "coworking",
+        "value": 6,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "climbing_gyms",
+        "value": 6,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "swimming_pools",
+        "value": 3,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "hackerspaces",
+        "value": 1,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "rail_stations",
+        "value": 42,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "cycle_paths_km",
+        "value": 208,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "green_space_10km",
+        "value": 36.2,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "share of the land within 10 km of the centre that is park, woodland or other public green space"
+      }
+    ],
+    "genoa-it": [
+      {
+        "metric": "coworking",
+        "value": 5,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "climbing_gyms",
+        "value": 3,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "swimming_pools",
+        "value": 5,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "hackerspaces",
+        "value": 1,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "rail_stations",
+        "value": 57,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "cycle_paths_km",
+        "value": 31,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "green_space_10km",
+        "value": 50.3,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "share of the land within 10 km of the centre that is park, woodland or other public green space"
+      }
+    ],
+    "palermo-it": [
+      {
+        "metric": "coworking",
+        "value": 2,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "climbing_gyms",
+        "value": 0,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "swimming_pools",
+        "value": 2,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "hackerspaces",
+        "value": 0,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "rail_stations",
+        "value": 21,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "cycle_paths_km",
+        "value": 46,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "green_space_10km",
+        "value": 24,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "share of the land within 10 km of the centre that is park, woodland or other public green space"
+      }
+    ],
+    "seville-es": [
+      {
+        "metric": "coworking",
+        "value": 7,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "climbing_gyms",
+        "value": 7,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "swimming_pools",
+        "value": 16,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "hackerspaces",
+        "value": 1,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "rail_stations",
+        "value": 34,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "cycle_paths_km",
+        "value": 362,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "green_space_10km",
+        "value": 11.6,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "share of the land within 10 km of the centre that is park, woodland or other public green space"
+      }
+    ],
+    "bilbao-es": [
+      {
+        "metric": "coworking",
+        "value": 3,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "climbing_gyms",
+        "value": 7,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "swimming_pools",
+        "value": 14,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "hackerspaces",
+        "value": 1,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "rail_stations",
+        "value": 95,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "cycle_paths_km",
+        "value": 121,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "green_space_10km",
+        "value": 61.3,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "share of the land within 10 km of the centre that is park, woodland or other public green space"
+      }
+    ],
+    "palma-es": [
+      {
+        "metric": "coworking",
+        "value": 3,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "climbing_gyms",
+        "value": 3,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "swimming_pools",
+        "value": 10,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "hackerspaces",
+        "value": 0,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "rail_stations",
+        "value": 19,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "cycle_paths_km",
+        "value": 114,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "green_space_10km",
+        "value": 29.3,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "share of the land within 10 km of the centre that is park, woodland or other public green space"
+      }
+    ],
+    "las-palmas-es": [
+      {
+        "metric": "coworking",
+        "value": 4,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "climbing_gyms",
+        "value": 1,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "swimming_pools",
+        "value": 7,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "hackerspaces",
+        "value": 0,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "rail_stations",
+        "value": 0,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "cycle_paths_km",
+        "value": 37,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "green_space_10km",
+        "value": 3.7,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "share of the land within 10 km of the centre that is park, woodland or other public green space"
+      }
+    ],
+    "wroclaw-pl": [
+      {
+        "metric": "coworking",
+        "value": 5,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "climbing_gyms",
+        "value": 9,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "swimming_pools",
+        "value": 5,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "hackerspaces",
+        "value": 1,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "rail_stations",
+        "value": 31,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "cycle_paths_km",
+        "value": 411,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "green_space_10km",
+        "value": 21.8,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "share of the land within 10 km of the centre that is park, woodland or other public green space"
+      }
+    ],
+    "gdansk-pl": [
+      {
+        "metric": "coworking",
+        "value": 9,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "climbing_gyms",
+        "value": 8,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "swimming_pools",
+        "value": 8,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "hackerspaces",
+        "value": 3,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "rail_stations",
+        "value": 18,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "cycle_paths_km",
+        "value": 206,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "green_space_10km",
+        "value": 24.8,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "share of the land within 10 km of the centre that is park, woodland or other public green space"
+      }
+    ],
+    "thessaloniki-gr": [
+      {
+        "metric": "coworking",
+        "value": 1,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "climbing_gyms",
+        "value": 2,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "swimming_pools",
+        "value": 10,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "hackerspaces",
+        "value": 2,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "rail_stations",
+        "value": 19,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "cycle_paths_km",
+        "value": 14,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "green_space_10km",
+        "value": 36.2,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "share of the land within 10 km of the centre that is park, woodland or other public green space"
+      }
+    ],
+    "split-hr": [
+      {
+        "metric": "walkable_share",
+        "value": 86,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm-walk-cycle",
+        "retrieved": "2026-12-17",
+        "url": "https://overpass-api.de/api/interpreter",
+        "note": "972 residential streets within 5 km of the centre; most often missing: a park (9% of streets), a pharmacy or doctor (6% of streets)"
+      },
+      {
+        "metric": "bike_network",
+        "value": 0.12,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm-walk-cycle",
+        "retrieved": "2026-12-17",
+        "url": "https://overpass-api.de/api/interpreter",
+        "note": "15 km of cycle paths and 0 km of roads with a separate cycle track, over 125 km² of land within 10 km of the centre"
+      },
+      {
+        "metric": "coworking",
+        "value": 1,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "climbing_gyms",
+        "value": 1,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "swimming_pools",
+        "value": 1,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "hackerspaces",
+        "value": 0,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "rail_stations",
+        "value": 10,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "cycle_paths_km",
+        "value": 15,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "green_space_10km",
+        "value": 49.4,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "share of the land within 10 km of the centre that is park, woodland or other public green space"
+      }
+    ],
+    "funchal-pt": [
+      {
+        "metric": "walkable_share",
+        "value": 63,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm-walk-cycle",
+        "retrieved": "2026-12-17",
+        "url": "https://overpass-api.de/api/interpreter",
+        "note": "2,728 residential streets within 5 km of the centre; most often missing: a park (36% of streets), a pharmacy or doctor (8% of streets)"
+      },
+      {
+        "metric": "bike_network",
+        "value": 0.07,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm-walk-cycle",
+        "retrieved": "2026-12-17",
+        "url": "https://overpass-api.de/api/interpreter",
+        "note": "13 km of cycle paths and 0 km of roads with a separate cycle track, over 197 km² of land within 10 km of the centre"
+      },
+      {
+        "metric": "coworking",
+        "value": 2,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "climbing_gyms",
+        "value": 1,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "swimming_pools",
+        "value": 8,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "hackerspaces",
+        "value": 0,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "rail_stations",
+        "value": 0,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "cycle_paths_km",
+        "value": 13,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "green_space_10km",
+        "value": 67.8,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "share of the land within 10 km of the centre that is park, woodland or other public green space"
+      }
+    ],
+    "faro-pt": [
+      {
+        "metric": "walkable_share",
+        "value": 86,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm-walk-cycle",
+        "retrieved": "2026-12-17",
+        "url": "https://overpass-api.de/api/interpreter",
+        "note": "1,239 residential streets within 5 km of the centre; most often missing: a pharmacy or doctor (14% of streets), a school (10% of streets)"
+      },
+      {
+        "metric": "bike_network",
+        "value": 0.11,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm-walk-cycle",
+        "retrieved": "2026-12-17",
+        "url": "https://overpass-api.de/api/interpreter",
+        "note": "19 km of cycle paths and 1 km of roads with a separate cycle track, over 191 km² of land within 10 km of the centre"
+      },
+      {
+        "metric": "coworking",
+        "value": 1,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "climbing_gyms",
+        "value": 0,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "swimming_pools",
+        "value": 2,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "hackerspaces",
+        "value": 0,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "rail_stations",
+        "value": 4,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "cycle_paths_km",
+        "value": 19,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "green_space_10km",
+        "value": 39.5,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "share of the land within 10 km of the centre that is park, woodland or other public green space"
+      }
+    ],
+    "limassol-cy": [
+      {
+        "metric": "walkable_share",
+        "value": 84,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm-walk-cycle",
+        "retrieved": "2026-12-17",
+        "url": "https://overpass-api.de/api/interpreter",
+        "note": "4,740 residential streets within 5 km of the centre; most often missing: a pharmacy or doctor (16% of streets), a food shop (8% of streets)"
+      },
+      {
+        "metric": "bike_network",
+        "value": 0.18,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm-walk-cycle",
+        "retrieved": "2026-12-17",
+        "url": "https://overpass-api.de/api/interpreter",
+        "note": "40 km of cycle paths and 0 km of roads with a separate cycle track, over 214 km² of land within 10 km of the centre"
+      },
+      {
+        "metric": "coworking",
+        "value": 1,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "climbing_gyms",
+        "value": 0,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "swimming_pools",
+        "value": 2,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "hackerspaces",
+        "value": 0,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "rail_stations",
+        "value": 0,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "cycle_paths_km",
+        "value": 40,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "green_space_10km",
+        "value": 28.6,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "share of the land within 10 km of the centre that is park, woodland or other public green space"
+      }
+    ],
+    "cluj-napoca-ro": [
+      {
+        "metric": "walkable_share",
+        "value": 78,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm-walk-cycle",
+        "retrieved": "2026-12-17",
+        "url": "https://overpass-api.de/api/interpreter",
+        "note": "2,134 residential streets within 5 km of the centre; most often missing: a park (18% of streets), a school (16% of streets)"
+      },
+      {
+        "metric": "bike_network",
+        "value": 0.14,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm-walk-cycle",
+        "retrieved": "2026-12-17",
+        "url": "https://overpass-api.de/api/interpreter",
+        "note": "39 km of cycle paths and 5 km of roads with a separate cycle track, over 314 km² of land within 10 km of the centre"
+      },
+      {
+        "metric": "coworking",
+        "value": 18,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "climbing_gyms",
+        "value": 5,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "swimming_pools",
+        "value": 4,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "hackerspaces",
+        "value": 0,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "rail_stations",
+        "value": 7,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "cycle_paths_km",
+        "value": 37,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "green_space_10km",
+        "value": 21.9,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "share of the land within 10 km of the centre that is park, woodland or other public green space"
+      }
+    ],
+    "lausanne-ch": [
+      {
+        "metric": "walkable_share",
+        "value": 90,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm-walk-cycle",
+        "retrieved": "2026-12-17",
+        "url": "https://overpass-api.de/api/interpreter",
+        "note": "2,554 residential streets within 5 km of the centre; most often missing: a pharmacy or doctor (5% of streets), a park (5% of streets)"
+      },
+      {
+        "metric": "bike_network",
+        "value": 0.14,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm-walk-cycle",
+        "retrieved": "2026-12-17",
+        "url": "https://overpass-api.de/api/interpreter",
+        "note": "36 km of cycle paths and 9 km of roads with a separate cycle track, over 314 km² of land within 10 km of the centre"
+      },
+      {
+        "metric": "coworking",
+        "value": 7,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "climbing_gyms",
+        "value": 6,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "swimming_pools",
+        "value": 20,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "hackerspaces",
+        "value": 6,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "rail_stations",
+        "value": 55,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "cycle_paths_km",
+        "value": 35,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "green_space_10km",
+        "value": 16,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "share of the land within 10 km of the centre that is park, woodland or other public green space"
+      }
+    ],
+    "malmo-se": [
+      {
+        "metric": "walkable_share",
+        "value": 89,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm-walk-cycle",
+        "retrieved": "2026-12-17",
+        "url": "https://overpass-api.de/api/interpreter",
+        "note": "2,236 residential streets within 5 km of the centre; most often missing: a pharmacy or doctor (11% of streets), a food shop (1% of streets)"
+      },
+      {
+        "metric": "bike_network",
+        "value": 4,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm-walk-cycle",
+        "retrieved": "2026-12-17",
+        "url": "https://overpass-api.de/api/interpreter",
+        "note": "691 km of cycle paths and 7 km of roads with a separate cycle track, over 175 km² of land within 10 km of the centre"
+      },
+      {
+        "metric": "coworking",
+        "value": 7,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "climbing_gyms",
+        "value": 1,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "swimming_pools",
+        "value": 4,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "hackerspaces",
+        "value": 2,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "rail_stations",
+        "value": 11,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "cycle_paths_km",
+        "value": 691,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "green_space_10km",
+        "value": 8.8,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "share of the land within 10 km of the centre that is park, woodland or other public green space"
+      }
+    ],
+    "graz-at": [
+      {
+        "metric": "walkable_share",
+        "value": 89,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm-walk-cycle",
+        "retrieved": "2026-12-17",
+        "url": "https://overpass-api.de/api/interpreter",
+        "note": "3,925 residential streets within 5 km of the centre; most often missing: a school (6% of streets), a park (5% of streets)"
+      },
+      {
+        "metric": "bike_network",
+        "value": 0.61,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm-walk-cycle",
+        "retrieved": "2026-12-17",
+        "url": "https://overpass-api.de/api/interpreter",
+        "note": "183 km of cycle paths and 9 km of roads with a separate cycle track, over 314 km² of land within 10 km of the centre"
+      },
+      {
+        "metric": "coworking",
+        "value": 22,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "climbing_gyms",
+        "value": 6,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "swimming_pools",
+        "value": 6,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "hackerspaces",
+        "value": 4,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "rail_stations",
+        "value": 21,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "cycle_paths_km",
+        "value": 181,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "green_space_10km",
+        "value": 41,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "share of the land within 10 km of the centre that is park, woodland or other public green space"
+      }
+    ],
+    "brno-cz": [
+      {
+        "metric": "walkable_share",
+        "value": 95,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm-walk-cycle",
+        "retrieved": "2026-12-17",
+        "url": "https://overpass-api.de/api/interpreter",
+        "note": "3,500 residential streets within 5 km of the centre; most often missing: a school (3% of streets), a food shop (1% of streets)"
+      },
+      {
+        "metric": "bike_network",
+        "value": 0.35,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm-walk-cycle",
+        "retrieved": "2026-12-17",
+        "url": "https://overpass-api.de/api/interpreter",
+        "note": "108 km of cycle paths and 0 km of roads with a separate cycle track, over 314 km² of land within 10 km of the centre"
+      },
+      {
+        "metric": "coworking",
+        "value": 7,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "climbing_gyms",
+        "value": 19,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "swimming_pools",
+        "value": 33,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "hackerspaces",
+        "value": 4,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "rail_stations",
+        "value": 19,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "cycle_paths_km",
+        "value": 105,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "green_space_10km",
+        "value": 31.5,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "share of the land within 10 km of the centre that is park, woodland or other public green space"
+      }
+    ],
+    "lille-fr": [
+      {
+        "metric": "walkable_share",
+        "value": 99,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm-walk-cycle",
+        "retrieved": "2026-12-17",
+        "url": "https://overpass-api.de/api/interpreter",
+        "note": "4,996 residential streets within 5 km of the centre; most often missing: a food shop (1% of streets), a pharmacy or doctor (0% of streets)"
+      },
+      {
+        "metric": "bike_network",
+        "value": 1.34,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm-walk-cycle",
+        "retrieved": "2026-12-17",
+        "url": "https://overpass-api.de/api/interpreter",
+        "note": "412 km of cycle paths and 9 km of roads with a separate cycle track, over 314 km² of land within 10 km of the centre"
+      },
+      {
+        "metric": "coworking",
+        "value": 26,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "climbing_gyms",
+        "value": 17,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "swimming_pools",
+        "value": 20,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "hackerspaces",
+        "value": 11,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "rail_stations",
+        "value": 63,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "cycle_paths_km",
+        "value": 403,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "green_space_10km",
+        "value": 9.8,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "share of the land within 10 km of the centre that is park, woodland or other public green space"
+      }
+    ],
+    "bern-ch": [
+      {
+        "metric": "walkable_share",
+        "value": 88,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm-walk-cycle",
+        "retrieved": "2026-12-17",
+        "url": "https://overpass-api.de/api/interpreter",
+        "note": "3,395 residential streets within 5 km of the centre; most often missing: a park (9% of streets), a pharmacy or doctor (3% of streets)"
+      },
+      {
+        "metric": "bike_network",
+        "value": 0.18,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm-walk-cycle",
+        "retrieved": "2026-12-17",
+        "url": "https://overpass-api.de/api/interpreter",
+        "note": "50 km of cycle paths and 6 km of roads with a separate cycle track, over 314 km² of land within 10 km of the centre"
+      },
+      {
+        "metric": "coworking",
+        "value": 13,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "climbing_gyms",
+        "value": 6,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "swimming_pools",
+        "value": 21,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "hackerspaces",
+        "value": 3,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "rail_stations",
+        "value": 55,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "cycle_paths_km",
+        "value": 45,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "green_space_10km",
+        "value": 37.7,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "share of the land within 10 km of the centre that is park, woodland or other public green space"
+      }
+    ],
+    "bari-it": [
+      {
+        "metric": "walkable_share",
+        "value": 93,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm-walk-cycle",
+        "retrieved": "2026-12-17",
+        "url": "https://overpass-api.de/api/interpreter",
+        "note": "1,390 residential streets within 5 km of the centre; most often missing: a school (4% of streets), a pharmacy or doctor (3% of streets)"
+      },
+      {
+        "metric": "bike_network",
+        "value": 0.43,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm-walk-cycle",
+        "retrieved": "2026-12-17",
+        "url": "https://overpass-api.de/api/interpreter",
+        "note": "72 km of cycle paths and 6 km of roads with a separate cycle track, over 181 km² of land within 10 km of the centre"
+      },
+      {
+        "metric": "coworking",
+        "value": 2,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "climbing_gyms",
+        "value": 0,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "swimming_pools",
+        "value": 6,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "hackerspaces",
+        "value": 1,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "rail_stations",
+        "value": 40,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "cycle_paths_km",
+        "value": 72,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
+        "note": "within 10 km of the centre"
+      },
+      {
+        "metric": "green_space_10km",
+        "value": 3.3,
+        "period": "2026-12-17",
+        "level": "city",
+        "source": "osm",
+        "retrieved": "2026-12-17",
         "note": "share of the land within 10 km of the centre that is park, woodland or other public green space"
       }
     ]

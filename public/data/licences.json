@@ -1,5 +1,5 @@
 {
-  "builtAt": "2026-12-17T01:17:44.990Z",
+  "builtAt": "2026-12-17T06:07:44.603Z",
   "parts": [
     {
       "id": "open",
@@ -954,13 +954,13 @@
       "notices": [],
       "part": "open",
       "file": "data/dataset.json",
-      "observations": 123,
+      "observations": 144,
       "metrics": [
         "annual_leave"
       ],
       "retrieved": [
         "2026-11-04",
-        "2026-12-16"
+        "2026-12-17"
       ],
       "provides": []
     },
@@ -1367,7 +1367,7 @@
       "notices": [],
       "part": "odbl",
       "file": "data/dataset-odbl.json",
-      "observations": 574,
+      "observations": 1134,
       "metrics": [
         "climbing_gyms",
         "coworking",
@@ -1379,7 +1379,7 @@
       ],
       "retrieved": [
         "2026-10-27",
-        "2026-12-16"
+        "2026-12-17"
       ],
       "provides": []
     },
@@ -1398,14 +1398,14 @@
       "notices": [],
       "part": "odbl",
       "file": "data/dataset-odbl.json",
-      "observations": 157,
+      "observations": 181,
       "metrics": [
         "bike_network",
         "walkable_share"
       ],
       "retrieved": [
         "2026-11-05",
-        "2026-12-16"
+        "2026-12-17"
       ],
       "provides": []
     },
@@ -1553,14 +1553,14 @@
       "notices": [],
       "part": "open",
       "file": "data/dataset.json",
-      "observations": 4,
+      "observations": 2,
       "metrics": [
         "rent_1bed",
         "rent_3bed"
       ],
       "retrieved": [
         "2026-11-15",
-        "2026-12-16"
+        "2026-11-15"
       ],
       "provides": []
     },

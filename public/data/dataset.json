@@ -1,6 +1,6 @@
 {
   "version": "2026-12-17",
-  "builtAt": "2026-12-17T01:17:44.990Z",
+  "builtAt": "2026-12-17T06:07:44.603Z",
   "cities": [
     {
       "id": "turin-it",
@@ -164205,6 +164205,17 @@
         "note": "6,719 accounts whose location names \"Vilnius\", over 542,366 residents"
       },
       {
+        "metric": "annual_leave",
+        "value": 20,
+        "period": "2026",
+        "level": "country",
+        "source": "labour-law",
+        "retrieved": "2026-12-17T02:13:27.520Z",
+        "url": "https://vdi.lrv.lt/lt/darbo-teise/darbdaviams/kasmetines-minimaliosios-mokamos-atostogos",
+        "fetcher": "labour-law@1",
+        "note": "20 working days on a five-day week, 24 on a six-day week (Labour Code art. 126) (State Labour Inspectorate: minimum annual paid leave)"
+      },
+      {
         "metric": "sunshine_monthly",
         "value": [
           36,
@@ -173677,6 +173688,17 @@
         "note": "14,847 accounts whose location names \"Bucharest\" or \"București\", over 1,877,155 residents"
       },
       {
+        "metric": "annual_leave",
+        "value": 20,
+        "period": "2026",
+        "level": "country",
+        "source": "labour-law",
+        "retrieved": "2026-12-17T02:22:10.016Z",
+        "url": "https://legislatie.just.ro/Public/DetaliiDocument/213153",
+        "fetcher": "labour-law@1",
+        "note": "20 working days minimum (Labour Code art. 145) (Labour Code (Law 53/2003), art. 145)"
+      },
+      {
         "metric": "download_mbps",
         "value": 66.5,
         "period": "2023",
@@ -178413,6 +178435,17 @@
         "note": "795 accounts whose location names \"Nicosia\", over 200,452 residents"
       },
       {
+        "metric": "annual_leave",
+        "value": 20,
+        "period": "2026",
+        "level": "country",
+        "source": "labour-law",
+        "retrieved": "2026-12-17T02:13:27.521Z",
+        "url": "https://www.mlsi.gov.cy/mlsi/dlr/dlr.nsf/All/41C9AFE72E7CCBD9C22586E10038B097",
+        "fetcher": "labour-law@1",
+        "note": "4 weeks: 20 working days on a five-day week, 24 on a six-day week (Department of Labour Relations: minimum paid annual holidays)"
+      },
+      {
         "metric": "download_mbps",
         "value": 13.9,
         "period": "2023",
@@ -180779,6 +180812,17 @@
         "retrieved": "2026-12-16",
         "url": "https://api.github.com/search/users?q=location%3A%22Istanbul%22&per_page=1",
         "note": "58,917 accounts whose location names \"Istanbul\", over 15,701,602 residents"
+      },
+      {
+        "metric": "annual_leave",
+        "value": 11.666666666666666,
+        "period": "2026",
+        "level": "country",
+        "source": "labour-law",
+        "retrieved": "2026-12-17T02:20:16.698Z",
+        "url": "https://www.mevzuat.gov.tr/mevzuatmetin/1.5.4857.pdf",
+        "fetcher": "labour-law@1",
+        "note": "14 days after one to five years of service, 20 to fifteen years, 26 after (Labour Law 4857, art. 53), counted without rest days and public holidays, represented as 14 × 5/6 five-day-week equivalent days, not an exact workday entitlement (Labour Law No. 4857, art. 53: annual paid leave)"
       },
       {
         "metric": "sunshine_monthly",
@@ -231679,6 +231723,17 @@
         "note": "15,118 accounts whose location names \"Mexico City\" or \"Ciudad de México\", over 12,294,193 residents"
       },
       {
+        "metric": "annual_leave",
+        "value": 12,
+        "period": "2026",
+        "level": "country",
+        "source": "labour-law",
+        "retrieved": "2026-12-17T02:13:27.521Z",
+        "url": "https://www.gob.mx/profedet/articulos/la-ley-federal-del-trabajo-es-tu-aliada-en-tu-derecho-a-recibir-vacaciones",
+        "fetcher": "labour-law@1",
+        "note": "12 working days after one year of service, plus 2 more for each of the next four years, up to 20 (PROFEDET: Ley Federal del Trabajo, art. 76 (vacations))"
+      },
+      {
         "metric": "download_mbps",
         "value": 28.4,
         "period": "2023",
@@ -233981,6 +234036,17 @@
         "note": "5,870 accounts whose location names \"Monterrey\", over 1,135,512 residents"
       },
       {
+        "metric": "annual_leave",
+        "value": 12,
+        "period": "2026",
+        "level": "country",
+        "source": "labour-law",
+        "retrieved": "2026-12-17T02:13:27.521Z",
+        "url": "https://www.gob.mx/profedet/articulos/la-ley-federal-del-trabajo-es-tu-aliada-en-tu-derecho-a-recibir-vacaciones",
+        "fetcher": "labour-law@1",
+        "note": "12 working days after one year of service, plus 2 more for each of the next four years, up to 20 (PROFEDET: Ley Federal del Trabajo, art. 76 (vacations))"
+      },
+      {
         "metric": "download_mbps",
         "value": 31.4,
         "period": "2023",
@@ -236271,6 +236337,17 @@
         "url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/GHSL/GHS_UCDB_GLOBE_R2024A/GHS_UCDB_THEME_GLOBE_R2024A/GHS_UCDB_THEME_GENERAL_CHARACTERISTICS_GLOBE_R2024A/V1-2/GHS_UCDB_THEME_GENERAL_CHARACTERISTICS_GLOBE_R2024A_V1_2.zip",
         "value": 4.6,
         "note": "Mérida urban centre (852,926 people, 2025): nearest edge 4.6 km to the south-west; half the directions over land end within 7.6 km"
+      },
+      {
+        "metric": "annual_leave",
+        "value": 12,
+        "period": "2026",
+        "level": "country",
+        "source": "labour-law",
+        "retrieved": "2026-12-17T02:13:27.521Z",
+        "url": "https://www.gob.mx/profedet/articulos/la-ley-federal-del-trabajo-es-tu-aliada-en-tu-derecho-a-recibir-vacaciones",
+        "fetcher": "labour-law@1",
+        "note": "12 working days after one year of service, plus 2 more for each of the next four years, up to 20 (PROFEDET: Ley Federal del Trabajo, art. 76 (vacations))"
       },
       {
         "metric": "sunshine_monthly",
@@ -240932,6 +241009,17 @@
         "retrieved": "2026-12-16",
         "url": "https://api.github.com/search/users?q=location%3A%22Hong%20Kong%22&per_page=1",
         "note": "28,736 accounts whose location names \"Hong Kong\", over 7,396,076 residents"
+      },
+      {
+        "metric": "annual_leave",
+        "value": 7,
+        "period": "2026",
+        "level": "country",
+        "source": "labour-law",
+        "retrieved": "2026-12-17T02:13:27.521Z",
+        "url": "https://www.labour.gov.hk/eng/faq/cap57i_whole.htm",
+        "fetcher": "labour-law@1",
+        "note": "7 days after 12 months of continuous service, rising by a day a year to 14 (Labour Department: Employment Ordinance (Cap. 57), annual leave)"
       },
       {
         "metric": "public_holidays",
@@ -252266,6 +252354,17 @@
         "note": "229,234 accounts whose location names \"Bengaluru\" or \"Bangalore\", over 8,495,492 residents"
       },
       {
+        "metric": "annual_leave",
+        "value": 13,
+        "period": "2026",
+        "level": "country",
+        "source": "labour-law",
+        "retrieved": "2026-12-17T02:13:27.521Z",
+        "url": "https://www.labour.gov.in/static/uploads/2025/06/31f533eb2e1e68f9375df159350ed4a7.pdf",
+        "fetcher": "labour-law@1",
+        "note": "one day of leave with wages for every 20 days worked (Occupational Safety, Health and Working Conditions Code 2020, s. 32, in force from 21 November 2025), after 180 days worked in the year; 13 days is 260 working days over 20, and state shops and establishments rules can give more (Ministry of Labour and Employment: OSH Code 2020, s. 32 (Gazette text))"
+      },
+      {
         "metric": "sunshine_monthly",
         "value": [
           234,
@@ -254535,6 +254634,17 @@
         "note": "83,243 accounts whose location names \"Mumbai\", over 12,691,836 residents"
       },
       {
+        "metric": "annual_leave",
+        "value": 13,
+        "period": "2026",
+        "level": "country",
+        "source": "labour-law",
+        "retrieved": "2026-12-17T02:13:27.521Z",
+        "url": "https://www.labour.gov.in/static/uploads/2025/06/31f533eb2e1e68f9375df159350ed4a7.pdf",
+        "fetcher": "labour-law@1",
+        "note": "one day of leave with wages for every 20 days worked (Occupational Safety, Health and Working Conditions Code 2020, s. 32, in force from 21 November 2025), after 180 days worked in the year; 13 days is 260 working days over 20, and state shops and establishments rules can give more (Ministry of Labour and Employment: OSH Code 2020, s. 32 (Gazette text))"
+      },
+      {
         "metric": "sunshine_monthly",
         "value": [
           243,
@@ -256802,6 +256912,17 @@
         "retrieved": "2026-12-16",
         "url": "https://api.github.com/search/users?q=location%3A%22New%20Delhi%22&per_page=1",
         "note": "146,833 accounts whose location names \"New Delhi\" or \"Delhi\", over 11,034,555 residents"
+      },
+      {
+        "metric": "annual_leave",
+        "value": 13,
+        "period": "2026",
+        "level": "country",
+        "source": "labour-law",
+        "retrieved": "2026-12-17T02:13:27.521Z",
+        "url": "https://www.labour.gov.in/static/uploads/2025/06/31f533eb2e1e68f9375df159350ed4a7.pdf",
+        "fetcher": "labour-law@1",
+        "note": "one day of leave with wages for every 20 days worked (Occupational Safety, Health and Working Conditions Code 2020, s. 32, in force from 21 November 2025), after 180 days worked in the year; 13 days is 260 working days over 20, and state shops and establishments rules can give more (Ministry of Labour and Employment: OSH Code 2020, s. 32 (Gazette text))"
       },
       {
         "metric": "sunshine_monthly",
@@ -273120,6 +273241,17 @@
         "note": "12,766 accounts whose location names \"Auckland\", over 1,547,200 residents"
       },
       {
+        "metric": "annual_leave",
+        "value": 20,
+        "period": "2026",
+        "level": "country",
+        "source": "labour-law",
+        "retrieved": "2026-12-17T02:13:27.521Z",
+        "url": "https://www.employment.govt.nz/leave-and-holidays/annual-holidays",
+        "fetcher": "labour-law@1",
+        "note": "4 weeks after 12 months of continuous employment (Employment New Zealand: annual holidays)"
+      },
+      {
         "metric": "sunshine_monthly",
         "value": [
           234,
@@ -275505,6 +275637,17 @@
         "retrieved": "2026-12-16",
         "url": "https://api.github.com/search/users?q=location%3A%22Wellington%22&per_page=1",
         "note": "5,045 accounts whose location names \"Wellington\", over 381,900 residents; the count includes the few naming Wellington in United States, South Africa (1% of profiles naming a country)"
+      },
+      {
+        "metric": "annual_leave",
+        "value": 20,
+        "period": "2026",
+        "level": "country",
+        "source": "labour-law",
+        "retrieved": "2026-12-17T02:13:27.521Z",
+        "url": "https://www.employment.govt.nz/leave-and-holidays/annual-holidays",
+        "fetcher": "labour-law@1",
+        "note": "4 weeks after 12 months of continuous employment (Employment New Zealand: annual holidays)"
       },
       {
         "metric": "download_mbps",
@@ -292174,6 +292317,17 @@
         "note": "1,924 accounts whose location names \"Doha\", over 344,939 residents"
       },
       {
+        "metric": "annual_leave",
+        "value": 15,
+        "period": "2026",
+        "level": "country",
+        "source": "labour-law",
+        "retrieved": "2026-12-17T02:13:27.521Z",
+        "url": "https://www.almeezan.qa/LawArticles.aspx?LawArticleID=51873&LawId=3961&language=en",
+        "fetcher": "labour-law@1",
+        "note": "not less than 3 weeks, 4 after five years of service (Labour Law art. 79), represented as 21 × 5/7 five-day-week equivalent days, not an exact workday entitlement (Al Meezan: Labour Law No. 14 of 2004, art. 79)"
+      },
+      {
         "metric": "sunshine_monthly",
         "value": [
           258,
@@ -294432,6 +294586,17 @@
         "retrieved": "2026-12-16",
         "url": "https://api.github.com/search/users?q=location%3A%22Riyadh%22&per_page=1",
         "note": "10,141 accounts whose location names \"Riyadh\", over 4,205,961 residents"
+      },
+      {
+        "metric": "annual_leave",
+        "value": 15,
+        "period": "2026",
+        "level": "country",
+        "source": "labour-law",
+        "retrieved": "2026-12-17T02:13:27.521Z",
+        "url": "https://www.hrsd.gov.sa/en/knowledge-centre/articles/321",
+        "fetcher": "labour-law@1",
+        "note": "not less than 21 days a year, 30 after five consecutive years of service (Labor Law art. 109), represented as 21 × 5/7 five-day-week equivalent days, not an exact workday entitlement (Ministry of Human Resources and Social Development: annual leave, Labor Law art. 109)"
       },
       {
         "metric": "sunshine_monthly",
@@ -296701,6 +296866,17 @@
         "retrieved": "2026-12-16",
         "url": "https://api.github.com/search/users?q=location%3A%22Cape%20Town%22&per_page=1",
         "note": "14,022 accounts whose location names \"Cape Town\", over 4,772,846 residents"
+      },
+      {
+        "metric": "annual_leave",
+        "value": 15,
+        "period": "2026",
+        "level": "country",
+        "source": "labour-law",
+        "retrieved": "2026-12-17T02:13:27.521Z",
+        "url": "https://www.labour.gov.za/DocumentCenter/Pages/Basic-Guide-to-Annual-Leave.aspx",
+        "fetcher": "labour-law@1",
+        "note": "21 consecutive days of paid annual leave a year, which is 15 working days on a five-day week (Basic Conditions of Employment Act, s. 20) (Department of Employment and Labour: Basic Guide to Annual Leave)"
       },
       {
         "metric": "download_mbps",
@@ -298983,6 +299159,17 @@
         "note": "11,988 accounts whose location names \"Johannesburg\", over 9,418,183 residents"
       },
       {
+        "metric": "annual_leave",
+        "value": 15,
+        "period": "2026",
+        "level": "country",
+        "source": "labour-law",
+        "retrieved": "2026-12-17T02:13:27.521Z",
+        "url": "https://www.labour.gov.za/DocumentCenter/Pages/Basic-Guide-to-Annual-Leave.aspx",
+        "fetcher": "labour-law@1",
+        "note": "21 consecutive days of paid annual leave a year, which is 15 working days on a five-day week (Basic Conditions of Employment Act, s. 20) (Department of Employment and Labour: Basic Guide to Annual Leave)"
+      },
+      {
         "metric": "sunshine_monthly",
         "value": [
           234,
@@ -301263,6 +301450,17 @@
         "note": "130,414 accounts whose location names \"São Paulo\", over 12,400,232 residents"
       },
       {
+        "metric": "annual_leave",
+        "value": 21.428571428571427,
+        "period": "2026",
+        "level": "country",
+        "source": "labour-law",
+        "retrieved": "2026-12-17T02:16:56.641Z",
+        "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del5452.htm",
+        "fetcher": "labour-law@1",
+        "note": "30 calendar days after each 12 months of service (CLT art. 130), represented as 30 × 5/7 five-day-week equivalent days, not an exact workday entitlement (Planalto: Consolidação das Leis do Trabalho, art. 130)"
+      },
+      {
         "metric": "sunshine_monthly",
         "value": [
           135,
@@ -303541,6 +303739,17 @@
         "retrieved": "2026-12-16",
         "url": "https://api.github.com/search/users?q=location%3A%22Florian%C3%B3polis%22&per_page=1",
         "note": "9,020 accounts whose location names \"Florianópolis\", over 508,826 residents"
+      },
+      {
+        "metric": "annual_leave",
+        "value": 21.428571428571427,
+        "period": "2026",
+        "level": "country",
+        "source": "labour-law",
+        "retrieved": "2026-12-17T02:16:56.642Z",
+        "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del5452.htm",
+        "fetcher": "labour-law@1",
+        "note": "30 calendar days after each 12 months of service (CLT art. 130), represented as 30 × 5/7 five-day-week equivalent days, not an exact workday entitlement (Planalto: Consolidação das Leis do Trabalho, art. 130)"
       },
       {
         "metric": "sunshine_monthly",
@@ -310378,24 +310587,6 @@
         "source": "ror",
         "retrieved": "2026-12-16",
         "note": "ROR organisations of type facility (research institutes, laboratories, observatories)"
-      },
-      {
-        "metric": "rent_1bed",
-        "value": 863,
-        "period": "2026",
-        "level": "metro",
-        "source": "scot-prs",
-        "retrieved": "2026-12-16",
-        "note": "Greater Glasgow Broad Rental Market Area (Glasgow and the towns around it), mean monthly rent of 1 bedroom homes in the year to September 2026, mostly advertised rents (2883 records)"
-      },
-      {
-        "metric": "rent_3bed",
-        "value": 1482,
-        "period": "2026",
-        "level": "metro",
-        "source": "scot-prs",
-        "retrieved": "2026-12-16",
-        "note": "Greater Glasgow Broad Rental Market Area (Glasgow and the towns around it), mean monthly rent of 3 bedroom homes in the year to September 2026, mostly advertised rents (1709 records)"
       },
       {
         "metric": "doctors",
@@ -387375,6 +387566,17 @@
         "note": "1,242 accounts whose location names \"Limassol\", over 154,000 residents"
       },
       {
+        "metric": "annual_leave",
+        "value": 20,
+        "period": "2026",
+        "level": "country",
+        "source": "labour-law",
+        "retrieved": "2026-12-17T02:13:27.521Z",
+        "url": "https://www.mlsi.gov.cy/mlsi/dlr/dlr.nsf/All/41C9AFE72E7CCBD9C22586E10038B097",
+        "fetcher": "labour-law@1",
+        "note": "4 weeks: 20 working days on a five-day week, 24 on a six-day week (Department of Labour Relations: minimum paid annual holidays)"
+      },
+      {
         "metric": "download_mbps",
         "value": 29.4,
         "period": "2023",
@@ -389741,6 +389943,17 @@
         "retrieved": "2026-12-16",
         "url": "https://api.github.com/search/users?q=location%3A%22Cluj-Napoca%22&per_page=1",
         "note": "6,334 accounts whose location names \"Cluj-Napoca\", over 286,598 residents"
+      },
+      {
+        "metric": "annual_leave",
+        "value": 20,
+        "period": "2026",
+        "level": "country",
+        "source": "labour-law",
+        "retrieved": "2026-12-17T02:22:10.016Z",
+        "url": "https://legislatie.just.ro/Public/DetaliiDocument/213153",
+        "fetcher": "labour-law@1",
+        "note": "20 working days minimum (Labour Code art. 145) (Labour Code (Law 53/2003), art. 145)"
       },
       {
         "metric": "download_mbps",
@@ -409170,7 +409383,7 @@
     }
   ],
   "manifest": {
-    "builtAt": "2026-12-17T01:17:44.990Z",
+    "builtAt": "2026-12-17T06:07:44.603Z",
     "parts": [
       {
         "id": "open",
@@ -410125,13 +410338,13 @@
         "notices": [],
         "part": "open",
         "file": "data/dataset.json",
-        "observations": 123,
+        "observations": 144,
         "metrics": [
           "annual_leave"
         ],
         "retrieved": [
           "2026-11-04",
-          "2026-12-16"
+          "2026-12-17"
         ],
         "provides": []
       },
@@ -410538,7 +410751,7 @@
         "notices": [],
         "part": "odbl",
         "file": "data/dataset-odbl.json",
-        "observations": 574,
+        "observations": 1134,
         "metrics": [
           "climbing_gyms",
           "coworking",
@@ -410550,7 +410763,7 @@
         ],
         "retrieved": [
           "2026-10-27",
-          "2026-12-16"
+          "2026-12-17"
         ],
         "provides": []
       },
@@ -410569,14 +410782,14 @@
         "notices": [],
         "part": "odbl",
         "file": "data/dataset-odbl.json",
-        "observations": 157,
+        "observations": 181,
         "metrics": [
           "bike_network",
           "walkable_share"
         ],
         "retrieved": [
           "2026-11-05",
-          "2026-12-16"
+          "2026-12-17"
         ],
         "provides": []
       },
@@ -410724,14 +410937,14 @@
         "notices": [],
         "part": "open",
         "file": "data/dataset.json",
-        "observations": 4,
+        "observations": 2,
         "metrics": [
           "rent_1bed",
           "rent_3bed"
         ],
         "retrieved": [
           "2026-11-15",
-          "2026-12-16"
+          "2026-11-15"
         ],
         "provides": []
       },
