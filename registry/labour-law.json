@@ -10,7 +10,7 @@
     }
   ],
   "coverage": {
-    "geography": "the 26 countries with a tax model",
+    "geography": "the 36 countries with a tax model",
     "level": "country",
     "period": "as reviewed"
   },
