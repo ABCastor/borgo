@@ -26,6 +26,12 @@ import { poland } from "./pl.ts";
 import { portugal } from "./pt.ts";
 import { sweden } from "./se.ts";
 import { unitedStates } from "./us.ts";
+import { hongKong } from "./hk.ts";
+import { india } from "./in.ts";
+import { mexico } from "./mx.ts";
+import { newZealand } from "./nz.ts";
+import { qatar } from "./qa.ts";
+import { saudiArabia } from "./sa.ts";
 
 export type { TaxInput, TaxModel, TaxResult } from "./common.ts";
 
@@ -57,6 +63,12 @@ export const TAX_MODELS: Record<Iso2, TaxModel> = {
   DK: denmark,
   BE: belgium,
   GR: greece,
+  HK: hongKong,
+  IN: india,
+  MX: mexico,
+  NZ: newZealand,
+  QA: qatar,
+  SA: saudiArabia,
 };
 
 export function taxModelFor(country: Iso2): TaxModel | undefined {

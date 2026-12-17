@@ -24,7 +24,7 @@ test("a deductible pension contribution lowers income tax in every country that 
   const where: Record<string, { region?: string; city?: string }> = { US: { region: "US-CA" }, CH: { region: "CH-ZH", city: "zurich-ch" }, IT: { region: "IT-21", city: "turin-it" } };
   for (const [cc, rule] of Object.entries(PENSION_RELIEF)) {
     const model = TAX_MODELS[cc]!;
-    const gross = { JP: 8_000_000, CZ: 1_200_000, HU: 12_000_000, NO: 900_000, SE: 700_000, DK: 700_000, CA: 90_000, US: 120_000, SG: 120_000, AU: 120_000, AE: 300_000 }[cc] ?? 80_000;
+    const gross = { JP: 8_000_000, CZ: 1_200_000, HU: 12_000_000, NO: 900_000, SE: 700_000, DK: 700_000, CA: 90_000, US: 120_000, SG: 120_000, AU: 120_000, AE: 300_000, HK: 800_000 }[cc] ?? 80_000;
     const without = earnerTax(model, where[cc] ?? {}, { label: "You", gross });
     const withP = earnerTax(model, where[cc] ?? {}, { label: "You", gross, pension: 0.05 });
     const paidWithout = taxes(without.result.lines);
