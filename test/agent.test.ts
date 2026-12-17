@@ -75,7 +75,7 @@ test("net pay: by city sets the region; currencies convert; unknown countries sa
   assert.ok(r.caveats.length > 0 && r.sources.length > 0);
   const gbp = netPay(data, { country: "GB", gross: 70_000, currency: "EUR" });
   assert.equal(gbp.gross, 70_000 * 0.85);
-  assert.throws(() => netPay(data, { country: "MX", gross: 1 }), /No take-home pay model for MX yet\. Models: IT/);
+  assert.throws(() => netPay(data, { country: "CN", gross: 1 }), /No take-home pay model for CN yet\. Models: IT/);
 });
 
 test("chart: one bar per city, money panel when there is money", () => {
