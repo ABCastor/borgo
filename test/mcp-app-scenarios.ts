@@ -633,7 +633,7 @@ export const SCENARIOS: Scenario[] = [
       await page.frame.getByRole("checkbox", { name: `Select ${rows[0].name}` }).check();
       await page.frame.locator('select[data-ctl="limit"]').selectOption("10");
       await settle(page, 1200);
-      assert.equal(await page.frame.locator(".rank-table tbody tr").count(), 7, "all seven that match, the new answer");
+      assert.equal(await page.frame.locator(".rank-table tbody tr").count(), 10, "the new answer: ten rows, the limit chosen (14 match in the 162-city set, 7 in the 57-city one)");
       assert.ok(await page.frame.getByRole("checkbox", { name: `Select ${rows[0].name}` }).isChecked(), "the pick survived the new answer and its echo");
       assert.equal((await toolCalls(page, "rank_cities")).length, 1, "the echo did not start another call");
       await done(page);

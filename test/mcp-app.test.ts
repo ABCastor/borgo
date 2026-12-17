@@ -168,7 +168,8 @@ test("the view document: protocol, calls it makes, and no way to reach a network
   assert.ok(!/<script[^>]*src=|<link[^>]*href=|<img[^>]*src=https?:|@import|url\(/.test(html.replace(/<script type="module">[\s\S]*<\/script>/, "")), "nothing loads from outside");
   assert.equal(html.match(/<script/g)?.length, 1);
   // The site's fonts (about 90 KB as base64) and the packed land with its monthly highs ride in the document.
-  assert.ok(html.length < 400_000, `light: ${html.length} bytes`);
+  // The 162 places on the world map add about 4.8 kB (v0.6.5: 395 kB before, 400.2 kB after).
+  assert.ok(html.length < 420_000, `light: ${html.length} bytes`);
   assert.ok(html.includes("min-height: 44px"));
   assert.ok(!/@font-face/.test(html), "fonts are read from bytes by FontFace, never from a url the host's CSP refuses");
 });
