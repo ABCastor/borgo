@@ -329,7 +329,7 @@ export async function prerender(dist: string, everything: Dataset, opts: Prerend
       "",
     ].join("\n"),
   );
-  const llms = llmsTxt(data, all, pairs.length);
+  const llms = llmsTxt(data, all, pairs.length, everything.cities.length);
   await write("llms.txt", llms);
   // The app page's markdown twin is the site guide itself, so "every page has a twin" holds for / too.
   await write("index.md", llms);
@@ -386,12 +386,12 @@ function cityApi(f: CityFacts, data: Dataset) {
   };
 }
 
-function llmsTxt(data: Dataset, all: CityFacts[], pairCount: number): string {
+function llmsTxt(data: Dataset, all: CityFacts[], pairCount: number, published: number): string {
   const L: string[] = [];
   const example = all.find((f) => f.takeHome && f.figures.some((x) => x.metric === "rent_1bed")) ?? all[0]!;
   L.push(`# ${SITE_NAME}`, "");
   L.push(
-    `> An open-source, open-data comparison of cities to live in. For any set of cities it shows take-home pay after tax, what is left after rent and everyday spending, who in a household can live and work there without a visa, nice days a year and the climate month by month, air quality, safety, health, work and ambition for a person's own kind of work, and a generic quality-of-life index. People also add their own rent, prices and pay, published openly beside the official figures. Every figure carries its source, period, geographic level and licence. ${data.cities.length} cities, figures as of ${data.version}.`,
+    `> An open-source, open-data comparison of cities to live in. For any set of cities it shows take-home pay after tax, what is left after rent and everyday spending, who in a household can live and work there without a visa, nice days a year and the climate month by month, air quality, safety, health, work and ambition for a person's own kind of work, and a generic quality-of-life index. People also add their own rent, prices and pay, published openly beside the official figures. Every figure carries its source, period, geographic level and licence. ${published} published cities, ${data.cities.length} with individual pages. Take-home pay covers ${Object.keys(TAX_MODELS).length} countries. Figures as of ${data.version}.`,
     "",
   );
   L.push(
@@ -402,7 +402,7 @@ function llmsTxt(data: Dataset, all: CityFacts[], pairCount: number): string {
     `Every HTML page has a markdown twin at the same URL with index.md appended.`,
     "",
   );
-  L.push("## Use it", "", `- [The app](${abs("/")}): compare any cities with your own salary, household, weights and numbers. A comparison opens pre-filled with ?cities=<id>,<id> (the visitor keeps their own saved settings). Its Map tab (#/map) colours the whole world by the visitor's own values (score, nice days in their range, who may live where, money kept or any other line), ranks their cities on it, and adds any town in one click`, `- [MCP server on the web](${abs("/docs/agents.md")}): connect an assistant with one address, ${abs("/mcp")}, nothing to install (Streamable HTTP, MCP 2025-11-25, no account): compare_cities, get_city, net_pay, search_cities, list_sources, methodology, list_metrics_and_sources, community_figures, and submit_figures, which sends a person's own figures only after their yes. It keeps no arguments, only a count of calls per tool. For places beyond the published cities, the same server runs locally with \`npx -y @abcastor/borgo mcp\` and adds fetch_city`,
+  L.push("## Use it", "", `- [The app](${abs("/")}): compare any cities with your own salary, household, weights and numbers. A comparison opens pre-filled with ?cities=<id>,<id> (the visitor keeps their own saved settings). Its Map tab (#/map) colours the whole world by the visitor's own values (score, nice days in their range, who may live where, money kept or any other line), ranks their cities on it, and adds any town in one click`, `- [MCP server on the web](${abs("/docs/agents.md")}): connect an assistant with one address, ${abs("/mcp")}, nothing to install (Streamable HTTP, MCP 2025-11-25, no account): search_cities, compare_cities, get_city, rank_cities, suggest_cities, net_pay, list_sources, methodology, list_metrics_and_sources and community_figures read data. Only submit_figures and remove_figures write, with explicit approval. For other places use the app.`,
     `- [Agents: MCP server and CLI](${abs("/docs/agents.md")}): the same engine as tools for AI assistants and the command line`, `- [Sources and method](${abs("/sources/index.md")}): where every figure comes from, how figures are chosen and scored`, "");
   const kinds = WORK_KINDS.map((k) => k.id);
   L.push(

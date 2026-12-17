@@ -24,11 +24,11 @@ One address, nothing to install: **`https://borgo.abcastor.com/mcp`** (MCP over 
 codex mcp add borgo --url https://borgo.abcastor.com/mcp                # Codex
 ```
 
-Borgo is listed in the Claude directory and as a ChatGPT app. It answers for the 162 published cities. It needs no account and keeps nothing about you, except figures you choose to send with `submit_figures`: those are kept without your name, published as open data, and removable with the code you are given ([privacy](https://borgo.abcastor.com/privacy/)). Apart from that it counts calls per tool, nothing more.
+Borgo is available as a ChatGPT app. It answers for the 162 published cities. It needs no account and keeps nothing about you, except figures you choose to send with `submit_figures`: those are kept without your name, published as open data, and removable with the code you are given ([privacy](https://borgo.abcastor.com/privacy/)). Apart from that it counts calls per tool, nothing more.
 
 **Two tools write.** `submit_figures` sends figures the person gives (their rent, prices, take-home pay) to Borgo's open community data, only after they approve the exact draft. `remove_figures` deletes a submission with the removal code it returned. Every other tool only reads.
 
-[docs/agents.md](docs/agents.md) lists every tool and where each client keeps its configuration, and how to run the same server on your own machine.
+[docs/agents.md](docs/agents.md) explains the tools and how to read their answers.
 
 ## In the terminal
 
@@ -115,7 +115,7 @@ Each line turns one figure into a score from 0 to 1 between a fixed worst and be
 | The world map: afternoon high by month | [NASA POWER](https://power.larc.nasa.gov/) climatology (MERRA-2, 2001-2025) | CC0 | grid of about 50 km, averaged per map tile |
 | Free movement | EU Directive 2004/38/EC, the EEA Agreement, the EU-Swiss agreement, the UK-Ireland Common Travel Area, the Trans-Tasman arrangement | official texts | country |
 
-`registry/` holds one file per source: what it measures, its licence, whether it may be redistributed, and how to fetch it. The browser, the CLI or your local MCP server fetch from those sources for the places you ask about and keep each figure, with the address it was read from, on your side. The 57 seed cities ship with a snapshot of open-licensed figures for their public pages.
+`registry/` holds one file per source: what it measures, its licence, whether it may be redistributed, and how to fetch it. The browser and the CLI fetch from those sources for the places you ask about and keep each figure, with the address it was read from, on your side. The 57 seed cities ship with a snapshot of open-licensed figures for their public pages.
 
 Numbeo, WeatherSpark, the EIU and similar closed sources are link-only: their terms forbid copying and automated reading, so the app links to them and no agent fetches them.
 

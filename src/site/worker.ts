@@ -224,6 +224,14 @@ export async function handle(request: Request, env: Env, ctx?: Waiter): Promise<
     url.protocol = "https:";
     return new Response(null, { status: 301, headers: { location: url.toString(), "cache-control": "public, max-age=86400" } });
   }
+  // Count tagged links by path in aggregate hosting statistics. Only redirect within this origin.
+  const referral = /^\/go\/([a-z0-9-]{1,100})(\/.*)$/.exec(url.pathname);
+  if (referral && (request.method === "GET" || request.method === "HEAD")) {
+    url.pathname = referral[2]!;
+    if (url.pathname.startsWith("//") || url.pathname.startsWith("/go/")) return new Response(null, { status: 404 });
+    url.searchParams.delete("ref");
+    return new Response(null, { status: 302, headers: { location: url.href, "cache-control": "no-store", "x-robots-tag": "noindex" } });
+  }
   if (url.pathname === OPENAI_CHALLENGE_PATH) {
     const token = env.OPENAI_APPS_CHALLENGE?.trim();
     return token ? new Response(token, { headers: { "content-type": "text/plain; charset=utf-8", "cache-control": "no-store" } }) : new Response("Not found", { status: 404 });

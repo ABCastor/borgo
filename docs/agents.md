@@ -2,7 +2,6 @@
 
 The website, the MCP server and the CLI run the same engine (`src/core`) on the same dataset (`public/data/dataset.json`). Two answers match when all of these match: the resolved profile (the same cities, weights, household, pay and settings), the figures (the snapshot plus the person's cache of fetched places and their own numbers), the exchange rates, and the engine with its tax models. Every report names the ones it can in `dataset`: `version` and `builtAt` (the snapshot), `fxDate` (the ECB rates) and `engine` (the engine and tax models, `package.json`'s version). A cache or an own number makes two answers differ on purpose, and is not identified there. Every figure comes with its source, period, geographic level and licence; every gap is named, with what would fill it.
 
-Borgo runs from npm with Node 22.13 or newer, with no clone: `npx -y @abcastor/borgo mcp` starts the MCP server, and `npx -y @abcastor/borgo <command>` runs the CLI. The package carries the engine, the snapshot and the source registry of its version.
 
 ## MCP server
 
@@ -14,77 +13,31 @@ Borgo runs from npm with Node 22.13 or newer, with no clone: `npx -y @abcastor/b
 codex mcp add borgo --url https://borgo.abcastor.com/mcp                # Codex
 ```
 
-Borgo is listed in the Claude directory and as a ChatGPT app. JSON-configured clients that take remote servers use `{ "mcpServers": { "borgo": { "type": "http", "url": "https://borgo.abcastor.com/mcp" } } }` (some name the key `serverUrl` or the type `streamable-http`). The MCP Registry lists it as a remote of `io.github.ABCastor/borgo`.
+Borgo is available as a ChatGPT app. JSON-configured clients that take remote servers use `{ "mcpServers": { "borgo": { "type": "http", "url": "https://borgo.abcastor.com/mcp" } } }` (some name the key `serverUrl` or the type `streamable-http`). The MCP Registry lists it as a remote of `io.github.ABCastor/borgo`.
 
 What it is and is not:
 
-- **Tools:** `search_cities`, `get_city`, `compare_cities` (with the chart view), `net_pay`, `list_metrics_and_sources`, `methodology`, `list_sources`, `community_figures`, `submit_figures` and `remove_figures`, answering exactly as the local server does on the same data. It holds Borgo's published cities only: `fetch_city`, `record_observation`, `list_stale` and `propose_change` need the person's own machine, so they run in the local server below. A place it does not hold is answered with that hint.
+- **Coverage:** The server answers for the published cities. Add other places in the web app.
 - **Sending figures:** `submit_figures` sends nothing without `confirm: true`, which an assistant passes only after the person said yes to the exact draft; the figures then go through the same inbox, daily limits per network and automated review as the site's form.
 - **What it keeps:** a count per day of calls to each method and tool, and how many failed. Never the arguments, the answers, the address or anything else about who asked, except the figures a person sends with `submit_figures` after their yes: those are kept without their name, published as open data and removable with their code, with a salted hash of their network address kept one day to limit sending. Arguments reach the server only to compute that answer and go to no other provider.
 - **Not advice:** Borgo gives general information from public sources. It is not immigration, tax, legal or financial advice: check your own case with a qualified adviser or the official authority.
 - **Limits:** 60 requests a minute from one network (a 429 with `retry-after` beyond that), request bodies up to 64 KB.
 - **Stateless:** each POST carries a JSON-RPC message and gets its answer as JSON. There are no sessions and no stream to open: `GET` and `DELETE` answer 405. Browser clients may call it from any origin; it reads no cookies.
 
-### On your machine (not part of the Claude or ChatGPT directory listing)
-
-The local server speaks MCP over stdio: `npx -y @abcastor/borgo mcp`. Desktop apps often start with a shorter `PATH` than your shell: if they cannot find `npx`, or the Node it runs is older than 22.13, give the full path to `npx` (`which npx` prints it) instead of `npx`.
-
-**Claude Code**
-
-```sh
-claude mcp add borgo -- npx -y @abcastor/borgo mcp
-```
-
-**Claude Desktop** (`claude_desktop_config.json`), **Cursor** (`~/.cursor/mcp.json` or `.cursor/mcp.json` in a project) and other JSON-configured clients:
-
-```json
-{
-  "mcpServers": {
-    "borgo": {
-      "command": "npx",
-      "args": ["-y", "@abcastor/borgo", "mcp"]
-    }
-  }
-}
-```
-
-**Codex**
-
-```sh
-codex mcp add borgo -- npx -y @abcastor/borgo mcp
-```
-
-or in `~/.codex/config.toml`:
-
-```toml
-[mcp_servers.borgo]
-command = "npx"
-args = ["-y", "@abcastor/borgo", "mcp"]
-```
-
-The server is also listed in the [MCP Registry](https://registry.modelcontextprotocol.io) as `io.github.ABCastor/borgo`, for clients that install from it, with the npm package and the web address.
-
-**From a clone** (Node 26 or newer, which runs the TypeScript sources directly): `npm install`, then use `node /path/to/borgo/bin/borgo.ts mcp` as the command, with absolute paths: `claude mcp add borgo -- node /path/to/borgo/bin/borgo.ts mcp`, or `"command": "node"` with `"args": ["/path/to/borgo/bin/borgo.ts", "mcp"]`. A clone answers with your own changes to the engine and the data.
-
 ### Tools
 
-The local server has all of these; the web one all but `fetch_city`, `record_observation`, `list_stale` and `propose_change`.
 
 | Tool | Use it for |
 |---|---|
-| `fetch_city` | Any real place, not only the cities in the snapshot: resolves "Oakland, US" or "San Francisco, US" (or `geonames:<id>`) and fetches every registry source that covers it into the person's cache, with each figure's URL and time. Reused for 30 days unless `refresh`. Returns the id for the other tools, what each source gave and what the place lacks; long series are counted unless `detail: "full"`. |
 | `list_sources` | The curated source registry: what each source measures in plain words, coverage, licence, whether it may be redistributed, how it is fetched (endpoint, CORS, key), who vetted it, and link-only pages (Numbeo, WeatherSpark) with the publisher's page for a given city. |
-| `record_observation` | Keep a figure the person read on a link-only page and gave the agent, or one the agent read in an open source (a city statistics table), in the person's cache, with source id, URL, period and, ideally, its unit; it replaces that source's earlier figure for the metric and returns the one it replaced. It refuses a figure whose source does not measure that metric, whose unit is not the metric's (rent in Lisbon is `EUR/month`), that falls outside the metric's plausible range (a negative rent, a 70 °C month), or whose page is not an http(s) address; a refused figure leaves the kept one in place. Figures from link-only sources stay private to that person. |
 | `suggest_cities` | Rank all published cities for the current profile and return the top five not already in `cities`, with each city's two biggest observed point contributions. Takes the comparison inputs; `cities` may be empty. Check missing-data coverage before interpreting a high score. |
-| `rank_cities` | Rank or filter every city in Borgo's data so far (any other real place can be fetched on demand) by any metric, any priority line (nice days a year under the person's own definition, money left after tax and rent) or the overall score, with region, country, population, metric-range and right-to-live filters. Every row carries its value, unit, source and year; the answer states how many cities lack the figure. Hosts with MCP Apps draw it as ranked bars, a world map or month strips the person can click (change what is ranked, filter by region, open a city, pick several to compare in chat or open in Borgo); others get a table and a link that opens the cities in Borgo. |
+| `rank_cities` | Rank or filter every city in Borgo's data so far by any metric, any priority line (nice days a year under the person's own definition, money left after tax and rent) or the overall score, with region, country, population, metric-range and right-to-live filters. Every row carries its value, unit, source and year; the answer states how many cities lack the figure. Hosts with MCP Apps draw it as ranked bars, a world map or month strips the person can click (change what is ranked, filter by region, open a city, pick several to compare in chat or open in Borgo); others get a table and a link that opens the cities in Borgo. |
 | `compare_cities` | The main one. Ranks any number of cities for a person or a household: a verdict, the score out of 100 from their weights, points and reasons per line with each figure's publisher and period, must-pass lines as pass, fail or unknown, take-home pay and money left, who can move there, how the set was scored, and what to add next. Compact by default; `detail: "full"` adds every tax line, pensions, childcare, health, leave and the break-even salary. |
-| `search_cities` | Find city ids by name, alias or country, with how many match (`total`, `hasMore`). A miss points to `fetch_city`. Names also work directly in the other tools ("Turin", "Torino", "Paris, FR"); a name two places share needs its country. |
+| `search_cities` | Find city ids by name, alias or country, with how many match (`total`, `hasMore`). For a miss, use the app. Names also work directly in the other tools ("Turin", "Torino", "Paris, FR"); a name two places share needs its country. |
 | `get_city` | A city's figures with their provenance, daylight, the tax model, who in a household may live and work there (with the rules checked), links to sources we may not copy, and Borgo's generic quality-of-life index (`qualityOfLife`: score, coverage, each part with its fixed weight, and other indices as links; left out when `metrics` is given). `metrics` picks a few figures; compact unless `detail: "full"`. |
 | `net_pay` | Take-home pay for a gross salary in a country, region or city, with every tax line, caveats and official sources. Takes age, children, a pension share, a newcomer regime (refused when the facts given rule it out, a `scenario` otherwise until confirmed) and a partner (joint filing for a married couple where the country has it). `completeness` says whether the figure is complete, approximate or partial for that place. |
 | `list_metrics_and_sources` | Scoring lines and their scales, metrics and coverage, sources and licences, tax models, newcomer regimes (ids and each condition's id), presets, link-only sources. `kind` returns one part, and `country` narrows tax models and regimes: `{ kind: "regimes", country: "NL" }`. |
 | `methodology` | How scores, weights, must-pass lines, missing data and the money model work. |
-| `list_stale` | The facts Borgo encodes by hand (tax models, abortion and same-sex couples law, paid leave, election results, residence rules, corrected figures), each with its `reviewBy` date, the most overdue first: why it is due, its current source, and the `target` to use with `propose_change`. `within` adds facts due in the next days; `kind` and `country` filter. |
-| `propose_change` | Turn a correction to a figure, rule or source into a proposal for the maintainers, checked the way the repository's workflow checks an issue: the target exists, the value has the metric's shape and unit, the citation is the official text (statute, gazette, official table or page, registry source) and not a link-only site, a rule cites its legal text, and the cited page answers and holds the quote. Returns the verdict and a prefilled GitHub issue link for the person to open. It posts nothing by itself: with the person's yes to that exact proposal, call again with `post.confirm` set to the token it returned, and it files the issue with their signed-in GitHub CLI. See [CONTRIBUTING.md](../CONTRIBUTING.md). |
 | `community_figures` | What people report for themselves about a place, after automated review: rent by bedrooms and area, everyday prices, take-home pay by kind of work and a 1 to 5 rating, each with its median (a rating: mean), middle half from 3 entries, count, months and the official figure beside it. Quote them as community figures, never as official. |
 | `submit_figures` | Sends the person's own figures to Borgo's open community data (CC BY 4.0, kept without their name; a salted hash of their network address is kept one day to limit sending). This tool writes. Without `confirm` it sends nothing and returns the draft with its privacy note; call again with `confirm: true` only after they said yes to those exact figures. Returns a removal code for them. |
 | `remove_figures` | Deletes a submission with its removal code. This tool deletes data. |
@@ -101,9 +54,9 @@ Each household entry can include `entryRoutes` (country → route id), only when
 
 **Their own figures.** When the person tells you what they pay or earn where they live and wants to share it, `submit_figures` sends it, only after their yes to the exact draft. Never send estimates or figures read elsewhere.
 
-**Corrections.** When a figure or rule is wrong or out of date, read its official text yourself (the statute, the gazette, the statistics office's table), never only a news article about it, then call `propose_change` with that text as the citation and, ideally, a sentence from it as `quote`. A news item can go in `leads`. Give the person the link it returns; post for them only after they agree to that exact proposal, which also grants its data under CC BY 4.0. `list_stale` shows where to look first.
+**Corrections.** Check the figure against the original source. Use **Suggest a correction** under its sources to prepare a proposal with the citation.
 
-**Link-only sources.** Numbeo, WeatherSpark, the EIU and the other sources `list_sources` marks link-out forbid copying and automated reading. Never fetch or read them yourself: give the person the link (`list_sources` with `city` fills in the page for a place). If they read a figure there and tell you, `record_observation` keeps it in their own cache with the page's address, marked unverified and never published.
+**Link-only sources.** Numbeo, WeatherSpark, the EIU and the other sources `list_sources` marks link-out forbid copying and automated reading. Never fetch or read them yourself: give the person the link (`list_sources` with `city` fills in the page for a place).
 
 ### Position lines: where the person stands
 
@@ -137,7 +90,6 @@ Simplifications, said once: each earner is taxed with the country's model on the
 ## CLI
 
 ```sh
-npm install -g @abcastor/borgo     # installs borgo, and where-to-live as another name for it; or put npx -y before any command
 alias borgo="node /path/to/borgo/bin/borgo.ts"   # from a clone instead
 
 borgo compare Lisbon Berlin --salary "60k EUR"   # start here: two cities, one salary
