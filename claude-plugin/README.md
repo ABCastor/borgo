@@ -8,7 +8,7 @@ It covers take-home pay after tax and the money left after rent for a salary you
 
 ## The server
 
-This plugin declares one remote server, in `.mcp.json`: `https://borgo.abcastor.com/mcp` (MCP over Streamable HTTP, no account, no sign-in). It runs on Borgo's own hosting; nothing runs on your machine and the plugin installs nothing.
+This plugin declares one remote server, in its manifest (`.claude-plugin/plugin.json`, `mcpServers`): `https://borgo.abcastor.com/mcp` (MCP over Streamable HTTP, no account, no sign-in). It runs on Borgo's own hosting; nothing runs on your machine and the plugin installs nothing.
 
 ## Tools
 

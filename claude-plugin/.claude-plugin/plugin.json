@@ -1,16 +1,29 @@
 {
   "name": "borgo",
-  "version": "0.6.7",
+  "version": "0.6.9",
   "description": "Compare cities to live in by what matters to you: take-home pay and money left after rent, nice days, safety and who may move there, each figure with its source.",
   "author": {
     "name": "Castor",
     "url": "https://abcastor.com"
   },
   "homepage": "https://borgo.abcastor.com/",
-  "repository": "https://github.com/ABCastor/borgo",
+  "repository": "https://github.com/ABCastor/borgo/tree/main/claude-plugin",
   "license": "Apache-2.0",
   "privacyPolicy": "https://borgo.abcastor.com/privacy/",
-  "termsOfService": "https://borgo.abcastor.com/terms/",
   "support": "https://github.com/ABCastor/borgo/issues",
-  "keywords": ["where to live", "relocation", "city comparison", "cost of living", "take-home pay", "climate", "open data"]
+  "keywords": [
+    "where to live",
+    "relocation",
+    "city comparison",
+    "cost of living",
+    "take-home pay",
+    "climate",
+    "open data"
+  ],
+  "mcpServers": {
+    "borgo": {
+      "type": "http",
+      "url": "https://borgo.abcastor.com/mcp"
+    }
+  }
 }

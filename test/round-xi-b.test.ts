@@ -67,7 +67,7 @@ test('AI card orders the visible prompt, paired assistants, copy actions and lab
   assert.ok(ui.indexOf('Open in ChatGPT') < ui.indexOf('Open in Claude'));
   assert.ok(ui.indexOf('Open in Claude') < ui.indexOf('Copy prompt'));
   assert.equal((ui.match(/class="pill-btn"/g)??[]).length,4);
-  assert.match(ui,/Remote MCP/); assert.match(ui,/Local install/);
+  assert.match(ui,/Remote MCP/); assert.doesNotMatch(ui,/Local install|npx/);
   assert.ok(AI_PROMPT.includes('MCP does not change my browser comparison'));
 });
 

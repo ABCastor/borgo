@@ -25,6 +25,34 @@ test("plugin.json: the same not-advice, writing-tools and privacy wording as the
   assert.match(listing, /keeps nothing about you, except figures you choose to send with submit_figures/);
 });
 
+// Finding of 17 Dec 2026 (automatic review, twice): the Claude package is read as a small plugin. Its .mcp.json never reached the repo
+// (ignored, and the publish audit blocks that file name), so the package named a server it did not declare; the manifest now carries it. Nothing it links may tell anyone to add another.
+const pkgDir = new URL("../claude-plugin/", import.meta.url);
+const pkgText = (f: string) => readFileSync(new URL(f, pkgDir), "utf8");
+const NO_OTHER_SERVER = /npx|mcp add|local (mcp )?server|"command"|stdio|claude mcp|custom connector/i;
+
+test("claude-plugin: the manifest declares exactly the hosted https server (a tracked .mcp.json is blocked by the publish audit)", () => {
+  const manifest = JSON.parse(pkgText(".claude-plugin/plugin.json"));
+  assert.deepEqual(Object.keys(manifest.mcpServers), ["borgo"]);
+  assert.deepEqual(manifest.mcpServers.borgo, { type: "http", url: "https://borgo.abcastor.com/mcp" });
+});
+
+test("claude-plugin: manifest links stay inside the package and nothing in it adds another server", () => {
+  const manifest = JSON.parse(pkgText(".claude-plugin/plugin.json"));
+  assert.equal(manifest.name, "borgo");
+  assert.equal(manifest.version, JSON.parse(readFileSync(new URL("../package.json", import.meta.url), "utf8")).version);
+  assert.equal(manifest.repository, "https://github.com/ABCastor/borgo/tree/main/claude-plugin");
+  assert.doesNotMatch(JSON.stringify({ ...manifest, mcpServers: undefined }), NO_OTHER_SERVER);
+  assert.doesNotMatch(pkgText("README.md"), NO_OTHER_SERVER);
+  assert.ok(pkgText("README.md").includes("https://borgo.abcastor.com/mcp"));
+});
+
+test("claude-plugin: the pages it links (home page assistant card, privacy page) name no other server", async () => {
+  const { aiSetup, AI_PROMPT } = await import("../src/ui/onboarding.ts");
+  assert.doesNotMatch(aiSetup().value + AI_PROMPT, NO_OTHER_SERVER);
+  assert.doesNotMatch(readFileSync(new URL("../src/site/render.ts", import.meta.url), "utf8"), /local MCP server/, "the privacy page the manifest links");
+});
+
 test("tools: the writing tools say they write or delete; compare_cities and net_pay say they are not advice", async () => {
   const h = await remoteHarness();
   try {
