@@ -29,7 +29,7 @@ import { AREAS, BEDROOMS, OCCUPATIONS, PRICES, type Submission } from "../commun
 export const APP_CALLABLE = ["model", "app"] as const;
 
 /** The version both servers report; package.json and server.json carry the same (test/mcp-remote.test.ts checks). */
-export const SERVER_VERSION = "0.6.8";
+export const SERVER_VERSION = "0.6.9";
 /**
  * Every tool's human name also sits in its annotations (annotations.title), where app directories read it; the
  * registered title stays the source, so the two never differ. Call once on a new server, before registering tools.

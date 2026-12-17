@@ -22,7 +22,7 @@ const ctx: FetchCtx = {
       try {
         return await base.json(url, init);
       } catch (e) {
-        if (url !== OVERPASS || attempt >= 5 || !/\b(429|50\d)\b|no answer|terminated|fetch failed|ETIMEDOUT/.test((e as Error).message)) throw e;
+        if (url !== (process.env.OVERPASS_ENDPOINT || OVERPASS) || attempt >= 5 || !/\b(429|50\d)\b|no answer|terminated|fetch failed|ETIMEDOUT/.test((e as Error).message)) throw e;
         console.error(`  Overpass busy (${(e as Error).message}); waiting ${attempt} min`);
         await sleep(60_000 * attempt);
       }
@@ -43,5 +43,5 @@ for (const c of cities) {
   out.retrieved = retrieved;
   await writeJson(FILE, out);
   console.log(c.id.padEnd(18), got.map((o) => `${o.metric}=${o.value}`).join(" "));
-  await sleep(5_000);
+  await sleep(10_000);
 }

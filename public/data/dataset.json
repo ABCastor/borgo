@@ -1,6 +1,6 @@
 {
   "version": "2026-12-17",
-  "builtAt": "2026-12-17T06:07:44.603Z",
+  "builtAt": "2026-12-17T11:07:47.786Z",
   "cities": [
     {
       "id": "turin-it",
@@ -409383,7 +409383,7 @@
     }
   ],
   "manifest": {
-    "builtAt": "2026-12-17T06:07:44.603Z",
+    "builtAt": "2026-12-17T11:07:47.786Z",
     "parts": [
       {
         "id": "open",
@@ -410782,7 +410782,7 @@
         "notices": [],
         "part": "odbl",
         "file": "data/dataset-odbl.json",
-        "observations": 181,
+        "observations": 321,
         "metrics": [
           "bike_network",
           "walkable_share"
