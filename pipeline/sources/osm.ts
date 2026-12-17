@@ -11,7 +11,8 @@ import { Grid, joinRings } from "../raster.ts";
 import { getJson, readJson, ROOT, today, UA, writeJson, type ObservationFile } from "../lib.ts";
 import type { City, Observation } from "../../src/core/types.ts";
 
-const ENDPOINT = "https://overpass-api.de/api/interpreter";
+// The public instance by default; OVERPASS_ENDPOINT points the run at another Overpass server when that one is down.
+const ENDPOINT = process.env.OVERPASS_ENDPOINT || "https://overpass-api.de/api/interpreter";
 const LAND = "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/master/geojson/ne_10m_land.geojson";
 const FILE = "data/observations-odbl/osm.json";
 const RADIUS_M = 10_000;

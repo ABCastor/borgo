@@ -145,7 +145,8 @@ export function landArea(c: Pick<City, "lat" | "lon">, rings: Ring[], radiusKm =
 }
 
 async function overpass<T>(ctx: FetchCtx, query: string): Promise<T> {
-  return ctx.json<T>(OVERPASS, { method: "POST", headers: { "Content-Type": "application/x-www-form-urlencoded" }, body: `data=${encodeURIComponent(query)}` });
+  // OVERPASS_ENDPOINT sends the request to another Overpass server while the public one is down; the figure still cites OVERPASS.
+  return ctx.json<T>(process.env.OVERPASS_ENDPOINT || OVERPASS, { method: "POST", headers: { "Content-Type": "application/x-www-form-urlencoded" }, body: `data=${encodeURIComponent(query)}` });
 }
 
 export const osmWalkCycle: Fetcher = {
