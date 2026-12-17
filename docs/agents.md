@@ -11,11 +11,10 @@ Borgo runs from npm with Node 22.13 or newer, with no clone: `npx -y @abcastor/b
 `https://borgo.abcastor.com/mcp` is the same server for any assistant that takes a remote MCP address: Streamable HTTP, MCP 2025-11-25, no account and no key.
 
 ```sh
-claude mcp add --transport http borgo https://borgo.abcastor.com/mcp    # Claude Code
 codex mcp add borgo --url https://borgo.abcastor.com/mcp                # Codex
 ```
 
-In Claude (web or desktop) and ChatGPT, add it as a custom connector with that address. JSON-configured clients that take remote servers use `{ "mcpServers": { "borgo": { "type": "http", "url": "https://borgo.abcastor.com/mcp" } } }` (some name the key `serverUrl` or the type `streamable-http`). The MCP Registry lists it as a remote of `io.github.ABCastor/borgo`.
+Borgo is listed in the Claude directory and as a ChatGPT app. JSON-configured clients that take remote servers use `{ "mcpServers": { "borgo": { "type": "http", "url": "https://borgo.abcastor.com/mcp" } } }` (some name the key `serverUrl` or the type `streamable-http`). The MCP Registry lists it as a remote of `io.github.ABCastor/borgo`.
 
 What it is and is not:
 

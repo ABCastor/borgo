@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "borgo",
-  "version": "0.6.7",
+  "version": "0.6.8",
   "description": "Compare cities to live in by what matters to you: take-home pay and money left after rent, nice days, safety and who may move there, each figure with its source.",
   "author": {
     "name": "Castor",
@@ -109,7 +109,7 @@
         "demo_recording_url": "https://borgo.abcastor.com/review/walkthrough.mp4"
       },
       "publication": {
-        "release_notes": "Borgo 0.6.7: take-home pay corrected for Lithuania (health insurance on all pay), Mexico (employment subsidy, minimum wage, January unit), Qatar and Saudi Arabia (stated for non-Gulf citizens), India (State Insurance and professional tax), Romania (minimum-wage relief), New Zealand (independent earner credit) and Brazil (13th salary); wording and tools unchanged."
+        "release_notes": "Borgo 0.6.8: the assistant text no longer points to a separate local server; any other real place is fetched on demand in the app; wording of figures and tools otherwise unchanged."
       }
     }
   }

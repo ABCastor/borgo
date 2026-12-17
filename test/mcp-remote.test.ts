@@ -80,7 +80,8 @@ test("remote mcp: the SDK client connects at /mcp and sees the published-data to
   const how = client.getInstructions() ?? "";
   assert.match(how, /^Borgo compares/);
   assert.doesNotMatch(how, /record_observation|propose_change|list_stale/);
-  assert.match(how, /npx -y @abcastor\/borgo mcp/);
+  assert.match(how, /fetched on demand in the Borgo app/);
+  assert.doesNotMatch(how, /npx|local server/i);
   const view = await client.readResource({ uri: "ui://borgo/compare.html" });
   assert.match((view.contents[0] as { text: string }).text, /^<!doctype html>/);
   await client.close();
@@ -128,14 +129,15 @@ test("remote mcp: the onboarding AI prompt's confirmed settings all reach compar
   } finally { await client.close(); }
 });
 
-test("remote mcp: a place outside the published data points to the local server, never to a tool it lacks", async () => {
+test("remote mcp: a place outside the published data points to the app, never to a tool or local server it lacks", async () => {
   const client = await remoteClient(remoteEnv());
   const miss = await client.callTool({ name: "search_cities", arguments: { query: "Ouagadougou" } });
   assert.ok(text(miss).includes(LOCAL_HINT));
   const bad = await client.callTool({ name: "get_city", arguments: { city: "Ouagadougou" } });
   assert.equal(bad.isError, true);
   assert.match(text(bad), /No city in Borgo's published data matches "Ouagadougou"/);
-  assert.ok(text(bad).includes("npx -y @abcastor/borgo mcp"));
+  assert.ok(text(bad).includes("Add any city"));
+  assert.doesNotMatch(text(bad) + text(miss), /npx|local server/i);
   await client.close();
 });
 

@@ -21,11 +21,10 @@ It runs in the browser at https://borgo.abcastor.com with no account, and what y
 One address, nothing to install: **`https://borgo.abcastor.com/mcp`** (MCP over Streamable HTTP, no account).
 
 ```sh
-claude mcp add --transport http borgo https://borgo.abcastor.com/mcp    # Claude Code
 codex mcp add borgo --url https://borgo.abcastor.com/mcp                # Codex
 ```
 
-In Claude (web or desktop) or ChatGPT, add a custom connector with that address. It answers for the 162 published cities. It needs no account and keeps nothing about you, except figures you choose to send with `submit_figures`: those are kept without your name, published as open data, and removable with the code you are given ([privacy](https://borgo.abcastor.com/privacy/)). Apart from that it counts calls per tool, nothing more.
+Borgo is listed in the Claude directory and as a ChatGPT app. It answers for the 162 published cities. It needs no account and keeps nothing about you, except figures you choose to send with `submit_figures`: those are kept without your name, published as open data, and removable with the code you are given ([privacy](https://borgo.abcastor.com/privacy/)). Apart from that it counts calls per tool, nothing more.
 
 **Two tools write.** `submit_figures` sends figures the person gives (their rent, prices, take-home pay) to Borgo's open community data, only after they approve the exact draft. `remove_figures` deletes a submission with the removal code it returned. Every other tool only reads.
 
