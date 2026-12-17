@@ -175,6 +175,7 @@ export const PENSION_RELIEF: Record<Iso2, PensionRelief> = {
   SA: { plan: "pension savings", kind: "none", note: "There is no income tax on salary, so a contribution brings no tax relief.", source: { label: "ZATCA: Income Tax Regulations", url: "https://zatca.gov.sa/en/Pages/IncomeTax.aspx" } },
   CY: { plan: "provident fund and life insurance", kind: "not-modelled", note: "Cypriot relief for provident fund, life insurance and similar payments is capped at a fifth of income and is not modelled.", source: { label: "Tax Department: FAQs on the 2026 tax reform", url: "https://www.gov.cy/media/sites/167/2026/05/FAQs-110526.pdf" } },
   LT: { plan: "third-pillar pension", kind: "not-modelled", note: "Lithuanian relief for voluntary third-pillar pension payments is not modelled.", source: { label: "VMI: personal income tax changes from 1 January 2026", url: "https://www.vmi.lt/evmi/documents/20142/391071/Mokes%C4%8Di%C5%B3+%C4%AFstatymo+pakeitimai+nuo+2026-01-01.pdf" } },
+  ZA: { plan: "retirement annuity or pension fund", kind: "not-modelled", note: "South African relief for retirement fund contributions is not modelled.", source: { label: "SARS: rates of tax for individuals", url: "https://www.sars.gov.za/tax-rates/income-tax/rates-of-tax-for-individuals/" } },
   PL: { plan: "IKZE", kind: "not-modelled", note: "Polish IKZE contributions are deductible within a yearly limit; not modelled. PPK is not deducted either.", source: { label: "Polish tax authority: IKZE relief", url: "https://podatki.gov.pl/ulgi-i-odliczenia/ulga-na-ikze-pit" } },
 };
 
