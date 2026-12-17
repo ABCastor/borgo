@@ -322,6 +322,28 @@ export function comparisonPairs(full: Dataset): [string, string][] {
   return [...keys].sort().map((k) => k.split("|") as [string, string]);
 }
 
+/**
+ * How many of the largest cities' pairs are offered to search engines. Every pair in comparisonPairs keeps its page for the
+ * people who reach it, but only the headline pairs (both cities among the HEADLINE_CITIES most populous with a page) are
+ * indexable and in the sitemap; the rest say `noindex`. Why: on 17 Dec 2026 Google had crawled 67 sitemap pages in 21 days
+ * and indexed none, and 220 pages built from the same template were 78% of what the sitemap offered. Google says a site
+ * it doubts gets fewer of its pages indexed, and that the way back is the quality of the whole (Search Off the Record,
+ * July 2026), so the site shows fewer, stronger pages first. Raise it, in steps of ten cities, once most of the sitemap
+ * is indexed for two weeks running (Search Console: Pages).
+ */
+export const HEADLINE_CITIES = 20;
+
+/** The pairs of `pairs` that search engines may index, as "a|b" keys (see HEADLINE_CITIES). */
+export function headlinePairs(full: Dataset, pairs: [string, string][] = comparisonPairs(full)): Set<string> {
+  const top = new Set(
+    [...pageData(full).cities]
+      .sort((a, b) => (b.population ?? 0) - (a.population ?? 0) || a.id.localeCompare(b.id))
+      .slice(0, HEADLINE_CITIES)
+      .map((c) => c.id),
+  );
+  return new Set(pairs.filter(([a, b]) => top.has(a) && top.has(b)).map(([a, b]) => `${a}|${b}`));
+}
+
 // ---------- City facts ----------
 
 /** One line per city for indexes such as llms.txt: country, take-home, rent, summer high, air. */

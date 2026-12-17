@@ -269,6 +269,8 @@ function render(): void {
   applyUnits();
   const v = state.view;
   document.body.dataset.route = v;
+  // The page's own text for first-time readers (homeAbout) goes once a person has a comparison of their own, also within a session.
+  if (!state.intro) document.documentElement.classList.add("not-first");
   for (const a of document.querySelectorAll<HTMLAnchorElement>(".nav a")) {
     a.getAttribute("href") === NAV_OF[v] ? a.setAttribute("aria-current", "page") : a.removeAttribute("aria-current");
   }
@@ -329,6 +331,7 @@ function markCard(): void {
 
 /** Everything the profile drives: the top, the side sheet and the main view. */
 function renderApp(): void {
+  if (!state.intro) document.documentElement.classList.add("not-first");
   if (state.view === "data" || state.view === "about" || state.view === "contact") return render();
   const side = document.getElementById("side");
   if (side) side.hidden = !!state.intro;

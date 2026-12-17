@@ -33,6 +33,8 @@ export interface Page {
   body: Raw;
   markdown: string;
   jsonld: object[];
+  /** A page people can open that search engines should not index (not in the sitemap; `noindex,follow`). */
+  noindex?: boolean;
 }
 
 const MONTHS = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
@@ -59,7 +61,7 @@ export function shell(site: Site, page: Page, header: string): string {
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>${esc(page.title)}</title>
-<meta name="description" content="${esc(page.description)}">
+<meta name="description" content="${esc(page.description)}">${page.noindex ? `\n<meta name="robots" content="noindex,follow">` : ""}
 <link rel="canonical" href="${url}">
 <link rel="alternate" type="text/markdown" href="index.md">
 <link rel="describedby" href="${root}llms.txt">
@@ -148,6 +150,41 @@ ${o.cities ? html`<details><summary>Browse all city pages</summary><p class="bf-
 ${o.cities ? html`<details><summary>About these figures</summary>` : ''}<p class="bf-meta">Figures as of ${site.version}; every page names its sources and their licences. ${site.name} is made by <span translate="no">Castor</span>, which builds software and writes essays at <a href="https://abcastor.com/">abcastor.com</a>.</p>${o.cities ? html`</details>` : ''}
 ${raw(site.signature ?? "")}
 </div>`;
+}
+
+/** The cities the home page's worked example shows: well known, each with an official rent. */
+const HOME_EXAMPLE = ["lisbon-pt", "berlin-de", "madrid-es", "london-gb", "dublin-ie", "amsterdam-nl"];
+
+/**
+ * What the app page says in words before and without its script: what Borgo compares, one worked example with real figures,
+ * how the answer is built, and the way into the cities, the comparisons and the sources. The app draws a setup form, which
+ * a search engine reads as a form and little else; this is the page's text. It sits outside the app's own area so it stays
+ * when the app has drawn, and is hidden once a person has a comparison of their own (`.not-first`, src/ui/sheets.css).
+ * Everything in it is read from the data: no figure is typed here.
+ */
+export function homeAbout(site: Site, all: CityFacts[], o: { cities: number; taxCountries: number; pairs: { path: string; label: string }[] }): Raw {
+  const countries = new Set(all.map((f) => f.country.name)).size;
+  const rows = HOME_EXAMPLE.map((id) => all.find((f) => f.city.id === id)).filter((f): f is CityFacts => !!f);
+  const cell = (v: string | null) => (v ? html`<td class="num">${v}</td>` : html`<td class="num"><span class="quiet">no data</span></td>`);
+  const b = (f: CityFacts) => f.budget;
+  const nice = (f: CityFacts) => (f.climate?.nice ? num(Math.round(f.climate.nice.reduce((x, y) => x + y, 0))) : null);
+  return html`<section class="home-about" aria-labelledby="ha-h">
+  <h2 id="ha-h">What ${site.name} compares</h2>
+  <p>${site.name} sets cities side by side on what you value: what you keep each month after tax, rent and everyday spending; how many days feel the way you like; air, safety and health; and whether you and your household have the right to live and work there. It covers ${o.cities} cities in rankings and suggestions, ${all.length} of them in ${countries} countries with a page of their own, and any other place can be added. Every figure shows its source, the period it describes and its licence, and it needs no account.</p>
+  <h3>One example: a gross salary worth about €60,000 a year</h3>
+  <table class="doc-table hub-table"><thead><tr><th>City</th><th class="num">Take-home a month</th><th class="num">One-bedroom rent</th><th class="num">Left each month</th><th class="num">Nice days a year</th></tr></thead><tbody>
+    ${rows.map((f) => html`<tr><th scope="row"><a href="${f.path.slice(1)}">${f.city.name}</a></th>${cell(b(f).net !== null ? money(b(f).net! / 12, b(f).currency) : null)}${cell(b(f).rent !== null ? money(b(f).rent!, b(f).currency) : null)}${cell(b(f).left !== null ? money(b(f).left!, b(f).currency) : null)}${cell(nice(f))}</tr>`)}
+  </tbody></table>
+  <p class="quiet">Local currency. Left each month is take-home pay minus a one-bedroom rent, everyday spending (a baseline of €1,200 a month in Lisbon, scaled by each country's World Bank price level) and health care, for one person. Official rents often cover all tenancies, and newcomers usually pay more. Nice days are dry, mostly clear days that feel ${DEFAULT_COMFORT.min} to ${DEFAULT_COMFORT.max} °C; you can set your own range. Each city's page names every source and period.</p>
+  <h3>How the answer is built</h3>
+  <ul>
+    <li><b>Money.</b> Take-home pay after income tax and employee contributions, from the tax rules of ${o.taxCountries} countries, then rent from official rent statistics where a city has them, and everyday spending scaled by each country's price level.</li>
+    <li><b>Your weights.</b> You choose what matters and the ranking changes with you; every figure keeps its source.</li>
+    <li><b>Right to live and work.</b> From the passports you enter, free movement rights and where a visa or permit is needed. General information from public sources, not immigration, tax or legal advice.</li>
+  </ul>
+  <h3>Start from the pages</h3>
+  <p><a href="cities/">Every city</a>, with take-home pay and air for each; <a href="compare/">every comparison</a>; <a href="sources/">where each figure comes from</a> and how it is licensed. Comparisons to read first: ${o.pairs.map((p, i) => html`${i ? ", " : ""}<a href="${p.path.slice(1)}">${p.label}</a>`)}.</p>
+</section>`;
 }
 
 // ---------- Pieces shared by the pages ----------
@@ -580,14 +617,16 @@ export function citiesPage(site: Site, data: Dataset, all: CityFacts[]): Page {
   const byCountry = groupBy(all, (f) => f.country.name);
   const body = html`<article class="doc static-doc">
     <h1>Every city</h1>
-    <p class="lede">${all.length} cities in ${byCountry.length} countries, each with its own page of open, sourced figures. Take-home pay is a gross salary worth about €60,000 a year, after tax, where the country's tax rules are modelled.</p>
+    <p class="lede">${all.length} cities in ${byCountry.length} countries, each with its own page of open, sourced figures. Take-home pay is a gross salary worth about €60,000 a year, after tax, where the country's tax rules are modelled; left each month takes off a one-bedroom rent, everyday spending and health care for one person; nice days are dry, mostly clear days that feel ${DEFAULT_COMFORT.min} to ${DEFAULT_COMFORT.max} °C. Amounts are in each city's currency.</p>
     ${byCountry.map(
       ([country, list]) => html`<h2>${country}</h2>
-      <table class="doc-table hub-table"><thead><tr><th>City</th><th class="num">Take-home a month</th><th class="num">PM2.5</th></tr></thead><tbody>
+      <table class="doc-table hub-table"><thead><tr><th>City</th><th class="num">Take-home a month</th><th class="num">One-bedroom rent</th><th class="num">Left each month</th><th class="num">Nice days a year</th><th class="num">PM2.5</th></tr></thead><tbody>
         ${list.map((f) => {
           const t = f.takeHome?.rows[1];
           const pm = f.figures.find((x) => x.metric === "pm25");
-          return html`<tr><th scope="row"><a href="../${f.path.slice(1)}">${f.city.name}</a></th><td class="num">${t ? money(t.net / 12, f.takeHome!.currency) : html`<span class="quiet">not modelled</span>`}</td><td class="num">${pm ? `${num(pm.value, 1)} µg/m³` : html`<span class="quiet">no data</span>`}</td></tr>`;
+          const no = html`<span class="quiet">no data</span>`;
+          const days = f.climate?.nice ? num(Math.round(f.climate.nice.reduce((x, y) => x + y, 0))) : null;
+          return html`<tr><th scope="row"><a href="../${f.path.slice(1)}">${f.city.name}</a></th><td class="num">${t ? money(t.net / 12, f.takeHome!.currency) : html`<span class="quiet">not modelled</span>`}</td><td class="num">${f.budget.rent !== null ? money(f.budget.rent, f.budget.currency) : no}</td><td class="num">${f.budget.left !== null ? money(f.budget.left, f.budget.currency) : no}</td><td class="num">${days ?? no}</td><td class="num">${pm ? `${num(pm.value, 1)} µg/m³` : no}</td></tr>`;
         })}
       </tbody></table>`,
     )}

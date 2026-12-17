@@ -101,6 +101,8 @@ body.app ::selection { background: light-dark(#E8D9CD, #4A3326); }
 .intro-wait { margin: 14px 0 0; font-size: 13px; }
 /* The first screen in the page itself (scripts/first-page.ts) is a first visit's only: anyone else waits for the app. */
 .not-first .first-only { display: none; }
+/* The app page's text for readers and search engines (src/site/render.ts homeAbout): a first visit's, like the first screen above. */
+.not-first .home-about { display: none; }
 /* What an example salary leaves: the first visit's money before a salary is typed (src/ui/first-visit.ts). */
 .v-example { margin: 14px 0 0; max-width: 90ch; }
 .v-ex-h { margin: 0; font-size: 15px; }

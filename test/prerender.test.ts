@@ -8,6 +8,7 @@ import { SITE_ORIGIN } from "../scripts/site.ts";
 import type { Dataset } from "../src/core/types.ts";
 import { cityFacts, comparisonPairs, pageData } from "../src/site/facts.ts";
 import { loadPublishedDataset } from "../src/registry/load.ts";
+import { money } from "../src/ui/format.ts";
 
 const ROOT = join(import.meta.dirname, "..");
 const data = loadPublishedDataset(join(ROOT, "public/data/dataset.json")) as Dataset;
@@ -124,10 +125,13 @@ test("the make-it-yours link opens the app with the pair, keeping the visitor's 
   assert.equal(new URLSearchParams(q.replace(/&amp;/g, "&")).get("cities"), "dublin-ie,london-gb");
 });
 
-test("sitemap lists every page once, robots.txt welcomes crawlers and points to it", () => {
+test("sitemap lists every indexable page once, robots.txt welcomes crawlers and points to it", () => {
   const locs = [...read("sitemap.xml").matchAll(/<loc>([^<]+)<\/loc>/g)].map((m) => m[1]!);
-  assert.deepEqual(new Set(locs), new Set(manifest.pages.map((p) => `${SITE_ORIGIN}${p}`)));
-  assert.equal(locs.length, manifest.pages.length);
+  // Every page exists; a comparison outside the headline pairs says noindex and stays out of the sitemap (HEADLINE_CITIES).
+  const noindex = manifest.pages.filter((p) => /<meta name="robots" content="noindex,follow">/.test(read(pageFile(p))));
+  assert.ok(noindex.length > 0 && noindex.every((p) => p.startsWith("/compare/") && p !== "/compare/"), "only comparison pages are noindex");
+  assert.deepEqual(new Set(locs), new Set(manifest.pages.filter((p) => !noindex.includes(p)).map((p) => `${SITE_ORIGIN}${p}`)));
+  assert.equal(locs.length, manifest.pages.length - noindex.length);
   const robots = read("robots.txt");
   assert.match(robots, /User-agent: \*\nAllow: \//);
   for (const bot of ["OAI-SearchBot", "Claude-SearchBot", "PerplexityBot", "Googlebot"]) assert.match(robots, new RegExp(`User-agent: ${bot}\\nAllow: /`));
@@ -238,4 +242,30 @@ test("the film page: its next step is the app's ink button, and nothing paints a
   const rule = css.match(/\.film-doc \.film-video \{([^}]*)\}/)![1]!;
   assert.doesNotMatch(rule, /background:\s*(#000|black|rgb\(0)/);
   assert.doesNotMatch(readFileSync(join(ROOT, "src/ui/controls.css"), "utf8").match(/\.film-dialog video \{([^}]*)\}/)![1]!, /background:\s*(#000|black)/);
+});
+
+test("the app page carries its own text for readers and search engines: what Borgo compares, a worked example from the data, the way into every hub", async () => {
+  const app = `<!doctype html><html><head><title>app</title></head><body><div class="site"><div id="page"></div>\n<!--FOOTER-->\n</div></body></html>`;
+  const d2 = mkdtempSync(join(tmpdir(), "wtl-home-"));
+  try {
+    writeFileSync(join(d2, "index.html"), app);
+    cpSync(join(ROOT, "public/data"), join(d2, "data"), { recursive: true });
+    await prerender(d2, data, { today: "2030-01-02" });
+    const page = readFileSync(join(d2, "index.html"), "utf8");
+    const at = page.indexOf('<section class="home-about"');
+    assert.ok(at > 0 && at < page.indexOf('class="bfoot"'), "the text sits before the footer");
+    const text = page.slice(at, page.indexOf("</section>", at));
+    assert.match(text, /covers \d+ cities in rankings and suggestions, \d+ of them in \d+ countries/);
+    for (const id of ["lisbon-pt", "berlin-de", "london-gb"]) {
+      const f = cityFacts(data, id);
+      assert.ok(text.includes(`href="city/${id}/"`), id);
+      // The example's figures are the city pages' own, never typed in.
+      assert.ok(text.includes(escText(money(f.budget.net! / 12, f.budget.currency))), `take-home of ${id}`);
+    }
+    for (const href of ["cities/", "compare/", "sources/"]) assert.ok(text.includes(`href="${href}"`), href);
+    assert.ok(!text.includes("\u2014"), "no em dash");
+    assert.ok(!/<meta name="robots"/.test(page), "the app page itself stays indexable");
+  } finally {
+    rmSync(d2, { recursive: true, force: true });
+  }
 });

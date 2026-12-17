@@ -9,8 +9,8 @@ import { dirname, join } from "node:path";
 import { ROOT } from "../pipeline/lib.ts";
 import { CRITERIA } from "../src/core/criteria.ts";
 import type { Dataset } from "../src/core/types.ts";
-import { cityFacts, compareFacts, comparisonPairs, levelText, appQuery, pageData, referenceProfile, standing, summaryLine, type CityFacts } from "../src/site/facts.ts";
-import { assumptionsText, citiesPage, cityPage, comparePage, comparisonsPage, homeJsonLd, mainDataset, shell, siteFooter, sourcesPage, privacyPage, termsPage, filmPage, toRoot, type Page, type Site } from "../src/site/render.ts";
+import { cityFacts, compareFacts, comparisonPairs, headlinePairs, levelText, appQuery, pageData, referenceProfile, standing, summaryLine, type CityFacts } from "../src/site/facts.ts";
+import { assumptionsText, citiesPage, cityPage, comparePage, comparisonsPage, homeAbout, homeJsonLd, mainDataset, shell, siteFooter, sourcesPage, privacyPage, termsPage, filmPage, toRoot, type Page, type Site } from "../src/site/render.ts";
 import { TAX_MODELS } from "../src/tax/index.ts";
 import { html } from "../src/ui/dom.ts";
 import { abs, productHeader, CREATOR, DATA_LICENCE, SIGNATURE, SITE_NAME, SITE_ORIGIN, type NavLink } from "./site.ts";
@@ -82,6 +82,7 @@ export async function prerender(dist: string, everything: Dataset, opts: Prerend
   const ASOF = "BORGO-PAGE-AS-OF";
   const pageSite: Site = { ...site, version: ASOF };
   const pairs = comparisonPairs(data);
+  const headline = headlinePairs(data, pairs);
   const all: CityFacts[] = data.cities.map((c) => cityFacts(data, c.id, pairs)).sort((a, b) => a.city.name.localeCompare(b.city.name));
   const neighbours = (f: CityFacts) => f.comparisons.slice(0, 3).map((c) => c.other.id);
 
@@ -93,7 +94,8 @@ export async function prerender(dist: string, everything: Dataset, opts: Prerend
     termsPage(pageSite),
     filmPage(pageSite),
     ...all.map((f) => cityPage(pageSite, data, f, appQuery([f.city.id, ...neighbours(f)]), standing(data, all, f))),
-    ...pairs.map(([a, b]) => comparePage(pageSite, data, compareFacts(data, a, b, pairs))),
+    // Every pair keeps its page; only the headline pairs are offered to search engines (HEADLINE_CITIES in src/site/facts.ts).
+    ...pairs.map(([a, b]) => ({ ...comparePage(pageSite, data, compareFacts(data, a, b, pairs)), noindex: !headline.has(`${a}|${b}`) })),
   ];
 
   // Pages, each with its markdown twin at index.md (llms.txt v2).
@@ -108,7 +110,7 @@ export async function prerender(dist: string, everything: Dataset, opts: Prerend
     ];
     const header = productHeader(root || "./", nav);
     const dir = page.path.slice(1);
-    const hash = pageHash(page.title, page.description, page.body.value, page.markdown, JSON.stringify(page.jsonld));
+    const hash = pageHash(page.title, page.description, page.body.value, page.markdown, JSON.stringify(page.jsonld), page.noindex ? "noindex" : "");
     hashes[page.path] = hash;
     const prev = opts.dates?.[page.path];
     const asOf = prev?.hash === hash ? prev.lastmod : today;
@@ -172,7 +174,15 @@ export async function prerender(dist: string, everything: Dataset, opts: Prerend
     `<meta name="twitter:image" content="${abs("/og.png")}">`,
     `<script type="application/ld+json">${JSON.stringify({ "@context": "https://schema.org", "@graph": homeJsonLd(site, data).map(({ "@context": _, ...r }: any) => r) }).replace(/</g, "\\u003c")}</script>`,
   ].join("\n");
-  const app = appHtml.replace("</head>", `${head}\n</head>`).replace("<!--FOOTER-->", siteFooter(site, "", { cities: all }).value);
+  // The comparisons to read first: the headline pairs of the biggest cities, as the home page's own text links them.
+  const size = (id: string) => data.cities.find((c) => c.id === id)?.population ?? 0;
+  const featured = pairs
+    .filter(([a, b]) => headline.has(`${a}|${b}`))
+    .sort((x, y) => size(y[0]) + size(y[1]) - (size(x[0]) + size(x[1])) || `${x[0]}${x[1]}`.localeCompare(`${y[0]}${y[1]}`))
+    .slice(0, 8)
+    .map(([a, b]) => ({ path: `/compare/${a}-vs-${b}/`, label: `${data.cities.find((c) => c.id === a)!.name} vs ${data.cities.find((c) => c.id === b)!.name}` }));
+  const about = homeAbout(site, all, { cities: everything.cities.length, taxCountries: Object.keys(TAX_MODELS).length, pairs: featured });
+  const app = appHtml.replace("</head>", `${head}\n</head>`).replace("<!--FOOTER-->", about.value + siteFooter(site, "", { cities: all }).value);
   await writeFile(join(dist, "index.html"), app);
   // The app page changes when its page or its script does.
   hashes["/"] = pageHash(app, existsSync(join(dist, "app.js")) ? await readFile(join(dist, "app.js"), "utf8") : "");
@@ -299,10 +309,12 @@ export async function prerender(dist: string, everything: Dataset, opts: Prerend
   // Crawling: sitemap, robots, llms.txt and its full companion.
   // lastmod is the day a page's own content last changed (datePages), so a crawler can tell which pages are new.
   const sitePaths = ["/", ...pages.map((p) => p.path)];
+  // The sitemap offers only the pages search engines may index (HEADLINE_CITIES); the manifest lists every page.
+  const indexable = ["/", ...pages.filter((p) => !p.noindex).map((p) => p.path)];
   const dates = datePages(opts.dates ?? {}, hashes, today);
   await write(
     "sitemap.xml",
-    `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${sitePaths.map((p) => `<url><loc>${abs(p)}</loc><lastmod>${dates[p]!.lastmod}</lastmod></url>`).join("\n")}\n</urlset>\n`,
+    `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${indexable.map((p) => `<url><loc>${abs(p)}</loc><lastmod>${dates[p]!.lastmod}</lastmod></url>`).join("\n")}\n</urlset>\n`,
   );
   await write(
     "robots.txt",

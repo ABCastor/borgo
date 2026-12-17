@@ -8,7 +8,7 @@ import { after, before, test } from "node:test";
 import { datePages, pageHash, prerender, type Manifest } from "../scripts/prerender.ts";
 import { SITE_ORIGIN } from "../scripts/site.ts";
 import type { Dataset } from "../src/core/types.ts";
-import { compareFacts, comparisonPairs, pageData } from "../src/site/facts.ts";
+import { compareFacts, comparisonPairs, headlinePairs, pageData } from "../src/site/facts.ts";
 import { loadPublishedDataset } from "../src/registry/load.ts";
 import { money as fmtMoney } from "../src/ui/format.ts";
 
@@ -142,7 +142,8 @@ test("lastmod is the day a page's content last changed", () => {
   assert.notEqual(pageHash("a", "b"), pageHash("ab", ""));
   // Without earlier dates every page is new today; with them, an unchanged page keeps its day in the sitemap.
   const lastmods = [...read("sitemap.xml").matchAll(/<lastmod>([^<]+)<\/lastmod>/g)].map((m) => m[1]);
-  assert.ok(lastmods.length === manifest.pages.length && lastmods.every((d) => d === "2026-11-15"));
+  const listed = [...read("sitemap.xml").matchAll(/<loc>/g)].length; // the indexable pages: noindex comparisons are not in the sitemap
+  assert.ok(lastmods.length === listed && listed <= manifest.pages.length && lastmods.every((d) => d === "2026-11-15"));
 });
 
 test("an unchanged page keeps its earlier lastmod on the next build", async () => {
@@ -192,10 +193,19 @@ test("the sitemap lists only the pairs people search: every same-country pair, n
   for (const k of ["athens-gr|malaga-es", "madrid-es|turin-it"]) assert.ok(!keys.has(k), k);
   assert.ok(pairs.length <= 240, `${pairs.length} pairs`);
   for (const c of pages.cities) assert.ok(pairs.filter((p) => p.includes(c.id)).length >= 3, `${c.id} has at least three pairs`);
+  // Every pair has its page; the sitemap lists only the headline pairs (both cities among the HEADLINE_CITIES largest), and the
+  // other pages say noindex (17 Dec 2026: 67 sitemap pages crawled in 21 days, none indexed).
+  const headline = headlinePairs(data, pairs);
+  assert.ok(headline.size > 0 && headline.size < pairs.length / 2, `${headline.size} headline pairs`);
   const locs = [...read("sitemap.xml").matchAll(/<loc>([^<]+)<\/loc>/g)].map((m) => m[1]!);
   const compare = locs.filter((l) => /\/compare\/.+-vs-/.test(l));
-  assert.equal(compare.length, pairs.length);
+  assert.equal(compare.length, headline.size);
   assert.ok(compare.every((l) => country.has(l.split("/compare/")[1]!.split("-vs-")[0]!)), "each listed pair is built");
+  for (const [a, b] of pairs) {
+    const page = read(`compare/${a}-vs-${b}/index.html`);
+    assert.equal(/<meta name="robots" content="noindex,follow">/.test(page), !headline.has(`${a}|${b}`), `${a} vs ${b}`);
+    assert.equal(locs.includes(`${SITE_ORIGIN}/compare/${a}-vs-${b}/`), headline.has(`${a}|${b}`), `${a} vs ${b} in the sitemap`);
+  }
 });
 
 test("a city page says how it compares with its own ranks, each with links to the two cities nearest on that figure", () => {

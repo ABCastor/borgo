@@ -86,3 +86,17 @@
 /* The prerendered pages keep the paper world (no --sheet or --cond there), so the ink button is spelled out with its tokens. */
 .film-next .ink-btn { display: inline-flex; align-items: center; height: 44px; padding: 0 18px; border-radius: 6px; background: var(--ink); color: var(--paper); font: 700 15px/1 Bib, "Barlow Condensed", "Arial Narrow", sans-serif; letter-spacing: .06em; text-transform: uppercase; text-decoration: none; transition: background .18s var(--ease); }
 .film-next .ink-btn:hover { background: color-mix(in oklab, var(--ink) 80%, var(--paper)); }
+
+/* The app page's own text (homeAbout): reads like the static pages, under the app and above the footer. */
+.home-about { max-width: 50rem; margin: 2.5rem 0 0; padding-top: 1.4rem; border-top: 1px solid var(--rule); }
+.home-about h2 { margin: 0 0 .6rem; font-size: 1.35rem; }
+.home-about h3 { margin: 1.5rem 0 .5rem; font-size: 1.05rem; }
+.home-about p, .home-about li { line-height: 1.55; }
+.home-about ul { padding-left: 1.2rem; }
+.home-about .doc-table th.num, .home-about .doc-table td.num { text-align: right; }
+.home-about .doc-table { margin-top: .3rem; }
+.home-about .quiet { font-size: 12.5px; }
+@media (max-width: 640px) { .home-about .doc-table { font-size: 12px; } .home-about .doc-table th, .home-about .doc-table td { padding-right: .4rem; } }
+/* The city hub's table has six columns: on a phone it scrolls sideways and the city's name stays on one line. */
+.static-doc .hub-table th[scope="row"] { white-space: nowrap; }
+@media (max-width: 640px) { .static-doc .hub-table { display: block; overflow-x: auto; } .static-doc .hub-table th, .static-doc .hub-table td { white-space: nowrap; } }
