@@ -36,6 +36,7 @@ import { cyprus } from "./cy.ts";
 import { lithuania } from "./lt.ts";
 import { southAfrica } from "./za.ts";
 import { brazil } from "./br.ts";
+import { turkey } from "./tr.ts";
 
 export type { TaxInput, TaxModel, TaxResult } from "./common.ts";
 
@@ -77,6 +78,7 @@ export const TAX_MODELS: Record<Iso2, TaxModel> = {
   LT: lithuania,
   ZA: southAfrica,
   BR: brazil,
+  TR: turkey,
 };
 
 export function taxModelFor(country: Iso2): TaxModel | undefined {
