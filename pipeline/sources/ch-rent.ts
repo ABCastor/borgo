@@ -1,4 +1,4 @@
-// Rents in Zurich and Geneva from the Federal Statistical Office (BFS, table T 09.03.03.42, opendata.swiss "open use,
+// Rents in Zurich, Geneva, Basel, Bern and Lausanne from the Federal Statistical Office (BFS, table T 09.03.03.42, opendata.swiss "open use,
 // must provide the source"): the average monthly net rent (without service and heating charges) of rented and
 // cooperative flats in the ten largest cities, by number of rooms, from three pooled years of the structural survey.
 // Every tenancy, so sitting rents. Swiss rooms leave out the kitchen: 2 rooms is one bedroom, 4 rooms three bedrooms.
@@ -12,7 +12,7 @@ import type { City, Observation } from "../../src/core/types.ts";
 
 const SEARCH = "https://ckan.opendata.swiss/api/3/action/package_search?q=name:durchschnittlicher-mietpreis-in-franken-nach-zimmerzahl-fur-die-10-grossten-stadte*&rows=50";
 /** Seed city -> the names the table gives it, in the BFS's languages. */
-export const NAMES: Record<string, string[]> = { "zurich-ch": ["Zürich", "Zurich", "Zurigo"], "geneva-ch": ["Genf", "Genève", "Ginevra"] };
+export const NAMES: Record<string, string[]> = { "zurich-ch": ["Zürich", "Zurich", "Zurigo"], "geneva-ch": ["Genf", "Genève", "Ginevra"], "basel-ch": ["Basel", "Bâle", "Basilea"], "bern-ch": ["Bern", "Berne", "Berna"], "lausanne-ch": ["Lausanne", "Losanna"] };
 export const ROOMS = { rent_1bed: 2, rent_3bed: 4 } as const;
 
 type Row = (string | number | null)[];

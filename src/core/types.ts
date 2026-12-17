@@ -22,6 +22,11 @@ export interface City {
   aliases?: string[];
   /** IANA time zone, e.g. "Europe/Rome". */
   tz?: string;
+  /**
+   * False for a published city that has no static page of its own (nor comparison pages): it is in the dataset, so the
+   * app, the MCP tools and suggestions use it, but the site's page set (and so its sitemap) does not grow with it.
+   */
+  page?: false;
 }
 
 export interface Country {

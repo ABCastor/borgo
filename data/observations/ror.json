@@ -1141,6 +1141,2106 @@
         "retrieved": "2026-10-27",
         "note": "ROR organisations of type facility (research institutes, laboratories, observatories)"
       }
+    ],
+    "reykjavik-is": [
+      {
+        "metric": "universities",
+        "value": 5,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ror",
+        "retrieved": "2026-12-16",
+        "note": "ROR organisations of type education (universities, colleges, schools of higher education)"
+      },
+      {
+        "metric": "research_institutes",
+        "value": 5,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ror",
+        "retrieved": "2026-12-16",
+        "note": "ROR organisations of type facility (research institutes, laboratories, observatories)"
+      }
+    ],
+    "riga-lv": [
+      {
+        "metric": "universities",
+        "value": 31,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ror",
+        "retrieved": "2026-12-16",
+        "note": "ROR organisations of type education (universities, colleges, schools of higher education)"
+      },
+      {
+        "metric": "research_institutes",
+        "value": 10,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ror",
+        "retrieved": "2026-12-16",
+        "note": "ROR organisations of type facility (research institutes, laboratories, observatories)"
+      }
+    ],
+    "vilnius-lt": [
+      {
+        "metric": "universities",
+        "value": 16,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ror",
+        "retrieved": "2026-12-16",
+        "note": "ROR organisations of type education (universities, colleges, schools of higher education)"
+      },
+      {
+        "metric": "research_institutes",
+        "value": 8,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ror",
+        "retrieved": "2026-12-16",
+        "note": "ROR organisations of type facility (research institutes, laboratories, observatories)"
+      }
+    ],
+    "ljubljana-si": [
+      {
+        "metric": "universities",
+        "value": 19,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ror",
+        "retrieved": "2026-12-16",
+        "note": "ROR organisations of type education (universities, colleges, schools of higher education)"
+      },
+      {
+        "metric": "research_institutes",
+        "value": 59,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ror",
+        "retrieved": "2026-12-16",
+        "note": "ROR organisations of type facility (research institutes, laboratories, observatories)"
+      }
+    ],
+    "zagreb-hr": [
+      {
+        "metric": "universities",
+        "value": 22,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ror",
+        "retrieved": "2026-12-16",
+        "note": "ROR organisations of type education (universities, colleges, schools of higher education)"
+      },
+      {
+        "metric": "research_institutes",
+        "value": 19,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ror",
+        "retrieved": "2026-12-16",
+        "note": "ROR organisations of type facility (research institutes, laboratories, observatories)"
+      }
+    ],
+    "bratislava-sk": [
+      {
+        "metric": "universities",
+        "value": 16,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ror",
+        "retrieved": "2026-12-16",
+        "note": "ROR organisations of type education (universities, colleges, schools of higher education)"
+      },
+      {
+        "metric": "research_institutes",
+        "value": 65,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ror",
+        "retrieved": "2026-12-16",
+        "note": "ROR organisations of type facility (research institutes, laboratories, observatories)"
+      }
+    ],
+    "bucharest-ro": [
+      {
+        "metric": "universities",
+        "value": 41,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ror",
+        "retrieved": "2026-12-16",
+        "note": "ROR organisations of type education (universities, colleges, schools of higher education)"
+      },
+      {
+        "metric": "research_institutes",
+        "value": 37,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ror",
+        "retrieved": "2026-12-16",
+        "note": "ROR organisations of type facility (research institutes, laboratories, observatories)"
+      }
+    ],
+    "luxembourg-lu": [
+      {
+        "metric": "universities",
+        "value": 3,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ror",
+        "retrieved": "2026-12-16",
+        "note": "ROR organisations of type education (universities, colleges, schools of higher education)"
+      },
+      {
+        "metric": "research_institutes",
+        "value": 0,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ror",
+        "retrieved": "2026-12-16",
+        "note": "ROR organisations of type facility (research institutes, laboratories, observatories)"
+      }
+    ],
+    "nicosia-cy": [
+      {
+        "metric": "universities",
+        "value": 31,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ror",
+        "retrieved": "2026-12-16",
+        "note": "ROR organisations of type education (universities, colleges, schools of higher education)"
+      },
+      {
+        "metric": "research_institutes",
+        "value": 3,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ror",
+        "retrieved": "2026-12-16",
+        "note": "ROR organisations of type facility (research institutes, laboratories, observatories)"
+      }
+    ],
+    "istanbul-tr": [
+      {
+        "metric": "universities",
+        "value": 64,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ror",
+        "retrieved": "2026-12-16",
+        "note": "ROR organisations of type education (universities, colleges, schools of higher education)"
+      },
+      {
+        "metric": "research_institutes",
+        "value": 7,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ror",
+        "retrieved": "2026-12-16",
+        "note": "ROR organisations of type facility (research institutes, laboratories, observatories)"
+      }
+    ],
+    "sofia-bg": [
+      {
+        "metric": "universities",
+        "value": 25,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ror",
+        "retrieved": "2026-12-16",
+        "note": "ROR organisations of type education (universities, colleges, schools of higher education)"
+      },
+      {
+        "metric": "research_institutes",
+        "value": 43,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ror",
+        "retrieved": "2026-12-16",
+        "note": "ROR organisations of type facility (research institutes, laboratories, observatories)"
+      }
+    ],
+    "washington-us": [
+      {
+        "metric": "universities",
+        "value": 53,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ror",
+        "retrieved": "2026-12-16",
+        "note": "ROR organisations of type education (universities, colleges, schools of higher education)"
+      },
+      {
+        "metric": "research_institutes",
+        "value": 47,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ror",
+        "retrieved": "2026-12-16",
+        "note": "ROR organisations of type facility (research institutes, laboratories, observatories)"
+      }
+    ],
+    "philadelphia-us": [
+      {
+        "metric": "universities",
+        "value": 32,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ror",
+        "retrieved": "2026-12-16",
+        "note": "ROR organisations of type education (universities, colleges, schools of higher education)"
+      },
+      {
+        "metric": "research_institutes",
+        "value": 14,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ror",
+        "retrieved": "2026-12-16",
+        "note": "ROR organisations of type facility (research institutes, laboratories, observatories)"
+      }
+    ],
+    "atlanta-us": [
+      {
+        "metric": "universities",
+        "value": 26,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ror",
+        "retrieved": "2026-12-16",
+        "note": "ROR organisations of type education (universities, colleges, schools of higher education)"
+      },
+      {
+        "metric": "research_institutes",
+        "value": 20,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ror",
+        "retrieved": "2026-12-16",
+        "note": "ROR organisations of type facility (research institutes, laboratories, observatories)"
+      }
+    ],
+    "dallas-us": [
+      {
+        "metric": "universities",
+        "value": 25,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ror",
+        "retrieved": "2026-12-16",
+        "note": "ROR organisations of type education (universities, colleges, schools of higher education)"
+      },
+      {
+        "metric": "research_institutes",
+        "value": 5,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ror",
+        "retrieved": "2026-12-16",
+        "note": "ROR organisations of type facility (research institutes, laboratories, observatories)"
+      }
+    ],
+    "houston-us": [
+      {
+        "metric": "universities",
+        "value": 26,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ror",
+        "retrieved": "2026-12-16",
+        "note": "ROR organisations of type education (universities, colleges, schools of higher education)"
+      },
+      {
+        "metric": "research_institutes",
+        "value": 12,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ror",
+        "retrieved": "2026-12-16",
+        "note": "ROR organisations of type facility (research institutes, laboratories, observatories)"
+      }
+    ],
+    "san-diego-us": [
+      {
+        "metric": "universities",
+        "value": 28,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ror",
+        "retrieved": "2026-12-16",
+        "note": "ROR organisations of type education (universities, colleges, schools of higher education)"
+      },
+      {
+        "metric": "research_institutes",
+        "value": 20,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ror",
+        "retrieved": "2026-12-16",
+        "note": "ROR organisations of type facility (research institutes, laboratories, observatories)"
+      }
+    ],
+    "san-jose-us": [
+      {
+        "metric": "universities",
+        "value": 8,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ror",
+        "retrieved": "2026-12-16",
+        "note": "ROR organisations of type education (universities, colleges, schools of higher education)"
+      },
+      {
+        "metric": "research_institutes",
+        "value": 6,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ror",
+        "retrieved": "2026-12-16",
+        "note": "ROR organisations of type facility (research institutes, laboratories, observatories)"
+      }
+    ],
+    "portland-us": [
+      {
+        "metric": "universities",
+        "value": 21,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ror",
+        "retrieved": "2026-12-16",
+        "note": "ROR organisations of type education (universities, colleges, schools of higher education)"
+      },
+      {
+        "metric": "research_institutes",
+        "value": 6,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ror",
+        "retrieved": "2026-12-16",
+        "note": "ROR organisations of type facility (research institutes, laboratories, observatories)"
+      }
+    ],
+    "phoenix-us": [
+      {
+        "metric": "universities",
+        "value": 21,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ror",
+        "retrieved": "2026-12-16",
+        "note": "ROR organisations of type education (universities, colleges, schools of higher education)"
+      },
+      {
+        "metric": "research_institutes",
+        "value": 6,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ror",
+        "retrieved": "2026-12-16",
+        "note": "ROR organisations of type facility (research institutes, laboratories, observatories)"
+      }
+    ],
+    "nashville-us": [
+      {
+        "metric": "universities",
+        "value": 15,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ror",
+        "retrieved": "2026-12-16",
+        "note": "ROR organisations of type education (universities, colleges, schools of higher education)"
+      },
+      {
+        "metric": "research_institutes",
+        "value": 6,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ror",
+        "retrieved": "2026-12-16",
+        "note": "ROR organisations of type facility (research institutes, laboratories, observatories)"
+      }
+    ],
+    "minneapolis-us": [
+      {
+        "metric": "universities",
+        "value": 12,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ror",
+        "retrieved": "2026-12-16",
+        "note": "ROR organisations of type education (universities, colleges, schools of higher education)"
+      },
+      {
+        "metric": "research_institutes",
+        "value": 6,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ror",
+        "retrieved": "2026-12-16",
+        "note": "ROR organisations of type facility (research institutes, laboratories, observatories)"
+      }
+    ],
+    "salt-lake-city-us": [
+      {
+        "metric": "universities",
+        "value": 14,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ror",
+        "retrieved": "2026-12-16",
+        "note": "ROR organisations of type education (universities, colleges, schools of higher education)"
+      },
+      {
+        "metric": "research_institutes",
+        "value": 7,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ror",
+        "retrieved": "2026-12-16",
+        "note": "ROR organisations of type facility (research institutes, laboratories, observatories)"
+      }
+    ],
+    "raleigh-us": [
+      {
+        "metric": "universities",
+        "value": 15,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ror",
+        "retrieved": "2026-12-16",
+        "note": "ROR organisations of type education (universities, colleges, schools of higher education)"
+      },
+      {
+        "metric": "research_institutes",
+        "value": 7,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ror",
+        "retrieved": "2026-12-16",
+        "note": "ROR organisations of type facility (research institutes, laboratories, observatories)"
+      }
+    ],
+    "honolulu-us": [
+      {
+        "metric": "universities",
+        "value": 21,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ror",
+        "retrieved": "2026-12-16",
+        "note": "ROR organisations of type education (universities, colleges, schools of higher education)"
+      },
+      {
+        "metric": "research_institutes",
+        "value": 6,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ror",
+        "retrieved": "2026-12-16",
+        "note": "ROR organisations of type facility (research institutes, laboratories, observatories)"
+      }
+    ],
+    "ottawa-ca": [
+      {
+        "metric": "universities",
+        "value": 23,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ror",
+        "retrieved": "2026-12-16",
+        "note": "ROR organisations of type education (universities, colleges, schools of higher education)"
+      },
+      {
+        "metric": "research_institutes",
+        "value": 51,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ror",
+        "retrieved": "2026-12-16",
+        "note": "ROR organisations of type facility (research institutes, laboratories, observatories)"
+      }
+    ],
+    "calgary-ca": [
+      {
+        "metric": "universities",
+        "value": 11,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ror",
+        "retrieved": "2026-12-16",
+        "note": "ROR organisations of type education (universities, colleges, schools of higher education)"
+      },
+      {
+        "metric": "research_institutes",
+        "value": 22,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ror",
+        "retrieved": "2026-12-16",
+        "note": "ROR organisations of type facility (research institutes, laboratories, observatories)"
+      }
+    ],
+    "edmonton-ca": [
+      {
+        "metric": "universities",
+        "value": 13,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ror",
+        "retrieved": "2026-12-16",
+        "note": "ROR organisations of type education (universities, colleges, schools of higher education)"
+      },
+      {
+        "metric": "research_institutes",
+        "value": 21,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ror",
+        "retrieved": "2026-12-16",
+        "note": "ROR organisations of type facility (research institutes, laboratories, observatories)"
+      }
+    ],
+    "quebec-city-ca": [
+      {
+        "metric": "universities",
+        "value": 26,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ror",
+        "retrieved": "2026-12-16",
+        "note": "ROR organisations of type education (universities, colleges, schools of higher education)"
+      },
+      {
+        "metric": "research_institutes",
+        "value": 35,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ror",
+        "retrieved": "2026-12-16",
+        "note": "ROR organisations of type facility (research institutes, laboratories, observatories)"
+      }
+    ],
+    "victoria-ca": [
+      {
+        "metric": "universities",
+        "value": 4,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ror",
+        "retrieved": "2026-12-16",
+        "note": "ROR organisations of type education (universities, colleges, schools of higher education)"
+      },
+      {
+        "metric": "research_institutes",
+        "value": 12,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ror",
+        "retrieved": "2026-12-16",
+        "note": "ROR organisations of type facility (research institutes, laboratories, observatories)"
+      }
+    ],
+    "mexico-city-mx": [
+      {
+        "metric": "universities",
+        "value": 79,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ror",
+        "retrieved": "2026-12-16",
+        "note": "ROR organisations of type education (universities, colleges, schools of higher education)"
+      },
+      {
+        "metric": "research_institutes",
+        "value": 38,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ror",
+        "retrieved": "2026-12-16",
+        "note": "ROR organisations of type facility (research institutes, laboratories, observatories)"
+      }
+    ],
+    "monterrey-mx": [
+      {
+        "metric": "universities",
+        "value": 17,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ror",
+        "retrieved": "2026-12-16",
+        "note": "ROR organisations of type education (universities, colleges, schools of higher education)"
+      },
+      {
+        "metric": "research_institutes",
+        "value": 0,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ror",
+        "retrieved": "2026-12-16",
+        "note": "ROR organisations of type facility (research institutes, laboratories, observatories)"
+      }
+    ],
+    "merida-mx": [
+      {
+        "metric": "universities",
+        "value": 12,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ror",
+        "retrieved": "2026-12-16",
+        "note": "ROR organisations of type education (universities, colleges, schools of higher education)"
+      },
+      {
+        "metric": "research_institutes",
+        "value": 2,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ror",
+        "retrieved": "2026-12-16",
+        "note": "ROR organisations of type facility (research institutes, laboratories, observatories)"
+      }
+    ],
+    "seoul-kr": [
+      {
+        "metric": "universities",
+        "value": 101,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ror",
+        "retrieved": "2026-12-16",
+        "note": "ROR organisations of type education (universities, colleges, schools of higher education)"
+      },
+      {
+        "metric": "research_institutes",
+        "value": 47,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ror",
+        "retrieved": "2026-12-16",
+        "note": "ROR organisations of type facility (research institutes, laboratories, observatories)"
+      }
+    ],
+    "hong-kong-hk": [
+      {
+        "metric": "universities",
+        "value": 22,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ror",
+        "retrieved": "2026-12-16",
+        "note": "ROR organisations of type education (universities, colleges, schools of higher education)"
+      },
+      {
+        "metric": "research_institutes",
+        "value": 15,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ror",
+        "retrieved": "2026-12-16",
+        "note": "ROR organisations of type facility (research institutes, laboratories, observatories)"
+      }
+    ],
+    "kuala-lumpur-my": [
+      {
+        "metric": "universities",
+        "value": 107,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ror",
+        "retrieved": "2026-12-16",
+        "note": "ROR organisations of type education (universities, colleges, schools of higher education)"
+      },
+      {
+        "metric": "research_institutes",
+        "value": 13,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ror",
+        "retrieved": "2026-12-16",
+        "note": "ROR organisations of type facility (research institutes, laboratories, observatories)"
+      }
+    ],
+    "george-town-my": [
+      {
+        "metric": "universities",
+        "value": 14,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ror",
+        "retrieved": "2026-12-16",
+        "note": "ROR organisations of type education (universities, colleges, schools of higher education)"
+      },
+      {
+        "metric": "research_institutes",
+        "value": 0,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ror",
+        "retrieved": "2026-12-16",
+        "note": "ROR organisations of type facility (research institutes, laboratories, observatories)"
+      }
+    ],
+    "jakarta-id": [
+      {
+        "metric": "universities",
+        "value": 181,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ror",
+        "retrieved": "2026-12-16",
+        "note": "ROR organisations of type education (universities, colleges, schools of higher education)"
+      },
+      {
+        "metric": "research_institutes",
+        "value": 2,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ror",
+        "retrieved": "2026-12-16",
+        "note": "ROR organisations of type facility (research institutes, laboratories, observatories)"
+      }
+    ],
+    "denpasar-id": [
+      {
+        "metric": "universities",
+        "value": 28,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ror",
+        "retrieved": "2026-12-16",
+        "note": "ROR organisations of type education (universities, colleges, schools of higher education)"
+      },
+      {
+        "metric": "research_institutes",
+        "value": 0,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ror",
+        "retrieved": "2026-12-16",
+        "note": "ROR organisations of type facility (research institutes, laboratories, observatories)"
+      }
+    ],
+    "bangalore-in": [
+      {
+        "metric": "universities",
+        "value": 107,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ror",
+        "retrieved": "2026-12-16",
+        "note": "ROR organisations of type education (universities, colleges, schools of higher education)"
+      },
+      {
+        "metric": "research_institutes",
+        "value": 39,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ror",
+        "retrieved": "2026-12-16",
+        "note": "ROR organisations of type facility (research institutes, laboratories, observatories)"
+      }
+    ],
+    "mumbai-in": [
+      {
+        "metric": "universities",
+        "value": 71,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ror",
+        "retrieved": "2026-12-16",
+        "note": "ROR organisations of type education (universities, colleges, schools of higher education)"
+      },
+      {
+        "metric": "research_institutes",
+        "value": 14,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ror",
+        "retrieved": "2026-12-16",
+        "note": "ROR organisations of type facility (research institutes, laboratories, observatories)"
+      }
+    ],
+    "delhi-in": [
+      {
+        "metric": "universities",
+        "value": 14,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ror",
+        "retrieved": "2026-12-16",
+        "note": "ROR organisations of type education (universities, colleges, schools of higher education)"
+      },
+      {
+        "metric": "research_institutes",
+        "value": 17,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ror",
+        "retrieved": "2026-12-16",
+        "note": "ROR organisations of type facility (research institutes, laboratories, observatories)"
+      }
+    ],
+    "osaka-jp": [
+      {
+        "metric": "universities",
+        "value": 56,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ror",
+        "retrieved": "2026-12-16",
+        "note": "ROR organisations of type education (universities, colleges, schools of higher education)"
+      },
+      {
+        "metric": "research_institutes",
+        "value": 31,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ror",
+        "retrieved": "2026-12-16",
+        "note": "ROR organisations of type facility (research institutes, laboratories, observatories)"
+      }
+    ],
+    "kyoto-jp": [
+      {
+        "metric": "universities",
+        "value": 63,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ror",
+        "retrieved": "2026-12-16",
+        "note": "ROR organisations of type education (universities, colleges, schools of higher education)"
+      },
+      {
+        "metric": "research_institutes",
+        "value": 59,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ror",
+        "retrieved": "2026-12-16",
+        "note": "ROR organisations of type facility (research institutes, laboratories, observatories)"
+      }
+    ],
+    "fukuoka-jp": [
+      {
+        "metric": "universities",
+        "value": 37,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ror",
+        "retrieved": "2026-12-16",
+        "note": "ROR organisations of type education (universities, colleges, schools of higher education)"
+      },
+      {
+        "metric": "research_institutes",
+        "value": 59,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ror",
+        "retrieved": "2026-12-16",
+        "note": "ROR organisations of type facility (research institutes, laboratories, observatories)"
+      }
+    ],
+    "shanghai-cn": [
+      {
+        "metric": "universities",
+        "value": 91,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ror",
+        "retrieved": "2026-12-16",
+        "note": "ROR organisations of type education (universities, colleges, schools of higher education)"
+      },
+      {
+        "metric": "research_institutes",
+        "value": 140,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ror",
+        "retrieved": "2026-12-16",
+        "note": "ROR organisations of type facility (research institutes, laboratories, observatories)"
+      }
+    ],
+    "beijing-cn": [
+      {
+        "metric": "universities",
+        "value": 143,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ror",
+        "retrieved": "2026-12-16",
+        "note": "ROR organisations of type education (universities, colleges, schools of higher education)"
+      },
+      {
+        "metric": "research_institutes",
+        "value": 365,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ror",
+        "retrieved": "2026-12-16",
+        "note": "ROR organisations of type facility (research institutes, laboratories, observatories)"
+      }
+    ],
+    "shenzhen-cn": [
+      {
+        "metric": "universities",
+        "value": 22,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ror",
+        "retrieved": "2026-12-16",
+        "note": "ROR organisations of type education (universities, colleges, schools of higher education)"
+      },
+      {
+        "metric": "research_institutes",
+        "value": 37,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ror",
+        "retrieved": "2026-12-16",
+        "note": "ROR organisations of type facility (research institutes, laboratories, observatories)"
+      }
+    ],
+    "auckland-nz": [
+      {
+        "metric": "universities",
+        "value": 15,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ror",
+        "retrieved": "2026-12-16",
+        "note": "ROR organisations of type education (universities, colleges, schools of higher education)"
+      },
+      {
+        "metric": "research_institutes",
+        "value": 9,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ror",
+        "retrieved": "2026-12-16",
+        "note": "ROR organisations of type facility (research institutes, laboratories, observatories)"
+      }
+    ],
+    "wellington-nz": [
+      {
+        "metric": "universities",
+        "value": 4,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ror",
+        "retrieved": "2026-12-16",
+        "note": "ROR organisations of type education (universities, colleges, schools of higher education)"
+      },
+      {
+        "metric": "research_institutes",
+        "value": 5,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ror",
+        "retrieved": "2026-12-16",
+        "note": "ROR organisations of type facility (research institutes, laboratories, observatories)"
+      }
+    ],
+    "brisbane-au": [
+      {
+        "metric": "universities",
+        "value": 35,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ror",
+        "retrieved": "2026-12-16",
+        "note": "ROR organisations of type education (universities, colleges, schools of higher education)"
+      },
+      {
+        "metric": "research_institutes",
+        "value": 57,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ror",
+        "retrieved": "2026-12-16",
+        "note": "ROR organisations of type facility (research institutes, laboratories, observatories)"
+      }
+    ],
+    "perth-au": [
+      {
+        "metric": "universities",
+        "value": 6,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ror",
+        "retrieved": "2026-12-16",
+        "note": "ROR organisations of type education (universities, colleges, schools of higher education)"
+      },
+      {
+        "metric": "research_institutes",
+        "value": 12,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ror",
+        "retrieved": "2026-12-16",
+        "note": "ROR organisations of type facility (research institutes, laboratories, observatories)"
+      }
+    ],
+    "adelaide-au": [
+      {
+        "metric": "universities",
+        "value": 14,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ror",
+        "retrieved": "2026-12-16",
+        "note": "ROR organisations of type education (universities, colleges, schools of higher education)"
+      },
+      {
+        "metric": "research_institutes",
+        "value": 18,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ror",
+        "retrieved": "2026-12-16",
+        "note": "ROR organisations of type facility (research institutes, laboratories, observatories)"
+      }
+    ],
+    "canberra-au": [
+      {
+        "metric": "universities",
+        "value": 11,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ror",
+        "retrieved": "2026-12-16",
+        "note": "ROR organisations of type education (universities, colleges, schools of higher education)"
+      },
+      {
+        "metric": "research_institutes",
+        "value": 21,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ror",
+        "retrieved": "2026-12-16",
+        "note": "ROR organisations of type facility (research institutes, laboratories, observatories)"
+      }
+    ],
+    "tel-aviv-il": [
+      {
+        "metric": "universities",
+        "value": 10,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ror",
+        "retrieved": "2026-12-16",
+        "note": "ROR organisations of type education (universities, colleges, schools of higher education)"
+      },
+      {
+        "metric": "research_institutes",
+        "value": 0,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ror",
+        "retrieved": "2026-12-16",
+        "note": "ROR organisations of type facility (research institutes, laboratories, observatories)"
+      }
+    ],
+    "abu-dhabi-ae": [
+      {
+        "metric": "universities",
+        "value": 20,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ror",
+        "retrieved": "2026-12-16",
+        "note": "ROR organisations of type education (universities, colleges, schools of higher education)"
+      },
+      {
+        "metric": "research_institutes",
+        "value": 4,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ror",
+        "retrieved": "2026-12-16",
+        "note": "ROR organisations of type facility (research institutes, laboratories, observatories)"
+      }
+    ],
+    "doha-qa": [
+      {
+        "metric": "universities",
+        "value": 27,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ror",
+        "retrieved": "2026-12-16",
+        "note": "ROR organisations of type education (universities, colleges, schools of higher education)"
+      },
+      {
+        "metric": "research_institutes",
+        "value": 4,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ror",
+        "retrieved": "2026-12-16",
+        "note": "ROR organisations of type facility (research institutes, laboratories, observatories)"
+      }
+    ],
+    "riyadh-sa": [
+      {
+        "metric": "universities",
+        "value": 27,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ror",
+        "retrieved": "2026-12-16",
+        "note": "ROR organisations of type education (universities, colleges, schools of higher education)"
+      },
+      {
+        "metric": "research_institutes",
+        "value": 5,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ror",
+        "retrieved": "2026-12-16",
+        "note": "ROR organisations of type facility (research institutes, laboratories, observatories)"
+      }
+    ],
+    "cape-town-za": [
+      {
+        "metric": "universities",
+        "value": 13,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ror",
+        "retrieved": "2026-12-16",
+        "note": "ROR organisations of type education (universities, colleges, schools of higher education)"
+      },
+      {
+        "metric": "research_institutes",
+        "value": 7,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ror",
+        "retrieved": "2026-12-16",
+        "note": "ROR organisations of type facility (research institutes, laboratories, observatories)"
+      }
+    ],
+    "johannesburg-za": [
+      {
+        "metric": "universities",
+        "value": 16,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ror",
+        "retrieved": "2026-12-16",
+        "note": "ROR organisations of type education (universities, colleges, schools of higher education)"
+      },
+      {
+        "metric": "research_institutes",
+        "value": 14,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ror",
+        "retrieved": "2026-12-16",
+        "note": "ROR organisations of type facility (research institutes, laboratories, observatories)"
+      }
+    ],
+    "sao-paulo-br": [
+      {
+        "metric": "universities",
+        "value": 67,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ror",
+        "retrieved": "2026-12-16",
+        "note": "ROR organisations of type education (universities, colleges, schools of higher education)"
+      },
+      {
+        "metric": "research_institutes",
+        "value": 41,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ror",
+        "retrieved": "2026-12-16",
+        "note": "ROR organisations of type facility (research institutes, laboratories, observatories)"
+      }
+    ],
+    "florianopolis-br": [
+      {
+        "metric": "universities",
+        "value": 4,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ror",
+        "retrieved": "2026-12-16",
+        "note": "ROR organisations of type education (universities, colleges, schools of higher education)"
+      },
+      {
+        "metric": "research_institutes",
+        "value": 4,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ror",
+        "retrieved": "2026-12-16",
+        "note": "ROR organisations of type facility (research institutes, laboratories, observatories)"
+      }
+    ],
+    "quito-ec": [
+      {
+        "metric": "universities",
+        "value": 30,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ror",
+        "retrieved": "2026-12-16",
+        "note": "ROR organisations of type education (universities, colleges, schools of higher education)"
+      },
+      {
+        "metric": "research_institutes",
+        "value": 5,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ror",
+        "retrieved": "2026-12-16",
+        "note": "ROR organisations of type facility (research institutes, laboratories, observatories)"
+      }
+    ],
+    "glasgow-gb": [
+      {
+        "metric": "universities",
+        "value": 15,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ror",
+        "retrieved": "2026-12-16",
+        "note": "ROR organisations of type education (universities, colleges, schools of higher education)"
+      },
+      {
+        "metric": "research_institutes",
+        "value": 11,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ror",
+        "retrieved": "2026-12-16",
+        "note": "ROR organisations of type facility (research institutes, laboratories, observatories)"
+      }
+    ],
+    "birmingham-gb": [
+      {
+        "metric": "universities",
+        "value": 13,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ror",
+        "retrieved": "2026-12-16",
+        "note": "ROR organisations of type education (universities, colleges, schools of higher education)"
+      },
+      {
+        "metric": "research_institutes",
+        "value": 4,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ror",
+        "retrieved": "2026-12-16",
+        "note": "ROR organisations of type facility (research institutes, laboratories, observatories)"
+      }
+    ],
+    "leeds-gb": [
+      {
+        "metric": "universities",
+        "value": 7,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ror",
+        "retrieved": "2026-12-16",
+        "note": "ROR organisations of type education (universities, colleges, schools of higher education)"
+      },
+      {
+        "metric": "research_institutes",
+        "value": 4,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ror",
+        "retrieved": "2026-12-16",
+        "note": "ROR organisations of type facility (research institutes, laboratories, observatories)"
+      }
+    ],
+    "belfast-gb": [
+      {
+        "metric": "universities",
+        "value": 6,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ror",
+        "retrieved": "2026-12-16",
+        "note": "ROR organisations of type education (universities, colleges, schools of higher education)"
+      },
+      {
+        "metric": "research_institutes",
+        "value": 2,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ror",
+        "retrieved": "2026-12-16",
+        "note": "ROR organisations of type facility (research institutes, laboratories, observatories)"
+      }
+    ],
+    "cardiff-gb": [
+      {
+        "metric": "universities",
+        "value": 8,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ror",
+        "retrieved": "2026-12-16",
+        "note": "ROR organisations of type education (universities, colleges, schools of higher education)"
+      },
+      {
+        "metric": "research_institutes",
+        "value": 9,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ror",
+        "retrieved": "2026-12-16",
+        "note": "ROR organisations of type facility (research institutes, laboratories, observatories)"
+      }
+    ],
+    "marseille-fr": [
+      {
+        "metric": "universities",
+        "value": 6,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ror",
+        "retrieved": "2026-12-16",
+        "note": "ROR organisations of type education (universities, colleges, schools of higher education)"
+      },
+      {
+        "metric": "research_institutes",
+        "value": 84,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ror",
+        "retrieved": "2026-12-16",
+        "note": "ROR organisations of type facility (research institutes, laboratories, observatories)"
+      }
+    ],
+    "toulouse-fr": [
+      {
+        "metric": "universities",
+        "value": 24,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ror",
+        "retrieved": "2026-12-16",
+        "note": "ROR organisations of type education (universities, colleges, schools of higher education)"
+      },
+      {
+        "metric": "research_institutes",
+        "value": 116,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ror",
+        "retrieved": "2026-12-16",
+        "note": "ROR organisations of type facility (research institutes, laboratories, observatories)"
+      }
+    ],
+    "nice-fr": [
+      {
+        "metric": "universities",
+        "value": 4,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ror",
+        "retrieved": "2026-12-16",
+        "note": "ROR organisations of type education (universities, colleges, schools of higher education)"
+      },
+      {
+        "metric": "research_institutes",
+        "value": 40,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ror",
+        "retrieved": "2026-12-16",
+        "note": "ROR organisations of type facility (research institutes, laboratories, observatories)"
+      }
+    ],
+    "bordeaux-fr": [
+      {
+        "metric": "universities",
+        "value": 7,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ror",
+        "retrieved": "2026-12-16",
+        "note": "ROR organisations of type education (universities, colleges, schools of higher education)"
+      },
+      {
+        "metric": "research_institutes",
+        "value": 32,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ror",
+        "retrieved": "2026-12-16",
+        "note": "ROR organisations of type facility (research institutes, laboratories, observatories)"
+      }
+    ],
+    "frankfurt-de": [
+      {
+        "metric": "universities",
+        "value": 15,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ror",
+        "retrieved": "2026-12-16",
+        "note": "ROR organisations of type education (universities, colleges, schools of higher education)"
+      },
+      {
+        "metric": "research_institutes",
+        "value": 31,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ror",
+        "retrieved": "2026-12-16",
+        "note": "ROR organisations of type facility (research institutes, laboratories, observatories)"
+      }
+    ],
+    "cologne-de": [
+      {
+        "metric": "universities",
+        "value": 16,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ror",
+        "retrieved": "2026-12-16",
+        "note": "ROR organisations of type education (universities, colleges, schools of higher education)"
+      },
+      {
+        "metric": "research_institutes",
+        "value": 20,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ror",
+        "retrieved": "2026-12-16",
+        "note": "ROR organisations of type facility (research institutes, laboratories, observatories)"
+      }
+    ],
+    "stuttgart-de": [
+      {
+        "metric": "universities",
+        "value": 16,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ror",
+        "retrieved": "2026-12-16",
+        "note": "ROR organisations of type education (universities, colleges, schools of higher education)"
+      },
+      {
+        "metric": "research_institutes",
+        "value": 16,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ror",
+        "retrieved": "2026-12-16",
+        "note": "ROR organisations of type facility (research institutes, laboratories, observatories)"
+      }
+    ],
+    "dusseldorf-de": [
+      {
+        "metric": "universities",
+        "value": 7,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ror",
+        "retrieved": "2026-12-16",
+        "note": "ROR organisations of type education (universities, colleges, schools of higher education)"
+      },
+      {
+        "metric": "research_institutes",
+        "value": 9,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ror",
+        "retrieved": "2026-12-16",
+        "note": "ROR organisations of type facility (research institutes, laboratories, observatories)"
+      }
+    ],
+    "leipzig-de": [
+      {
+        "metric": "universities",
+        "value": 8,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ror",
+        "retrieved": "2026-12-16",
+        "note": "ROR organisations of type education (universities, colleges, schools of higher education)"
+      },
+      {
+        "metric": "research_institutes",
+        "value": 20,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ror",
+        "retrieved": "2026-12-16",
+        "note": "ROR organisations of type facility (research institutes, laboratories, observatories)"
+      }
+    ],
+    "utrecht-nl": [
+      {
+        "metric": "universities",
+        "value": 15,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ror",
+        "retrieved": "2026-12-16",
+        "note": "ROR organisations of type education (universities, colleges, schools of higher education)"
+      },
+      {
+        "metric": "research_institutes",
+        "value": 13,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ror",
+        "retrieved": "2026-12-16",
+        "note": "ROR organisations of type facility (research institutes, laboratories, observatories)"
+      }
+    ],
+    "the-hague-nl": [
+      {
+        "metric": "universities",
+        "value": 11,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ror",
+        "retrieved": "2026-12-16",
+        "note": "ROR organisations of type education (universities, colleges, schools of higher education)"
+      },
+      {
+        "metric": "research_institutes",
+        "value": 12,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ror",
+        "retrieved": "2026-12-16",
+        "note": "ROR organisations of type facility (research institutes, laboratories, observatories)"
+      }
+    ],
+    "antwerp-be": [
+      {
+        "metric": "universities",
+        "value": 5,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ror",
+        "retrieved": "2026-12-16",
+        "note": "ROR organisations of type education (universities, colleges, schools of higher education)"
+      },
+      {
+        "metric": "research_institutes",
+        "value": 4,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ror",
+        "retrieved": "2026-12-16",
+        "note": "ROR organisations of type facility (research institutes, laboratories, observatories)"
+      }
+    ],
+    "basel-ch": [
+      {
+        "metric": "universities",
+        "value": 6,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ror",
+        "retrieved": "2026-12-16",
+        "note": "ROR organisations of type education (universities, colleges, schools of higher education)"
+      },
+      {
+        "metric": "research_institutes",
+        "value": 9,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ror",
+        "retrieved": "2026-12-16",
+        "note": "ROR organisations of type facility (research institutes, laboratories, observatories)"
+      }
+    ],
+    "gothenburg-se": [
+      {
+        "metric": "universities",
+        "value": 3,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ror",
+        "retrieved": "2026-12-16",
+        "note": "ROR organisations of type education (universities, colleges, schools of higher education)"
+      },
+      {
+        "metric": "research_institutes",
+        "value": 5,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ror",
+        "retrieved": "2026-12-16",
+        "note": "ROR organisations of type facility (research institutes, laboratories, observatories)"
+      }
+    ],
+    "aarhus-dk": [
+      {
+        "metric": "universities",
+        "value": 7,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ror",
+        "retrieved": "2026-12-16",
+        "note": "ROR organisations of type education (universities, colleges, schools of higher education)"
+      },
+      {
+        "metric": "research_institutes",
+        "value": 3,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ror",
+        "retrieved": "2026-12-16",
+        "note": "ROR organisations of type facility (research institutes, laboratories, observatories)"
+      }
+    ],
+    "bergen-no": [
+      {
+        "metric": "universities",
+        "value": 9,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ror",
+        "retrieved": "2026-12-16",
+        "note": "ROR organisations of type education (universities, colleges, schools of higher education)"
+      },
+      {
+        "metric": "research_institutes",
+        "value": 3,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ror",
+        "retrieved": "2026-12-16",
+        "note": "ROR organisations of type facility (research institutes, laboratories, observatories)"
+      }
+    ],
+    "genoa-it": [
+      {
+        "metric": "universities",
+        "value": 3,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ror",
+        "retrieved": "2026-12-16",
+        "note": "ROR organisations of type education (universities, colleges, schools of higher education)"
+      },
+      {
+        "metric": "research_institutes",
+        "value": 6,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ror",
+        "retrieved": "2026-12-16",
+        "note": "ROR organisations of type facility (research institutes, laboratories, observatories)"
+      }
+    ],
+    "palermo-it": [
+      {
+        "metric": "universities",
+        "value": 6,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ror",
+        "retrieved": "2026-12-16",
+        "note": "ROR organisations of type education (universities, colleges, schools of higher education)"
+      },
+      {
+        "metric": "research_institutes",
+        "value": 7,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ror",
+        "retrieved": "2026-12-16",
+        "note": "ROR organisations of type facility (research institutes, laboratories, observatories)"
+      }
+    ],
+    "seville-es": [
+      {
+        "metric": "universities",
+        "value": 8,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ror",
+        "retrieved": "2026-12-16",
+        "note": "ROR organisations of type education (universities, colleges, schools of higher education)"
+      },
+      {
+        "metric": "research_institutes",
+        "value": 16,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ror",
+        "retrieved": "2026-12-16",
+        "note": "ROR organisations of type facility (research institutes, laboratories, observatories)"
+      }
+    ],
+    "bilbao-es": [
+      {
+        "metric": "universities",
+        "value": 4,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ror",
+        "retrieved": "2026-12-16",
+        "note": "ROR organisations of type education (universities, colleges, schools of higher education)"
+      },
+      {
+        "metric": "research_institutes",
+        "value": 0,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ror",
+        "retrieved": "2026-12-16",
+        "note": "ROR organisations of type facility (research institutes, laboratories, observatories)"
+      }
+    ],
+    "palma-es": [
+      {
+        "metric": "universities",
+        "value": 3,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ror",
+        "retrieved": "2026-12-16",
+        "note": "ROR organisations of type education (universities, colleges, schools of higher education)"
+      },
+      {
+        "metric": "research_institutes",
+        "value": 6,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ror",
+        "retrieved": "2026-12-16",
+        "note": "ROR organisations of type facility (research institutes, laboratories, observatories)"
+      }
+    ],
+    "las-palmas-es": [
+      {
+        "metric": "universities",
+        "value": 3,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ror",
+        "retrieved": "2026-12-16",
+        "note": "ROR organisations of type education (universities, colleges, schools of higher education)"
+      },
+      {
+        "metric": "research_institutes",
+        "value": 0,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ror",
+        "retrieved": "2026-12-16",
+        "note": "ROR organisations of type facility (research institutes, laboratories, observatories)"
+      }
+    ],
+    "wroclaw-pl": [
+      {
+        "metric": "universities",
+        "value": 21,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ror",
+        "retrieved": "2026-12-16",
+        "note": "ROR organisations of type education (universities, colleges, schools of higher education)"
+      },
+      {
+        "metric": "research_institutes",
+        "value": 11,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ror",
+        "retrieved": "2026-12-16",
+        "note": "ROR organisations of type facility (research institutes, laboratories, observatories)"
+      }
+    ],
+    "gdansk-pl": [
+      {
+        "metric": "universities",
+        "value": 13,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ror",
+        "retrieved": "2026-12-16",
+        "note": "ROR organisations of type education (universities, colleges, schools of higher education)"
+      },
+      {
+        "metric": "research_institutes",
+        "value": 4,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ror",
+        "retrieved": "2026-12-16",
+        "note": "ROR organisations of type facility (research institutes, laboratories, observatories)"
+      }
+    ],
+    "thessaloniki-gr": [
+      {
+        "metric": "universities",
+        "value": 7,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ror",
+        "retrieved": "2026-12-16",
+        "note": "ROR organisations of type education (universities, colleges, schools of higher education)"
+      },
+      {
+        "metric": "research_institutes",
+        "value": 5,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ror",
+        "retrieved": "2026-12-16",
+        "note": "ROR organisations of type facility (research institutes, laboratories, observatories)"
+      }
+    ],
+    "split-hr": [
+      {
+        "metric": "universities",
+        "value": 3,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ror",
+        "retrieved": "2026-12-16",
+        "note": "ROR organisations of type education (universities, colleges, schools of higher education)"
+      },
+      {
+        "metric": "research_institutes",
+        "value": 3,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ror",
+        "retrieved": "2026-12-16",
+        "note": "ROR organisations of type facility (research institutes, laboratories, observatories)"
+      }
+    ],
+    "funchal-pt": [
+      {
+        "metric": "universities",
+        "value": 9,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ror",
+        "retrieved": "2026-12-16",
+        "note": "ROR organisations of type education (universities, colleges, schools of higher education)"
+      },
+      {
+        "metric": "research_institutes",
+        "value": 5,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ror",
+        "retrieved": "2026-12-16",
+        "note": "ROR organisations of type facility (research institutes, laboratories, observatories)"
+      }
+    ],
+    "faro-pt": [
+      {
+        "metric": "universities",
+        "value": 1,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ror",
+        "retrieved": "2026-12-16",
+        "note": "ROR organisations of type education (universities, colleges, schools of higher education)"
+      },
+      {
+        "metric": "research_institutes",
+        "value": 3,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ror",
+        "retrieved": "2026-12-16",
+        "note": "ROR organisations of type facility (research institutes, laboratories, observatories)"
+      }
+    ],
+    "limassol-cy": [
+      {
+        "metric": "universities",
+        "value": 3,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ror",
+        "retrieved": "2026-12-16",
+        "note": "ROR organisations of type education (universities, colleges, schools of higher education)"
+      },
+      {
+        "metric": "research_institutes",
+        "value": 0,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ror",
+        "retrieved": "2026-12-16",
+        "note": "ROR organisations of type facility (research institutes, laboratories, observatories)"
+      }
+    ],
+    "cluj-napoca-ro": [
+      {
+        "metric": "universities",
+        "value": 12,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ror",
+        "retrieved": "2026-12-16",
+        "note": "ROR organisations of type education (universities, colleges, schools of higher education)"
+      },
+      {
+        "metric": "research_institutes",
+        "value": 3,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ror",
+        "retrieved": "2026-12-16",
+        "note": "ROR organisations of type facility (research institutes, laboratories, observatories)"
+      }
+    ],
+    "lausanne-ch": [
+      {
+        "metric": "universities",
+        "value": 14,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ror",
+        "retrieved": "2026-12-16",
+        "note": "ROR organisations of type education (universities, colleges, schools of higher education)"
+      },
+      {
+        "metric": "research_institutes",
+        "value": 9,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ror",
+        "retrieved": "2026-12-16",
+        "note": "ROR organisations of type facility (research institutes, laboratories, observatories)"
+      }
+    ],
+    "malmo-se": [
+      {
+        "metric": "universities",
+        "value": 2,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ror",
+        "retrieved": "2026-12-16",
+        "note": "ROR organisations of type education (universities, colleges, schools of higher education)"
+      },
+      {
+        "metric": "research_institutes",
+        "value": 1,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ror",
+        "retrieved": "2026-12-16",
+        "note": "ROR organisations of type facility (research institutes, laboratories, observatories)"
+      }
+    ],
+    "graz-at": [
+      {
+        "metric": "universities",
+        "value": 9,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ror",
+        "retrieved": "2026-12-16",
+        "note": "ROR organisations of type education (universities, colleges, schools of higher education)"
+      },
+      {
+        "metric": "research_institutes",
+        "value": 6,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ror",
+        "retrieved": "2026-12-16",
+        "note": "ROR organisations of type facility (research institutes, laboratories, observatories)"
+      }
+    ],
+    "brno-cz": [
+      {
+        "metric": "universities",
+        "value": 14,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ror",
+        "retrieved": "2026-12-16",
+        "note": "ROR organisations of type education (universities, colleges, schools of higher education)"
+      },
+      {
+        "metric": "research_institutes",
+        "value": 25,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ror",
+        "retrieved": "2026-12-16",
+        "note": "ROR organisations of type facility (research institutes, laboratories, observatories)"
+      }
+    ],
+    "lille-fr": [
+      {
+        "metric": "universities",
+        "value": 11,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ror",
+        "retrieved": "2026-12-16",
+        "note": "ROR organisations of type education (universities, colleges, schools of higher education)"
+      },
+      {
+        "metric": "research_institutes",
+        "value": 36,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ror",
+        "retrieved": "2026-12-16",
+        "note": "ROR organisations of type facility (research institutes, laboratories, observatories)"
+      }
+    ],
+    "bern-ch": [
+      {
+        "metric": "universities",
+        "value": 10,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ror",
+        "retrieved": "2026-12-16",
+        "note": "ROR organisations of type education (universities, colleges, schools of higher education)"
+      },
+      {
+        "metric": "research_institutes",
+        "value": 9,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ror",
+        "retrieved": "2026-12-16",
+        "note": "ROR organisations of type facility (research institutes, laboratories, observatories)"
+      }
+    ],
+    "bari-it": [
+      {
+        "metric": "universities",
+        "value": 6,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ror",
+        "retrieved": "2026-12-16",
+        "note": "ROR organisations of type education (universities, colleges, schools of higher education)"
+      },
+      {
+        "metric": "research_institutes",
+        "value": 8,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ror",
+        "retrieved": "2026-12-16",
+        "note": "ROR organisations of type facility (research institutes, laboratories, observatories)"
+      }
     ]
   }
 }

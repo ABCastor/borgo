@@ -685,6 +685,1266 @@
         "url": "https://api.worldbank.org/v2/sources/3/country/ARE/series/GOV_WGI_CC.EST/time/all?format=json&per_page=100",
         "note": "Control of corruption, governance estimate (Worldwide Governance Indicators)"
       }
+    ],
+    "reykjavik-is": [
+      {
+        "metric": "clean_government",
+        "value": 1.82,
+        "period": "2025",
+        "level": "country",
+        "source": "worldbank-wgi",
+        "retrieved": "2026-12-16",
+        "url": "https://api.worldbank.org/v2/country/IS/indicator/GOV_WGI_CC.EST?source=3&format=json&per_page=100",
+        "note": "Control of corruption, governance estimate (Worldwide Governance Indicators)"
+      }
+    ],
+    "riga-lv": [
+      {
+        "metric": "clean_government",
+        "value": 0.77,
+        "period": "2025",
+        "level": "country",
+        "source": "worldbank-wgi",
+        "retrieved": "2026-12-16",
+        "url": "https://api.worldbank.org/v2/country/LV/indicator/GOV_WGI_CC.EST?source=3&format=json&per_page=100",
+        "note": "Control of corruption, governance estimate (Worldwide Governance Indicators)"
+      }
+    ],
+    "vilnius-lt": [
+      {
+        "metric": "clean_government",
+        "value": 1.02,
+        "period": "2025",
+        "level": "country",
+        "source": "worldbank-wgi",
+        "retrieved": "2026-12-16",
+        "url": "https://api.worldbank.org/v2/country/LT/indicator/GOV_WGI_CC.EST?source=3&format=json&per_page=100",
+        "note": "Control of corruption, governance estimate (Worldwide Governance Indicators)"
+      }
+    ],
+    "ljubljana-si": [
+      {
+        "metric": "clean_government",
+        "value": 0.63,
+        "period": "2025",
+        "level": "country",
+        "source": "worldbank-wgi",
+        "retrieved": "2026-12-16",
+        "url": "https://api.worldbank.org/v2/country/SI/indicator/GOV_WGI_CC.EST?source=3&format=json&per_page=100",
+        "note": "Control of corruption, governance estimate (Worldwide Governance Indicators)"
+      }
+    ],
+    "zagreb-hr": [
+      {
+        "metric": "clean_government",
+        "value": 0.13,
+        "period": "2025",
+        "level": "country",
+        "source": "worldbank-wgi",
+        "retrieved": "2026-12-16",
+        "url": "https://api.worldbank.org/v2/country/HR/indicator/GOV_WGI_CC.EST?source=3&format=json&per_page=100",
+        "note": "Control of corruption, governance estimate (Worldwide Governance Indicators)"
+      }
+    ],
+    "bratislava-sk": [
+      {
+        "metric": "clean_government",
+        "value": 0.06,
+        "period": "2025",
+        "level": "country",
+        "source": "worldbank-wgi",
+        "retrieved": "2026-12-16",
+        "url": "https://api.worldbank.org/v2/country/SK/indicator/GOV_WGI_CC.EST?source=3&format=json&per_page=100",
+        "note": "Control of corruption, governance estimate (Worldwide Governance Indicators)"
+      }
+    ],
+    "bucharest-ro": [
+      {
+        "metric": "clean_government",
+        "value": 0,
+        "period": "2025",
+        "level": "country",
+        "source": "worldbank-wgi",
+        "retrieved": "2026-12-16",
+        "url": "https://api.worldbank.org/v2/country/RO/indicator/GOV_WGI_CC.EST?source=3&format=json&per_page=100",
+        "note": "Control of corruption, governance estimate (Worldwide Governance Indicators)"
+      }
+    ],
+    "luxembourg-lu": [
+      {
+        "metric": "clean_government",
+        "value": 1.93,
+        "period": "2025",
+        "level": "country",
+        "source": "worldbank-wgi",
+        "retrieved": "2026-12-16",
+        "url": "https://api.worldbank.org/v2/country/LU/indicator/GOV_WGI_CC.EST?source=3&format=json&per_page=100",
+        "note": "Control of corruption, governance estimate (Worldwide Governance Indicators)"
+      }
+    ],
+    "nicosia-cy": [
+      {
+        "metric": "clean_government",
+        "value": 0.54,
+        "period": "2025",
+        "level": "country",
+        "source": "worldbank-wgi",
+        "retrieved": "2026-12-16",
+        "url": "https://api.worldbank.org/v2/country/CY/indicator/GOV_WGI_CC.EST?source=3&format=json&per_page=100",
+        "note": "Control of corruption, governance estimate (Worldwide Governance Indicators)"
+      }
+    ],
+    "istanbul-tr": [
+      {
+        "metric": "clean_government",
+        "value": -0.53,
+        "period": "2025",
+        "level": "country",
+        "source": "worldbank-wgi",
+        "retrieved": "2026-12-16",
+        "url": "https://api.worldbank.org/v2/country/TR/indicator/GOV_WGI_CC.EST?source=3&format=json&per_page=100",
+        "note": "Control of corruption, governance estimate (Worldwide Governance Indicators)"
+      }
+    ],
+    "sofia-bg": [
+      {
+        "metric": "clean_government",
+        "value": -0.29,
+        "period": "2025",
+        "level": "country",
+        "source": "worldbank-wgi",
+        "retrieved": "2026-12-16",
+        "url": "https://api.worldbank.org/v2/country/BG/indicator/GOV_WGI_CC.EST?source=3&format=json&per_page=100",
+        "note": "Control of corruption, governance estimate (Worldwide Governance Indicators)"
+      }
+    ],
+    "washington-us": [
+      {
+        "metric": "clean_government",
+        "value": 0.87,
+        "period": "2025",
+        "level": "country",
+        "source": "worldbank-wgi",
+        "retrieved": "2026-12-16",
+        "url": "https://api.worldbank.org/v2/country/US/indicator/GOV_WGI_CC.EST?source=3&format=json&per_page=100",
+        "note": "Control of corruption, governance estimate (Worldwide Governance Indicators)"
+      }
+    ],
+    "philadelphia-us": [
+      {
+        "metric": "clean_government",
+        "value": 0.87,
+        "period": "2025",
+        "level": "country",
+        "source": "worldbank-wgi",
+        "retrieved": "2026-12-16",
+        "url": "https://api.worldbank.org/v2/country/US/indicator/GOV_WGI_CC.EST?source=3&format=json&per_page=100",
+        "note": "Control of corruption, governance estimate (Worldwide Governance Indicators)"
+      }
+    ],
+    "atlanta-us": [
+      {
+        "metric": "clean_government",
+        "value": 0.87,
+        "period": "2025",
+        "level": "country",
+        "source": "worldbank-wgi",
+        "retrieved": "2026-12-16",
+        "url": "https://api.worldbank.org/v2/country/US/indicator/GOV_WGI_CC.EST?source=3&format=json&per_page=100",
+        "note": "Control of corruption, governance estimate (Worldwide Governance Indicators)"
+      }
+    ],
+    "dallas-us": [
+      {
+        "metric": "clean_government",
+        "value": 0.87,
+        "period": "2025",
+        "level": "country",
+        "source": "worldbank-wgi",
+        "retrieved": "2026-12-16",
+        "url": "https://api.worldbank.org/v2/country/US/indicator/GOV_WGI_CC.EST?source=3&format=json&per_page=100",
+        "note": "Control of corruption, governance estimate (Worldwide Governance Indicators)"
+      }
+    ],
+    "houston-us": [
+      {
+        "metric": "clean_government",
+        "value": 0.87,
+        "period": "2025",
+        "level": "country",
+        "source": "worldbank-wgi",
+        "retrieved": "2026-12-16",
+        "url": "https://api.worldbank.org/v2/country/US/indicator/GOV_WGI_CC.EST?source=3&format=json&per_page=100",
+        "note": "Control of corruption, governance estimate (Worldwide Governance Indicators)"
+      }
+    ],
+    "san-diego-us": [
+      {
+        "metric": "clean_government",
+        "value": 0.87,
+        "period": "2025",
+        "level": "country",
+        "source": "worldbank-wgi",
+        "retrieved": "2026-12-16",
+        "url": "https://api.worldbank.org/v2/country/US/indicator/GOV_WGI_CC.EST?source=3&format=json&per_page=100",
+        "note": "Control of corruption, governance estimate (Worldwide Governance Indicators)"
+      }
+    ],
+    "san-jose-us": [
+      {
+        "metric": "clean_government",
+        "value": 0.87,
+        "period": "2025",
+        "level": "country",
+        "source": "worldbank-wgi",
+        "retrieved": "2026-12-16",
+        "url": "https://api.worldbank.org/v2/country/US/indicator/GOV_WGI_CC.EST?source=3&format=json&per_page=100",
+        "note": "Control of corruption, governance estimate (Worldwide Governance Indicators)"
+      }
+    ],
+    "portland-us": [
+      {
+        "metric": "clean_government",
+        "value": 0.87,
+        "period": "2025",
+        "level": "country",
+        "source": "worldbank-wgi",
+        "retrieved": "2026-12-16",
+        "url": "https://api.worldbank.org/v2/country/US/indicator/GOV_WGI_CC.EST?source=3&format=json&per_page=100",
+        "note": "Control of corruption, governance estimate (Worldwide Governance Indicators)"
+      }
+    ],
+    "phoenix-us": [
+      {
+        "metric": "clean_government",
+        "value": 0.87,
+        "period": "2025",
+        "level": "country",
+        "source": "worldbank-wgi",
+        "retrieved": "2026-12-16",
+        "url": "https://api.worldbank.org/v2/country/US/indicator/GOV_WGI_CC.EST?source=3&format=json&per_page=100",
+        "note": "Control of corruption, governance estimate (Worldwide Governance Indicators)"
+      }
+    ],
+    "nashville-us": [
+      {
+        "metric": "clean_government",
+        "value": 0.87,
+        "period": "2025",
+        "level": "country",
+        "source": "worldbank-wgi",
+        "retrieved": "2026-12-16",
+        "url": "https://api.worldbank.org/v2/country/US/indicator/GOV_WGI_CC.EST?source=3&format=json&per_page=100",
+        "note": "Control of corruption, governance estimate (Worldwide Governance Indicators)"
+      }
+    ],
+    "minneapolis-us": [
+      {
+        "metric": "clean_government",
+        "value": 0.87,
+        "period": "2025",
+        "level": "country",
+        "source": "worldbank-wgi",
+        "retrieved": "2026-12-16",
+        "url": "https://api.worldbank.org/v2/country/US/indicator/GOV_WGI_CC.EST?source=3&format=json&per_page=100",
+        "note": "Control of corruption, governance estimate (Worldwide Governance Indicators)"
+      }
+    ],
+    "salt-lake-city-us": [
+      {
+        "metric": "clean_government",
+        "value": 0.87,
+        "period": "2025",
+        "level": "country",
+        "source": "worldbank-wgi",
+        "retrieved": "2026-12-16",
+        "url": "https://api.worldbank.org/v2/country/US/indicator/GOV_WGI_CC.EST?source=3&format=json&per_page=100",
+        "note": "Control of corruption, governance estimate (Worldwide Governance Indicators)"
+      }
+    ],
+    "raleigh-us": [
+      {
+        "metric": "clean_government",
+        "value": 0.87,
+        "period": "2025",
+        "level": "country",
+        "source": "worldbank-wgi",
+        "retrieved": "2026-12-16",
+        "url": "https://api.worldbank.org/v2/country/US/indicator/GOV_WGI_CC.EST?source=3&format=json&per_page=100",
+        "note": "Control of corruption, governance estimate (Worldwide Governance Indicators)"
+      }
+    ],
+    "honolulu-us": [
+      {
+        "metric": "clean_government",
+        "value": 0.87,
+        "period": "2025",
+        "level": "country",
+        "source": "worldbank-wgi",
+        "retrieved": "2026-12-16",
+        "url": "https://api.worldbank.org/v2/country/US/indicator/GOV_WGI_CC.EST?source=3&format=json&per_page=100",
+        "note": "Control of corruption, governance estimate (Worldwide Governance Indicators)"
+      }
+    ],
+    "ottawa-ca": [
+      {
+        "metric": "clean_government",
+        "value": 1.59,
+        "period": "2025",
+        "level": "country",
+        "source": "worldbank-wgi",
+        "retrieved": "2026-12-16",
+        "url": "https://api.worldbank.org/v2/country/CA/indicator/GOV_WGI_CC.EST?source=3&format=json&per_page=100",
+        "note": "Control of corruption, governance estimate (Worldwide Governance Indicators)"
+      }
+    ],
+    "calgary-ca": [
+      {
+        "metric": "clean_government",
+        "value": 1.59,
+        "period": "2025",
+        "level": "country",
+        "source": "worldbank-wgi",
+        "retrieved": "2026-12-16",
+        "url": "https://api.worldbank.org/v2/country/CA/indicator/GOV_WGI_CC.EST?source=3&format=json&per_page=100",
+        "note": "Control of corruption, governance estimate (Worldwide Governance Indicators)"
+      }
+    ],
+    "edmonton-ca": [
+      {
+        "metric": "clean_government",
+        "value": 1.59,
+        "period": "2025",
+        "level": "country",
+        "source": "worldbank-wgi",
+        "retrieved": "2026-12-16",
+        "url": "https://api.worldbank.org/v2/country/CA/indicator/GOV_WGI_CC.EST?source=3&format=json&per_page=100",
+        "note": "Control of corruption, governance estimate (Worldwide Governance Indicators)"
+      }
+    ],
+    "quebec-city-ca": [
+      {
+        "metric": "clean_government",
+        "value": 1.59,
+        "period": "2025",
+        "level": "country",
+        "source": "worldbank-wgi",
+        "retrieved": "2026-12-16",
+        "url": "https://api.worldbank.org/v2/country/CA/indicator/GOV_WGI_CC.EST?source=3&format=json&per_page=100",
+        "note": "Control of corruption, governance estimate (Worldwide Governance Indicators)"
+      }
+    ],
+    "victoria-ca": [
+      {
+        "metric": "clean_government",
+        "value": 1.59,
+        "period": "2025",
+        "level": "country",
+        "source": "worldbank-wgi",
+        "retrieved": "2026-12-16",
+        "url": "https://api.worldbank.org/v2/country/CA/indicator/GOV_WGI_CC.EST?source=3&format=json&per_page=100",
+        "note": "Control of corruption, governance estimate (Worldwide Governance Indicators)"
+      }
+    ],
+    "mexico-city-mx": [
+      {
+        "metric": "clean_government",
+        "value": -0.94,
+        "period": "2025",
+        "level": "country",
+        "source": "worldbank-wgi",
+        "retrieved": "2026-12-16",
+        "url": "https://api.worldbank.org/v2/country/MX/indicator/GOV_WGI_CC.EST?source=3&format=json&per_page=100",
+        "note": "Control of corruption, governance estimate (Worldwide Governance Indicators)"
+      }
+    ],
+    "monterrey-mx": [
+      {
+        "metric": "clean_government",
+        "value": -0.94,
+        "period": "2025",
+        "level": "country",
+        "source": "worldbank-wgi",
+        "retrieved": "2026-12-16",
+        "url": "https://api.worldbank.org/v2/country/MX/indicator/GOV_WGI_CC.EST?source=3&format=json&per_page=100",
+        "note": "Control of corruption, governance estimate (Worldwide Governance Indicators)"
+      }
+    ],
+    "merida-mx": [
+      {
+        "metric": "clean_government",
+        "value": -0.94,
+        "period": "2025",
+        "level": "country",
+        "source": "worldbank-wgi",
+        "retrieved": "2026-12-16",
+        "url": "https://api.worldbank.org/v2/country/MX/indicator/GOV_WGI_CC.EST?source=3&format=json&per_page=100",
+        "note": "Control of corruption, governance estimate (Worldwide Governance Indicators)"
+      }
+    ],
+    "seoul-kr": [
+      {
+        "metric": "clean_government",
+        "value": 0.92,
+        "period": "2025",
+        "level": "country",
+        "source": "worldbank-wgi",
+        "retrieved": "2026-12-16",
+        "url": "https://api.worldbank.org/v2/country/KR/indicator/GOV_WGI_CC.EST?source=3&format=json&per_page=100",
+        "note": "Control of corruption, governance estimate (Worldwide Governance Indicators)"
+      }
+    ],
+    "hong-kong-hk": [
+      {
+        "metric": "clean_government",
+        "value": 1.64,
+        "period": "2025",
+        "level": "country",
+        "source": "worldbank-wgi",
+        "retrieved": "2026-12-16",
+        "url": "https://api.worldbank.org/v2/country/HK/indicator/GOV_WGI_CC.EST?source=3&format=json&per_page=100",
+        "note": "Control of corruption, governance estimate (Worldwide Governance Indicators)"
+      }
+    ],
+    "kuala-lumpur-my": [
+      {
+        "metric": "clean_government",
+        "value": 0.56,
+        "period": "2025",
+        "level": "country",
+        "source": "worldbank-wgi",
+        "retrieved": "2026-12-16",
+        "url": "https://api.worldbank.org/v2/country/MY/indicator/GOV_WGI_CC.EST?source=3&format=json&per_page=100",
+        "note": "Control of corruption, governance estimate (Worldwide Governance Indicators)"
+      }
+    ],
+    "george-town-my": [
+      {
+        "metric": "clean_government",
+        "value": 0.56,
+        "period": "2025",
+        "level": "country",
+        "source": "worldbank-wgi",
+        "retrieved": "2026-12-16",
+        "url": "https://api.worldbank.org/v2/country/MY/indicator/GOV_WGI_CC.EST?source=3&format=json&per_page=100",
+        "note": "Control of corruption, governance estimate (Worldwide Governance Indicators)"
+      }
+    ],
+    "bangalore-in": [
+      {
+        "metric": "clean_government",
+        "value": -0.28,
+        "period": "2025",
+        "level": "country",
+        "source": "worldbank-wgi",
+        "retrieved": "2026-12-16",
+        "url": "https://api.worldbank.org/v2/country/IN/indicator/GOV_WGI_CC.EST?source=3&format=json&per_page=100",
+        "note": "Control of corruption, governance estimate (Worldwide Governance Indicators)"
+      }
+    ],
+    "mumbai-in": [
+      {
+        "metric": "clean_government",
+        "value": -0.28,
+        "period": "2025",
+        "level": "country",
+        "source": "worldbank-wgi",
+        "retrieved": "2026-12-16",
+        "url": "https://api.worldbank.org/v2/country/IN/indicator/GOV_WGI_CC.EST?source=3&format=json&per_page=100",
+        "note": "Control of corruption, governance estimate (Worldwide Governance Indicators)"
+      }
+    ],
+    "delhi-in": [
+      {
+        "metric": "clean_government",
+        "value": -0.28,
+        "period": "2025",
+        "level": "country",
+        "source": "worldbank-wgi",
+        "retrieved": "2026-12-16",
+        "url": "https://api.worldbank.org/v2/country/IN/indicator/GOV_WGI_CC.EST?source=3&format=json&per_page=100",
+        "note": "Control of corruption, governance estimate (Worldwide Governance Indicators)"
+      }
+    ],
+    "osaka-jp": [
+      {
+        "metric": "clean_government",
+        "value": 1.45,
+        "period": "2025",
+        "level": "country",
+        "source": "worldbank-wgi",
+        "retrieved": "2026-12-16",
+        "url": "https://api.worldbank.org/v2/country/JP/indicator/GOV_WGI_CC.EST?source=3&format=json&per_page=100",
+        "note": "Control of corruption, governance estimate (Worldwide Governance Indicators)"
+      }
+    ],
+    "kyoto-jp": [
+      {
+        "metric": "clean_government",
+        "value": 1.45,
+        "period": "2025",
+        "level": "country",
+        "source": "worldbank-wgi",
+        "retrieved": "2026-12-16",
+        "url": "https://api.worldbank.org/v2/country/JP/indicator/GOV_WGI_CC.EST?source=3&format=json&per_page=100",
+        "note": "Control of corruption, governance estimate (Worldwide Governance Indicators)"
+      }
+    ],
+    "fukuoka-jp": [
+      {
+        "metric": "clean_government",
+        "value": 1.45,
+        "period": "2025",
+        "level": "country",
+        "source": "worldbank-wgi",
+        "retrieved": "2026-12-16",
+        "url": "https://api.worldbank.org/v2/country/JP/indicator/GOV_WGI_CC.EST?source=3&format=json&per_page=100",
+        "note": "Control of corruption, governance estimate (Worldwide Governance Indicators)"
+      }
+    ],
+    "shanghai-cn": [
+      {
+        "metric": "clean_government",
+        "value": 0.07,
+        "period": "2025",
+        "level": "country",
+        "source": "worldbank-wgi",
+        "retrieved": "2026-12-16",
+        "url": "https://api.worldbank.org/v2/country/CN/indicator/GOV_WGI_CC.EST?source=3&format=json&per_page=100",
+        "note": "Control of corruption, governance estimate (Worldwide Governance Indicators)"
+      }
+    ],
+    "beijing-cn": [
+      {
+        "metric": "clean_government",
+        "value": 0.07,
+        "period": "2025",
+        "level": "country",
+        "source": "worldbank-wgi",
+        "retrieved": "2026-12-16",
+        "url": "https://api.worldbank.org/v2/country/CN/indicator/GOV_WGI_CC.EST?source=3&format=json&per_page=100",
+        "note": "Control of corruption, governance estimate (Worldwide Governance Indicators)"
+      }
+    ],
+    "shenzhen-cn": [
+      {
+        "metric": "clean_government",
+        "value": 0.07,
+        "period": "2025",
+        "level": "country",
+        "source": "worldbank-wgi",
+        "retrieved": "2026-12-16",
+        "url": "https://api.worldbank.org/v2/country/CN/indicator/GOV_WGI_CC.EST?source=3&format=json&per_page=100",
+        "note": "Control of corruption, governance estimate (Worldwide Governance Indicators)"
+      }
+    ],
+    "auckland-nz": [
+      {
+        "metric": "clean_government",
+        "value": 1.89,
+        "period": "2025",
+        "level": "country",
+        "source": "worldbank-wgi",
+        "retrieved": "2026-12-16",
+        "url": "https://api.worldbank.org/v2/country/NZ/indicator/GOV_WGI_CC.EST?source=3&format=json&per_page=100",
+        "note": "Control of corruption, governance estimate (Worldwide Governance Indicators)"
+      }
+    ],
+    "wellington-nz": [
+      {
+        "metric": "clean_government",
+        "value": 1.89,
+        "period": "2025",
+        "level": "country",
+        "source": "worldbank-wgi",
+        "retrieved": "2026-12-16",
+        "url": "https://api.worldbank.org/v2/country/NZ/indicator/GOV_WGI_CC.EST?source=3&format=json&per_page=100",
+        "note": "Control of corruption, governance estimate (Worldwide Governance Indicators)"
+      }
+    ],
+    "brisbane-au": [
+      {
+        "metric": "clean_government",
+        "value": 1.84,
+        "period": "2025",
+        "level": "country",
+        "source": "worldbank-wgi",
+        "retrieved": "2026-12-16",
+        "url": "https://api.worldbank.org/v2/country/AU/indicator/GOV_WGI_CC.EST?source=3&format=json&per_page=100",
+        "note": "Control of corruption, governance estimate (Worldwide Governance Indicators)"
+      }
+    ],
+    "perth-au": [
+      {
+        "metric": "clean_government",
+        "value": 1.84,
+        "period": "2025",
+        "level": "country",
+        "source": "worldbank-wgi",
+        "retrieved": "2026-12-16",
+        "url": "https://api.worldbank.org/v2/country/AU/indicator/GOV_WGI_CC.EST?source=3&format=json&per_page=100",
+        "note": "Control of corruption, governance estimate (Worldwide Governance Indicators)"
+      }
+    ],
+    "adelaide-au": [
+      {
+        "metric": "clean_government",
+        "value": 1.84,
+        "period": "2025",
+        "level": "country",
+        "source": "worldbank-wgi",
+        "retrieved": "2026-12-16",
+        "url": "https://api.worldbank.org/v2/country/AU/indicator/GOV_WGI_CC.EST?source=3&format=json&per_page=100",
+        "note": "Control of corruption, governance estimate (Worldwide Governance Indicators)"
+      }
+    ],
+    "canberra-au": [
+      {
+        "metric": "clean_government",
+        "value": 1.84,
+        "period": "2025",
+        "level": "country",
+        "source": "worldbank-wgi",
+        "retrieved": "2026-12-16",
+        "url": "https://api.worldbank.org/v2/country/AU/indicator/GOV_WGI_CC.EST?source=3&format=json&per_page=100",
+        "note": "Control of corruption, governance estimate (Worldwide Governance Indicators)"
+      }
+    ],
+    "tel-aviv-il": [
+      {
+        "metric": "clean_government",
+        "value": 0.96,
+        "period": "2025",
+        "level": "country",
+        "source": "worldbank-wgi",
+        "retrieved": "2026-12-16",
+        "url": "https://api.worldbank.org/v2/country/IL/indicator/GOV_WGI_CC.EST?source=3&format=json&per_page=100",
+        "note": "Control of corruption, governance estimate (Worldwide Governance Indicators)"
+      }
+    ],
+    "doha-qa": [
+      {
+        "metric": "clean_government",
+        "value": 0.88,
+        "period": "2025",
+        "level": "country",
+        "source": "worldbank-wgi",
+        "retrieved": "2026-12-16",
+        "url": "https://api.worldbank.org/v2/country/QA/indicator/GOV_WGI_CC.EST?source=3&format=json&per_page=100",
+        "note": "Control of corruption, governance estimate (Worldwide Governance Indicators)"
+      }
+    ],
+    "riyadh-sa": [
+      {
+        "metric": "clean_government",
+        "value": 0.81,
+        "period": "2025",
+        "level": "country",
+        "source": "worldbank-wgi",
+        "retrieved": "2026-12-16",
+        "url": "https://api.worldbank.org/v2/country/SA/indicator/GOV_WGI_CC.EST?source=3&format=json&per_page=100",
+        "note": "Control of corruption, governance estimate (Worldwide Governance Indicators)"
+      }
+    ],
+    "cape-town-za": [
+      {
+        "metric": "clean_government",
+        "value": -0.13,
+        "period": "2025",
+        "level": "country",
+        "source": "worldbank-wgi",
+        "retrieved": "2026-12-16",
+        "url": "https://api.worldbank.org/v2/country/ZA/indicator/GOV_WGI_CC.EST?source=3&format=json&per_page=100",
+        "note": "Control of corruption, governance estimate (Worldwide Governance Indicators)"
+      }
+    ],
+    "johannesburg-za": [
+      {
+        "metric": "clean_government",
+        "value": -0.13,
+        "period": "2025",
+        "level": "country",
+        "source": "worldbank-wgi",
+        "retrieved": "2026-12-16",
+        "url": "https://api.worldbank.org/v2/country/ZA/indicator/GOV_WGI_CC.EST?source=3&format=json&per_page=100",
+        "note": "Control of corruption, governance estimate (Worldwide Governance Indicators)"
+      }
+    ],
+    "split-hr": [
+      {
+        "metric": "clean_government",
+        "value": 0.13,
+        "period": "2025",
+        "level": "country",
+        "source": "worldbank-wgi",
+        "retrieved": "2026-12-16",
+        "url": "https://api.worldbank.org/v2/country/HR/indicator/GOV_WGI_CC.EST?source=3&format=json&per_page=100",
+        "note": "Control of corruption, governance estimate (Worldwide Governance Indicators)"
+      }
+    ],
+    "limassol-cy": [
+      {
+        "metric": "clean_government",
+        "value": 0.54,
+        "period": "2025",
+        "level": "country",
+        "source": "worldbank-wgi",
+        "retrieved": "2026-12-16",
+        "url": "https://api.worldbank.org/v2/country/CY/indicator/GOV_WGI_CC.EST?source=3&format=json&per_page=100",
+        "note": "Control of corruption, governance estimate (Worldwide Governance Indicators)"
+      }
+    ],
+    "cluj-napoca-ro": [
+      {
+        "metric": "clean_government",
+        "value": 0,
+        "period": "2025",
+        "level": "country",
+        "source": "worldbank-wgi",
+        "retrieved": "2026-12-16",
+        "url": "https://api.worldbank.org/v2/country/RO/indicator/GOV_WGI_CC.EST?source=3&format=json&per_page=100",
+        "note": "Control of corruption, governance estimate (Worldwide Governance Indicators)"
+      }
+    ],
+    "jakarta-id": [
+      {
+        "metric": "clean_government",
+        "value": -0.51,
+        "period": "2025",
+        "level": "country",
+        "source": "worldbank-wgi",
+        "retrieved": "2026-12-16",
+        "url": "https://api.worldbank.org/v2/country/ID/indicator/GOV_WGI_CC.EST?source=3&format=json&per_page=100",
+        "note": "Control of corruption, governance estimate (Worldwide Governance Indicators)"
+      }
+    ],
+    "denpasar-id": [
+      {
+        "metric": "clean_government",
+        "value": -0.51,
+        "period": "2025",
+        "level": "country",
+        "source": "worldbank-wgi",
+        "retrieved": "2026-12-16",
+        "url": "https://api.worldbank.org/v2/country/ID/indicator/GOV_WGI_CC.EST?source=3&format=json&per_page=100",
+        "note": "Control of corruption, governance estimate (Worldwide Governance Indicators)"
+      }
+    ],
+    "abu-dhabi-ae": [
+      {
+        "metric": "clean_government",
+        "value": 1.15,
+        "period": "2025",
+        "level": "country",
+        "source": "worldbank-wgi",
+        "retrieved": "2026-12-16",
+        "url": "https://api.worldbank.org/v2/country/AE/indicator/GOV_WGI_CC.EST?source=3&format=json&per_page=100",
+        "note": "Control of corruption, governance estimate (Worldwide Governance Indicators)"
+      }
+    ],
+    "sao-paulo-br": [
+      {
+        "metric": "clean_government",
+        "value": -0.38,
+        "period": "2025",
+        "level": "country",
+        "source": "worldbank-wgi",
+        "retrieved": "2026-12-16",
+        "url": "https://api.worldbank.org/v2/country/BR/indicator/GOV_WGI_CC.EST?source=3&format=json&per_page=100",
+        "note": "Control of corruption, governance estimate (Worldwide Governance Indicators)"
+      }
+    ],
+    "florianopolis-br": [
+      {
+        "metric": "clean_government",
+        "value": -0.38,
+        "period": "2025",
+        "level": "country",
+        "source": "worldbank-wgi",
+        "retrieved": "2026-12-16",
+        "url": "https://api.worldbank.org/v2/country/BR/indicator/GOV_WGI_CC.EST?source=3&format=json&per_page=100",
+        "note": "Control of corruption, governance estimate (Worldwide Governance Indicators)"
+      }
+    ],
+    "quito-ec": [
+      {
+        "metric": "clean_government",
+        "value": -0.74,
+        "period": "2025",
+        "level": "country",
+        "source": "worldbank-wgi",
+        "retrieved": "2026-12-16",
+        "url": "https://api.worldbank.org/v2/country/EC/indicator/GOV_WGI_CC.EST?source=3&format=json&per_page=100",
+        "note": "Control of corruption, governance estimate (Worldwide Governance Indicators)"
+      }
+    ],
+    "glasgow-gb": [
+      {
+        "metric": "clean_government",
+        "value": 1.53,
+        "period": "2025",
+        "level": "country",
+        "source": "worldbank-wgi",
+        "retrieved": "2026-12-16",
+        "url": "https://api.worldbank.org/v2/country/GB/indicator/GOV_WGI_CC.EST?source=3&format=json&per_page=100",
+        "note": "Control of corruption, governance estimate (Worldwide Governance Indicators)"
+      }
+    ],
+    "birmingham-gb": [
+      {
+        "metric": "clean_government",
+        "value": 1.53,
+        "period": "2025",
+        "level": "country",
+        "source": "worldbank-wgi",
+        "retrieved": "2026-12-16",
+        "url": "https://api.worldbank.org/v2/country/GB/indicator/GOV_WGI_CC.EST?source=3&format=json&per_page=100",
+        "note": "Control of corruption, governance estimate (Worldwide Governance Indicators)"
+      }
+    ],
+    "leeds-gb": [
+      {
+        "metric": "clean_government",
+        "value": 1.53,
+        "period": "2025",
+        "level": "country",
+        "source": "worldbank-wgi",
+        "retrieved": "2026-12-16",
+        "url": "https://api.worldbank.org/v2/country/GB/indicator/GOV_WGI_CC.EST?source=3&format=json&per_page=100",
+        "note": "Control of corruption, governance estimate (Worldwide Governance Indicators)"
+      }
+    ],
+    "belfast-gb": [
+      {
+        "metric": "clean_government",
+        "value": 1.53,
+        "period": "2025",
+        "level": "country",
+        "source": "worldbank-wgi",
+        "retrieved": "2026-12-16",
+        "url": "https://api.worldbank.org/v2/country/GB/indicator/GOV_WGI_CC.EST?source=3&format=json&per_page=100",
+        "note": "Control of corruption, governance estimate (Worldwide Governance Indicators)"
+      }
+    ],
+    "cardiff-gb": [
+      {
+        "metric": "clean_government",
+        "value": 1.53,
+        "period": "2025",
+        "level": "country",
+        "source": "worldbank-wgi",
+        "retrieved": "2026-12-16",
+        "url": "https://api.worldbank.org/v2/country/GB/indicator/GOV_WGI_CC.EST?source=3&format=json&per_page=100",
+        "note": "Control of corruption, governance estimate (Worldwide Governance Indicators)"
+      }
+    ],
+    "marseille-fr": [
+      {
+        "metric": "clean_government",
+        "value": 1.24,
+        "period": "2025",
+        "level": "country",
+        "source": "worldbank-wgi",
+        "retrieved": "2026-12-16",
+        "url": "https://api.worldbank.org/v2/country/FR/indicator/GOV_WGI_CC.EST?source=3&format=json&per_page=100",
+        "note": "Control of corruption, governance estimate (Worldwide Governance Indicators)"
+      }
+    ],
+    "toulouse-fr": [
+      {
+        "metric": "clean_government",
+        "value": 1.24,
+        "period": "2025",
+        "level": "country",
+        "source": "worldbank-wgi",
+        "retrieved": "2026-12-16",
+        "url": "https://api.worldbank.org/v2/country/FR/indicator/GOV_WGI_CC.EST?source=3&format=json&per_page=100",
+        "note": "Control of corruption, governance estimate (Worldwide Governance Indicators)"
+      }
+    ],
+    "nice-fr": [
+      {
+        "metric": "clean_government",
+        "value": 1.24,
+        "period": "2025",
+        "level": "country",
+        "source": "worldbank-wgi",
+        "retrieved": "2026-12-16",
+        "url": "https://api.worldbank.org/v2/country/FR/indicator/GOV_WGI_CC.EST?source=3&format=json&per_page=100",
+        "note": "Control of corruption, governance estimate (Worldwide Governance Indicators)"
+      }
+    ],
+    "bordeaux-fr": [
+      {
+        "metric": "clean_government",
+        "value": 1.24,
+        "period": "2025",
+        "level": "country",
+        "source": "worldbank-wgi",
+        "retrieved": "2026-12-16",
+        "url": "https://api.worldbank.org/v2/country/FR/indicator/GOV_WGI_CC.EST?source=3&format=json&per_page=100",
+        "note": "Control of corruption, governance estimate (Worldwide Governance Indicators)"
+      }
+    ],
+    "frankfurt-de": [
+      {
+        "metric": "clean_government",
+        "value": 1.68,
+        "period": "2025",
+        "level": "country",
+        "source": "worldbank-wgi",
+        "retrieved": "2026-12-16",
+        "url": "https://api.worldbank.org/v2/country/DE/indicator/GOV_WGI_CC.EST?source=3&format=json&per_page=100",
+        "note": "Control of corruption, governance estimate (Worldwide Governance Indicators)"
+      }
+    ],
+    "cologne-de": [
+      {
+        "metric": "clean_government",
+        "value": 1.68,
+        "period": "2025",
+        "level": "country",
+        "source": "worldbank-wgi",
+        "retrieved": "2026-12-16",
+        "url": "https://api.worldbank.org/v2/country/DE/indicator/GOV_WGI_CC.EST?source=3&format=json&per_page=100",
+        "note": "Control of corruption, governance estimate (Worldwide Governance Indicators)"
+      }
+    ],
+    "stuttgart-de": [
+      {
+        "metric": "clean_government",
+        "value": 1.68,
+        "period": "2025",
+        "level": "country",
+        "source": "worldbank-wgi",
+        "retrieved": "2026-12-16",
+        "url": "https://api.worldbank.org/v2/country/DE/indicator/GOV_WGI_CC.EST?source=3&format=json&per_page=100",
+        "note": "Control of corruption, governance estimate (Worldwide Governance Indicators)"
+      }
+    ],
+    "dusseldorf-de": [
+      {
+        "metric": "clean_government",
+        "value": 1.68,
+        "period": "2025",
+        "level": "country",
+        "source": "worldbank-wgi",
+        "retrieved": "2026-12-16",
+        "url": "https://api.worldbank.org/v2/country/DE/indicator/GOV_WGI_CC.EST?source=3&format=json&per_page=100",
+        "note": "Control of corruption, governance estimate (Worldwide Governance Indicators)"
+      }
+    ],
+    "leipzig-de": [
+      {
+        "metric": "clean_government",
+        "value": 1.68,
+        "period": "2025",
+        "level": "country",
+        "source": "worldbank-wgi",
+        "retrieved": "2026-12-16",
+        "url": "https://api.worldbank.org/v2/country/DE/indicator/GOV_WGI_CC.EST?source=3&format=json&per_page=100",
+        "note": "Control of corruption, governance estimate (Worldwide Governance Indicators)"
+      }
+    ],
+    "utrecht-nl": [
+      {
+        "metric": "clean_government",
+        "value": 1.87,
+        "period": "2025",
+        "level": "country",
+        "source": "worldbank-wgi",
+        "retrieved": "2026-12-16",
+        "url": "https://api.worldbank.org/v2/country/NL/indicator/GOV_WGI_CC.EST?source=3&format=json&per_page=100",
+        "note": "Control of corruption, governance estimate (Worldwide Governance Indicators)"
+      }
+    ],
+    "the-hague-nl": [
+      {
+        "metric": "clean_government",
+        "value": 1.87,
+        "period": "2025",
+        "level": "country",
+        "source": "worldbank-wgi",
+        "retrieved": "2026-12-16",
+        "url": "https://api.worldbank.org/v2/country/NL/indicator/GOV_WGI_CC.EST?source=3&format=json&per_page=100",
+        "note": "Control of corruption, governance estimate (Worldwide Governance Indicators)"
+      }
+    ],
+    "antwerp-be": [
+      {
+        "metric": "clean_government",
+        "value": 1.36,
+        "period": "2025",
+        "level": "country",
+        "source": "worldbank-wgi",
+        "retrieved": "2026-12-16",
+        "url": "https://api.worldbank.org/v2/country/BE/indicator/GOV_WGI_CC.EST?source=3&format=json&per_page=100",
+        "note": "Control of corruption, governance estimate (Worldwide Governance Indicators)"
+      }
+    ],
+    "basel-ch": [
+      {
+        "metric": "clean_government",
+        "value": 1.98,
+        "period": "2025",
+        "level": "country",
+        "source": "worldbank-wgi",
+        "retrieved": "2026-12-16",
+        "url": "https://api.worldbank.org/v2/country/CH/indicator/GOV_WGI_CC.EST?source=3&format=json&per_page=100",
+        "note": "Control of corruption, governance estimate (Worldwide Governance Indicators)"
+      }
+    ],
+    "gothenburg-se": [
+      {
+        "metric": "clean_government",
+        "value": 1.96,
+        "period": "2025",
+        "level": "country",
+        "source": "worldbank-wgi",
+        "retrieved": "2026-12-16",
+        "url": "https://api.worldbank.org/v2/country/SE/indicator/GOV_WGI_CC.EST?source=3&format=json&per_page=100",
+        "note": "Control of corruption, governance estimate (Worldwide Governance Indicators)"
+      }
+    ],
+    "aarhus-dk": [
+      {
+        "metric": "clean_government",
+        "value": 2.26,
+        "period": "2025",
+        "level": "country",
+        "source": "worldbank-wgi",
+        "retrieved": "2026-12-16",
+        "url": "https://api.worldbank.org/v2/country/DK/indicator/GOV_WGI_CC.EST?source=3&format=json&per_page=100",
+        "note": "Control of corruption, governance estimate (Worldwide Governance Indicators)"
+      }
+    ],
+    "bergen-no": [
+      {
+        "metric": "clean_government",
+        "value": 1.93,
+        "period": "2025",
+        "level": "country",
+        "source": "worldbank-wgi",
+        "retrieved": "2026-12-16",
+        "url": "https://api.worldbank.org/v2/country/NO/indicator/GOV_WGI_CC.EST?source=3&format=json&per_page=100",
+        "note": "Control of corruption, governance estimate (Worldwide Governance Indicators)"
+      }
+    ],
+    "genoa-it": [
+      {
+        "metric": "clean_government",
+        "value": 0.58,
+        "period": "2025",
+        "level": "country",
+        "source": "worldbank-wgi",
+        "retrieved": "2026-12-16",
+        "url": "https://api.worldbank.org/v2/country/IT/indicator/GOV_WGI_CC.EST?source=3&format=json&per_page=100",
+        "note": "Control of corruption, governance estimate (Worldwide Governance Indicators)"
+      }
+    ],
+    "palermo-it": [
+      {
+        "metric": "clean_government",
+        "value": 0.58,
+        "period": "2025",
+        "level": "country",
+        "source": "worldbank-wgi",
+        "retrieved": "2026-12-16",
+        "url": "https://api.worldbank.org/v2/country/IT/indicator/GOV_WGI_CC.EST?source=3&format=json&per_page=100",
+        "note": "Control of corruption, governance estimate (Worldwide Governance Indicators)"
+      }
+    ],
+    "seville-es": [
+      {
+        "metric": "clean_government",
+        "value": 0.65,
+        "period": "2025",
+        "level": "country",
+        "source": "worldbank-wgi",
+        "retrieved": "2026-12-16",
+        "url": "https://api.worldbank.org/v2/country/ES/indicator/GOV_WGI_CC.EST?source=3&format=json&per_page=100",
+        "note": "Control of corruption, governance estimate (Worldwide Governance Indicators)"
+      }
+    ],
+    "bilbao-es": [
+      {
+        "metric": "clean_government",
+        "value": 0.65,
+        "period": "2025",
+        "level": "country",
+        "source": "worldbank-wgi",
+        "retrieved": "2026-12-16",
+        "url": "https://api.worldbank.org/v2/country/ES/indicator/GOV_WGI_CC.EST?source=3&format=json&per_page=100",
+        "note": "Control of corruption, governance estimate (Worldwide Governance Indicators)"
+      }
+    ],
+    "palma-es": [
+      {
+        "metric": "clean_government",
+        "value": 0.65,
+        "period": "2025",
+        "level": "country",
+        "source": "worldbank-wgi",
+        "retrieved": "2026-12-16",
+        "url": "https://api.worldbank.org/v2/country/ES/indicator/GOV_WGI_CC.EST?source=3&format=json&per_page=100",
+        "note": "Control of corruption, governance estimate (Worldwide Governance Indicators)"
+      }
+    ],
+    "las-palmas-es": [
+      {
+        "metric": "clean_government",
+        "value": 0.65,
+        "period": "2025",
+        "level": "country",
+        "source": "worldbank-wgi",
+        "retrieved": "2026-12-16",
+        "url": "https://api.worldbank.org/v2/country/ES/indicator/GOV_WGI_CC.EST?source=3&format=json&per_page=100",
+        "note": "Control of corruption, governance estimate (Worldwide Governance Indicators)"
+      }
+    ],
+    "wroclaw-pl": [
+      {
+        "metric": "clean_government",
+        "value": 0.85,
+        "period": "2025",
+        "level": "country",
+        "source": "worldbank-wgi",
+        "retrieved": "2026-12-16",
+        "url": "https://api.worldbank.org/v2/country/PL/indicator/GOV_WGI_CC.EST?source=3&format=json&per_page=100",
+        "note": "Control of corruption, governance estimate (Worldwide Governance Indicators)"
+      }
+    ],
+    "gdansk-pl": [
+      {
+        "metric": "clean_government",
+        "value": 0.85,
+        "period": "2025",
+        "level": "country",
+        "source": "worldbank-wgi",
+        "retrieved": "2026-12-16",
+        "url": "https://api.worldbank.org/v2/country/PL/indicator/GOV_WGI_CC.EST?source=3&format=json&per_page=100",
+        "note": "Control of corruption, governance estimate (Worldwide Governance Indicators)"
+      }
+    ],
+    "thessaloniki-gr": [
+      {
+        "metric": "clean_government",
+        "value": 0.25,
+        "period": "2025",
+        "level": "country",
+        "source": "worldbank-wgi",
+        "retrieved": "2026-12-16",
+        "url": "https://api.worldbank.org/v2/country/GR/indicator/GOV_WGI_CC.EST?source=3&format=json&per_page=100",
+        "note": "Control of corruption, governance estimate (Worldwide Governance Indicators)"
+      }
+    ],
+    "funchal-pt": [
+      {
+        "metric": "clean_government",
+        "value": 0.77,
+        "period": "2025",
+        "level": "country",
+        "source": "worldbank-wgi",
+        "retrieved": "2026-12-16",
+        "url": "https://api.worldbank.org/v2/country/PT/indicator/GOV_WGI_CC.EST?source=3&format=json&per_page=100",
+        "note": "Control of corruption, governance estimate (Worldwide Governance Indicators)"
+      }
+    ],
+    "faro-pt": [
+      {
+        "metric": "clean_government",
+        "value": 0.77,
+        "period": "2025",
+        "level": "country",
+        "source": "worldbank-wgi",
+        "retrieved": "2026-12-16",
+        "url": "https://api.worldbank.org/v2/country/PT/indicator/GOV_WGI_CC.EST?source=3&format=json&per_page=100",
+        "note": "Control of corruption, governance estimate (Worldwide Governance Indicators)"
+      }
+    ],
+    "lausanne-ch": [
+      {
+        "metric": "clean_government",
+        "value": 1.98,
+        "period": "2025",
+        "level": "country",
+        "source": "worldbank-wgi",
+        "retrieved": "2026-12-16",
+        "url": "https://api.worldbank.org/v2/country/CH/indicator/GOV_WGI_CC.EST?source=3&format=json&per_page=100",
+        "note": "Control of corruption, governance estimate (Worldwide Governance Indicators)"
+      }
+    ],
+    "malmo-se": [
+      {
+        "metric": "clean_government",
+        "value": 1.96,
+        "period": "2025",
+        "level": "country",
+        "source": "worldbank-wgi",
+        "retrieved": "2026-12-16",
+        "url": "https://api.worldbank.org/v2/country/SE/indicator/GOV_WGI_CC.EST?source=3&format=json&per_page=100",
+        "note": "Control of corruption, governance estimate (Worldwide Governance Indicators)"
+      }
+    ],
+    "graz-at": [
+      {
+        "metric": "clean_government",
+        "value": 1.3,
+        "period": "2025",
+        "level": "country",
+        "source": "worldbank-wgi",
+        "retrieved": "2026-12-16",
+        "url": "https://api.worldbank.org/v2/country/AT/indicator/GOV_WGI_CC.EST?source=3&format=json&per_page=100",
+        "note": "Control of corruption, governance estimate (Worldwide Governance Indicators)"
+      }
+    ],
+    "brno-cz": [
+      {
+        "metric": "clean_government",
+        "value": 0.78,
+        "period": "2025",
+        "level": "country",
+        "source": "worldbank-wgi",
+        "retrieved": "2026-12-16",
+        "url": "https://api.worldbank.org/v2/country/CZ/indicator/GOV_WGI_CC.EST?source=3&format=json&per_page=100",
+        "note": "Control of corruption, governance estimate (Worldwide Governance Indicators)"
+      }
+    ],
+    "lille-fr": [
+      {
+        "metric": "clean_government",
+        "value": 1.24,
+        "period": "2025",
+        "level": "country",
+        "source": "worldbank-wgi",
+        "retrieved": "2026-12-16",
+        "url": "https://api.worldbank.org/v2/country/FR/indicator/GOV_WGI_CC.EST?source=3&format=json&per_page=100",
+        "note": "Control of corruption, governance estimate (Worldwide Governance Indicators)"
+      }
+    ],
+    "bern-ch": [
+      {
+        "metric": "clean_government",
+        "value": 1.98,
+        "period": "2025",
+        "level": "country",
+        "source": "worldbank-wgi",
+        "retrieved": "2026-12-16",
+        "url": "https://api.worldbank.org/v2/country/CH/indicator/GOV_WGI_CC.EST?source=3&format=json&per_page=100",
+        "note": "Control of corruption, governance estimate (Worldwide Governance Indicators)"
+      }
+    ],
+    "bari-it": [
+      {
+        "metric": "clean_government",
+        "value": 0.58,
+        "period": "2025",
+        "level": "country",
+        "source": "worldbank-wgi",
+        "retrieved": "2026-12-16",
+        "url": "https://api.worldbank.org/v2/country/IT/indicator/GOV_WGI_CC.EST?source=3&format=json&per_page=100",
+        "note": "Control of corruption, governance estimate (Worldwide Governance Indicators)"
+      }
     ]
   }
 }

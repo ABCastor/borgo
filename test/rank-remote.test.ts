@@ -18,7 +18,9 @@ test("rank_cities: three real questions run through remote HTTP and match local 
     const tools = (await remote.client.listTools()).tools;
     const tool = tools.find((t) => t.name === "rank_cities")!;
     assert.equal((tool._meta?.ui as { resourceUri: string }).resourceUri, "ui://borgo/compare.html");
-    const expected = ["Los Angeles", "Naples", "Tokyo"];
+    // Palermo (official rent 286, 2,696 sun hours) joined the published set and undercuts Naples, the former answer.
+    // Houston (Texas, no state income tax, 2025 ACS rent) joined the published set and leads the EUR 80,000 map; Tokyo was first before.
+    const expected = ["Los Angeles", "Palermo", "Houston"];
     for (const [i, example] of EXAMPLES.entries()) {
       const ask = { name: "rank_cities", arguments: example.arguments };
       const result = await remote.client.callTool(ask);

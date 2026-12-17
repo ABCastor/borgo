@@ -1,5 +1,5 @@
 {
-  "builtAt": "2026-12-14T06:51:05.397Z",
+  "builtAt": "2026-12-17T01:17:44.990Z",
   "parts": [
     {
       "id": "open",
@@ -73,13 +73,13 @@
       "notices": [],
       "part": "open",
       "file": "data/dataset.json",
-      "observations": 56,
+      "observations": 111,
       "metrics": [
         "abortion_law"
       ],
       "retrieved": [
         "2026-11-09",
-        "2026-12-14"
+        "2026-12-16"
       ],
       "provides": []
     },
@@ -139,7 +139,7 @@
       "notices": [],
       "part": "open",
       "file": "data/dataset.json",
-      "observations": 62,
+      "observations": 160,
       "metrics": [
         "active_commute_share",
         "commute_minutes",
@@ -151,7 +151,7 @@
       ],
       "retrieved": [
         "2026-11-05",
-        "2026-11-05"
+        "2026-12-16"
       ],
       "provides": []
     },
@@ -268,14 +268,14 @@
       "notices": [],
       "part": "open",
       "file": "data/dataset.json",
-      "observations": 4,
+      "observations": 8,
       "metrics": [
         "rent_1bed",
         "rent_3bed"
       ],
       "retrieved": [
         "2026-11-15",
-        "2026-11-15"
+        "2026-12-16"
       ],
       "provides": []
     },
@@ -316,14 +316,14 @@
       "notices": [],
       "part": "open",
       "file": "data/dataset.json",
-      "observations": 4,
+      "observations": 10,
       "metrics": [
         "rent_1bed",
         "rent_3bed"
       ],
       "retrieved": [
         "2026-11-15",
-        "2026-11-15"
+        "2026-12-16"
       ],
       "provides": []
     },
@@ -342,14 +342,14 @@
       "notices": [],
       "part": "open",
       "file": "data/dataset.json",
-      "observations": 112,
+      "observations": 311,
       "metrics": [
         "english_official",
         "english_share"
       ],
       "retrieved": [
         "2026-10-27",
-        "2026-10-27"
+        "2026-12-16"
       ],
       "provides": []
     },
@@ -370,14 +370,14 @@
       ],
       "part": "cmhc",
       "file": "data/dataset-cmhc.json",
-      "observations": 6,
+      "observations": 16,
       "metrics": [
         "rent_1bed",
         "rent_3bed"
       ],
       "retrieved": [
         "2026-11-05",
-        "2026-11-05"
+        "2026-12-16"
       ],
       "provides": []
     },
@@ -396,7 +396,7 @@
       "notices": [],
       "part": "open",
       "file": "data/dataset.json",
-      "observations": 56,
+      "observations": 123,
       "metrics": [
         "same_sex_couples"
       ],
@@ -469,14 +469,14 @@
       "notices": [],
       "part": "open",
       "file": "data/dataset.json",
-      "observations": 6,
+      "observations": 16,
       "metrics": [
         "rent_1bed",
         "rent_3bed"
       ],
       "retrieved": [
         "2026-11-15",
-        "2026-11-15"
+        "2026-12-16"
       ],
       "provides": []
     },
@@ -517,14 +517,14 @@
       "notices": [],
       "part": "open",
       "file": "data/dataset.json",
-      "observations": 8,
+      "observations": 16,
       "metrics": [
         "rent_1bed",
         "rent_3bed"
       ],
       "retrieved": [
         "2026-11-15",
-        "2026-11-15"
+        "2026-12-16"
       ],
       "provides": []
     },
@@ -703,13 +703,13 @@
       "notices": [],
       "part": "open",
       "file": "data/dataset.json",
-      "observations": 57,
+      "observations": 162,
       "metrics": [
         "founders_running_club"
       ],
       "retrieved": [
         "2026-10-27",
-        "2026-10-27"
+        "2026-12-16"
       ],
       "provides": []
     },
@@ -728,14 +728,14 @@
       "notices": [],
       "part": "open",
       "file": "data/dataset.json",
-      "observations": 4,
+      "observations": 14,
       "metrics": [
         "rent_1bed",
         "rent_3bed"
       ],
       "retrieved": [
         "2026-11-05",
-        "2026-11-05"
+        "2026-12-16"
       ],
       "provides": []
     },
@@ -778,13 +778,13 @@
       ],
       "part": "open",
       "file": "data/dataset.json",
-      "observations": 56,
+      "observations": 160,
       "metrics": [
         "city_edge_km"
       ],
       "retrieved": [
         "2026-11-05",
-        "2026-11-05"
+        "2026-12-16"
       ],
       "provides": []
     },
@@ -803,13 +803,13 @@
       "notices": [],
       "part": "open",
       "file": "data/dataset.json",
-      "observations": 56,
+      "observations": 157,
       "metrics": [
         "github_developers"
       ],
       "retrieved": [
         "2026-11-05",
-        "2026-11-05"
+        "2026-12-16"
       ],
       "provides": []
     },
@@ -902,14 +902,14 @@
       "notices": [],
       "part": "omi",
       "file": "data/dataset-omi.json",
-      "observations": 12,
+      "observations": 18,
       "metrics": [
         "rent_1bed",
         "rent_3bed"
       ],
       "retrieved": [
         "2026-11-15",
-        "2026-11-15"
+        "2026-12-16"
       ],
       "provides": []
     },
@@ -954,13 +954,13 @@
       "notices": [],
       "part": "open",
       "file": "data/dataset.json",
-      "observations": 57,
+      "observations": 123,
       "metrics": [
         "annual_leave"
       ],
       "retrieved": [
         "2026-11-04",
-        "2026-11-04"
+        "2026-12-16"
       ],
       "provides": []
     },
@@ -979,14 +979,14 @@
       "notices": [],
       "part": "open",
       "file": "data/dataset.json",
-      "observations": 42,
+      "observations": 128,
       "metrics": [
         "sunshine_hours",
         "sunshine_monthly"
       ],
       "retrieved": [
         "2026-10-27",
-        "2026-10-27"
+        "2026-12-16"
       ],
       "provides": []
     },
@@ -1005,13 +1005,13 @@
       "notices": [],
       "part": "open",
       "file": "data/dataset.json",
-      "observations": 56,
+      "observations": 160,
       "metrics": [
         "download_mbps"
       ],
       "retrieved": [
         "2026-10-27",
-        "2026-10-27"
+        "2026-12-16"
       ],
       "provides": []
     },
@@ -1030,13 +1030,13 @@
       "notices": [],
       "part": "open",
       "file": "data/dataset.json",
-      "observations": 56,
+      "observations": 152,
       "metrics": [
         "public_holidays"
       ],
       "retrieved": [
         "2026-11-04",
-        "2026-11-04"
+        "2026-12-16"
       ],
       "provides": []
     },
@@ -1077,13 +1077,13 @@
       "notices": [],
       "part": "open",
       "file": "data/dataset.json",
-      "observations": 57,
+      "observations": 162,
       "metrics": [
         "sea_km"
       ],
       "retrieved": [
         "2026-10-27",
-        "2026-10-27"
+        "2026-12-16"
       ],
       "provides": [
         "the world map (public/data/map.json)"
@@ -1132,7 +1132,7 @@
       ],
       "part": "open",
       "file": "data/dataset.json",
-      "observations": 330,
+      "observations": 750,
       "metrics": [
         "childcare_fees_1",
         "childcare_fees_2",
@@ -1143,7 +1143,7 @@
       ],
       "retrieved": [
         "2026-11-04",
-        "2026-11-04"
+        "2026-12-16"
       ],
       "provides": []
     },
@@ -1164,14 +1164,14 @@
       ],
       "part": "open",
       "file": "data/dataset.json",
-      "observations": 110,
+      "observations": 282,
       "metrics": [
         "leave_fathers",
         "leave_mothers"
       ],
       "retrieved": [
         "2026-11-04",
-        "2026-11-04"
+        "2026-12-16"
       ],
       "provides": []
     },
@@ -1192,13 +1192,13 @@
       ],
       "part": "open",
       "file": "data/dataset.json",
-      "observations": 46,
+      "observations": 99,
       "metrics": [
         "life_evaluation"
       ],
       "retrieved": [
         "2026-10-27",
-        "2026-10-27"
+        "2026-12-16"
       ],
       "provides": []
     },
@@ -1258,14 +1258,14 @@
       "notices": [],
       "part": "open",
       "file": "data/dataset.json",
-      "observations": 8,
+      "observations": 14,
       "metrics": [
         "rent_1bed",
         "rent_3bed"
       ],
       "retrieved": [
         "2026-10-27",
-        "2026-10-27"
+        "2026-12-16"
       ],
       "provides": []
     },
@@ -1286,7 +1286,7 @@
       ],
       "part": "open",
       "file": "data/dataset.json",
-      "observations": 1767,
+      "observations": 5022,
       "metrics": [
         "active_days",
         "beach_days",
@@ -1322,7 +1322,7 @@
       ],
       "retrieved": [
         "2026-10-28",
-        "2026-12-10"
+        "2026-12-17"
       ],
       "provides": []
     },
@@ -1341,14 +1341,14 @@
       "notices": [],
       "part": "open",
       "file": "data/dataset.json",
-      "observations": 114,
+      "observations": 324,
       "metrics": [
         "builder_density",
         "research_output"
       ],
       "retrieved": [
         "2026-10-27",
-        "2026-10-27"
+        "2026-12-16"
       ],
       "provides": []
     },
@@ -1367,7 +1367,7 @@
       "notices": [],
       "part": "odbl",
       "file": "data/dataset-odbl.json",
-      "observations": 399,
+      "observations": 574,
       "metrics": [
         "climbing_gyms",
         "coworking",
@@ -1379,7 +1379,7 @@
       ],
       "retrieved": [
         "2026-10-27",
-        "2026-10-27"
+        "2026-12-16"
       ],
       "provides": []
     },
@@ -1398,14 +1398,14 @@
       "notices": [],
       "part": "odbl",
       "file": "data/dataset-odbl.json",
-      "observations": 113,
+      "observations": 157,
       "metrics": [
         "bike_network",
         "walkable_share"
       ],
       "retrieved": [
         "2026-11-05",
-        "2026-11-05"
+        "2026-12-16"
       ],
       "provides": []
     },
@@ -1424,14 +1424,14 @@
       "notices": [],
       "part": "open",
       "file": "data/dataset.json",
-      "observations": 114,
+      "observations": 324,
       "metrics": [
         "airport_km",
         "airports_100km"
       ],
       "retrieved": [
         "2026-10-27",
-        "2026-10-27"
+        "2026-12-16"
       ],
       "provides": []
     },
@@ -1450,13 +1450,13 @@
       "notices": [],
       "part": "open",
       "file": "data/dataset.json",
-      "observations": 33,
+      "observations": 73,
       "metrics": [
         "politics_lr"
       ],
       "retrieved": [
         "2026-11-05",
-        "2026-11-05"
+        "2026-12-16"
       ],
       "provides": []
     },
@@ -1501,14 +1501,14 @@
       "notices": [],
       "part": "open",
       "file": "data/dataset.json",
-      "observations": 114,
+      "observations": 324,
       "metrics": [
         "research_institutes",
         "universities"
       ],
       "retrieved": [
         "2026-10-27",
-        "2026-10-27"
+        "2026-12-16"
       ],
       "provides": []
     },
@@ -1553,14 +1553,14 @@
       "notices": [],
       "part": "open",
       "file": "data/dataset.json",
-      "observations": 2,
+      "observations": 4,
       "metrics": [
         "rent_1bed",
         "rent_3bed"
       ],
       "retrieved": [
         "2026-11-15",
-        "2026-11-15"
+        "2026-12-16"
       ],
       "provides": []
     },
@@ -1706,13 +1706,13 @@
       "notices": [],
       "part": "open",
       "file": "data/dataset.json",
-      "observations": 57,
+      "observations": 162,
       "metrics": [
         "mountain_km"
       ],
       "retrieved": [
         "2026-10-27",
-        "2026-10-27"
+        "2026-12-16"
       ],
       "provides": []
     },
@@ -1782,13 +1782,13 @@
       ],
       "part": "who",
       "file": "data/dataset-who.json",
-      "observations": 54,
+      "observations": 121,
       "metrics": [
         "pm25"
       ],
       "retrieved": [
         "2026-11-05",
-        "2026-11-05"
+        "2026-12-16"
       ],
       "provides": []
     },
@@ -1832,14 +1832,14 @@
       "notices": [],
       "part": "open",
       "file": "data/dataset.json",
-      "observations": 62,
+      "observations": 166,
       "metrics": [
         "sunshine_hours",
         "sunshine_monthly"
       ],
       "retrieved": [
         "2026-10-27",
-        "2026-10-27"
+        "2026-12-16"
       ],
       "provides": []
     },
@@ -1858,7 +1858,7 @@
       "notices": [],
       "part": "open",
       "file": "data/dataset.json",
-      "observations": 398,
+      "observations": 1026,
       "metrics": [
         "degree_share",
         "doctors",
@@ -1870,7 +1870,7 @@
       ],
       "retrieved": [
         "2026-10-27",
-        "2026-11-05"
+        "2026-12-16"
       ],
       "provides": []
     },
@@ -1889,13 +1889,13 @@
       "notices": [],
       "part": "open",
       "file": "data/dataset.json",
-      "observations": 57,
+      "observations": 162,
       "metrics": [
         "clean_government"
       ],
       "retrieved": [
         "2026-11-05",
-        "2026-11-05"
+        "2026-12-16"
       ],
       "provides": []
     }

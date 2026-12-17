@@ -1255,6 +1255,2306 @@
         "url": "https://api.worldbank.org/v2/country/AE/indicator/SL.UEM.TOTL.ZS?format=json&per_page=100&date=2015:2026",
         "note": "Unemployment, % of the labour force, ILO modelled estimate (via World Bank)"
       }
+    ],
+    "reykjavik-is": [
+      {
+        "metric": "doctors",
+        "value": 4.37,
+        "period": "2023",
+        "level": "country",
+        "source": "worldbank-wdi",
+        "retrieved": "2026-12-16",
+        "url": "https://api.worldbank.org/v2/country/IS/indicator/SH.MED.PHYS.ZS?format=json&per_page=100&date=2015:2026",
+        "note": "Physicians per 1,000 people (WHO Global Health Workforce Statistics via World Bank)"
+      },
+      {
+        "metric": "unemployment",
+        "value": 3.6,
+        "period": "2025",
+        "level": "country",
+        "source": "worldbank-wdi",
+        "retrieved": "2026-12-16",
+        "url": "https://api.worldbank.org/v2/country/IS/indicator/SL.UEM.TOTL.ZS?format=json&per_page=100&date=2015:2026",
+        "note": "Unemployment, % of the labour force, ILO modelled estimate (via World Bank)"
+      }
+    ],
+    "riga-lv": [
+      {
+        "metric": "doctors",
+        "value": 3.4,
+        "period": "2022",
+        "level": "country",
+        "source": "worldbank-wdi",
+        "retrieved": "2026-12-16",
+        "url": "https://api.worldbank.org/v2/country/LV/indicator/SH.MED.PHYS.ZS?format=json&per_page=100&date=2015:2026",
+        "note": "Physicians per 1,000 people (WHO Global Health Workforce Statistics via World Bank)"
+      },
+      {
+        "metric": "unemployment",
+        "value": 6.6,
+        "period": "2025",
+        "level": "country",
+        "source": "worldbank-wdi",
+        "retrieved": "2026-12-16",
+        "url": "https://api.worldbank.org/v2/country/LV/indicator/SL.UEM.TOTL.ZS?format=json&per_page=100&date=2015:2026",
+        "note": "Unemployment, % of the labour force, ILO modelled estimate (via World Bank)"
+      }
+    ],
+    "vilnius-lt": [
+      {
+        "metric": "doctors",
+        "value": 4.47,
+        "period": "2022",
+        "level": "country",
+        "source": "worldbank-wdi",
+        "retrieved": "2026-12-16",
+        "url": "https://api.worldbank.org/v2/country/LT/indicator/SH.MED.PHYS.ZS?format=json&per_page=100&date=2015:2026",
+        "note": "Physicians per 1,000 people (WHO Global Health Workforce Statistics via World Bank)"
+      },
+      {
+        "metric": "unemployment",
+        "value": 6.7,
+        "period": "2025",
+        "level": "country",
+        "source": "worldbank-wdi",
+        "retrieved": "2026-12-16",
+        "url": "https://api.worldbank.org/v2/country/LT/indicator/SL.UEM.TOTL.ZS?format=json&per_page=100&date=2015:2026",
+        "note": "Unemployment, % of the labour force, ILO modelled estimate (via World Bank)"
+      }
+    ],
+    "ljubljana-si": [
+      {
+        "metric": "doctors",
+        "value": 3.37,
+        "period": "2022",
+        "level": "country",
+        "source": "worldbank-wdi",
+        "retrieved": "2026-12-16",
+        "url": "https://api.worldbank.org/v2/country/SI/indicator/SH.MED.PHYS.ZS?format=json&per_page=100&date=2015:2026",
+        "note": "Physicians per 1,000 people (WHO Global Health Workforce Statistics via World Bank)"
+      },
+      {
+        "metric": "unemployment",
+        "value": 3.2,
+        "period": "2025",
+        "level": "country",
+        "source": "worldbank-wdi",
+        "retrieved": "2026-12-16",
+        "url": "https://api.worldbank.org/v2/country/SI/indicator/SL.UEM.TOTL.ZS?format=json&per_page=100&date=2015:2026",
+        "note": "Unemployment, % of the labour force, ILO modelled estimate (via World Bank)"
+      }
+    ],
+    "zagreb-hr": [
+      {
+        "metric": "doctors",
+        "value": 3.91,
+        "period": "2022",
+        "level": "country",
+        "source": "worldbank-wdi",
+        "retrieved": "2026-12-16",
+        "url": "https://api.worldbank.org/v2/country/HR/indicator/SH.MED.PHYS.ZS?format=json&per_page=100&date=2015:2026",
+        "note": "Physicians per 1,000 people (WHO Global Health Workforce Statistics via World Bank)"
+      },
+      {
+        "metric": "unemployment",
+        "value": 5,
+        "period": "2025",
+        "level": "country",
+        "source": "worldbank-wdi",
+        "retrieved": "2026-12-16",
+        "url": "https://api.worldbank.org/v2/country/HR/indicator/SL.UEM.TOTL.ZS?format=json&per_page=100&date=2015:2026",
+        "note": "Unemployment, % of the labour force, ILO modelled estimate (via World Bank)"
+      }
+    ],
+    "bratislava-sk": [
+      {
+        "metric": "doctors",
+        "value": 3.7,
+        "period": "2022",
+        "level": "country",
+        "source": "worldbank-wdi",
+        "retrieved": "2026-12-16",
+        "url": "https://api.worldbank.org/v2/country/SK/indicator/SH.MED.PHYS.ZS?format=json&per_page=100&date=2015:2026",
+        "note": "Physicians per 1,000 people (WHO Global Health Workforce Statistics via World Bank)"
+      },
+      {
+        "metric": "unemployment",
+        "value": 5.4,
+        "period": "2025",
+        "level": "country",
+        "source": "worldbank-wdi",
+        "retrieved": "2026-12-16",
+        "url": "https://api.worldbank.org/v2/country/SK/indicator/SL.UEM.TOTL.ZS?format=json&per_page=100&date=2015:2026",
+        "note": "Unemployment, % of the labour force, ILO modelled estimate (via World Bank)"
+      }
+    ],
+    "bucharest-ro": [
+      {
+        "metric": "doctors",
+        "value": 3.63,
+        "period": "2022",
+        "level": "country",
+        "source": "worldbank-wdi",
+        "retrieved": "2026-12-16",
+        "url": "https://api.worldbank.org/v2/country/RO/indicator/SH.MED.PHYS.ZS?format=json&per_page=100&date=2015:2026",
+        "note": "Physicians per 1,000 people (WHO Global Health Workforce Statistics via World Bank)"
+      },
+      {
+        "metric": "unemployment",
+        "value": 6,
+        "period": "2025",
+        "level": "country",
+        "source": "worldbank-wdi",
+        "retrieved": "2026-12-16",
+        "url": "https://api.worldbank.org/v2/country/RO/indicator/SL.UEM.TOTL.ZS?format=json&per_page=100&date=2015:2026",
+        "note": "Unemployment, % of the labour force, ILO modelled estimate (via World Bank)"
+      }
+    ],
+    "luxembourg-lu": [
+      {
+        "metric": "doctors",
+        "value": 2.98,
+        "period": "2017",
+        "level": "country",
+        "source": "worldbank-wdi",
+        "retrieved": "2026-12-16",
+        "url": "https://api.worldbank.org/v2/country/LU/indicator/SH.MED.PHYS.ZS?format=json&per_page=100&date=2015:2026",
+        "note": "Physicians per 1,000 people (WHO Global Health Workforce Statistics via World Bank)"
+      },
+      {
+        "metric": "unemployment",
+        "value": 6.3,
+        "period": "2025",
+        "level": "country",
+        "source": "worldbank-wdi",
+        "retrieved": "2026-12-16",
+        "url": "https://api.worldbank.org/v2/country/LU/indicator/SL.UEM.TOTL.ZS?format=json&per_page=100&date=2015:2026",
+        "note": "Unemployment, % of the labour force, ILO modelled estimate (via World Bank)"
+      }
+    ],
+    "nicosia-cy": [
+      {
+        "metric": "doctors",
+        "value": 3.56,
+        "period": "2022",
+        "level": "country",
+        "source": "worldbank-wdi",
+        "retrieved": "2026-12-16",
+        "url": "https://api.worldbank.org/v2/country/CY/indicator/SH.MED.PHYS.ZS?format=json&per_page=100&date=2015:2026",
+        "note": "Physicians per 1,000 people (WHO Global Health Workforce Statistics via World Bank)"
+      },
+      {
+        "metric": "unemployment",
+        "value": 4.9,
+        "period": "2025",
+        "level": "country",
+        "source": "worldbank-wdi",
+        "retrieved": "2026-12-16",
+        "url": "https://api.worldbank.org/v2/country/CY/indicator/SL.UEM.TOTL.ZS?format=json&per_page=100&date=2015:2026",
+        "note": "Unemployment, % of the labour force, ILO modelled estimate (via World Bank)"
+      }
+    ],
+    "istanbul-tr": [
+      {
+        "metric": "doctors",
+        "value": 2.24,
+        "period": "2022",
+        "level": "country",
+        "source": "worldbank-wdi",
+        "retrieved": "2026-12-16",
+        "url": "https://api.worldbank.org/v2/country/TR/indicator/SH.MED.PHYS.ZS?format=json&per_page=100&date=2015:2026",
+        "note": "Physicians per 1,000 people (WHO Global Health Workforce Statistics via World Bank)"
+      },
+      {
+        "metric": "unemployment",
+        "value": 8.5,
+        "period": "2025",
+        "level": "country",
+        "source": "worldbank-wdi",
+        "retrieved": "2026-12-16",
+        "url": "https://api.worldbank.org/v2/country/TR/indicator/SL.UEM.TOTL.ZS?format=json&per_page=100&date=2015:2026",
+        "note": "Unemployment, % of the labour force, ILO modelled estimate (via World Bank)"
+      }
+    ],
+    "sofia-bg": [
+      {
+        "metric": "doctors",
+        "value": 4.33,
+        "period": "2022",
+        "level": "country",
+        "source": "worldbank-wdi",
+        "retrieved": "2026-12-16",
+        "url": "https://api.worldbank.org/v2/country/BG/indicator/SH.MED.PHYS.ZS?format=json&per_page=100&date=2015:2026",
+        "note": "Physicians per 1,000 people (WHO Global Health Workforce Statistics via World Bank)"
+      },
+      {
+        "metric": "unemployment",
+        "value": 3.5,
+        "period": "2025",
+        "level": "country",
+        "source": "worldbank-wdi",
+        "retrieved": "2026-12-16",
+        "url": "https://api.worldbank.org/v2/country/BG/indicator/SL.UEM.TOTL.ZS?format=json&per_page=100&date=2015:2026",
+        "note": "Unemployment, % of the labour force, ILO modelled estimate (via World Bank)"
+      }
+    ],
+    "washington-us": [
+      {
+        "metric": "doctors",
+        "value": 3.68,
+        "period": "2022",
+        "level": "country",
+        "source": "worldbank-wdi",
+        "retrieved": "2026-12-16",
+        "url": "https://api.worldbank.org/v2/country/US/indicator/SH.MED.PHYS.ZS?format=json&per_page=100&date=2015:2026",
+        "note": "Physicians per 1,000 people (WHO Global Health Workforce Statistics via World Bank)"
+      },
+      {
+        "metric": "unemployment",
+        "value": 4.2,
+        "period": "2025",
+        "level": "country",
+        "source": "worldbank-wdi",
+        "retrieved": "2026-12-16",
+        "url": "https://api.worldbank.org/v2/country/US/indicator/SL.UEM.TOTL.ZS?format=json&per_page=100&date=2015:2026",
+        "note": "Unemployment, % of the labour force, ILO modelled estimate (via World Bank)"
+      }
+    ],
+    "philadelphia-us": [
+      {
+        "metric": "doctors",
+        "value": 3.68,
+        "period": "2022",
+        "level": "country",
+        "source": "worldbank-wdi",
+        "retrieved": "2026-12-16",
+        "url": "https://api.worldbank.org/v2/country/US/indicator/SH.MED.PHYS.ZS?format=json&per_page=100&date=2015:2026",
+        "note": "Physicians per 1,000 people (WHO Global Health Workforce Statistics via World Bank)"
+      },
+      {
+        "metric": "unemployment",
+        "value": 4.2,
+        "period": "2025",
+        "level": "country",
+        "source": "worldbank-wdi",
+        "retrieved": "2026-12-16",
+        "url": "https://api.worldbank.org/v2/country/US/indicator/SL.UEM.TOTL.ZS?format=json&per_page=100&date=2015:2026",
+        "note": "Unemployment, % of the labour force, ILO modelled estimate (via World Bank)"
+      }
+    ],
+    "atlanta-us": [
+      {
+        "metric": "doctors",
+        "value": 3.68,
+        "period": "2022",
+        "level": "country",
+        "source": "worldbank-wdi",
+        "retrieved": "2026-12-16",
+        "url": "https://api.worldbank.org/v2/country/US/indicator/SH.MED.PHYS.ZS?format=json&per_page=100&date=2015:2026",
+        "note": "Physicians per 1,000 people (WHO Global Health Workforce Statistics via World Bank)"
+      },
+      {
+        "metric": "unemployment",
+        "value": 4.2,
+        "period": "2025",
+        "level": "country",
+        "source": "worldbank-wdi",
+        "retrieved": "2026-12-16",
+        "url": "https://api.worldbank.org/v2/country/US/indicator/SL.UEM.TOTL.ZS?format=json&per_page=100&date=2015:2026",
+        "note": "Unemployment, % of the labour force, ILO modelled estimate (via World Bank)"
+      }
+    ],
+    "dallas-us": [
+      {
+        "metric": "doctors",
+        "value": 3.68,
+        "period": "2022",
+        "level": "country",
+        "source": "worldbank-wdi",
+        "retrieved": "2026-12-16",
+        "url": "https://api.worldbank.org/v2/country/US/indicator/SH.MED.PHYS.ZS?format=json&per_page=100&date=2015:2026",
+        "note": "Physicians per 1,000 people (WHO Global Health Workforce Statistics via World Bank)"
+      },
+      {
+        "metric": "unemployment",
+        "value": 4.2,
+        "period": "2025",
+        "level": "country",
+        "source": "worldbank-wdi",
+        "retrieved": "2026-12-16",
+        "url": "https://api.worldbank.org/v2/country/US/indicator/SL.UEM.TOTL.ZS?format=json&per_page=100&date=2015:2026",
+        "note": "Unemployment, % of the labour force, ILO modelled estimate (via World Bank)"
+      }
+    ],
+    "houston-us": [
+      {
+        "metric": "doctors",
+        "value": 3.68,
+        "period": "2022",
+        "level": "country",
+        "source": "worldbank-wdi",
+        "retrieved": "2026-12-16",
+        "url": "https://api.worldbank.org/v2/country/US/indicator/SH.MED.PHYS.ZS?format=json&per_page=100&date=2015:2026",
+        "note": "Physicians per 1,000 people (WHO Global Health Workforce Statistics via World Bank)"
+      },
+      {
+        "metric": "unemployment",
+        "value": 4.2,
+        "period": "2025",
+        "level": "country",
+        "source": "worldbank-wdi",
+        "retrieved": "2026-12-16",
+        "url": "https://api.worldbank.org/v2/country/US/indicator/SL.UEM.TOTL.ZS?format=json&per_page=100&date=2015:2026",
+        "note": "Unemployment, % of the labour force, ILO modelled estimate (via World Bank)"
+      }
+    ],
+    "san-diego-us": [
+      {
+        "metric": "doctors",
+        "value": 3.68,
+        "period": "2022",
+        "level": "country",
+        "source": "worldbank-wdi",
+        "retrieved": "2026-12-16",
+        "url": "https://api.worldbank.org/v2/country/US/indicator/SH.MED.PHYS.ZS?format=json&per_page=100&date=2015:2026",
+        "note": "Physicians per 1,000 people (WHO Global Health Workforce Statistics via World Bank)"
+      },
+      {
+        "metric": "unemployment",
+        "value": 4.2,
+        "period": "2025",
+        "level": "country",
+        "source": "worldbank-wdi",
+        "retrieved": "2026-12-16",
+        "url": "https://api.worldbank.org/v2/country/US/indicator/SL.UEM.TOTL.ZS?format=json&per_page=100&date=2015:2026",
+        "note": "Unemployment, % of the labour force, ILO modelled estimate (via World Bank)"
+      }
+    ],
+    "san-jose-us": [
+      {
+        "metric": "doctors",
+        "value": 3.68,
+        "period": "2022",
+        "level": "country",
+        "source": "worldbank-wdi",
+        "retrieved": "2026-12-16",
+        "url": "https://api.worldbank.org/v2/country/US/indicator/SH.MED.PHYS.ZS?format=json&per_page=100&date=2015:2026",
+        "note": "Physicians per 1,000 people (WHO Global Health Workforce Statistics via World Bank)"
+      },
+      {
+        "metric": "unemployment",
+        "value": 4.2,
+        "period": "2025",
+        "level": "country",
+        "source": "worldbank-wdi",
+        "retrieved": "2026-12-16",
+        "url": "https://api.worldbank.org/v2/country/US/indicator/SL.UEM.TOTL.ZS?format=json&per_page=100&date=2015:2026",
+        "note": "Unemployment, % of the labour force, ILO modelled estimate (via World Bank)"
+      }
+    ],
+    "portland-us": [
+      {
+        "metric": "doctors",
+        "value": 3.68,
+        "period": "2022",
+        "level": "country",
+        "source": "worldbank-wdi",
+        "retrieved": "2026-12-16",
+        "url": "https://api.worldbank.org/v2/country/US/indicator/SH.MED.PHYS.ZS?format=json&per_page=100&date=2015:2026",
+        "note": "Physicians per 1,000 people (WHO Global Health Workforce Statistics via World Bank)"
+      },
+      {
+        "metric": "unemployment",
+        "value": 4.2,
+        "period": "2025",
+        "level": "country",
+        "source": "worldbank-wdi",
+        "retrieved": "2026-12-16",
+        "url": "https://api.worldbank.org/v2/country/US/indicator/SL.UEM.TOTL.ZS?format=json&per_page=100&date=2015:2026",
+        "note": "Unemployment, % of the labour force, ILO modelled estimate (via World Bank)"
+      }
+    ],
+    "phoenix-us": [
+      {
+        "metric": "doctors",
+        "value": 3.68,
+        "period": "2022",
+        "level": "country",
+        "source": "worldbank-wdi",
+        "retrieved": "2026-12-16",
+        "url": "https://api.worldbank.org/v2/country/US/indicator/SH.MED.PHYS.ZS?format=json&per_page=100&date=2015:2026",
+        "note": "Physicians per 1,000 people (WHO Global Health Workforce Statistics via World Bank)"
+      },
+      {
+        "metric": "unemployment",
+        "value": 4.2,
+        "period": "2025",
+        "level": "country",
+        "source": "worldbank-wdi",
+        "retrieved": "2026-12-16",
+        "url": "https://api.worldbank.org/v2/country/US/indicator/SL.UEM.TOTL.ZS?format=json&per_page=100&date=2015:2026",
+        "note": "Unemployment, % of the labour force, ILO modelled estimate (via World Bank)"
+      }
+    ],
+    "nashville-us": [
+      {
+        "metric": "doctors",
+        "value": 3.68,
+        "period": "2022",
+        "level": "country",
+        "source": "worldbank-wdi",
+        "retrieved": "2026-12-16",
+        "url": "https://api.worldbank.org/v2/country/US/indicator/SH.MED.PHYS.ZS?format=json&per_page=100&date=2015:2026",
+        "note": "Physicians per 1,000 people (WHO Global Health Workforce Statistics via World Bank)"
+      },
+      {
+        "metric": "unemployment",
+        "value": 4.2,
+        "period": "2025",
+        "level": "country",
+        "source": "worldbank-wdi",
+        "retrieved": "2026-12-16",
+        "url": "https://api.worldbank.org/v2/country/US/indicator/SL.UEM.TOTL.ZS?format=json&per_page=100&date=2015:2026",
+        "note": "Unemployment, % of the labour force, ILO modelled estimate (via World Bank)"
+      }
+    ],
+    "minneapolis-us": [
+      {
+        "metric": "doctors",
+        "value": 3.68,
+        "period": "2022",
+        "level": "country",
+        "source": "worldbank-wdi",
+        "retrieved": "2026-12-16",
+        "url": "https://api.worldbank.org/v2/country/US/indicator/SH.MED.PHYS.ZS?format=json&per_page=100&date=2015:2026",
+        "note": "Physicians per 1,000 people (WHO Global Health Workforce Statistics via World Bank)"
+      },
+      {
+        "metric": "unemployment",
+        "value": 4.2,
+        "period": "2025",
+        "level": "country",
+        "source": "worldbank-wdi",
+        "retrieved": "2026-12-16",
+        "url": "https://api.worldbank.org/v2/country/US/indicator/SL.UEM.TOTL.ZS?format=json&per_page=100&date=2015:2026",
+        "note": "Unemployment, % of the labour force, ILO modelled estimate (via World Bank)"
+      }
+    ],
+    "salt-lake-city-us": [
+      {
+        "metric": "doctors",
+        "value": 3.68,
+        "period": "2022",
+        "level": "country",
+        "source": "worldbank-wdi",
+        "retrieved": "2026-12-16",
+        "url": "https://api.worldbank.org/v2/country/US/indicator/SH.MED.PHYS.ZS?format=json&per_page=100&date=2015:2026",
+        "note": "Physicians per 1,000 people (WHO Global Health Workforce Statistics via World Bank)"
+      },
+      {
+        "metric": "unemployment",
+        "value": 4.2,
+        "period": "2025",
+        "level": "country",
+        "source": "worldbank-wdi",
+        "retrieved": "2026-12-16",
+        "url": "https://api.worldbank.org/v2/country/US/indicator/SL.UEM.TOTL.ZS?format=json&per_page=100&date=2015:2026",
+        "note": "Unemployment, % of the labour force, ILO modelled estimate (via World Bank)"
+      }
+    ],
+    "raleigh-us": [
+      {
+        "metric": "doctors",
+        "value": 3.68,
+        "period": "2022",
+        "level": "country",
+        "source": "worldbank-wdi",
+        "retrieved": "2026-12-16",
+        "url": "https://api.worldbank.org/v2/country/US/indicator/SH.MED.PHYS.ZS?format=json&per_page=100&date=2015:2026",
+        "note": "Physicians per 1,000 people (WHO Global Health Workforce Statistics via World Bank)"
+      },
+      {
+        "metric": "unemployment",
+        "value": 4.2,
+        "period": "2025",
+        "level": "country",
+        "source": "worldbank-wdi",
+        "retrieved": "2026-12-16",
+        "url": "https://api.worldbank.org/v2/country/US/indicator/SL.UEM.TOTL.ZS?format=json&per_page=100&date=2015:2026",
+        "note": "Unemployment, % of the labour force, ILO modelled estimate (via World Bank)"
+      }
+    ],
+    "honolulu-us": [
+      {
+        "metric": "doctors",
+        "value": 3.68,
+        "period": "2022",
+        "level": "country",
+        "source": "worldbank-wdi",
+        "retrieved": "2026-12-16",
+        "url": "https://api.worldbank.org/v2/country/US/indicator/SH.MED.PHYS.ZS?format=json&per_page=100&date=2015:2026",
+        "note": "Physicians per 1,000 people (WHO Global Health Workforce Statistics via World Bank)"
+      },
+      {
+        "metric": "unemployment",
+        "value": 4.2,
+        "period": "2025",
+        "level": "country",
+        "source": "worldbank-wdi",
+        "retrieved": "2026-12-16",
+        "url": "https://api.worldbank.org/v2/country/US/indicator/SL.UEM.TOTL.ZS?format=json&per_page=100&date=2015:2026",
+        "note": "Unemployment, % of the labour force, ILO modelled estimate (via World Bank)"
+      }
+    ],
+    "ottawa-ca": [
+      {
+        "metric": "doctors",
+        "value": 2.82,
+        "period": "2023",
+        "level": "country",
+        "source": "worldbank-wdi",
+        "retrieved": "2026-12-16",
+        "url": "https://api.worldbank.org/v2/country/CA/indicator/SH.MED.PHYS.ZS?format=json&per_page=100&date=2015:2026",
+        "note": "Physicians per 1,000 people (WHO Global Health Workforce Statistics via World Bank)"
+      },
+      {
+        "metric": "unemployment",
+        "value": 6.9,
+        "period": "2025",
+        "level": "country",
+        "source": "worldbank-wdi",
+        "retrieved": "2026-12-16",
+        "url": "https://api.worldbank.org/v2/country/CA/indicator/SL.UEM.TOTL.ZS?format=json&per_page=100&date=2015:2026",
+        "note": "Unemployment, % of the labour force, ILO modelled estimate (via World Bank)"
+      }
+    ],
+    "calgary-ca": [
+      {
+        "metric": "doctors",
+        "value": 2.82,
+        "period": "2023",
+        "level": "country",
+        "source": "worldbank-wdi",
+        "retrieved": "2026-12-16",
+        "url": "https://api.worldbank.org/v2/country/CA/indicator/SH.MED.PHYS.ZS?format=json&per_page=100&date=2015:2026",
+        "note": "Physicians per 1,000 people (WHO Global Health Workforce Statistics via World Bank)"
+      },
+      {
+        "metric": "unemployment",
+        "value": 6.9,
+        "period": "2025",
+        "level": "country",
+        "source": "worldbank-wdi",
+        "retrieved": "2026-12-16",
+        "url": "https://api.worldbank.org/v2/country/CA/indicator/SL.UEM.TOTL.ZS?format=json&per_page=100&date=2015:2026",
+        "note": "Unemployment, % of the labour force, ILO modelled estimate (via World Bank)"
+      }
+    ],
+    "edmonton-ca": [
+      {
+        "metric": "doctors",
+        "value": 2.82,
+        "period": "2023",
+        "level": "country",
+        "source": "worldbank-wdi",
+        "retrieved": "2026-12-16",
+        "url": "https://api.worldbank.org/v2/country/CA/indicator/SH.MED.PHYS.ZS?format=json&per_page=100&date=2015:2026",
+        "note": "Physicians per 1,000 people (WHO Global Health Workforce Statistics via World Bank)"
+      },
+      {
+        "metric": "unemployment",
+        "value": 6.9,
+        "period": "2025",
+        "level": "country",
+        "source": "worldbank-wdi",
+        "retrieved": "2026-12-16",
+        "url": "https://api.worldbank.org/v2/country/CA/indicator/SL.UEM.TOTL.ZS?format=json&per_page=100&date=2015:2026",
+        "note": "Unemployment, % of the labour force, ILO modelled estimate (via World Bank)"
+      }
+    ],
+    "quebec-city-ca": [
+      {
+        "metric": "doctors",
+        "value": 2.82,
+        "period": "2023",
+        "level": "country",
+        "source": "worldbank-wdi",
+        "retrieved": "2026-12-16",
+        "url": "https://api.worldbank.org/v2/country/CA/indicator/SH.MED.PHYS.ZS?format=json&per_page=100&date=2015:2026",
+        "note": "Physicians per 1,000 people (WHO Global Health Workforce Statistics via World Bank)"
+      },
+      {
+        "metric": "unemployment",
+        "value": 6.9,
+        "period": "2025",
+        "level": "country",
+        "source": "worldbank-wdi",
+        "retrieved": "2026-12-16",
+        "url": "https://api.worldbank.org/v2/country/CA/indicator/SL.UEM.TOTL.ZS?format=json&per_page=100&date=2015:2026",
+        "note": "Unemployment, % of the labour force, ILO modelled estimate (via World Bank)"
+      }
+    ],
+    "victoria-ca": [
+      {
+        "metric": "doctors",
+        "value": 2.82,
+        "period": "2023",
+        "level": "country",
+        "source": "worldbank-wdi",
+        "retrieved": "2026-12-16",
+        "url": "https://api.worldbank.org/v2/country/CA/indicator/SH.MED.PHYS.ZS?format=json&per_page=100&date=2015:2026",
+        "note": "Physicians per 1,000 people (WHO Global Health Workforce Statistics via World Bank)"
+      },
+      {
+        "metric": "unemployment",
+        "value": 6.9,
+        "period": "2025",
+        "level": "country",
+        "source": "worldbank-wdi",
+        "retrieved": "2026-12-16",
+        "url": "https://api.worldbank.org/v2/country/CA/indicator/SL.UEM.TOTL.ZS?format=json&per_page=100&date=2015:2026",
+        "note": "Unemployment, % of the labour force, ILO modelled estimate (via World Bank)"
+      }
+    ],
+    "mexico-city-mx": [
+      {
+        "metric": "doctors",
+        "value": 2.59,
+        "period": "2022",
+        "level": "country",
+        "source": "worldbank-wdi",
+        "retrieved": "2026-12-16",
+        "url": "https://api.worldbank.org/v2/country/MX/indicator/SH.MED.PHYS.ZS?format=json&per_page=100&date=2015:2026",
+        "note": "Physicians per 1,000 people (WHO Global Health Workforce Statistics via World Bank)"
+      },
+      {
+        "metric": "unemployment",
+        "value": 2.7,
+        "period": "2025",
+        "level": "country",
+        "source": "worldbank-wdi",
+        "retrieved": "2026-12-16",
+        "url": "https://api.worldbank.org/v2/country/MX/indicator/SL.UEM.TOTL.ZS?format=json&per_page=100&date=2015:2026",
+        "note": "Unemployment, % of the labour force, ILO modelled estimate (via World Bank)"
+      }
+    ],
+    "monterrey-mx": [
+      {
+        "metric": "doctors",
+        "value": 2.59,
+        "period": "2022",
+        "level": "country",
+        "source": "worldbank-wdi",
+        "retrieved": "2026-12-16",
+        "url": "https://api.worldbank.org/v2/country/MX/indicator/SH.MED.PHYS.ZS?format=json&per_page=100&date=2015:2026",
+        "note": "Physicians per 1,000 people (WHO Global Health Workforce Statistics via World Bank)"
+      },
+      {
+        "metric": "unemployment",
+        "value": 2.7,
+        "period": "2025",
+        "level": "country",
+        "source": "worldbank-wdi",
+        "retrieved": "2026-12-16",
+        "url": "https://api.worldbank.org/v2/country/MX/indicator/SL.UEM.TOTL.ZS?format=json&per_page=100&date=2015:2026",
+        "note": "Unemployment, % of the labour force, ILO modelled estimate (via World Bank)"
+      }
+    ],
+    "merida-mx": [
+      {
+        "metric": "doctors",
+        "value": 2.59,
+        "period": "2022",
+        "level": "country",
+        "source": "worldbank-wdi",
+        "retrieved": "2026-12-16",
+        "url": "https://api.worldbank.org/v2/country/MX/indicator/SH.MED.PHYS.ZS?format=json&per_page=100&date=2015:2026",
+        "note": "Physicians per 1,000 people (WHO Global Health Workforce Statistics via World Bank)"
+      },
+      {
+        "metric": "unemployment",
+        "value": 2.7,
+        "period": "2025",
+        "level": "country",
+        "source": "worldbank-wdi",
+        "retrieved": "2026-12-16",
+        "url": "https://api.worldbank.org/v2/country/MX/indicator/SL.UEM.TOTL.ZS?format=json&per_page=100&date=2015:2026",
+        "note": "Unemployment, % of the labour force, ILO modelled estimate (via World Bank)"
+      }
+    ],
+    "seoul-kr": [
+      {
+        "metric": "doctors",
+        "value": 2.61,
+        "period": "2022",
+        "level": "country",
+        "source": "worldbank-wdi",
+        "retrieved": "2026-12-16",
+        "url": "https://api.worldbank.org/v2/country/KR/indicator/SH.MED.PHYS.ZS?format=json&per_page=100&date=2015:2026",
+        "note": "Physicians per 1,000 people (WHO Global Health Workforce Statistics via World Bank)"
+      },
+      {
+        "metric": "unemployment",
+        "value": 2.7,
+        "period": "2025",
+        "level": "country",
+        "source": "worldbank-wdi",
+        "retrieved": "2026-12-16",
+        "url": "https://api.worldbank.org/v2/country/KR/indicator/SL.UEM.TOTL.ZS?format=json&per_page=100&date=2015:2026",
+        "note": "Unemployment, % of the labour force, ILO modelled estimate (via World Bank)"
+      }
+    ],
+    "hong-kong-hk": [
+      {
+        "metric": "unemployment",
+        "value": 2.8,
+        "period": "2025",
+        "level": "country",
+        "source": "worldbank-wdi",
+        "retrieved": "2026-12-16",
+        "url": "https://api.worldbank.org/v2/country/HK/indicator/SL.UEM.TOTL.ZS?format=json&per_page=100&date=2015:2026",
+        "note": "Unemployment, % of the labour force, ILO modelled estimate (via World Bank)"
+      }
+    ],
+    "kuala-lumpur-my": [
+      {
+        "metric": "doctors",
+        "value": 2.34,
+        "period": "2023",
+        "level": "country",
+        "source": "worldbank-wdi",
+        "retrieved": "2026-12-16",
+        "url": "https://api.worldbank.org/v2/country/MY/indicator/SH.MED.PHYS.ZS?format=json&per_page=100&date=2015:2026",
+        "note": "Physicians per 1,000 people (WHO Global Health Workforce Statistics via World Bank)"
+      },
+      {
+        "metric": "unemployment",
+        "value": 3.8,
+        "period": "2025",
+        "level": "country",
+        "source": "worldbank-wdi",
+        "retrieved": "2026-12-16",
+        "url": "https://api.worldbank.org/v2/country/MY/indicator/SL.UEM.TOTL.ZS?format=json&per_page=100&date=2015:2026",
+        "note": "Unemployment, % of the labour force, ILO modelled estimate (via World Bank)"
+      }
+    ],
+    "george-town-my": [
+      {
+        "metric": "doctors",
+        "value": 2.34,
+        "period": "2023",
+        "level": "country",
+        "source": "worldbank-wdi",
+        "retrieved": "2026-12-16",
+        "url": "https://api.worldbank.org/v2/country/MY/indicator/SH.MED.PHYS.ZS?format=json&per_page=100&date=2015:2026",
+        "note": "Physicians per 1,000 people (WHO Global Health Workforce Statistics via World Bank)"
+      },
+      {
+        "metric": "unemployment",
+        "value": 3.8,
+        "period": "2025",
+        "level": "country",
+        "source": "worldbank-wdi",
+        "retrieved": "2026-12-16",
+        "url": "https://api.worldbank.org/v2/country/MY/indicator/SL.UEM.TOTL.ZS?format=json&per_page=100&date=2015:2026",
+        "note": "Unemployment, % of the labour force, ILO modelled estimate (via World Bank)"
+      }
+    ],
+    "jakarta-id": [
+      {
+        "metric": "doctors",
+        "value": 0.52,
+        "period": "2023",
+        "level": "country",
+        "source": "worldbank-wdi",
+        "retrieved": "2026-12-16",
+        "url": "https://api.worldbank.org/v2/country/ID/indicator/SH.MED.PHYS.ZS?format=json&per_page=100&date=2015:2026",
+        "note": "Physicians per 1,000 people (WHO Global Health Workforce Statistics via World Bank)"
+      },
+      {
+        "metric": "unemployment",
+        "value": 3.2,
+        "period": "2025",
+        "level": "country",
+        "source": "worldbank-wdi",
+        "retrieved": "2026-12-16",
+        "url": "https://api.worldbank.org/v2/country/ID/indicator/SL.UEM.TOTL.ZS?format=json&per_page=100&date=2015:2026",
+        "note": "Unemployment, % of the labour force, ILO modelled estimate (via World Bank)"
+      }
+    ],
+    "denpasar-id": [
+      {
+        "metric": "doctors",
+        "value": 0.52,
+        "period": "2023",
+        "level": "country",
+        "source": "worldbank-wdi",
+        "retrieved": "2026-12-16",
+        "url": "https://api.worldbank.org/v2/country/ID/indicator/SH.MED.PHYS.ZS?format=json&per_page=100&date=2015:2026",
+        "note": "Physicians per 1,000 people (WHO Global Health Workforce Statistics via World Bank)"
+      },
+      {
+        "metric": "unemployment",
+        "value": 3.2,
+        "period": "2025",
+        "level": "country",
+        "source": "worldbank-wdi",
+        "retrieved": "2026-12-16",
+        "url": "https://api.worldbank.org/v2/country/ID/indicator/SL.UEM.TOTL.ZS?format=json&per_page=100&date=2015:2026",
+        "note": "Unemployment, % of the labour force, ILO modelled estimate (via World Bank)"
+      }
+    ],
+    "bangalore-in": [
+      {
+        "metric": "doctors",
+        "value": 0.72,
+        "period": "2020",
+        "level": "country",
+        "source": "worldbank-wdi",
+        "retrieved": "2026-12-16",
+        "url": "https://api.worldbank.org/v2/country/IN/indicator/SH.MED.PHYS.ZS?format=json&per_page=100&date=2015:2026",
+        "note": "Physicians per 1,000 people (WHO Global Health Workforce Statistics via World Bank)"
+      },
+      {
+        "metric": "unemployment",
+        "value": 4.2,
+        "period": "2025",
+        "level": "country",
+        "source": "worldbank-wdi",
+        "retrieved": "2026-12-16",
+        "url": "https://api.worldbank.org/v2/country/IN/indicator/SL.UEM.TOTL.ZS?format=json&per_page=100&date=2015:2026",
+        "note": "Unemployment, % of the labour force, ILO modelled estimate (via World Bank)"
+      }
+    ],
+    "mumbai-in": [
+      {
+        "metric": "doctors",
+        "value": 0.72,
+        "period": "2020",
+        "level": "country",
+        "source": "worldbank-wdi",
+        "retrieved": "2026-12-16",
+        "url": "https://api.worldbank.org/v2/country/IN/indicator/SH.MED.PHYS.ZS?format=json&per_page=100&date=2015:2026",
+        "note": "Physicians per 1,000 people (WHO Global Health Workforce Statistics via World Bank)"
+      },
+      {
+        "metric": "unemployment",
+        "value": 4.2,
+        "period": "2025",
+        "level": "country",
+        "source": "worldbank-wdi",
+        "retrieved": "2026-12-16",
+        "url": "https://api.worldbank.org/v2/country/IN/indicator/SL.UEM.TOTL.ZS?format=json&per_page=100&date=2015:2026",
+        "note": "Unemployment, % of the labour force, ILO modelled estimate (via World Bank)"
+      }
+    ],
+    "delhi-in": [
+      {
+        "metric": "doctors",
+        "value": 0.72,
+        "period": "2020",
+        "level": "country",
+        "source": "worldbank-wdi",
+        "retrieved": "2026-12-16",
+        "url": "https://api.worldbank.org/v2/country/IN/indicator/SH.MED.PHYS.ZS?format=json&per_page=100&date=2015:2026",
+        "note": "Physicians per 1,000 people (WHO Global Health Workforce Statistics via World Bank)"
+      },
+      {
+        "metric": "unemployment",
+        "value": 4.2,
+        "period": "2025",
+        "level": "country",
+        "source": "worldbank-wdi",
+        "retrieved": "2026-12-16",
+        "url": "https://api.worldbank.org/v2/country/IN/indicator/SL.UEM.TOTL.ZS?format=json&per_page=100&date=2015:2026",
+        "note": "Unemployment, % of the labour force, ILO modelled estimate (via World Bank)"
+      }
+    ],
+    "osaka-jp": [
+      {
+        "metric": "doctors",
+        "value": 2.65,
+        "period": "2022",
+        "level": "country",
+        "source": "worldbank-wdi",
+        "retrieved": "2026-12-16",
+        "url": "https://api.worldbank.org/v2/country/JP/indicator/SH.MED.PHYS.ZS?format=json&per_page=100&date=2015:2026",
+        "note": "Physicians per 1,000 people (WHO Global Health Workforce Statistics via World Bank)"
+      },
+      {
+        "metric": "unemployment",
+        "value": 2.5,
+        "period": "2025",
+        "level": "country",
+        "source": "worldbank-wdi",
+        "retrieved": "2026-12-16",
+        "url": "https://api.worldbank.org/v2/country/JP/indicator/SL.UEM.TOTL.ZS?format=json&per_page=100&date=2015:2026",
+        "note": "Unemployment, % of the labour force, ILO modelled estimate (via World Bank)"
+      }
+    ],
+    "kyoto-jp": [
+      {
+        "metric": "doctors",
+        "value": 2.65,
+        "period": "2022",
+        "level": "country",
+        "source": "worldbank-wdi",
+        "retrieved": "2026-12-16",
+        "url": "https://api.worldbank.org/v2/country/JP/indicator/SH.MED.PHYS.ZS?format=json&per_page=100&date=2015:2026",
+        "note": "Physicians per 1,000 people (WHO Global Health Workforce Statistics via World Bank)"
+      },
+      {
+        "metric": "unemployment",
+        "value": 2.5,
+        "period": "2025",
+        "level": "country",
+        "source": "worldbank-wdi",
+        "retrieved": "2026-12-16",
+        "url": "https://api.worldbank.org/v2/country/JP/indicator/SL.UEM.TOTL.ZS?format=json&per_page=100&date=2015:2026",
+        "note": "Unemployment, % of the labour force, ILO modelled estimate (via World Bank)"
+      }
+    ],
+    "fukuoka-jp": [
+      {
+        "metric": "doctors",
+        "value": 2.65,
+        "period": "2022",
+        "level": "country",
+        "source": "worldbank-wdi",
+        "retrieved": "2026-12-16",
+        "url": "https://api.worldbank.org/v2/country/JP/indicator/SH.MED.PHYS.ZS?format=json&per_page=100&date=2015:2026",
+        "note": "Physicians per 1,000 people (WHO Global Health Workforce Statistics via World Bank)"
+      },
+      {
+        "metric": "unemployment",
+        "value": 2.5,
+        "period": "2025",
+        "level": "country",
+        "source": "worldbank-wdi",
+        "retrieved": "2026-12-16",
+        "url": "https://api.worldbank.org/v2/country/JP/indicator/SL.UEM.TOTL.ZS?format=json&per_page=100&date=2015:2026",
+        "note": "Unemployment, % of the labour force, ILO modelled estimate (via World Bank)"
+      }
+    ],
+    "shanghai-cn": [
+      {
+        "metric": "doctors",
+        "value": 3.11,
+        "period": "2022",
+        "level": "country",
+        "source": "worldbank-wdi",
+        "retrieved": "2026-12-16",
+        "url": "https://api.worldbank.org/v2/country/CN/indicator/SH.MED.PHYS.ZS?format=json&per_page=100&date=2015:2026",
+        "note": "Physicians per 1,000 people (WHO Global Health Workforce Statistics via World Bank)"
+      },
+      {
+        "metric": "unemployment",
+        "value": 4.6,
+        "period": "2025",
+        "level": "country",
+        "source": "worldbank-wdi",
+        "retrieved": "2026-12-16",
+        "url": "https://api.worldbank.org/v2/country/CN/indicator/SL.UEM.TOTL.ZS?format=json&per_page=100&date=2015:2026",
+        "note": "Unemployment, % of the labour force, ILO modelled estimate (via World Bank)"
+      }
+    ],
+    "beijing-cn": [
+      {
+        "metric": "doctors",
+        "value": 3.11,
+        "period": "2022",
+        "level": "country",
+        "source": "worldbank-wdi",
+        "retrieved": "2026-12-16",
+        "url": "https://api.worldbank.org/v2/country/CN/indicator/SH.MED.PHYS.ZS?format=json&per_page=100&date=2015:2026",
+        "note": "Physicians per 1,000 people (WHO Global Health Workforce Statistics via World Bank)"
+      },
+      {
+        "metric": "unemployment",
+        "value": 4.6,
+        "period": "2025",
+        "level": "country",
+        "source": "worldbank-wdi",
+        "retrieved": "2026-12-16",
+        "url": "https://api.worldbank.org/v2/country/CN/indicator/SL.UEM.TOTL.ZS?format=json&per_page=100&date=2015:2026",
+        "note": "Unemployment, % of the labour force, ILO modelled estimate (via World Bank)"
+      }
+    ],
+    "shenzhen-cn": [
+      {
+        "metric": "doctors",
+        "value": 3.11,
+        "period": "2022",
+        "level": "country",
+        "source": "worldbank-wdi",
+        "retrieved": "2026-12-16",
+        "url": "https://api.worldbank.org/v2/country/CN/indicator/SH.MED.PHYS.ZS?format=json&per_page=100&date=2015:2026",
+        "note": "Physicians per 1,000 people (WHO Global Health Workforce Statistics via World Bank)"
+      },
+      {
+        "metric": "unemployment",
+        "value": 4.6,
+        "period": "2025",
+        "level": "country",
+        "source": "worldbank-wdi",
+        "retrieved": "2026-12-16",
+        "url": "https://api.worldbank.org/v2/country/CN/indicator/SL.UEM.TOTL.ZS?format=json&per_page=100&date=2015:2026",
+        "note": "Unemployment, % of the labour force, ILO modelled estimate (via World Bank)"
+      }
+    ],
+    "auckland-nz": [
+      {
+        "metric": "doctors",
+        "value": 3.61,
+        "period": "2022",
+        "level": "country",
+        "source": "worldbank-wdi",
+        "retrieved": "2026-12-16",
+        "url": "https://api.worldbank.org/v2/country/NZ/indicator/SH.MED.PHYS.ZS?format=json&per_page=100&date=2015:2026",
+        "note": "Physicians per 1,000 people (WHO Global Health Workforce Statistics via World Bank)"
+      },
+      {
+        "metric": "unemployment",
+        "value": 5.1,
+        "period": "2025",
+        "level": "country",
+        "source": "worldbank-wdi",
+        "retrieved": "2026-12-16",
+        "url": "https://api.worldbank.org/v2/country/NZ/indicator/SL.UEM.TOTL.ZS?format=json&per_page=100&date=2015:2026",
+        "note": "Unemployment, % of the labour force, ILO modelled estimate (via World Bank)"
+      }
+    ],
+    "wellington-nz": [
+      {
+        "metric": "doctors",
+        "value": 3.61,
+        "period": "2022",
+        "level": "country",
+        "source": "worldbank-wdi",
+        "retrieved": "2026-12-16",
+        "url": "https://api.worldbank.org/v2/country/NZ/indicator/SH.MED.PHYS.ZS?format=json&per_page=100&date=2015:2026",
+        "note": "Physicians per 1,000 people (WHO Global Health Workforce Statistics via World Bank)"
+      },
+      {
+        "metric": "unemployment",
+        "value": 5.1,
+        "period": "2025",
+        "level": "country",
+        "source": "worldbank-wdi",
+        "retrieved": "2026-12-16",
+        "url": "https://api.worldbank.org/v2/country/NZ/indicator/SL.UEM.TOTL.ZS?format=json&per_page=100&date=2015:2026",
+        "note": "Unemployment, % of the labour force, ILO modelled estimate (via World Bank)"
+      }
+    ],
+    "brisbane-au": [
+      {
+        "metric": "doctors",
+        "value": 4.09,
+        "period": "2022",
+        "level": "country",
+        "source": "worldbank-wdi",
+        "retrieved": "2026-12-16",
+        "url": "https://api.worldbank.org/v2/country/AU/indicator/SH.MED.PHYS.ZS?format=json&per_page=100&date=2015:2026",
+        "note": "Physicians per 1,000 people (WHO Global Health Workforce Statistics via World Bank)"
+      },
+      {
+        "metric": "unemployment",
+        "value": 4.1,
+        "period": "2025",
+        "level": "country",
+        "source": "worldbank-wdi",
+        "retrieved": "2026-12-16",
+        "url": "https://api.worldbank.org/v2/country/AU/indicator/SL.UEM.TOTL.ZS?format=json&per_page=100&date=2015:2026",
+        "note": "Unemployment, % of the labour force, ILO modelled estimate (via World Bank)"
+      }
+    ],
+    "perth-au": [
+      {
+        "metric": "doctors",
+        "value": 4.09,
+        "period": "2022",
+        "level": "country",
+        "source": "worldbank-wdi",
+        "retrieved": "2026-12-16",
+        "url": "https://api.worldbank.org/v2/country/AU/indicator/SH.MED.PHYS.ZS?format=json&per_page=100&date=2015:2026",
+        "note": "Physicians per 1,000 people (WHO Global Health Workforce Statistics via World Bank)"
+      },
+      {
+        "metric": "unemployment",
+        "value": 4.1,
+        "period": "2025",
+        "level": "country",
+        "source": "worldbank-wdi",
+        "retrieved": "2026-12-16",
+        "url": "https://api.worldbank.org/v2/country/AU/indicator/SL.UEM.TOTL.ZS?format=json&per_page=100&date=2015:2026",
+        "note": "Unemployment, % of the labour force, ILO modelled estimate (via World Bank)"
+      }
+    ],
+    "adelaide-au": [
+      {
+        "metric": "doctors",
+        "value": 4.09,
+        "period": "2022",
+        "level": "country",
+        "source": "worldbank-wdi",
+        "retrieved": "2026-12-16",
+        "url": "https://api.worldbank.org/v2/country/AU/indicator/SH.MED.PHYS.ZS?format=json&per_page=100&date=2015:2026",
+        "note": "Physicians per 1,000 people (WHO Global Health Workforce Statistics via World Bank)"
+      },
+      {
+        "metric": "unemployment",
+        "value": 4.1,
+        "period": "2025",
+        "level": "country",
+        "source": "worldbank-wdi",
+        "retrieved": "2026-12-16",
+        "url": "https://api.worldbank.org/v2/country/AU/indicator/SL.UEM.TOTL.ZS?format=json&per_page=100&date=2015:2026",
+        "note": "Unemployment, % of the labour force, ILO modelled estimate (via World Bank)"
+      }
+    ],
+    "canberra-au": [
+      {
+        "metric": "doctors",
+        "value": 4.09,
+        "period": "2022",
+        "level": "country",
+        "source": "worldbank-wdi",
+        "retrieved": "2026-12-16",
+        "url": "https://api.worldbank.org/v2/country/AU/indicator/SH.MED.PHYS.ZS?format=json&per_page=100&date=2015:2026",
+        "note": "Physicians per 1,000 people (WHO Global Health Workforce Statistics via World Bank)"
+      },
+      {
+        "metric": "unemployment",
+        "value": 4.1,
+        "period": "2025",
+        "level": "country",
+        "source": "worldbank-wdi",
+        "retrieved": "2026-12-16",
+        "url": "https://api.worldbank.org/v2/country/AU/indicator/SL.UEM.TOTL.ZS?format=json&per_page=100&date=2015:2026",
+        "note": "Unemployment, % of the labour force, ILO modelled estimate (via World Bank)"
+      }
+    ],
+    "tel-aviv-il": [
+      {
+        "metric": "doctors",
+        "value": 3.8,
+        "period": "2023",
+        "level": "country",
+        "source": "worldbank-wdi",
+        "retrieved": "2026-12-16",
+        "url": "https://api.worldbank.org/v2/country/IL/indicator/SH.MED.PHYS.ZS?format=json&per_page=100&date=2015:2026",
+        "note": "Physicians per 1,000 people (WHO Global Health Workforce Statistics via World Bank)"
+      },
+      {
+        "metric": "unemployment",
+        "value": 3.5,
+        "period": "2025",
+        "level": "country",
+        "source": "worldbank-wdi",
+        "retrieved": "2026-12-16",
+        "url": "https://api.worldbank.org/v2/country/IL/indicator/SL.UEM.TOTL.ZS?format=json&per_page=100&date=2015:2026",
+        "note": "Unemployment, % of the labour force, ILO modelled estimate (via World Bank)"
+      }
+    ],
+    "abu-dhabi-ae": [
+      {
+        "metric": "doctors",
+        "value": 2.99,
+        "period": "2023",
+        "level": "country",
+        "source": "worldbank-wdi",
+        "retrieved": "2026-12-16",
+        "url": "https://api.worldbank.org/v2/country/AE/indicator/SH.MED.PHYS.ZS?format=json&per_page=100&date=2015:2026",
+        "note": "Physicians per 1,000 people (WHO Global Health Workforce Statistics via World Bank)"
+      },
+      {
+        "metric": "unemployment",
+        "value": 2.2,
+        "period": "2025",
+        "level": "country",
+        "source": "worldbank-wdi",
+        "retrieved": "2026-12-16",
+        "url": "https://api.worldbank.org/v2/country/AE/indicator/SL.UEM.TOTL.ZS?format=json&per_page=100&date=2015:2026",
+        "note": "Unemployment, % of the labour force, ILO modelled estimate (via World Bank)"
+      }
+    ],
+    "doha-qa": [
+      {
+        "metric": "doctors",
+        "value": 3.02,
+        "period": "2023",
+        "level": "country",
+        "source": "worldbank-wdi",
+        "retrieved": "2026-12-16",
+        "url": "https://api.worldbank.org/v2/country/QA/indicator/SH.MED.PHYS.ZS?format=json&per_page=100&date=2015:2026",
+        "note": "Physicians per 1,000 people (WHO Global Health Workforce Statistics via World Bank)"
+      },
+      {
+        "metric": "unemployment",
+        "value": 0.1,
+        "period": "2025",
+        "level": "country",
+        "source": "worldbank-wdi",
+        "retrieved": "2026-12-16",
+        "url": "https://api.worldbank.org/v2/country/QA/indicator/SL.UEM.TOTL.ZS?format=json&per_page=100&date=2015:2026",
+        "note": "Unemployment, % of the labour force, ILO modelled estimate (via World Bank)"
+      }
+    ],
+    "riyadh-sa": [
+      {
+        "metric": "doctors",
+        "value": 3.41,
+        "period": "2023",
+        "level": "country",
+        "source": "worldbank-wdi",
+        "retrieved": "2026-12-16",
+        "url": "https://api.worldbank.org/v2/country/SA/indicator/SH.MED.PHYS.ZS?format=json&per_page=100&date=2015:2026",
+        "note": "Physicians per 1,000 people (WHO Global Health Workforce Statistics via World Bank)"
+      },
+      {
+        "metric": "unemployment",
+        "value": 3,
+        "period": "2025",
+        "level": "country",
+        "source": "worldbank-wdi",
+        "retrieved": "2026-12-16",
+        "url": "https://api.worldbank.org/v2/country/SA/indicator/SL.UEM.TOTL.ZS?format=json&per_page=100&date=2015:2026",
+        "note": "Unemployment, % of the labour force, ILO modelled estimate (via World Bank)"
+      }
+    ],
+    "cape-town-za": [
+      {
+        "metric": "doctors",
+        "value": 0.79,
+        "period": "2022",
+        "level": "country",
+        "source": "worldbank-wdi",
+        "retrieved": "2026-12-16",
+        "url": "https://api.worldbank.org/v2/country/ZA/indicator/SH.MED.PHYS.ZS?format=json&per_page=100&date=2015:2026",
+        "note": "Physicians per 1,000 people (WHO Global Health Workforce Statistics via World Bank)"
+      },
+      {
+        "metric": "unemployment",
+        "value": 32.4,
+        "period": "2025",
+        "level": "country",
+        "source": "worldbank-wdi",
+        "retrieved": "2026-12-16",
+        "url": "https://api.worldbank.org/v2/country/ZA/indicator/SL.UEM.TOTL.ZS?format=json&per_page=100&date=2015:2026",
+        "note": "Unemployment, % of the labour force, ILO modelled estimate (via World Bank)"
+      }
+    ],
+    "johannesburg-za": [
+      {
+        "metric": "doctors",
+        "value": 0.79,
+        "period": "2022",
+        "level": "country",
+        "source": "worldbank-wdi",
+        "retrieved": "2026-12-16",
+        "url": "https://api.worldbank.org/v2/country/ZA/indicator/SH.MED.PHYS.ZS?format=json&per_page=100&date=2015:2026",
+        "note": "Physicians per 1,000 people (WHO Global Health Workforce Statistics via World Bank)"
+      },
+      {
+        "metric": "unemployment",
+        "value": 32.4,
+        "period": "2025",
+        "level": "country",
+        "source": "worldbank-wdi",
+        "retrieved": "2026-12-16",
+        "url": "https://api.worldbank.org/v2/country/ZA/indicator/SL.UEM.TOTL.ZS?format=json&per_page=100&date=2015:2026",
+        "note": "Unemployment, % of the labour force, ILO modelled estimate (via World Bank)"
+      }
+    ],
+    "sao-paulo-br": [
+      {
+        "metric": "doctors",
+        "value": 2.36,
+        "period": "2023",
+        "level": "country",
+        "source": "worldbank-wdi",
+        "retrieved": "2026-12-16",
+        "url": "https://api.worldbank.org/v2/country/BR/indicator/SH.MED.PHYS.ZS?format=json&per_page=100&date=2015:2026",
+        "note": "Physicians per 1,000 people (WHO Global Health Workforce Statistics via World Bank)"
+      },
+      {
+        "metric": "unemployment",
+        "value": 6,
+        "period": "2025",
+        "level": "country",
+        "source": "worldbank-wdi",
+        "retrieved": "2026-12-16",
+        "url": "https://api.worldbank.org/v2/country/BR/indicator/SL.UEM.TOTL.ZS?format=json&per_page=100&date=2015:2026",
+        "note": "Unemployment, % of the labour force, ILO modelled estimate (via World Bank)"
+      }
+    ],
+    "florianopolis-br": [
+      {
+        "metric": "doctors",
+        "value": 2.36,
+        "period": "2023",
+        "level": "country",
+        "source": "worldbank-wdi",
+        "retrieved": "2026-12-16",
+        "url": "https://api.worldbank.org/v2/country/BR/indicator/SH.MED.PHYS.ZS?format=json&per_page=100&date=2015:2026",
+        "note": "Physicians per 1,000 people (WHO Global Health Workforce Statistics via World Bank)"
+      },
+      {
+        "metric": "unemployment",
+        "value": 6,
+        "period": "2025",
+        "level": "country",
+        "source": "worldbank-wdi",
+        "retrieved": "2026-12-16",
+        "url": "https://api.worldbank.org/v2/country/BR/indicator/SL.UEM.TOTL.ZS?format=json&per_page=100&date=2015:2026",
+        "note": "Unemployment, % of the labour force, ILO modelled estimate (via World Bank)"
+      }
+    ],
+    "quito-ec": [
+      {
+        "metric": "doctors",
+        "value": 2.31,
+        "period": "2020",
+        "level": "country",
+        "source": "worldbank-wdi",
+        "retrieved": "2026-12-16",
+        "url": "https://api.worldbank.org/v2/country/EC/indicator/SH.MED.PHYS.ZS?format=json&per_page=100&date=2015:2026",
+        "note": "Physicians per 1,000 people (WHO Global Health Workforce Statistics via World Bank)"
+      },
+      {
+        "metric": "unemployment",
+        "value": 3.3,
+        "period": "2025",
+        "level": "country",
+        "source": "worldbank-wdi",
+        "retrieved": "2026-12-16",
+        "url": "https://api.worldbank.org/v2/country/EC/indicator/SL.UEM.TOTL.ZS?format=json&per_page=100&date=2015:2026",
+        "note": "Unemployment, % of the labour force, ILO modelled estimate (via World Bank)"
+      }
+    ],
+    "glasgow-gb": [
+      {
+        "metric": "doctors",
+        "value": 3.3,
+        "period": "2023",
+        "level": "country",
+        "source": "worldbank-wdi",
+        "retrieved": "2026-12-16",
+        "url": "https://api.worldbank.org/v2/country/GB/indicator/SH.MED.PHYS.ZS?format=json&per_page=100&date=2015:2026",
+        "note": "Physicians per 1,000 people (WHO Global Health Workforce Statistics via World Bank)"
+      },
+      {
+        "metric": "unemployment",
+        "value": 4.7,
+        "period": "2025",
+        "level": "country",
+        "source": "worldbank-wdi",
+        "retrieved": "2026-12-16",
+        "url": "https://api.worldbank.org/v2/country/GB/indicator/SL.UEM.TOTL.ZS?format=json&per_page=100&date=2015:2026",
+        "note": "Unemployment, % of the labour force, ILO modelled estimate (via World Bank)"
+      }
+    ],
+    "birmingham-gb": [
+      {
+        "metric": "doctors",
+        "value": 3.3,
+        "period": "2023",
+        "level": "country",
+        "source": "worldbank-wdi",
+        "retrieved": "2026-12-16",
+        "url": "https://api.worldbank.org/v2/country/GB/indicator/SH.MED.PHYS.ZS?format=json&per_page=100&date=2015:2026",
+        "note": "Physicians per 1,000 people (WHO Global Health Workforce Statistics via World Bank)"
+      },
+      {
+        "metric": "unemployment",
+        "value": 4.7,
+        "period": "2025",
+        "level": "country",
+        "source": "worldbank-wdi",
+        "retrieved": "2026-12-16",
+        "url": "https://api.worldbank.org/v2/country/GB/indicator/SL.UEM.TOTL.ZS?format=json&per_page=100&date=2015:2026",
+        "note": "Unemployment, % of the labour force, ILO modelled estimate (via World Bank)"
+      }
+    ],
+    "leeds-gb": [
+      {
+        "metric": "doctors",
+        "value": 3.3,
+        "period": "2023",
+        "level": "country",
+        "source": "worldbank-wdi",
+        "retrieved": "2026-12-16",
+        "url": "https://api.worldbank.org/v2/country/GB/indicator/SH.MED.PHYS.ZS?format=json&per_page=100&date=2015:2026",
+        "note": "Physicians per 1,000 people (WHO Global Health Workforce Statistics via World Bank)"
+      },
+      {
+        "metric": "unemployment",
+        "value": 4.7,
+        "period": "2025",
+        "level": "country",
+        "source": "worldbank-wdi",
+        "retrieved": "2026-12-16",
+        "url": "https://api.worldbank.org/v2/country/GB/indicator/SL.UEM.TOTL.ZS?format=json&per_page=100&date=2015:2026",
+        "note": "Unemployment, % of the labour force, ILO modelled estimate (via World Bank)"
+      }
+    ],
+    "belfast-gb": [
+      {
+        "metric": "doctors",
+        "value": 3.3,
+        "period": "2023",
+        "level": "country",
+        "source": "worldbank-wdi",
+        "retrieved": "2026-12-16",
+        "url": "https://api.worldbank.org/v2/country/GB/indicator/SH.MED.PHYS.ZS?format=json&per_page=100&date=2015:2026",
+        "note": "Physicians per 1,000 people (WHO Global Health Workforce Statistics via World Bank)"
+      },
+      {
+        "metric": "unemployment",
+        "value": 4.7,
+        "period": "2025",
+        "level": "country",
+        "source": "worldbank-wdi",
+        "retrieved": "2026-12-16",
+        "url": "https://api.worldbank.org/v2/country/GB/indicator/SL.UEM.TOTL.ZS?format=json&per_page=100&date=2015:2026",
+        "note": "Unemployment, % of the labour force, ILO modelled estimate (via World Bank)"
+      }
+    ],
+    "cardiff-gb": [
+      {
+        "metric": "doctors",
+        "value": 3.3,
+        "period": "2023",
+        "level": "country",
+        "source": "worldbank-wdi",
+        "retrieved": "2026-12-16",
+        "url": "https://api.worldbank.org/v2/country/GB/indicator/SH.MED.PHYS.ZS?format=json&per_page=100&date=2015:2026",
+        "note": "Physicians per 1,000 people (WHO Global Health Workforce Statistics via World Bank)"
+      },
+      {
+        "metric": "unemployment",
+        "value": 4.7,
+        "period": "2025",
+        "level": "country",
+        "source": "worldbank-wdi",
+        "retrieved": "2026-12-16",
+        "url": "https://api.worldbank.org/v2/country/GB/indicator/SL.UEM.TOTL.ZS?format=json&per_page=100&date=2015:2026",
+        "note": "Unemployment, % of the labour force, ILO modelled estimate (via World Bank)"
+      }
+    ],
+    "marseille-fr": [
+      {
+        "metric": "doctors",
+        "value": 3.28,
+        "period": "2022",
+        "level": "country",
+        "source": "worldbank-wdi",
+        "retrieved": "2026-12-16",
+        "url": "https://api.worldbank.org/v2/country/FR/indicator/SH.MED.PHYS.ZS?format=json&per_page=100&date=2015:2026",
+        "note": "Physicians per 1,000 people (WHO Global Health Workforce Statistics via World Bank)"
+      },
+      {
+        "metric": "unemployment",
+        "value": 7.5,
+        "period": "2025",
+        "level": "country",
+        "source": "worldbank-wdi",
+        "retrieved": "2026-12-16",
+        "url": "https://api.worldbank.org/v2/country/FR/indicator/SL.UEM.TOTL.ZS?format=json&per_page=100&date=2015:2026",
+        "note": "Unemployment, % of the labour force, ILO modelled estimate (via World Bank)"
+      }
+    ],
+    "toulouse-fr": [
+      {
+        "metric": "doctors",
+        "value": 3.28,
+        "period": "2022",
+        "level": "country",
+        "source": "worldbank-wdi",
+        "retrieved": "2026-12-16",
+        "url": "https://api.worldbank.org/v2/country/FR/indicator/SH.MED.PHYS.ZS?format=json&per_page=100&date=2015:2026",
+        "note": "Physicians per 1,000 people (WHO Global Health Workforce Statistics via World Bank)"
+      },
+      {
+        "metric": "unemployment",
+        "value": 7.5,
+        "period": "2025",
+        "level": "country",
+        "source": "worldbank-wdi",
+        "retrieved": "2026-12-16",
+        "url": "https://api.worldbank.org/v2/country/FR/indicator/SL.UEM.TOTL.ZS?format=json&per_page=100&date=2015:2026",
+        "note": "Unemployment, % of the labour force, ILO modelled estimate (via World Bank)"
+      }
+    ],
+    "nice-fr": [
+      {
+        "metric": "doctors",
+        "value": 3.28,
+        "period": "2022",
+        "level": "country",
+        "source": "worldbank-wdi",
+        "retrieved": "2026-12-16",
+        "url": "https://api.worldbank.org/v2/country/FR/indicator/SH.MED.PHYS.ZS?format=json&per_page=100&date=2015:2026",
+        "note": "Physicians per 1,000 people (WHO Global Health Workforce Statistics via World Bank)"
+      },
+      {
+        "metric": "unemployment",
+        "value": 7.5,
+        "period": "2025",
+        "level": "country",
+        "source": "worldbank-wdi",
+        "retrieved": "2026-12-16",
+        "url": "https://api.worldbank.org/v2/country/FR/indicator/SL.UEM.TOTL.ZS?format=json&per_page=100&date=2015:2026",
+        "note": "Unemployment, % of the labour force, ILO modelled estimate (via World Bank)"
+      }
+    ],
+    "bordeaux-fr": [
+      {
+        "metric": "doctors",
+        "value": 3.28,
+        "period": "2022",
+        "level": "country",
+        "source": "worldbank-wdi",
+        "retrieved": "2026-12-16",
+        "url": "https://api.worldbank.org/v2/country/FR/indicator/SH.MED.PHYS.ZS?format=json&per_page=100&date=2015:2026",
+        "note": "Physicians per 1,000 people (WHO Global Health Workforce Statistics via World Bank)"
+      },
+      {
+        "metric": "unemployment",
+        "value": 7.5,
+        "period": "2025",
+        "level": "country",
+        "source": "worldbank-wdi",
+        "retrieved": "2026-12-16",
+        "url": "https://api.worldbank.org/v2/country/FR/indicator/SL.UEM.TOTL.ZS?format=json&per_page=100&date=2015:2026",
+        "note": "Unemployment, % of the labour force, ILO modelled estimate (via World Bank)"
+      }
+    ],
+    "frankfurt-de": [
+      {
+        "metric": "doctors",
+        "value": 4.53,
+        "period": "2022",
+        "level": "country",
+        "source": "worldbank-wdi",
+        "retrieved": "2026-12-16",
+        "url": "https://api.worldbank.org/v2/country/DE/indicator/SH.MED.PHYS.ZS?format=json&per_page=100&date=2015:2026",
+        "note": "Physicians per 1,000 people (WHO Global Health Workforce Statistics via World Bank)"
+      },
+      {
+        "metric": "unemployment",
+        "value": 3.7,
+        "period": "2025",
+        "level": "country",
+        "source": "worldbank-wdi",
+        "retrieved": "2026-12-16",
+        "url": "https://api.worldbank.org/v2/country/DE/indicator/SL.UEM.TOTL.ZS?format=json&per_page=100&date=2015:2026",
+        "note": "Unemployment, % of the labour force, ILO modelled estimate (via World Bank)"
+      }
+    ],
+    "cologne-de": [
+      {
+        "metric": "doctors",
+        "value": 4.53,
+        "period": "2022",
+        "level": "country",
+        "source": "worldbank-wdi",
+        "retrieved": "2026-12-16",
+        "url": "https://api.worldbank.org/v2/country/DE/indicator/SH.MED.PHYS.ZS?format=json&per_page=100&date=2015:2026",
+        "note": "Physicians per 1,000 people (WHO Global Health Workforce Statistics via World Bank)"
+      },
+      {
+        "metric": "unemployment",
+        "value": 3.7,
+        "period": "2025",
+        "level": "country",
+        "source": "worldbank-wdi",
+        "retrieved": "2026-12-16",
+        "url": "https://api.worldbank.org/v2/country/DE/indicator/SL.UEM.TOTL.ZS?format=json&per_page=100&date=2015:2026",
+        "note": "Unemployment, % of the labour force, ILO modelled estimate (via World Bank)"
+      }
+    ],
+    "stuttgart-de": [
+      {
+        "metric": "doctors",
+        "value": 4.53,
+        "period": "2022",
+        "level": "country",
+        "source": "worldbank-wdi",
+        "retrieved": "2026-12-16",
+        "url": "https://api.worldbank.org/v2/country/DE/indicator/SH.MED.PHYS.ZS?format=json&per_page=100&date=2015:2026",
+        "note": "Physicians per 1,000 people (WHO Global Health Workforce Statistics via World Bank)"
+      },
+      {
+        "metric": "unemployment",
+        "value": 3.7,
+        "period": "2025",
+        "level": "country",
+        "source": "worldbank-wdi",
+        "retrieved": "2026-12-16",
+        "url": "https://api.worldbank.org/v2/country/DE/indicator/SL.UEM.TOTL.ZS?format=json&per_page=100&date=2015:2026",
+        "note": "Unemployment, % of the labour force, ILO modelled estimate (via World Bank)"
+      }
+    ],
+    "dusseldorf-de": [
+      {
+        "metric": "doctors",
+        "value": 4.53,
+        "period": "2022",
+        "level": "country",
+        "source": "worldbank-wdi",
+        "retrieved": "2026-12-16",
+        "url": "https://api.worldbank.org/v2/country/DE/indicator/SH.MED.PHYS.ZS?format=json&per_page=100&date=2015:2026",
+        "note": "Physicians per 1,000 people (WHO Global Health Workforce Statistics via World Bank)"
+      },
+      {
+        "metric": "unemployment",
+        "value": 3.7,
+        "period": "2025",
+        "level": "country",
+        "source": "worldbank-wdi",
+        "retrieved": "2026-12-16",
+        "url": "https://api.worldbank.org/v2/country/DE/indicator/SL.UEM.TOTL.ZS?format=json&per_page=100&date=2015:2026",
+        "note": "Unemployment, % of the labour force, ILO modelled estimate (via World Bank)"
+      }
+    ],
+    "leipzig-de": [
+      {
+        "metric": "doctors",
+        "value": 4.53,
+        "period": "2022",
+        "level": "country",
+        "source": "worldbank-wdi",
+        "retrieved": "2026-12-16",
+        "url": "https://api.worldbank.org/v2/country/DE/indicator/SH.MED.PHYS.ZS?format=json&per_page=100&date=2015:2026",
+        "note": "Physicians per 1,000 people (WHO Global Health Workforce Statistics via World Bank)"
+      },
+      {
+        "metric": "unemployment",
+        "value": 3.7,
+        "period": "2025",
+        "level": "country",
+        "source": "worldbank-wdi",
+        "retrieved": "2026-12-16",
+        "url": "https://api.worldbank.org/v2/country/DE/indicator/SL.UEM.TOTL.ZS?format=json&per_page=100&date=2015:2026",
+        "note": "Unemployment, % of the labour force, ILO modelled estimate (via World Bank)"
+      }
+    ],
+    "utrecht-nl": [
+      {
+        "metric": "doctors",
+        "value": 3.88,
+        "period": "2022",
+        "level": "country",
+        "source": "worldbank-wdi",
+        "retrieved": "2026-12-16",
+        "url": "https://api.worldbank.org/v2/country/NL/indicator/SH.MED.PHYS.ZS?format=json&per_page=100&date=2015:2026",
+        "note": "Physicians per 1,000 people (WHO Global Health Workforce Statistics via World Bank)"
+      },
+      {
+        "metric": "unemployment",
+        "value": 3.9,
+        "period": "2025",
+        "level": "country",
+        "source": "worldbank-wdi",
+        "retrieved": "2026-12-16",
+        "url": "https://api.worldbank.org/v2/country/NL/indicator/SL.UEM.TOTL.ZS?format=json&per_page=100&date=2015:2026",
+        "note": "Unemployment, % of the labour force, ILO modelled estimate (via World Bank)"
+      }
+    ],
+    "the-hague-nl": [
+      {
+        "metric": "doctors",
+        "value": 3.88,
+        "period": "2022",
+        "level": "country",
+        "source": "worldbank-wdi",
+        "retrieved": "2026-12-16",
+        "url": "https://api.worldbank.org/v2/country/NL/indicator/SH.MED.PHYS.ZS?format=json&per_page=100&date=2015:2026",
+        "note": "Physicians per 1,000 people (WHO Global Health Workforce Statistics via World Bank)"
+      },
+      {
+        "metric": "unemployment",
+        "value": 3.9,
+        "period": "2025",
+        "level": "country",
+        "source": "worldbank-wdi",
+        "retrieved": "2026-12-16",
+        "url": "https://api.worldbank.org/v2/country/NL/indicator/SL.UEM.TOTL.ZS?format=json&per_page=100&date=2015:2026",
+        "note": "Unemployment, % of the labour force, ILO modelled estimate (via World Bank)"
+      }
+    ],
+    "antwerp-be": [
+      {
+        "metric": "doctors",
+        "value": 3.57,
+        "period": "2022",
+        "level": "country",
+        "source": "worldbank-wdi",
+        "retrieved": "2026-12-16",
+        "url": "https://api.worldbank.org/v2/country/BE/indicator/SH.MED.PHYS.ZS?format=json&per_page=100&date=2015:2026",
+        "note": "Physicians per 1,000 people (WHO Global Health Workforce Statistics via World Bank)"
+      },
+      {
+        "metric": "unemployment",
+        "value": 5.9,
+        "period": "2025",
+        "level": "country",
+        "source": "worldbank-wdi",
+        "retrieved": "2026-12-16",
+        "url": "https://api.worldbank.org/v2/country/BE/indicator/SL.UEM.TOTL.ZS?format=json&per_page=100&date=2015:2026",
+        "note": "Unemployment, % of the labour force, ILO modelled estimate (via World Bank)"
+      }
+    ],
+    "basel-ch": [
+      {
+        "metric": "doctors",
+        "value": 4.48,
+        "period": "2022",
+        "level": "country",
+        "source": "worldbank-wdi",
+        "retrieved": "2026-12-16",
+        "url": "https://api.worldbank.org/v2/country/CH/indicator/SH.MED.PHYS.ZS?format=json&per_page=100&date=2015:2026",
+        "note": "Physicians per 1,000 people (WHO Global Health Workforce Statistics via World Bank)"
+      },
+      {
+        "metric": "unemployment",
+        "value": 4.9,
+        "period": "2025",
+        "level": "country",
+        "source": "worldbank-wdi",
+        "retrieved": "2026-12-16",
+        "url": "https://api.worldbank.org/v2/country/CH/indicator/SL.UEM.TOTL.ZS?format=json&per_page=100&date=2015:2026",
+        "note": "Unemployment, % of the labour force, ILO modelled estimate (via World Bank)"
+      }
+    ],
+    "gothenburg-se": [
+      {
+        "metric": "doctors",
+        "value": 4.41,
+        "period": "2021",
+        "level": "country",
+        "source": "worldbank-wdi",
+        "retrieved": "2026-12-16",
+        "url": "https://api.worldbank.org/v2/country/SE/indicator/SH.MED.PHYS.ZS?format=json&per_page=100&date=2015:2026",
+        "note": "Physicians per 1,000 people (WHO Global Health Workforce Statistics via World Bank)"
+      },
+      {
+        "metric": "unemployment",
+        "value": 8.7,
+        "period": "2025",
+        "level": "country",
+        "source": "worldbank-wdi",
+        "retrieved": "2026-12-16",
+        "url": "https://api.worldbank.org/v2/country/SE/indicator/SL.UEM.TOTL.ZS?format=json&per_page=100&date=2015:2026",
+        "note": "Unemployment, % of the labour force, ILO modelled estimate (via World Bank)"
+      }
+    ],
+    "aarhus-dk": [
+      {
+        "metric": "doctors",
+        "value": 4.5,
+        "period": "2021",
+        "level": "country",
+        "source": "worldbank-wdi",
+        "retrieved": "2026-12-16",
+        "url": "https://api.worldbank.org/v2/country/DK/indicator/SH.MED.PHYS.ZS?format=json&per_page=100&date=2015:2026",
+        "note": "Physicians per 1,000 people (WHO Global Health Workforce Statistics via World Bank)"
+      },
+      {
+        "metric": "unemployment",
+        "value": 5.5,
+        "period": "2025",
+        "level": "country",
+        "source": "worldbank-wdi",
+        "retrieved": "2026-12-16",
+        "url": "https://api.worldbank.org/v2/country/DK/indicator/SL.UEM.TOTL.ZS?format=json&per_page=100&date=2015:2026",
+        "note": "Unemployment, % of the labour force, ILO modelled estimate (via World Bank)"
+      }
+    ],
+    "bergen-no": [
+      {
+        "metric": "doctors",
+        "value": 4.97,
+        "period": "2023",
+        "level": "country",
+        "source": "worldbank-wdi",
+        "retrieved": "2026-12-16",
+        "url": "https://api.worldbank.org/v2/country/NO/indicator/SH.MED.PHYS.ZS?format=json&per_page=100&date=2015:2026",
+        "note": "Physicians per 1,000 people (WHO Global Health Workforce Statistics via World Bank)"
+      },
+      {
+        "metric": "unemployment",
+        "value": 4.6,
+        "period": "2025",
+        "level": "country",
+        "source": "worldbank-wdi",
+        "retrieved": "2026-12-16",
+        "url": "https://api.worldbank.org/v2/country/NO/indicator/SL.UEM.TOTL.ZS?format=json&per_page=100&date=2015:2026",
+        "note": "Unemployment, % of the labour force, ILO modelled estimate (via World Bank)"
+      }
+    ],
+    "genoa-it": [
+      {
+        "metric": "doctors",
+        "value": 4.19,
+        "period": "2022",
+        "level": "country",
+        "source": "worldbank-wdi",
+        "retrieved": "2026-12-16",
+        "url": "https://api.worldbank.org/v2/country/IT/indicator/SH.MED.PHYS.ZS?format=json&per_page=100&date=2015:2026",
+        "note": "Physicians per 1,000 people (WHO Global Health Workforce Statistics via World Bank)"
+      },
+      {
+        "metric": "unemployment",
+        "value": 6.4,
+        "period": "2025",
+        "level": "country",
+        "source": "worldbank-wdi",
+        "retrieved": "2026-12-16",
+        "url": "https://api.worldbank.org/v2/country/IT/indicator/SL.UEM.TOTL.ZS?format=json&per_page=100&date=2015:2026",
+        "note": "Unemployment, % of the labour force, ILO modelled estimate (via World Bank)"
+      }
+    ],
+    "palermo-it": [
+      {
+        "metric": "doctors",
+        "value": 4.19,
+        "period": "2022",
+        "level": "country",
+        "source": "worldbank-wdi",
+        "retrieved": "2026-12-16",
+        "url": "https://api.worldbank.org/v2/country/IT/indicator/SH.MED.PHYS.ZS?format=json&per_page=100&date=2015:2026",
+        "note": "Physicians per 1,000 people (WHO Global Health Workforce Statistics via World Bank)"
+      },
+      {
+        "metric": "unemployment",
+        "value": 6.4,
+        "period": "2025",
+        "level": "country",
+        "source": "worldbank-wdi",
+        "retrieved": "2026-12-16",
+        "url": "https://api.worldbank.org/v2/country/IT/indicator/SL.UEM.TOTL.ZS?format=json&per_page=100&date=2015:2026",
+        "note": "Unemployment, % of the labour force, ILO modelled estimate (via World Bank)"
+      }
+    ],
+    "seville-es": [
+      {
+        "metric": "doctors",
+        "value": 4.29,
+        "period": "2022",
+        "level": "country",
+        "source": "worldbank-wdi",
+        "retrieved": "2026-12-16",
+        "url": "https://api.worldbank.org/v2/country/ES/indicator/SH.MED.PHYS.ZS?format=json&per_page=100&date=2015:2026",
+        "note": "Physicians per 1,000 people (WHO Global Health Workforce Statistics via World Bank)"
+      },
+      {
+        "metric": "unemployment",
+        "value": 10.4,
+        "period": "2025",
+        "level": "country",
+        "source": "worldbank-wdi",
+        "retrieved": "2026-12-16",
+        "url": "https://api.worldbank.org/v2/country/ES/indicator/SL.UEM.TOTL.ZS?format=json&per_page=100&date=2015:2026",
+        "note": "Unemployment, % of the labour force, ILO modelled estimate (via World Bank)"
+      }
+    ],
+    "bilbao-es": [
+      {
+        "metric": "doctors",
+        "value": 4.29,
+        "period": "2022",
+        "level": "country",
+        "source": "worldbank-wdi",
+        "retrieved": "2026-12-16",
+        "url": "https://api.worldbank.org/v2/country/ES/indicator/SH.MED.PHYS.ZS?format=json&per_page=100&date=2015:2026",
+        "note": "Physicians per 1,000 people (WHO Global Health Workforce Statistics via World Bank)"
+      },
+      {
+        "metric": "unemployment",
+        "value": 10.4,
+        "period": "2025",
+        "level": "country",
+        "source": "worldbank-wdi",
+        "retrieved": "2026-12-16",
+        "url": "https://api.worldbank.org/v2/country/ES/indicator/SL.UEM.TOTL.ZS?format=json&per_page=100&date=2015:2026",
+        "note": "Unemployment, % of the labour force, ILO modelled estimate (via World Bank)"
+      }
+    ],
+    "palma-es": [
+      {
+        "metric": "doctors",
+        "value": 4.29,
+        "period": "2022",
+        "level": "country",
+        "source": "worldbank-wdi",
+        "retrieved": "2026-12-16",
+        "url": "https://api.worldbank.org/v2/country/ES/indicator/SH.MED.PHYS.ZS?format=json&per_page=100&date=2015:2026",
+        "note": "Physicians per 1,000 people (WHO Global Health Workforce Statistics via World Bank)"
+      },
+      {
+        "metric": "unemployment",
+        "value": 10.4,
+        "period": "2025",
+        "level": "country",
+        "source": "worldbank-wdi",
+        "retrieved": "2026-12-16",
+        "url": "https://api.worldbank.org/v2/country/ES/indicator/SL.UEM.TOTL.ZS?format=json&per_page=100&date=2015:2026",
+        "note": "Unemployment, % of the labour force, ILO modelled estimate (via World Bank)"
+      }
+    ],
+    "las-palmas-es": [
+      {
+        "metric": "doctors",
+        "value": 4.29,
+        "period": "2022",
+        "level": "country",
+        "source": "worldbank-wdi",
+        "retrieved": "2026-12-16",
+        "url": "https://api.worldbank.org/v2/country/ES/indicator/SH.MED.PHYS.ZS?format=json&per_page=100&date=2015:2026",
+        "note": "Physicians per 1,000 people (WHO Global Health Workforce Statistics via World Bank)"
+      },
+      {
+        "metric": "unemployment",
+        "value": 10.4,
+        "period": "2025",
+        "level": "country",
+        "source": "worldbank-wdi",
+        "retrieved": "2026-12-16",
+        "url": "https://api.worldbank.org/v2/country/ES/indicator/SL.UEM.TOTL.ZS?format=json&per_page=100&date=2015:2026",
+        "note": "Unemployment, % of the labour force, ILO modelled estimate (via World Bank)"
+      }
+    ],
+    "wroclaw-pl": [
+      {
+        "metric": "doctors",
+        "value": 4.03,
+        "period": "2023",
+        "level": "country",
+        "source": "worldbank-wdi",
+        "retrieved": "2026-12-16",
+        "url": "https://api.worldbank.org/v2/country/PL/indicator/SH.MED.PHYS.ZS?format=json&per_page=100&date=2015:2026",
+        "note": "Physicians per 1,000 people (WHO Global Health Workforce Statistics via World Bank)"
+      },
+      {
+        "metric": "unemployment",
+        "value": 3,
+        "period": "2025",
+        "level": "country",
+        "source": "worldbank-wdi",
+        "retrieved": "2026-12-16",
+        "url": "https://api.worldbank.org/v2/country/PL/indicator/SL.UEM.TOTL.ZS?format=json&per_page=100&date=2015:2026",
+        "note": "Unemployment, % of the labour force, ILO modelled estimate (via World Bank)"
+      }
+    ],
+    "gdansk-pl": [
+      {
+        "metric": "doctors",
+        "value": 4.03,
+        "period": "2023",
+        "level": "country",
+        "source": "worldbank-wdi",
+        "retrieved": "2026-12-16",
+        "url": "https://api.worldbank.org/v2/country/PL/indicator/SH.MED.PHYS.ZS?format=json&per_page=100&date=2015:2026",
+        "note": "Physicians per 1,000 people (WHO Global Health Workforce Statistics via World Bank)"
+      },
+      {
+        "metric": "unemployment",
+        "value": 3,
+        "period": "2025",
+        "level": "country",
+        "source": "worldbank-wdi",
+        "retrieved": "2026-12-16",
+        "url": "https://api.worldbank.org/v2/country/PL/indicator/SL.UEM.TOTL.ZS?format=json&per_page=100&date=2015:2026",
+        "note": "Unemployment, % of the labour force, ILO modelled estimate (via World Bank)"
+      }
+    ],
+    "thessaloniki-gr": [
+      {
+        "metric": "doctors",
+        "value": 6.58,
+        "period": "2022",
+        "level": "country",
+        "source": "worldbank-wdi",
+        "retrieved": "2026-12-16",
+        "url": "https://api.worldbank.org/v2/country/GR/indicator/SH.MED.PHYS.ZS?format=json&per_page=100&date=2015:2026",
+        "note": "Physicians per 1,000 people (WHO Global Health Workforce Statistics via World Bank)"
+      },
+      {
+        "metric": "unemployment",
+        "value": 8.5,
+        "period": "2025",
+        "level": "country",
+        "source": "worldbank-wdi",
+        "retrieved": "2026-12-16",
+        "url": "https://api.worldbank.org/v2/country/GR/indicator/SL.UEM.TOTL.ZS?format=json&per_page=100&date=2015:2026",
+        "note": "Unemployment, % of the labour force, ILO modelled estimate (via World Bank)"
+      }
+    ],
+    "split-hr": [
+      {
+        "metric": "doctors",
+        "value": 3.91,
+        "period": "2022",
+        "level": "country",
+        "source": "worldbank-wdi",
+        "retrieved": "2026-12-16",
+        "url": "https://api.worldbank.org/v2/country/HR/indicator/SH.MED.PHYS.ZS?format=json&per_page=100&date=2015:2026",
+        "note": "Physicians per 1,000 people (WHO Global Health Workforce Statistics via World Bank)"
+      },
+      {
+        "metric": "unemployment",
+        "value": 5,
+        "period": "2025",
+        "level": "country",
+        "source": "worldbank-wdi",
+        "retrieved": "2026-12-16",
+        "url": "https://api.worldbank.org/v2/country/HR/indicator/SL.UEM.TOTL.ZS?format=json&per_page=100&date=2015:2026",
+        "note": "Unemployment, % of the labour force, ILO modelled estimate (via World Bank)"
+      }
+    ],
+    "funchal-pt": [
+      {
+        "metric": "doctors",
+        "value": 5.85,
+        "period": "2022",
+        "level": "country",
+        "source": "worldbank-wdi",
+        "retrieved": "2026-12-16",
+        "url": "https://api.worldbank.org/v2/country/PT/indicator/SH.MED.PHYS.ZS?format=json&per_page=100&date=2015:2026",
+        "note": "Physicians per 1,000 people (WHO Global Health Workforce Statistics via World Bank)"
+      },
+      {
+        "metric": "unemployment",
+        "value": 6.2,
+        "period": "2025",
+        "level": "country",
+        "source": "worldbank-wdi",
+        "retrieved": "2026-12-16",
+        "url": "https://api.worldbank.org/v2/country/PT/indicator/SL.UEM.TOTL.ZS?format=json&per_page=100&date=2015:2026",
+        "note": "Unemployment, % of the labour force, ILO modelled estimate (via World Bank)"
+      }
+    ],
+    "faro-pt": [
+      {
+        "metric": "doctors",
+        "value": 5.85,
+        "period": "2022",
+        "level": "country",
+        "source": "worldbank-wdi",
+        "retrieved": "2026-12-16",
+        "url": "https://api.worldbank.org/v2/country/PT/indicator/SH.MED.PHYS.ZS?format=json&per_page=100&date=2015:2026",
+        "note": "Physicians per 1,000 people (WHO Global Health Workforce Statistics via World Bank)"
+      },
+      {
+        "metric": "unemployment",
+        "value": 6.2,
+        "period": "2025",
+        "level": "country",
+        "source": "worldbank-wdi",
+        "retrieved": "2026-12-16",
+        "url": "https://api.worldbank.org/v2/country/PT/indicator/SL.UEM.TOTL.ZS?format=json&per_page=100&date=2015:2026",
+        "note": "Unemployment, % of the labour force, ILO modelled estimate (via World Bank)"
+      }
+    ],
+    "limassol-cy": [
+      {
+        "metric": "doctors",
+        "value": 3.56,
+        "period": "2022",
+        "level": "country",
+        "source": "worldbank-wdi",
+        "retrieved": "2026-12-16",
+        "url": "https://api.worldbank.org/v2/country/CY/indicator/SH.MED.PHYS.ZS?format=json&per_page=100&date=2015:2026",
+        "note": "Physicians per 1,000 people (WHO Global Health Workforce Statistics via World Bank)"
+      },
+      {
+        "metric": "unemployment",
+        "value": 4.9,
+        "period": "2025",
+        "level": "country",
+        "source": "worldbank-wdi",
+        "retrieved": "2026-12-16",
+        "url": "https://api.worldbank.org/v2/country/CY/indicator/SL.UEM.TOTL.ZS?format=json&per_page=100&date=2015:2026",
+        "note": "Unemployment, % of the labour force, ILO modelled estimate (via World Bank)"
+      }
+    ],
+    "cluj-napoca-ro": [
+      {
+        "metric": "doctors",
+        "value": 3.63,
+        "period": "2022",
+        "level": "country",
+        "source": "worldbank-wdi",
+        "retrieved": "2026-12-16",
+        "url": "https://api.worldbank.org/v2/country/RO/indicator/SH.MED.PHYS.ZS?format=json&per_page=100&date=2015:2026",
+        "note": "Physicians per 1,000 people (WHO Global Health Workforce Statistics via World Bank)"
+      },
+      {
+        "metric": "unemployment",
+        "value": 6,
+        "period": "2025",
+        "level": "country",
+        "source": "worldbank-wdi",
+        "retrieved": "2026-12-16",
+        "url": "https://api.worldbank.org/v2/country/RO/indicator/SL.UEM.TOTL.ZS?format=json&per_page=100&date=2015:2026",
+        "note": "Unemployment, % of the labour force, ILO modelled estimate (via World Bank)"
+      }
+    ],
+    "lausanne-ch": [
+      {
+        "metric": "doctors",
+        "value": 4.48,
+        "period": "2022",
+        "level": "country",
+        "source": "worldbank-wdi",
+        "retrieved": "2026-12-16",
+        "url": "https://api.worldbank.org/v2/country/CH/indicator/SH.MED.PHYS.ZS?format=json&per_page=100&date=2015:2026",
+        "note": "Physicians per 1,000 people (WHO Global Health Workforce Statistics via World Bank)"
+      },
+      {
+        "metric": "unemployment",
+        "value": 4.9,
+        "period": "2025",
+        "level": "country",
+        "source": "worldbank-wdi",
+        "retrieved": "2026-12-16",
+        "url": "https://api.worldbank.org/v2/country/CH/indicator/SL.UEM.TOTL.ZS?format=json&per_page=100&date=2015:2026",
+        "note": "Unemployment, % of the labour force, ILO modelled estimate (via World Bank)"
+      }
+    ],
+    "malmo-se": [
+      {
+        "metric": "doctors",
+        "value": 4.41,
+        "period": "2021",
+        "level": "country",
+        "source": "worldbank-wdi",
+        "retrieved": "2026-12-16",
+        "url": "https://api.worldbank.org/v2/country/SE/indicator/SH.MED.PHYS.ZS?format=json&per_page=100&date=2015:2026",
+        "note": "Physicians per 1,000 people (WHO Global Health Workforce Statistics via World Bank)"
+      },
+      {
+        "metric": "unemployment",
+        "value": 8.7,
+        "period": "2025",
+        "level": "country",
+        "source": "worldbank-wdi",
+        "retrieved": "2026-12-16",
+        "url": "https://api.worldbank.org/v2/country/SE/indicator/SL.UEM.TOTL.ZS?format=json&per_page=100&date=2015:2026",
+        "note": "Unemployment, % of the labour force, ILO modelled estimate (via World Bank)"
+      }
+    ],
+    "graz-at": [
+      {
+        "metric": "doctors",
+        "value": 5.52,
+        "period": "2023",
+        "level": "country",
+        "source": "worldbank-wdi",
+        "retrieved": "2026-12-16",
+        "url": "https://api.worldbank.org/v2/country/AT/indicator/SH.MED.PHYS.ZS?format=json&per_page=100&date=2015:2026",
+        "note": "Physicians per 1,000 people (WHO Global Health Workforce Statistics via World Bank)"
+      },
+      {
+        "metric": "unemployment",
+        "value": 5.6,
+        "period": "2025",
+        "level": "country",
+        "source": "worldbank-wdi",
+        "retrieved": "2026-12-16",
+        "url": "https://api.worldbank.org/v2/country/AT/indicator/SL.UEM.TOTL.ZS?format=json&per_page=100&date=2015:2026",
+        "note": "Unemployment, % of the labour force, ILO modelled estimate (via World Bank)"
+      }
+    ],
+    "brno-cz": [
+      {
+        "metric": "doctors",
+        "value": 4.35,
+        "period": "2022",
+        "level": "country",
+        "source": "worldbank-wdi",
+        "retrieved": "2026-12-16",
+        "url": "https://api.worldbank.org/v2/country/CZ/indicator/SH.MED.PHYS.ZS?format=json&per_page=100&date=2015:2026",
+        "note": "Physicians per 1,000 people (WHO Global Health Workforce Statistics via World Bank)"
+      },
+      {
+        "metric": "unemployment",
+        "value": 2.8,
+        "period": "2025",
+        "level": "country",
+        "source": "worldbank-wdi",
+        "retrieved": "2026-12-16",
+        "url": "https://api.worldbank.org/v2/country/CZ/indicator/SL.UEM.TOTL.ZS?format=json&per_page=100&date=2015:2026",
+        "note": "Unemployment, % of the labour force, ILO modelled estimate (via World Bank)"
+      }
+    ],
+    "lille-fr": [
+      {
+        "metric": "doctors",
+        "value": 3.28,
+        "period": "2022",
+        "level": "country",
+        "source": "worldbank-wdi",
+        "retrieved": "2026-12-16",
+        "url": "https://api.worldbank.org/v2/country/FR/indicator/SH.MED.PHYS.ZS?format=json&per_page=100&date=2015:2026",
+        "note": "Physicians per 1,000 people (WHO Global Health Workforce Statistics via World Bank)"
+      },
+      {
+        "metric": "unemployment",
+        "value": 7.5,
+        "period": "2025",
+        "level": "country",
+        "source": "worldbank-wdi",
+        "retrieved": "2026-12-16",
+        "url": "https://api.worldbank.org/v2/country/FR/indicator/SL.UEM.TOTL.ZS?format=json&per_page=100&date=2015:2026",
+        "note": "Unemployment, % of the labour force, ILO modelled estimate (via World Bank)"
+      }
+    ],
+    "bern-ch": [
+      {
+        "metric": "doctors",
+        "value": 4.48,
+        "period": "2022",
+        "level": "country",
+        "source": "worldbank-wdi",
+        "retrieved": "2026-12-16",
+        "url": "https://api.worldbank.org/v2/country/CH/indicator/SH.MED.PHYS.ZS?format=json&per_page=100&date=2015:2026",
+        "note": "Physicians per 1,000 people (WHO Global Health Workforce Statistics via World Bank)"
+      },
+      {
+        "metric": "unemployment",
+        "value": 4.9,
+        "period": "2025",
+        "level": "country",
+        "source": "worldbank-wdi",
+        "retrieved": "2026-12-16",
+        "url": "https://api.worldbank.org/v2/country/CH/indicator/SL.UEM.TOTL.ZS?format=json&per_page=100&date=2015:2026",
+        "note": "Unemployment, % of the labour force, ILO modelled estimate (via World Bank)"
+      }
+    ],
+    "bari-it": [
+      {
+        "metric": "doctors",
+        "value": 4.19,
+        "period": "2022",
+        "level": "country",
+        "source": "worldbank-wdi",
+        "retrieved": "2026-12-16",
+        "url": "https://api.worldbank.org/v2/country/IT/indicator/SH.MED.PHYS.ZS?format=json&per_page=100&date=2015:2026",
+        "note": "Physicians per 1,000 people (WHO Global Health Workforce Statistics via World Bank)"
+      },
+      {
+        "metric": "unemployment",
+        "value": 6.4,
+        "period": "2025",
+        "level": "country",
+        "source": "worldbank-wdi",
+        "retrieved": "2026-12-16",
+        "url": "https://api.worldbank.org/v2/country/IT/indicator/SL.UEM.TOTL.ZS?format=json&per_page=100&date=2015:2026",
+        "note": "Unemployment, % of the labour force, ILO modelled estimate (via World Bank)"
+      }
     ]
   }
 }

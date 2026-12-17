@@ -11,7 +11,8 @@ import { readJson, today, UA, writeJson, type ObservationFile } from "../lib.ts"
 import type { City } from "../../src/core/types.ts";
 
 const ZIP = "https://www150.statcan.gc.ca/n1/tbl/csv/34100133-eng.zip";
-const GEO: Record<string, string> = { "toronto-ca": "Toronto, Ontario", "vancouver-ca": "Vancouver, British Columbia", "montreal-ca": "Montréal, Quebec" };
+const GEO: Record<string, string> = { "toronto-ca": "Toronto, Ontario", "vancouver-ca": "Vancouver, British Columbia", "montreal-ca": "Montréal, Quebec",
+  "ottawa-ca": "Ottawa-Gatineau, Ontario part, Ontario/Quebec", "calgary-ca": "Calgary, Alberta", "edmonton-ca": "Edmonton, Alberta", "quebec-city-ca": "Québec, Quebec", "victoria-ca": "Victoria, British Columbia" };
 const STRUCTURE = "Row and apartment structures of three units and over";
 const UNITS = { rent_1bed: "One bedroom units", rent_3bed: "Three bedroom units" } as const;
 

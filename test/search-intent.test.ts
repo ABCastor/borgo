@@ -8,12 +8,13 @@ import { after, before, test } from "node:test";
 import { datePages, pageHash, prerender, type Manifest } from "../scripts/prerender.ts";
 import { SITE_ORIGIN } from "../scripts/site.ts";
 import type { Dataset } from "../src/core/types.ts";
-import { compareFacts, comparisonPairs } from "../src/site/facts.ts";
+import { compareFacts, comparisonPairs, pageData } from "../src/site/facts.ts";
 import { loadPublishedDataset } from "../src/registry/load.ts";
 import { money as fmtMoney } from "../src/ui/format.ts";
 
 const ROOT = join(import.meta.dirname, "..");
 const data = loadPublishedDataset(join(ROOT, "public/data/dataset.json")) as Dataset;
+const pages = pageData(data); // only the cities with a page of their own (City.page) are paired and listed
 const pairs = comparisonPairs(data);
 const dist = mkdtempSync(join(tmpdir(), "borgo-intent-"));
 let manifest: Manifest;
@@ -184,13 +185,13 @@ test("a new dataset build that changes nothing on a page moves no lastmod, and t
 
 test("the sitemap lists only the pairs people search: every same-country pair, near and big neighbours, no far strangers", () => {
   const keys = new Set(pairs.map(([a, b]) => `${a}|${b}`));
-  const country = new Map(data.cities.map((c) => [c.id, c.country]));
-  for (const a of data.cities) for (const b of data.cities) if (a.id < b.id && a.country === b.country) assert.ok(keys.has(`${a.id}|${b.id}`), `${a.id} and ${b.id} share a country`);
+  const country = new Map(pages.cities.map((c) => [c.id, c.country]));
+  for (const a of pages.cities) for (const b of pages.cities) if (a.id < b.id && a.country === b.country) assert.ok(keys.has(`${a.id}|${b.id}`), `${a.id} and ${b.id} share a country`);
   for (const k of ["dublin-ie|london-gb", "amsterdam-nl|berlin-de", "geneva-ch|lyon-fr", "melbourne-au|sydney-au"]) assert.ok(keys.has(k), k);
   // Brief XXI: 366 pairs flooded the sitemap (128 "Discovered, currently not indexed"); far pairs of strangers go.
   for (const k of ["athens-gr|malaga-es", "madrid-es|turin-it"]) assert.ok(!keys.has(k), k);
   assert.ok(pairs.length <= 240, `${pairs.length} pairs`);
-  for (const c of data.cities) assert.ok(pairs.filter((p) => p.includes(c.id)).length >= 3, `${c.id} has at least three pairs`);
+  for (const c of pages.cities) assert.ok(pairs.filter((p) => p.includes(c.id)).length >= 3, `${c.id} has at least three pairs`);
   const locs = [...read("sitemap.xml").matchAll(/<loc>([^<]+)<\/loc>/g)].map((m) => m[1]!);
   const compare = locs.filter((l) => /\/compare\/.+-vs-/.test(l));
   assert.equal(compare.length, pairs.length);

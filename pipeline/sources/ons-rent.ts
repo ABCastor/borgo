@@ -15,6 +15,9 @@ const AREAS: Record<string, string> = {
   "manchester-gb": "E08000003",
   "bristol-gb": "E06000023",
   "edinburgh-gb": "S12000036",
+  "birmingham-gb": "E08000025",
+  "leeds-gb": "E08000035",
+  "cardiff-gb": "W06000015",
 };
 
 const html = await getText(PAGE);

@@ -53,7 +53,7 @@
     "notes": "Official census, every tenancy; each table states the Datenlizenz Deutschland attribution licence. Asking rents for German cities come from commercial portals and are not open."
   },
   "caveats": [
-    "Sitting rents on 15 May 2022, net of heating and service charges: a new lease in Berlin, Hamburg or Munich costs far more, often twice as much per m².",
+    "Sitting rents on 15 May 2022, net of heating and service charges: a new lease in these cities costs far more, often twice as much per m².",
     "The next census is years away; until then this is the latest official rent level for each city."
   ]
 }

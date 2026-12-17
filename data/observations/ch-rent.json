@@ -41,6 +41,66 @@
         "retrieved": "2026-11-15",
         "note": "Geneva, average monthly net rent (without service and heating charges) of every rented 4-room flat, structural surveys 2022-2024 pooled (BFS T 09.03.03.42)"
       }
+    ],
+    "basel-ch": [
+      {
+        "metric": "rent_1bed",
+        "value": 1157,
+        "period": "2022-2024",
+        "level": "city",
+        "source": "ch-bfs-rent",
+        "retrieved": "2026-12-16",
+        "note": "Basel, average monthly net rent (without service and heating charges) of every rented 2-room flat, structural surveys 2022-2024 pooled (BFS T 09.03.03.42)"
+      },
+      {
+        "metric": "rent_3bed",
+        "value": 1845,
+        "period": "2022-2024",
+        "level": "city",
+        "source": "ch-bfs-rent",
+        "retrieved": "2026-12-16",
+        "note": "Basel, average monthly net rent (without service and heating charges) of every rented 4-room flat, structural surveys 2022-2024 pooled (BFS T 09.03.03.42)"
+      }
+    ],
+    "lausanne-ch": [
+      {
+        "metric": "rent_1bed",
+        "value": 1177,
+        "period": "2022-2024",
+        "level": "city",
+        "source": "ch-bfs-rent",
+        "retrieved": "2026-12-16",
+        "note": "Lausanne, average monthly net rent (without service and heating charges) of every rented 2-room flat, structural surveys 2022-2024 pooled (BFS T 09.03.03.42)"
+      },
+      {
+        "metric": "rent_3bed",
+        "value": 1736,
+        "period": "2022-2024",
+        "level": "city",
+        "source": "ch-bfs-rent",
+        "retrieved": "2026-12-16",
+        "note": "Lausanne, average monthly net rent (without service and heating charges) of every rented 4-room flat, structural surveys 2022-2024 pooled (BFS T 09.03.03.42)"
+      }
+    ],
+    "bern-ch": [
+      {
+        "metric": "rent_1bed",
+        "value": 1178,
+        "period": "2022-2024",
+        "level": "city",
+        "source": "ch-bfs-rent",
+        "retrieved": "2026-12-16",
+        "note": "Bern, average monthly net rent (without service and heating charges) of every rented 2-room flat, structural surveys 2022-2024 pooled (BFS T 09.03.03.42)"
+      },
+      {
+        "metric": "rent_3bed",
+        "value": 1750,
+        "period": "2022-2024",
+        "level": "city",
+        "source": "ch-bfs-rent",
+        "retrieved": "2026-12-16",
+        "note": "Bern, average monthly net rent (without service and heating charges) of every rented 4-room flat, structural surveys 2022-2024 pooled (BFS T 09.03.03.42)"
+      }
     ]
   }
 }

@@ -603,6 +603,743 @@
         "retrieved": "2026-11-05",
         "note": "Dubai, 5 stations; data: International (WHO V8.0 (2026))"
       }
+    ],
+    "washington-us": [
+      {
+        "metric": "pm25",
+        "value": 6.322,
+        "period": "2022",
+        "level": "city",
+        "source": "who-aqdb",
+        "retrieved": "2026-12-16",
+        "note": "Washington Arlington Alexandria DC VA MD WV, 10 stations; data: Environmental Protection Agency (WHO V7.0 (2024))"
+      }
+    ],
+    "philadelphia-us": [
+      {
+        "metric": "pm25",
+        "value": 7.246,
+        "period": "2022",
+        "level": "city",
+        "source": "who-aqdb",
+        "retrieved": "2026-12-16",
+        "note": "Philadelphia Camden Wilmington PA NJ DE MD, 8 stations; data: Environmental Protection Agency (WHO V7.0 (2024))"
+      }
+    ],
+    "atlanta-us": [
+      {
+        "metric": "pm25",
+        "value": 8.496,
+        "period": "2022",
+        "level": "city",
+        "source": "who-aqdb",
+        "retrieved": "2026-12-16",
+        "note": "Atlanta Sandy Springs Roswell GA, 6 stations; data: Environmental Protection Agency (WHO V7.0 (2024))"
+      }
+    ],
+    "dallas-us": [
+      {
+        "metric": "pm25",
+        "value": 8.47,
+        "period": "2022",
+        "level": "city",
+        "source": "who-aqdb",
+        "retrieved": "2026-12-16",
+        "note": "Dallas Fort Worth Arlington TX, 15 stations; data: Environmental Protection Agency (WHO V7.0 (2024))"
+      }
+    ],
+    "houston-us": [
+      {
+        "metric": "pm25",
+        "value": 11.11,
+        "period": "2022",
+        "level": "city",
+        "source": "who-aqdb",
+        "retrieved": "2026-12-16",
+        "note": "Houston The Woodlands Sugar Land TX, 16 stations; data: Environmental Protection Agency (WHO V7.0 (2024))"
+      }
+    ],
+    "san-diego-us": [
+      {
+        "metric": "pm25",
+        "value": 8.236,
+        "period": "2022",
+        "level": "city",
+        "source": "who-aqdb",
+        "retrieved": "2026-12-16",
+        "note": "San Diego Carlsbad CA, 5 stations; data: Environmental Protection Agency (WHO V7.0 (2024))"
+      }
+    ],
+    "san-jose-us": [
+      {
+        "metric": "pm25",
+        "value": 12.49,
+        "period": "2022",
+        "level": "city",
+        "source": "who-aqdb",
+        "retrieved": "2026-12-16",
+        "note": "San Jose Sunnyvale Santa Clara CA, 2 stations; data: Environmental Protection Agency (WHO V7.0 (2024))"
+      }
+    ],
+    "portland-us": [
+      {
+        "metric": "pm25",
+        "value": 5.82,
+        "period": "2022",
+        "level": "city",
+        "source": "who-aqdb",
+        "retrieved": "2026-12-16",
+        "note": "Portland Vancouver Hillsboro OR WA, 3 stations; data: Environmental Protection Agency (WHO V7.0 (2024))"
+      }
+    ],
+    "phoenix-us": [
+      {
+        "metric": "pm25",
+        "value": 7.926,
+        "period": "2022",
+        "level": "city",
+        "source": "who-aqdb",
+        "retrieved": "2026-12-16",
+        "note": "Phoenix Mesa Scottsdale AZ, 9 stations; data: Environmental Protection Agency (WHO V7.0 (2024))"
+      }
+    ],
+    "nashville-us": [
+      {
+        "metric": "pm25",
+        "value": 7.66,
+        "period": "2022",
+        "level": "city",
+        "source": "who-aqdb",
+        "retrieved": "2026-12-16",
+        "note": "Nashville Davidson Murfreesboro Franklin TN, 3 stations; data: Environmental Protection Agency (WHO V7.0 (2024))"
+      }
+    ],
+    "minneapolis-us": [
+      {
+        "metric": "pm25",
+        "value": 6.372,
+        "period": "2022",
+        "level": "city",
+        "source": "who-aqdb",
+        "retrieved": "2026-12-16",
+        "note": "Minneapolis St Paul Bloomington MN WI, 9 stations; data: Environmental Protection Agency (WHO V7.0 (2024))"
+      }
+    ],
+    "salt-lake-city-us": [
+      {
+        "metric": "pm25",
+        "value": 7.534,
+        "period": "2022",
+        "level": "city",
+        "source": "who-aqdb",
+        "retrieved": "2026-12-16",
+        "note": "Salt Lake City UT, 9 stations; data: Environmental Protection Agency (WHO V7.0 (2024))"
+      }
+    ],
+    "raleigh-us": [
+      {
+        "metric": "pm25",
+        "value": 6.95,
+        "period": "2022",
+        "level": "city",
+        "source": "who-aqdb",
+        "retrieved": "2026-12-16",
+        "note": "Raleigh NC, 2 stations; data: Environmental Protection Agency (WHO V7.0 (2024))"
+      }
+    ],
+    "honolulu-us": [
+      {
+        "metric": "pm25",
+        "value": 3.1,
+        "period": "2021",
+        "level": "city",
+        "source": "who-aqdb",
+        "retrieved": "2026-12-16",
+        "note": "Urban Honolulu HI, 4 stations; data: Environmental Protection Agency (WHO V6.0  (2023))"
+      }
+    ],
+    "ottawa-ca": [
+      {
+        "metric": "pm25",
+        "value": 9,
+        "period": "2023",
+        "level": "city",
+        "source": "who-aqdb",
+        "retrieved": "2026-12-16",
+        "note": "Ottawa, 1 station; data: Air Quality Risk Assessment Division (WHO V8.0 (2026))"
+      }
+    ],
+    "calgary-ca": [
+      {
+        "metric": "pm25",
+        "value": 12.333,
+        "period": "2023",
+        "level": "city",
+        "source": "who-aqdb",
+        "retrieved": "2026-12-16",
+        "note": "Calgary, 3 stations; data: Air Quality Risk Assessment Division (WHO V8.0 (2026))"
+      }
+    ],
+    "edmonton-ca": [
+      {
+        "metric": "pm25",
+        "value": 18.25,
+        "period": "2023",
+        "level": "city",
+        "source": "who-aqdb",
+        "retrieved": "2026-12-16",
+        "note": "Edmonton, 4 stations; data: Air Quality Risk Assessment Division (WHO V8.0 (2026))"
+      }
+    ],
+    "quebec-city-ca": [
+      {
+        "metric": "pm25",
+        "value": 9,
+        "period": "2023",
+        "level": "city",
+        "source": "who-aqdb",
+        "retrieved": "2026-12-16",
+        "note": "Quebec, 5 stations; data: Air Quality Risk Assessment Division (WHO V8.0 (2026))"
+      }
+    ],
+    "victoria-ca": [
+      {
+        "metric": "pm25",
+        "value": 6,
+        "period": "2023",
+        "level": "city",
+        "source": "who-aqdb",
+        "retrieved": "2026-12-16",
+        "note": "Victoria, 1 station; data: Air Quality Risk Assessment Division (WHO V8.0 (2026))"
+      }
+    ],
+    "osaka-jp": [
+      {
+        "metric": "pm25",
+        "value": 9.4,
+        "period": "2022",
+        "level": "city",
+        "source": "who-aqdb",
+        "retrieved": "2026-12-16",
+        "note": "Osaka, 1 station; data: Permanent Mission of Japan to the International Organizations in Geneva (WHO V8.0 (2026))"
+      }
+    ],
+    "kyoto-jp": [
+      {
+        "metric": "pm25",
+        "value": 10.85,
+        "period": "2019",
+        "level": "city",
+        "source": "who-aqdb",
+        "retrieved": "2026-12-16",
+        "note": "Kyoto, 2 stations; data: Status of Air Pollution (WHO V6.0  (2023))"
+      }
+    ],
+    "fukuoka-jp": [
+      {
+        "metric": "pm25",
+        "value": 12.65,
+        "period": "2019",
+        "level": "city",
+        "source": "who-aqdb",
+        "retrieved": "2026-12-16",
+        "note": "Fukuoka, 4 stations; data: Status of Air Pollution (WHO V6.0  (2023))"
+      }
+    ],
+    "auckland-nz": [
+      {
+        "metric": "pm25",
+        "value": 5.5,
+        "period": "2021",
+        "level": "city",
+        "source": "who-aqdb",
+        "retrieved": "2026-12-16",
+        "note": "Auckland, 7 stations; data: Land (WHO V6.0  (2023))"
+      }
+    ],
+    "wellington-nz": [
+      {
+        "metric": "pm25",
+        "value": 5,
+        "period": "2023",
+        "level": "city",
+        "source": "who-aqdb",
+        "retrieved": "2026-12-16",
+        "note": "Wellington, 1 station; data: Environment Statistics Unit (WHO V8.0 (2026))"
+      }
+    ],
+    "brisbane-au": [
+      {
+        "metric": "pm25",
+        "value": 6.183,
+        "period": "2024",
+        "level": "city",
+        "source": "who-aqdb",
+        "retrieved": "2026-12-16",
+        "note": "Brisbane, 6 stations; data: Health Protection Policy and Surveillance Division | Interim Australian Centre for Disease Contr (WHO V8.0 (2026))"
+      }
+    ],
+    "perth-au": [
+      {
+        "metric": "pm25",
+        "value": 5.79,
+        "period": "2024",
+        "level": "city",
+        "source": "who-aqdb",
+        "retrieved": "2026-12-16",
+        "note": "Swan, 1 station; data: Health Protection Policy and Surveillance Division | Interim Australian Centre for Disease Contr (WHO V8.0 (2026))"
+      }
+    ],
+    "adelaide-au": [
+      {
+        "metric": "pm25",
+        "value": 5.418,
+        "period": "2024",
+        "level": "city",
+        "source": "who-aqdb",
+        "retrieved": "2026-12-16",
+        "note": "Adelaide, 6 stations; data: Health Protection Policy and Surveillance Division | Interim Australian Centre for Disease Contr; NA (WHO V8.0 (2026))"
+      }
+    ],
+    "canberra-au": [
+      {
+        "metric": "pm25",
+        "value": 6.763,
+        "period": "2024",
+        "level": "city",
+        "source": "who-aqdb",
+        "retrieved": "2026-12-16",
+        "note": "Canberra, 3 stations; data: Health Protection Policy and Surveillance Division | Interim Australian Centre for Disease Contr (WHO V8.0 (2026))"
+      }
+    ],
+    "abu-dhabi-ae": [
+      {
+        "metric": "pm25",
+        "value": 33.811,
+        "period": "2021",
+        "level": "city",
+        "source": "who-aqdb",
+        "retrieved": "2026-12-16",
+        "note": "Abu Dhabi, 9 stations; data: Environmental agency -AbuDhabi (WHO V6.0  (2023))"
+      }
+    ],
+    "glasgow-gb": [
+      {
+        "metric": "pm25",
+        "value": 5.33,
+        "period": "2021",
+        "level": "city",
+        "source": "who-aqdb",
+        "retrieved": "2026-12-16",
+        "note": "Glasgow, 4 stations; data: Department for Environment (WHO V7.0 (2024))"
+      }
+    ],
+    "birmingham-gb": [
+      {
+        "metric": "pm25",
+        "value": 7.86,
+        "period": "2021",
+        "level": "city",
+        "source": "who-aqdb",
+        "retrieved": "2026-12-16",
+        "note": "Birmingham, 3 stations; data: Department for Environment (WHO V7.0 (2024))"
+      }
+    ],
+    "leeds-gb": [
+      {
+        "metric": "pm25",
+        "value": 8.29,
+        "period": "2021",
+        "level": "city",
+        "source": "who-aqdb",
+        "retrieved": "2026-12-16",
+        "note": "Leeds, 2 stations; data: Department for Environment (WHO V7.0 (2024))"
+      }
+    ],
+    "belfast-gb": [
+      {
+        "metric": "pm25",
+        "value": 7.38,
+        "period": "2021",
+        "level": "city",
+        "source": "who-aqdb",
+        "retrieved": "2026-12-16",
+        "note": "Belfast, 2 stations; data: Department for Environment (WHO V7.0 (2024))"
+      }
+    ],
+    "cardiff-gb": [
+      {
+        "metric": "pm25",
+        "value": 8.54,
+        "period": "2021",
+        "level": "city",
+        "source": "who-aqdb",
+        "retrieved": "2026-12-16",
+        "note": "Cardiff, 2 stations; data: Department for Environment (WHO V7.0 (2024))"
+      }
+    ],
+    "marseille-fr": [
+      {
+        "metric": "pm25",
+        "value": 9.357,
+        "period": "2024",
+        "level": "city",
+        "source": "who-aqdb",
+        "retrieved": "2026-12-16",
+        "note": "Marseille, 4 stations; data: European Environmental Agency (WHO V8.0 (2026))"
+      }
+    ],
+    "toulouse-fr": [
+      {
+        "metric": "pm25",
+        "value": 8.454,
+        "period": "2024",
+        "level": "city",
+        "source": "who-aqdb",
+        "retrieved": "2026-12-16",
+        "note": "Toulouse, 8 stations; data: European Environmental Agency (WHO V8.0 (2026))"
+      }
+    ],
+    "nice-fr": [
+      {
+        "metric": "pm25",
+        "value": 9.177,
+        "period": "2024",
+        "level": "city",
+        "source": "who-aqdb",
+        "retrieved": "2026-12-16",
+        "note": "Nice, 4 stations; data: European Environmental Agency (WHO V8.0 (2026))"
+      }
+    ],
+    "bordeaux-fr": [
+      {
+        "metric": "pm25",
+        "value": 7.855,
+        "period": "2024",
+        "level": "city",
+        "source": "who-aqdb",
+        "retrieved": "2026-12-16",
+        "note": "Bordeaux, 6 stations; data: European Environmental Agency (WHO V8.0 (2026))"
+      }
+    ],
+    "frankfurt-de": [
+      {
+        "metric": "pm25",
+        "value": 8.698,
+        "period": "2024",
+        "level": "city",
+        "source": "who-aqdb",
+        "retrieved": "2026-12-16",
+        "note": "Frankfurt Am Main, 18 stations; data: European Environmental Agency (WHO V8.0 (2026))"
+      }
+    ],
+    "cologne-de": [
+      {
+        "metric": "pm25",
+        "value": 8.28,
+        "period": "2024",
+        "level": "city",
+        "source": "who-aqdb",
+        "retrieved": "2026-12-16",
+        "note": "Koln, 16 stations; data: European Environmental Agency (WHO V8.0 (2026))"
+      }
+    ],
+    "stuttgart-de": [
+      {
+        "metric": "pm25",
+        "value": 8.617,
+        "period": "2024",
+        "level": "city",
+        "source": "who-aqdb",
+        "retrieved": "2026-12-16",
+        "note": "Stuttgart, 6 stations; data: European Environmental Agency (WHO V8.0 (2026))"
+      }
+    ],
+    "dusseldorf-de": [
+      {
+        "metric": "pm25",
+        "value": 9.26,
+        "period": "2024",
+        "level": "city",
+        "source": "who-aqdb",
+        "retrieved": "2026-12-16",
+        "note": "Dusseldorf, 13 stations; data: European Environmental Agency (WHO V8.0 (2026))"
+      }
+    ],
+    "leipzig-de": [
+      {
+        "metric": "pm25",
+        "value": 8.99,
+        "period": "2024",
+        "level": "city",
+        "source": "who-aqdb",
+        "retrieved": "2026-12-16",
+        "note": "Leipzig, 3 stations; data: European Environmental Agency (WHO V8.0 (2026))"
+      }
+    ],
+    "utrecht-nl": [
+      {
+        "metric": "pm25",
+        "value": 9.29,
+        "period": "2024",
+        "level": "city",
+        "source": "who-aqdb",
+        "retrieved": "2026-12-16",
+        "note": "Greater Utrecht, 3 stations; data: European Environmental Agency (WHO V8.0 (2026))"
+      }
+    ],
+    "the-hague-nl": [
+      {
+        "metric": "pm25",
+        "value": 8.51,
+        "period": "2024",
+        "level": "city",
+        "source": "who-aqdb",
+        "retrieved": "2026-12-16",
+        "note": "Greater S Gravenhage, 4 stations; data: European Environmental Agency (WHO V8.0 (2026))"
+      }
+    ],
+    "antwerp-be": [
+      {
+        "metric": "pm25",
+        "value": 9.173,
+        "period": "2024",
+        "level": "city",
+        "source": "who-aqdb",
+        "retrieved": "2026-12-16",
+        "note": "Antwerpen, 47 stations; data: European Environmental Agency (WHO V8.0 (2026))"
+      }
+    ],
+    "basel-ch": [
+      {
+        "metric": "pm25",
+        "value": 7.39,
+        "period": "2024",
+        "level": "city",
+        "source": "who-aqdb",
+        "retrieved": "2026-12-16",
+        "note": "Basel Greater City, 3 stations; data: European Environmental Agency (WHO V8.0 (2026))"
+      }
+    ],
+    "gothenburg-se": [
+      {
+        "metric": "pm25",
+        "value": 7.073,
+        "period": "2024",
+        "level": "city",
+        "source": "who-aqdb",
+        "retrieved": "2026-12-16",
+        "note": "Goteborg, 4 stations; data: European Environmental Agency (WHO V8.0 (2026))"
+      }
+    ],
+    "aarhus-dk": [
+      {
+        "metric": "pm25",
+        "value": 6.68,
+        "period": "2024",
+        "level": "city",
+        "source": "who-aqdb",
+        "retrieved": "2026-12-16",
+        "note": "Arhus, 2 stations; data: European Environmental Agency (WHO V8.0 (2026))"
+      }
+    ],
+    "bergen-no": [
+      {
+        "metric": "pm25",
+        "value": 5.164,
+        "period": "2024",
+        "level": "city",
+        "source": "who-aqdb",
+        "retrieved": "2026-12-16",
+        "note": "Bergen, 5 stations; data: European Environmental Agency (WHO V8.0 (2026))"
+      }
+    ],
+    "genoa-it": [
+      {
+        "metric": "pm25",
+        "value": 10,
+        "period": "2024",
+        "level": "city",
+        "source": "who-aqdb",
+        "retrieved": "2026-12-16",
+        "note": "Genova, 11 stations; data: European Environmental Agency (WHO V8.0 (2026))"
+      }
+    ],
+    "palermo-it": [
+      {
+        "metric": "pm25",
+        "value": 13.223,
+        "period": "2024",
+        "level": "city",
+        "source": "who-aqdb",
+        "retrieved": "2026-12-16",
+        "note": "Palermo, 6 stations; data: European Environmental Agency (WHO V8.0 (2026))"
+      }
+    ],
+    "seville-es": [
+      {
+        "metric": "pm25",
+        "value": 11.977,
+        "period": "2024",
+        "level": "city",
+        "source": "who-aqdb",
+        "retrieved": "2026-12-16",
+        "note": "Sevilla, 8 stations; data: European Environmental Agency (WHO V8.0 (2026))"
+      }
+    ],
+    "bilbao-es": [
+      {
+        "metric": "pm25",
+        "value": 8.301,
+        "period": "2024",
+        "level": "city",
+        "source": "who-aqdb",
+        "retrieved": "2026-12-16",
+        "note": "Bilbao, 12 stations; data: European Environmental Agency (WHO V8.0 (2026))"
+      }
+    ],
+    "palma-es": [
+      {
+        "metric": "pm25",
+        "value": 10.44,
+        "period": "2024",
+        "level": "city",
+        "source": "who-aqdb",
+        "retrieved": "2026-12-16",
+        "note": "Palma De Mallorca, 6 stations; data: European Environmental Agency (WHO V8.0 (2026))"
+      }
+    ],
+    "las-palmas-es": [
+      {
+        "metric": "pm25",
+        "value": 10.375,
+        "period": "2024",
+        "level": "city",
+        "source": "who-aqdb",
+        "retrieved": "2026-12-16",
+        "note": "Las Palmas, 2 stations; data: European Environmental Agency (WHO V8.0 (2026))"
+      }
+    ],
+    "wroclaw-pl": [
+      {
+        "metric": "pm25",
+        "value": 15.467,
+        "period": "2024",
+        "level": "city",
+        "source": "who-aqdb",
+        "retrieved": "2026-12-16",
+        "note": "Wroclaw, 5 stations; data: European Environmental Agency (WHO V8.0 (2026))"
+      }
+    ],
+    "gdansk-pl": [
+      {
+        "metric": "pm25",
+        "value": 12.683,
+        "period": "2024",
+        "level": "city",
+        "source": "who-aqdb",
+        "retrieved": "2026-12-16",
+        "note": "Gdansk, 3 stations; data: European Environmental Agency (WHO V8.0 (2026))"
+      }
+    ],
+    "thessaloniki-gr": [
+      {
+        "metric": "pm25",
+        "value": 15.82,
+        "period": "2025",
+        "level": "city",
+        "source": "who-aqdb",
+        "retrieved": "2026-12-16",
+        "note": "Thessaloniki, 3 stations; data: European Environmental Agency (WHO V8.0 (2026))"
+      }
+    ],
+    "funchal-pt": [
+      {
+        "metric": "pm25",
+        "value": 5.22,
+        "period": "2024",
+        "level": "city",
+        "source": "who-aqdb",
+        "retrieved": "2026-12-16",
+        "note": "Funchal, 2 stations; data: European Environmental Agency (WHO V8.0 (2026))"
+      }
+    ],
+    "faro-pt": [
+      {
+        "metric": "pm25",
+        "value": 2.91,
+        "period": "2024",
+        "level": "city",
+        "source": "who-aqdb",
+        "retrieved": "2026-12-16",
+        "note": "Faro, 1 station; data: European Environmental Agency (WHO V8.0 (2026))"
+      }
+    ],
+    "malmo-se": [
+      {
+        "metric": "pm25",
+        "value": 7.305,
+        "period": "2024",
+        "level": "city",
+        "source": "who-aqdb",
+        "retrieved": "2026-12-16",
+        "note": "Malmo, 3 stations; data: European Environmental Agency (WHO V8.0 (2026))"
+      }
+    ],
+    "graz-at": [
+      {
+        "metric": "pm25",
+        "value": 14.81,
+        "period": "2024",
+        "level": "city",
+        "source": "who-aqdb",
+        "retrieved": "2026-12-16",
+        "note": "Graz, 7 stations; data: European Environmental Agency (WHO V8.0 (2026))"
+      }
+    ],
+    "brno-cz": [
+      {
+        "metric": "pm25",
+        "value": 14.001,
+        "period": "2024",
+        "level": "city",
+        "source": "who-aqdb",
+        "retrieved": "2026-12-16",
+        "note": "Brno, 11 stations; data: European Environmental Agency (WHO V8.0 (2026))"
+      }
+    ],
+    "lille-fr": [
+      {
+        "metric": "pm25",
+        "value": 11.66,
+        "period": "2024",
+        "level": "city",
+        "source": "who-aqdb",
+        "retrieved": "2026-12-16",
+        "note": "Lille, 5 stations; data: European Environmental Agency (WHO V8.0 (2026))"
+      }
+    ],
+    "bern-ch": [
+      {
+        "metric": "pm25",
+        "value": 8.94,
+        "period": "2024",
+        "level": "city",
+        "source": "who-aqdb",
+        "retrieved": "2026-12-16",
+        "note": "Bern Greater City, 2 stations; data: European Environmental Agency (WHO V8.0 (2026))"
+      }
+    ],
+    "bari-it": [
+      {
+        "metric": "pm25",
+        "value": 11.29,
+        "period": "2024",
+        "level": "city",
+        "source": "who-aqdb",
+        "retrieved": "2026-12-16",
+        "note": "Bari, 5 stations; data: European Environmental Agency (WHO V8.0 (2026))"
+      }
     ]
   }
 }

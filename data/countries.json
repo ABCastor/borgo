@@ -42,7 +42,7 @@
   "BB": { "code": "BB", "name": "Barbados", "currency": "BBD", "areas": [] },
   "BD": { "code": "BD", "name": "Bangladesh", "currency": "BDT", "areas": [] },
   "BF": { "code": "BF", "name": "Burkina Faso", "currency": "XOF", "areas": [] },
-  "BG": { "code": "BG", "name": "Bulgaria", "currency": "BGN", "areas": ["EU"] },
+  "BG": { "code": "BG", "name": "Bulgaria", "currency": "EUR", "areas": ["EU"] },
   "BH": { "code": "BH", "name": "Bahrain", "currency": "BHD", "areas": [] },
   "BI": { "code": "BI", "name": "Burundi", "currency": "BIF", "areas": [] },
   "BJ": { "code": "BJ", "name": "Benin", "currency": "XOF", "areas": [] },

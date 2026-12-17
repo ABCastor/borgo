@@ -628,6 +628,1161 @@
         "retrieved": "2026-10-27",
         "note": "No chapter listed on https://foundersrc.com/communities"
       }
+    ],
+    "reykjavik-is": [
+      {
+        "metric": "founders_running_club",
+        "value": 0,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "foundersrc",
+        "retrieved": "2026-12-16",
+        "note": "No chapter listed on https://foundersrc.com/communities"
+      }
+    ],
+    "riga-lv": [
+      {
+        "metric": "founders_running_club",
+        "value": 0,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "foundersrc",
+        "retrieved": "2026-12-16",
+        "note": "No chapter listed on https://foundersrc.com/communities"
+      }
+    ],
+    "vilnius-lt": [
+      {
+        "metric": "founders_running_club",
+        "value": 1,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "foundersrc",
+        "retrieved": "2026-12-16",
+        "note": "Chapter: https://www.instagram.com/frc_vilnius"
+      }
+    ],
+    "ljubljana-si": [
+      {
+        "metric": "founders_running_club",
+        "value": 1,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "foundersrc",
+        "retrieved": "2026-12-16",
+        "note": "Chapter: https://www.instagram.com/frcljubljana"
+      }
+    ],
+    "zagreb-hr": [
+      {
+        "metric": "founders_running_club",
+        "value": 0,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "foundersrc",
+        "retrieved": "2026-12-16",
+        "note": "No chapter listed on https://foundersrc.com/communities"
+      }
+    ],
+    "bratislava-sk": [
+      {
+        "metric": "founders_running_club",
+        "value": 0,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "foundersrc",
+        "retrieved": "2026-12-16",
+        "note": "No chapter listed on https://foundersrc.com/communities"
+      }
+    ],
+    "bucharest-ro": [
+      {
+        "metric": "founders_running_club",
+        "value": 0,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "foundersrc",
+        "retrieved": "2026-12-16",
+        "note": "No chapter listed on https://foundersrc.com/communities"
+      }
+    ],
+    "luxembourg-lu": [
+      {
+        "metric": "founders_running_club",
+        "value": 0,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "foundersrc",
+        "retrieved": "2026-12-16",
+        "note": "No chapter listed on https://foundersrc.com/communities"
+      }
+    ],
+    "nicosia-cy": [
+      {
+        "metric": "founders_running_club",
+        "value": 0,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "foundersrc",
+        "retrieved": "2026-12-16",
+        "note": "No chapter listed on https://foundersrc.com/communities"
+      }
+    ],
+    "istanbul-tr": [
+      {
+        "metric": "founders_running_club",
+        "value": 1,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "foundersrc",
+        "retrieved": "2026-12-16",
+        "note": "Chapter: https://www.instagram.com/frc_istanbul"
+      }
+    ],
+    "sofia-bg": [
+      {
+        "metric": "founders_running_club",
+        "value": 1,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "foundersrc",
+        "retrieved": "2026-12-16",
+        "note": "Chapter: https://www.instagram.com/frc_sofia"
+      }
+    ],
+    "washington-us": [
+      {
+        "metric": "founders_running_club",
+        "value": 0,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "foundersrc",
+        "retrieved": "2026-12-16",
+        "note": "No chapter listed on https://foundersrc.com/communities"
+      }
+    ],
+    "philadelphia-us": [
+      {
+        "metric": "founders_running_club",
+        "value": 0,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "foundersrc",
+        "retrieved": "2026-12-16",
+        "note": "No chapter listed on https://foundersrc.com/communities"
+      }
+    ],
+    "atlanta-us": [
+      {
+        "metric": "founders_running_club",
+        "value": 0,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "foundersrc",
+        "retrieved": "2026-12-16",
+        "note": "No chapter listed on https://foundersrc.com/communities"
+      }
+    ],
+    "dallas-us": [
+      {
+        "metric": "founders_running_club",
+        "value": 0,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "foundersrc",
+        "retrieved": "2026-12-16",
+        "note": "No chapter listed on https://foundersrc.com/communities"
+      }
+    ],
+    "houston-us": [
+      {
+        "metric": "founders_running_club",
+        "value": 0,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "foundersrc",
+        "retrieved": "2026-12-16",
+        "note": "No chapter listed on https://foundersrc.com/communities"
+      }
+    ],
+    "san-diego-us": [
+      {
+        "metric": "founders_running_club",
+        "value": 0,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "foundersrc",
+        "retrieved": "2026-12-16",
+        "note": "No chapter listed on https://foundersrc.com/communities"
+      }
+    ],
+    "san-jose-us": [
+      {
+        "metric": "founders_running_club",
+        "value": 0,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "foundersrc",
+        "retrieved": "2026-12-16",
+        "note": "No chapter listed on https://foundersrc.com/communities"
+      }
+    ],
+    "portland-us": [
+      {
+        "metric": "founders_running_club",
+        "value": 0,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "foundersrc",
+        "retrieved": "2026-12-16",
+        "note": "No chapter listed on https://foundersrc.com/communities"
+      }
+    ],
+    "phoenix-us": [
+      {
+        "metric": "founders_running_club",
+        "value": 0,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "foundersrc",
+        "retrieved": "2026-12-16",
+        "note": "No chapter listed on https://foundersrc.com/communities"
+      }
+    ],
+    "nashville-us": [
+      {
+        "metric": "founders_running_club",
+        "value": 0,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "foundersrc",
+        "retrieved": "2026-12-16",
+        "note": "No chapter listed on https://foundersrc.com/communities"
+      }
+    ],
+    "minneapolis-us": [
+      {
+        "metric": "founders_running_club",
+        "value": 0,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "foundersrc",
+        "retrieved": "2026-12-16",
+        "note": "No chapter listed on https://foundersrc.com/communities"
+      }
+    ],
+    "salt-lake-city-us": [
+      {
+        "metric": "founders_running_club",
+        "value": 0,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "foundersrc",
+        "retrieved": "2026-12-16",
+        "note": "No chapter listed on https://foundersrc.com/communities"
+      }
+    ],
+    "raleigh-us": [
+      {
+        "metric": "founders_running_club",
+        "value": 0,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "foundersrc",
+        "retrieved": "2026-12-16",
+        "note": "No chapter listed on https://foundersrc.com/communities"
+      }
+    ],
+    "honolulu-us": [
+      {
+        "metric": "founders_running_club",
+        "value": 0,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "foundersrc",
+        "retrieved": "2026-12-16",
+        "note": "No chapter listed on https://foundersrc.com/communities"
+      }
+    ],
+    "ottawa-ca": [
+      {
+        "metric": "founders_running_club",
+        "value": 0,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "foundersrc",
+        "retrieved": "2026-12-16",
+        "note": "No chapter listed on https://foundersrc.com/communities"
+      }
+    ],
+    "calgary-ca": [
+      {
+        "metric": "founders_running_club",
+        "value": 0,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "foundersrc",
+        "retrieved": "2026-12-16",
+        "note": "No chapter listed on https://foundersrc.com/communities"
+      }
+    ],
+    "edmonton-ca": [
+      {
+        "metric": "founders_running_club",
+        "value": 0,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "foundersrc",
+        "retrieved": "2026-12-16",
+        "note": "No chapter listed on https://foundersrc.com/communities"
+      }
+    ],
+    "quebec-city-ca": [
+      {
+        "metric": "founders_running_club",
+        "value": 0,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "foundersrc",
+        "retrieved": "2026-12-16",
+        "note": "No chapter listed on https://foundersrc.com/communities"
+      }
+    ],
+    "victoria-ca": [
+      {
+        "metric": "founders_running_club",
+        "value": 0,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "foundersrc",
+        "retrieved": "2026-12-16",
+        "note": "No chapter listed on https://foundersrc.com/communities"
+      }
+    ],
+    "mexico-city-mx": [
+      {
+        "metric": "founders_running_club",
+        "value": 1,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "foundersrc",
+        "retrieved": "2026-12-16",
+        "note": "Chapter: https://www.instagram.com/frc_mexicocity"
+      }
+    ],
+    "monterrey-mx": [
+      {
+        "metric": "founders_running_club",
+        "value": 0,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "foundersrc",
+        "retrieved": "2026-12-16",
+        "note": "No chapter listed on https://foundersrc.com/communities"
+      }
+    ],
+    "merida-mx": [
+      {
+        "metric": "founders_running_club",
+        "value": 0,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "foundersrc",
+        "retrieved": "2026-12-16",
+        "note": "No chapter listed on https://foundersrc.com/communities"
+      }
+    ],
+    "seoul-kr": [
+      {
+        "metric": "founders_running_club",
+        "value": 1,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "foundersrc",
+        "retrieved": "2026-12-16",
+        "note": "Chapter: https://www.instagram.com/frcseoul"
+      }
+    ],
+    "hong-kong-hk": [
+      {
+        "metric": "founders_running_club",
+        "value": 1,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "foundersrc",
+        "retrieved": "2026-12-16",
+        "note": "Chapter: https://www.instagram.com/frchongkong"
+      }
+    ],
+    "kuala-lumpur-my": [
+      {
+        "metric": "founders_running_club",
+        "value": 0,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "foundersrc",
+        "retrieved": "2026-12-16",
+        "note": "No chapter listed on https://foundersrc.com/communities"
+      }
+    ],
+    "george-town-my": [
+      {
+        "metric": "founders_running_club",
+        "value": 0,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "foundersrc",
+        "retrieved": "2026-12-16",
+        "note": "No chapter listed on https://foundersrc.com/communities"
+      }
+    ],
+    "jakarta-id": [
+      {
+        "metric": "founders_running_club",
+        "value": 0,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "foundersrc",
+        "retrieved": "2026-12-16",
+        "note": "No chapter listed on https://foundersrc.com/communities"
+      }
+    ],
+    "denpasar-id": [
+      {
+        "metric": "founders_running_club",
+        "value": 0,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "foundersrc",
+        "retrieved": "2026-12-16",
+        "note": "No chapter listed on https://foundersrc.com/communities"
+      }
+    ],
+    "bangalore-in": [
+      {
+        "metric": "founders_running_club",
+        "value": 0,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "foundersrc",
+        "retrieved": "2026-12-16",
+        "note": "No chapter listed on https://foundersrc.com/communities"
+      }
+    ],
+    "mumbai-in": [
+      {
+        "metric": "founders_running_club",
+        "value": 1,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "foundersrc",
+        "retrieved": "2026-12-16",
+        "note": "Chapter: https://www.instagram.com/frcmumbai"
+      }
+    ],
+    "delhi-in": [
+      {
+        "metric": "founders_running_club",
+        "value": 0,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "foundersrc",
+        "retrieved": "2026-12-16",
+        "note": "No chapter listed on https://foundersrc.com/communities"
+      }
+    ],
+    "osaka-jp": [
+      {
+        "metric": "founders_running_club",
+        "value": 0,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "foundersrc",
+        "retrieved": "2026-12-16",
+        "note": "No chapter listed on https://foundersrc.com/communities"
+      }
+    ],
+    "kyoto-jp": [
+      {
+        "metric": "founders_running_club",
+        "value": 0,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "foundersrc",
+        "retrieved": "2026-12-16",
+        "note": "No chapter listed on https://foundersrc.com/communities"
+      }
+    ],
+    "fukuoka-jp": [
+      {
+        "metric": "founders_running_club",
+        "value": 0,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "foundersrc",
+        "retrieved": "2026-12-16",
+        "note": "No chapter listed on https://foundersrc.com/communities"
+      }
+    ],
+    "shanghai-cn": [
+      {
+        "metric": "founders_running_club",
+        "value": 0,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "foundersrc",
+        "retrieved": "2026-12-16",
+        "note": "No chapter listed on https://foundersrc.com/communities"
+      }
+    ],
+    "beijing-cn": [
+      {
+        "metric": "founders_running_club",
+        "value": 0,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "foundersrc",
+        "retrieved": "2026-12-16",
+        "note": "No chapter listed on https://foundersrc.com/communities"
+      }
+    ],
+    "shenzhen-cn": [
+      {
+        "metric": "founders_running_club",
+        "value": 1,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "foundersrc",
+        "retrieved": "2026-12-16",
+        "note": "Chapter: https://www.instagram.com/frcshenzhen/"
+      }
+    ],
+    "auckland-nz": [
+      {
+        "metric": "founders_running_club",
+        "value": 0,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "foundersrc",
+        "retrieved": "2026-12-16",
+        "note": "No chapter listed on https://foundersrc.com/communities"
+      }
+    ],
+    "wellington-nz": [
+      {
+        "metric": "founders_running_club",
+        "value": 0,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "foundersrc",
+        "retrieved": "2026-12-16",
+        "note": "No chapter listed on https://foundersrc.com/communities"
+      }
+    ],
+    "brisbane-au": [
+      {
+        "metric": "founders_running_club",
+        "value": 0,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "foundersrc",
+        "retrieved": "2026-12-16",
+        "note": "No chapter listed on https://foundersrc.com/communities"
+      }
+    ],
+    "perth-au": [
+      {
+        "metric": "founders_running_club",
+        "value": 0,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "foundersrc",
+        "retrieved": "2026-12-16",
+        "note": "No chapter listed on https://foundersrc.com/communities"
+      }
+    ],
+    "adelaide-au": [
+      {
+        "metric": "founders_running_club",
+        "value": 0,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "foundersrc",
+        "retrieved": "2026-12-16",
+        "note": "No chapter listed on https://foundersrc.com/communities"
+      }
+    ],
+    "canberra-au": [
+      {
+        "metric": "founders_running_club",
+        "value": 0,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "foundersrc",
+        "retrieved": "2026-12-16",
+        "note": "No chapter listed on https://foundersrc.com/communities"
+      }
+    ],
+    "tel-aviv-il": [
+      {
+        "metric": "founders_running_club",
+        "value": 1,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "foundersrc",
+        "retrieved": "2026-12-16",
+        "note": "Chapter: https://www.instagram.com/frctelaviv"
+      }
+    ],
+    "abu-dhabi-ae": [
+      {
+        "metric": "founders_running_club",
+        "value": 0,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "foundersrc",
+        "retrieved": "2026-12-16",
+        "note": "No chapter listed on https://foundersrc.com/communities"
+      }
+    ],
+    "doha-qa": [
+      {
+        "metric": "founders_running_club",
+        "value": 0,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "foundersrc",
+        "retrieved": "2026-12-16",
+        "note": "No chapter listed on https://foundersrc.com/communities"
+      }
+    ],
+    "riyadh-sa": [
+      {
+        "metric": "founders_running_club",
+        "value": 0,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "foundersrc",
+        "retrieved": "2026-12-16",
+        "note": "No chapter listed on https://foundersrc.com/communities"
+      }
+    ],
+    "cape-town-za": [
+      {
+        "metric": "founders_running_club",
+        "value": 1,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "foundersrc",
+        "retrieved": "2026-12-16",
+        "note": "Chapter: https://www.instagram.com/frccapetown"
+      }
+    ],
+    "johannesburg-za": [
+      {
+        "metric": "founders_running_club",
+        "value": 0,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "foundersrc",
+        "retrieved": "2026-12-16",
+        "note": "No chapter listed on https://foundersrc.com/communities"
+      }
+    ],
+    "sao-paulo-br": [
+      {
+        "metric": "founders_running_club",
+        "value": 1,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "foundersrc",
+        "retrieved": "2026-12-16",
+        "note": "Chapter: https://www.instagram.com/frcsaopaulo"
+      }
+    ],
+    "florianopolis-br": [
+      {
+        "metric": "founders_running_club",
+        "value": 0,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "foundersrc",
+        "retrieved": "2026-12-16",
+        "note": "No chapter listed on https://foundersrc.com/communities"
+      }
+    ],
+    "quito-ec": [
+      {
+        "metric": "founders_running_club",
+        "value": 0,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "foundersrc",
+        "retrieved": "2026-12-16",
+        "note": "No chapter listed on https://foundersrc.com/communities"
+      }
+    ],
+    "glasgow-gb": [
+      {
+        "metric": "founders_running_club",
+        "value": 0,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "foundersrc",
+        "retrieved": "2026-12-16",
+        "note": "No chapter listed on https://foundersrc.com/communities"
+      }
+    ],
+    "birmingham-gb": [
+      {
+        "metric": "founders_running_club",
+        "value": 0,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "foundersrc",
+        "retrieved": "2026-12-16",
+        "note": "No chapter listed on https://foundersrc.com/communities"
+      }
+    ],
+    "leeds-gb": [
+      {
+        "metric": "founders_running_club",
+        "value": 0,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "foundersrc",
+        "retrieved": "2026-12-16",
+        "note": "No chapter listed on https://foundersrc.com/communities"
+      }
+    ],
+    "belfast-gb": [
+      {
+        "metric": "founders_running_club",
+        "value": 0,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "foundersrc",
+        "retrieved": "2026-12-16",
+        "note": "No chapter listed on https://foundersrc.com/communities"
+      }
+    ],
+    "cardiff-gb": [
+      {
+        "metric": "founders_running_club",
+        "value": 0,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "foundersrc",
+        "retrieved": "2026-12-16",
+        "note": "No chapter listed on https://foundersrc.com/communities"
+      }
+    ],
+    "marseille-fr": [
+      {
+        "metric": "founders_running_club",
+        "value": 0,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "foundersrc",
+        "retrieved": "2026-12-16",
+        "note": "No chapter listed on https://foundersrc.com/communities"
+      }
+    ],
+    "toulouse-fr": [
+      {
+        "metric": "founders_running_club",
+        "value": 0,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "foundersrc",
+        "retrieved": "2026-12-16",
+        "note": "No chapter listed on https://foundersrc.com/communities"
+      }
+    ],
+    "nice-fr": [
+      {
+        "metric": "founders_running_club",
+        "value": 0,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "foundersrc",
+        "retrieved": "2026-12-16",
+        "note": "No chapter listed on https://foundersrc.com/communities"
+      }
+    ],
+    "bordeaux-fr": [
+      {
+        "metric": "founders_running_club",
+        "value": 0,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "foundersrc",
+        "retrieved": "2026-12-16",
+        "note": "No chapter listed on https://foundersrc.com/communities"
+      }
+    ],
+    "frankfurt-de": [
+      {
+        "metric": "founders_running_club",
+        "value": 0,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "foundersrc",
+        "retrieved": "2026-12-16",
+        "note": "No chapter listed on https://foundersrc.com/communities"
+      }
+    ],
+    "cologne-de": [
+      {
+        "metric": "founders_running_club",
+        "value": 0,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "foundersrc",
+        "retrieved": "2026-12-16",
+        "note": "No chapter listed on https://foundersrc.com/communities"
+      }
+    ],
+    "stuttgart-de": [
+      {
+        "metric": "founders_running_club",
+        "value": 0,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "foundersrc",
+        "retrieved": "2026-12-16",
+        "note": "No chapter listed on https://foundersrc.com/communities"
+      }
+    ],
+    "dusseldorf-de": [
+      {
+        "metric": "founders_running_club",
+        "value": 0,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "foundersrc",
+        "retrieved": "2026-12-16",
+        "note": "No chapter listed on https://foundersrc.com/communities"
+      }
+    ],
+    "leipzig-de": [
+      {
+        "metric": "founders_running_club",
+        "value": 0,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "foundersrc",
+        "retrieved": "2026-12-16",
+        "note": "No chapter listed on https://foundersrc.com/communities"
+      }
+    ],
+    "utrecht-nl": [
+      {
+        "metric": "founders_running_club",
+        "value": 0,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "foundersrc",
+        "retrieved": "2026-12-16",
+        "note": "No chapter listed on https://foundersrc.com/communities"
+      }
+    ],
+    "the-hague-nl": [
+      {
+        "metric": "founders_running_club",
+        "value": 0,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "foundersrc",
+        "retrieved": "2026-12-16",
+        "note": "No chapter listed on https://foundersrc.com/communities"
+      }
+    ],
+    "antwerp-be": [
+      {
+        "metric": "founders_running_club",
+        "value": 0,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "foundersrc",
+        "retrieved": "2026-12-16",
+        "note": "No chapter listed on https://foundersrc.com/communities"
+      }
+    ],
+    "basel-ch": [
+      {
+        "metric": "founders_running_club",
+        "value": 0,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "foundersrc",
+        "retrieved": "2026-12-16",
+        "note": "No chapter listed on https://foundersrc.com/communities"
+      }
+    ],
+    "gothenburg-se": [
+      {
+        "metric": "founders_running_club",
+        "value": 0,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "foundersrc",
+        "retrieved": "2026-12-16",
+        "note": "No chapter listed on https://foundersrc.com/communities"
+      }
+    ],
+    "aarhus-dk": [
+      {
+        "metric": "founders_running_club",
+        "value": 0,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "foundersrc",
+        "retrieved": "2026-12-16",
+        "note": "No chapter listed on https://foundersrc.com/communities"
+      }
+    ],
+    "bergen-no": [
+      {
+        "metric": "founders_running_club",
+        "value": 0,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "foundersrc",
+        "retrieved": "2026-12-16",
+        "note": "No chapter listed on https://foundersrc.com/communities"
+      }
+    ],
+    "genoa-it": [
+      {
+        "metric": "founders_running_club",
+        "value": 0,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "foundersrc",
+        "retrieved": "2026-12-16",
+        "note": "No chapter listed on https://foundersrc.com/communities"
+      }
+    ],
+    "palermo-it": [
+      {
+        "metric": "founders_running_club",
+        "value": 0,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "foundersrc",
+        "retrieved": "2026-12-16",
+        "note": "No chapter listed on https://foundersrc.com/communities"
+      }
+    ],
+    "seville-es": [
+      {
+        "metric": "founders_running_club",
+        "value": 0,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "foundersrc",
+        "retrieved": "2026-12-16",
+        "note": "No chapter listed on https://foundersrc.com/communities"
+      }
+    ],
+    "bilbao-es": [
+      {
+        "metric": "founders_running_club",
+        "value": 0,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "foundersrc",
+        "retrieved": "2026-12-16",
+        "note": "No chapter listed on https://foundersrc.com/communities"
+      }
+    ],
+    "palma-es": [
+      {
+        "metric": "founders_running_club",
+        "value": 0,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "foundersrc",
+        "retrieved": "2026-12-16",
+        "note": "No chapter listed on https://foundersrc.com/communities"
+      }
+    ],
+    "las-palmas-es": [
+      {
+        "metric": "founders_running_club",
+        "value": 0,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "foundersrc",
+        "retrieved": "2026-12-16",
+        "note": "No chapter listed on https://foundersrc.com/communities"
+      }
+    ],
+    "wroclaw-pl": [
+      {
+        "metric": "founders_running_club",
+        "value": 0,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "foundersrc",
+        "retrieved": "2026-12-16",
+        "note": "No chapter listed on https://foundersrc.com/communities"
+      }
+    ],
+    "gdansk-pl": [
+      {
+        "metric": "founders_running_club",
+        "value": 0,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "foundersrc",
+        "retrieved": "2026-12-16",
+        "note": "No chapter listed on https://foundersrc.com/communities"
+      }
+    ],
+    "thessaloniki-gr": [
+      {
+        "metric": "founders_running_club",
+        "value": 0,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "foundersrc",
+        "retrieved": "2026-12-16",
+        "note": "No chapter listed on https://foundersrc.com/communities"
+      }
+    ],
+    "split-hr": [
+      {
+        "metric": "founders_running_club",
+        "value": 0,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "foundersrc",
+        "retrieved": "2026-12-16",
+        "note": "No chapter listed on https://foundersrc.com/communities"
+      }
+    ],
+    "funchal-pt": [
+      {
+        "metric": "founders_running_club",
+        "value": 0,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "foundersrc",
+        "retrieved": "2026-12-16",
+        "note": "No chapter listed on https://foundersrc.com/communities"
+      }
+    ],
+    "faro-pt": [
+      {
+        "metric": "founders_running_club",
+        "value": 0,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "foundersrc",
+        "retrieved": "2026-12-16",
+        "note": "No chapter listed on https://foundersrc.com/communities"
+      }
+    ],
+    "limassol-cy": [
+      {
+        "metric": "founders_running_club",
+        "value": 0,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "foundersrc",
+        "retrieved": "2026-12-16",
+        "note": "No chapter listed on https://foundersrc.com/communities"
+      }
+    ],
+    "cluj-napoca-ro": [
+      {
+        "metric": "founders_running_club",
+        "value": 0,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "foundersrc",
+        "retrieved": "2026-12-16",
+        "note": "No chapter listed on https://foundersrc.com/communities"
+      }
+    ],
+    "lausanne-ch": [
+      {
+        "metric": "founders_running_club",
+        "value": 0,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "foundersrc",
+        "retrieved": "2026-12-16",
+        "note": "No chapter listed on https://foundersrc.com/communities"
+      }
+    ],
+    "malmo-se": [
+      {
+        "metric": "founders_running_club",
+        "value": 0,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "foundersrc",
+        "retrieved": "2026-12-16",
+        "note": "No chapter listed on https://foundersrc.com/communities"
+      }
+    ],
+    "graz-at": [
+      {
+        "metric": "founders_running_club",
+        "value": 0,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "foundersrc",
+        "retrieved": "2026-12-16",
+        "note": "No chapter listed on https://foundersrc.com/communities"
+      }
+    ],
+    "brno-cz": [
+      {
+        "metric": "founders_running_club",
+        "value": 0,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "foundersrc",
+        "retrieved": "2026-12-16",
+        "note": "No chapter listed on https://foundersrc.com/communities"
+      }
+    ],
+    "lille-fr": [
+      {
+        "metric": "founders_running_club",
+        "value": 0,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "foundersrc",
+        "retrieved": "2026-12-16",
+        "note": "No chapter listed on https://foundersrc.com/communities"
+      }
+    ],
+    "bern-ch": [
+      {
+        "metric": "founders_running_club",
+        "value": 0,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "foundersrc",
+        "retrieved": "2026-12-16",
+        "note": "No chapter listed on https://foundersrc.com/communities"
+      }
+    ],
+    "bari-it": [
+      {
+        "metric": "founders_running_club",
+        "value": 0,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "foundersrc",
+        "retrieved": "2026-12-16",
+        "note": "No chapter listed on https://foundersrc.com/communities"
+      }
     ]
   }
 }

@@ -137,10 +137,10 @@ test("ranking: compact text fallback contains values, source ids and periods, co
   assert.match(text, /\| # \| City \| Value \| Unit \| Source and year \|/);
   assert.match(text, /open-meteo-era5/);
   assert.match(text, /2021-2025/);
-  assert.match(text, /Showing 3 of the 57 cities ranked so far/);
+  assert.match(text, new RegExp(`Showing 3 of the ${data.cities.length} cities ranked so far`));
   assert.deepEqual(new URL(r.link).searchParams.get("cities")!.split(","), r.rows.map((x) => x.id));
   assert.equal(r.rows.length, 3);
-  assert.equal(r.coverage.matched, 57);
+  assert.equal(r.coverage.matched, data.cities.length);
   assert.doesNotMatch(text, /—/);
 });
 

@@ -41,6 +41,106 @@
         "retrieved": "2026-11-05",
         "note": "Lyon, asking rent of flats of three rooms or more, charges included: 15.32 €/m² (mean of 9 arrondissements weighted by 55087 adverts) × 90 m²"
       }
+    ],
+    "marseille-fr": [
+      {
+        "metric": "rent_1bed",
+        "value": 930,
+        "period": "2025-Q3",
+        "level": "city",
+        "source": "fr-carte-loyers",
+        "retrieved": "2026-12-16",
+        "note": "Marseille, asking rent of flats of one or two rooms, charges included: 18.60 €/m² (mean of 16 arrondissements weighted by 86224 adverts) × 50 m²"
+      },
+      {
+        "metric": "rent_3bed",
+        "value": 1348,
+        "period": "2025-Q3",
+        "level": "city",
+        "source": "fr-carte-loyers",
+        "retrieved": "2026-12-16",
+        "note": "Marseille, asking rent of flats of three rooms or more, charges included: 14.98 €/m² (mean of 16 arrondissements weighted by 61931 adverts) × 90 m²"
+      }
+    ],
+    "toulouse-fr": [
+      {
+        "metric": "rent_1bed",
+        "value": 816,
+        "period": "2025-Q3",
+        "level": "city",
+        "source": "fr-carte-loyers",
+        "retrieved": "2026-12-16",
+        "note": "Toulouse, asking rent of flats of one or two rooms, charges included: 16.33 €/m² (143055 adverts) × 50 m²"
+      },
+      {
+        "metric": "rent_3bed",
+        "value": 1155,
+        "period": "2025-Q3",
+        "level": "city",
+        "source": "fr-carte-loyers",
+        "retrieved": "2026-12-16",
+        "note": "Toulouse, asking rent of flats of three rooms or more, charges included: 12.83 €/m² (82595 adverts) × 90 m²"
+      }
+    ],
+    "nice-fr": [
+      {
+        "metric": "rent_1bed",
+        "value": 1137,
+        "period": "2025-Q3",
+        "level": "city",
+        "source": "fr-carte-loyers",
+        "retrieved": "2026-12-16",
+        "note": "Nice, asking rent of flats of one or two rooms, charges included: 22.74 €/m² (50285 adverts) × 50 m²"
+      },
+      {
+        "metric": "rent_3bed",
+        "value": 1776,
+        "period": "2025-Q3",
+        "level": "city",
+        "source": "fr-carte-loyers",
+        "retrieved": "2026-12-16",
+        "note": "Nice, asking rent of flats of three rooms or more, charges included: 19.73 €/m² (21293 adverts) × 90 m²"
+      }
+    ],
+    "bordeaux-fr": [
+      {
+        "metric": "rent_1bed",
+        "value": 927,
+        "period": "2025-Q3",
+        "level": "city",
+        "source": "fr-carte-loyers",
+        "retrieved": "2026-12-16",
+        "note": "Bordeaux, asking rent of flats of one or two rooms, charges included: 18.54 €/m² (56919 adverts) × 50 m²"
+      },
+      {
+        "metric": "rent_3bed",
+        "value": 1314,
+        "period": "2025-Q3",
+        "level": "city",
+        "source": "fr-carte-loyers",
+        "retrieved": "2026-12-16",
+        "note": "Bordeaux, asking rent of flats of three rooms or more, charges included: 14.60 €/m² (28156 adverts) × 90 m²"
+      }
+    ],
+    "lille-fr": [
+      {
+        "metric": "rent_1bed",
+        "value": 905,
+        "period": "2025-Q3",
+        "level": "city",
+        "source": "fr-carte-loyers",
+        "retrieved": "2026-12-16",
+        "note": "Lille, asking rent of flats of one or two rooms, charges included: 18.09 €/m² (54792 adverts) × 50 m²"
+      },
+      {
+        "metric": "rent_3bed",
+        "value": 1315,
+        "period": "2025-Q3",
+        "level": "city",
+        "source": "fr-carte-loyers",
+        "retrieved": "2026-12-16",
+        "note": "Lille, asking rent of flats of three rooms or more, charges included: 14.61 €/m² (22549 adverts) × 90 m²"
+      }
     ]
   }
 }

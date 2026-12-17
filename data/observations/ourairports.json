@@ -1141,6 +1141,2106 @@
         "retrieved": "2026-10-27",
         "note": "DXB, DWC, SHJ, RKT, AEU, AAN, AUH"
       }
+    ],
+    "reykjavik-is": [
+      {
+        "metric": "airport_km",
+        "value": 38,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ourairports",
+        "retrieved": "2026-12-16",
+        "note": "Keflavik International Airport (KEF), straight line from the centre"
+      },
+      {
+        "metric": "airports_100km",
+        "value": 2,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ourairports",
+        "retrieved": "2026-12-16",
+        "note": "RKV, KEF"
+      }
+    ],
+    "riga-lv": [
+      {
+        "metric": "airport_km",
+        "value": 9,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ourairports",
+        "retrieved": "2026-12-16",
+        "note": "Riga International Airport (RIX), straight line from the centre"
+      },
+      {
+        "metric": "airports_100km",
+        "value": 1,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ourairports",
+        "retrieved": "2026-12-16",
+        "note": "RIX"
+      }
+    ],
+    "vilnius-lt": [
+      {
+        "metric": "airport_km",
+        "value": 6,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ourairports",
+        "retrieved": "2026-12-16",
+        "note": "Vilnius International Airport (VNO), straight line from the centre"
+      },
+      {
+        "metric": "airports_100km",
+        "value": 2,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ourairports",
+        "retrieved": "2026-12-16",
+        "note": "VNO, KUN"
+      }
+    ],
+    "ljubljana-si": [
+      {
+        "metric": "airport_km",
+        "value": 20,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ourairports",
+        "retrieved": "2026-12-16",
+        "note": "Ljubljana Jože Pučnik Airport (LJU), straight line from the centre"
+      },
+      {
+        "metric": "airports_100km",
+        "value": 4,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ourairports",
+        "retrieved": "2026-12-16",
+        "note": "LJU, KLU, TRS, RJK"
+      }
+    ],
+    "zagreb-hr": [
+      {
+        "metric": "airport_km",
+        "value": 11,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ourairports",
+        "retrieved": "2026-12-16",
+        "note": "Zagreb Franjo Tuđman International Airport (ZAG), straight line from the centre"
+      },
+      {
+        "metric": "airports_100km",
+        "value": 2,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ourairports",
+        "retrieved": "2026-12-16",
+        "note": "ZAG, MBX"
+      }
+    ],
+    "bratislava-sk": [
+      {
+        "metric": "airport_km",
+        "value": 8,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ourairports",
+        "retrieved": "2026-12-16",
+        "note": "M. R. Štefánik Airport (BTS), straight line from the centre"
+      },
+      {
+        "metric": "airports_100km",
+        "value": 3,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ourairports",
+        "retrieved": "2026-12-16",
+        "note": "BTS, VIE, Győr-Pér Airport"
+      }
+    ],
+    "bucharest-ro": [
+      {
+        "metric": "airport_km",
+        "value": 8,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ourairports",
+        "retrieved": "2026-12-16",
+        "note": "Bucharest Băneasa Aurel Vlaicu International Airport (BBU), straight line from the centre"
+      },
+      {
+        "metric": "airports_100km",
+        "value": 2,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ourairports",
+        "retrieved": "2026-12-16",
+        "note": "BBU, OTP"
+      }
+    ],
+    "luxembourg-lu": [
+      {
+        "metric": "airport_km",
+        "value": 6,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ourairports",
+        "retrieved": "2026-12-16",
+        "note": "Luxembourg-Findel International Airport (LUX), straight line from the centre"
+      },
+      {
+        "metric": "airports_100km",
+        "value": 4,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ourairports",
+        "retrieved": "2026-12-16",
+        "note": "LUX, ETZ, SCN, HHN"
+      }
+    ],
+    "nicosia-cy": [
+      {
+        "metric": "airport_km",
+        "value": 14,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ourairports",
+        "retrieved": "2026-12-16",
+        "note": "Ercan International Airport (ECN), straight line from the centre"
+      },
+      {
+        "metric": "airports_100km",
+        "value": 3,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ourairports",
+        "retrieved": "2026-12-16",
+        "note": "ECN, LCA, PFO"
+      }
+    ],
+    "istanbul-tr": [
+      {
+        "metric": "airport_km",
+        "value": 33,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ourairports",
+        "retrieved": "2026-12-16",
+        "note": "Istanbul Sabiha Gökçen International Airport (SAW), straight line from the centre"
+      },
+      {
+        "metric": "airports_100km",
+        "value": 4,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ourairports",
+        "retrieved": "2026-12-16",
+        "note": "SAW, IST, TEQ, YEI"
+      }
+    ],
+    "sofia-bg": [
+      {
+        "metric": "airport_km",
+        "value": 8,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ourairports",
+        "retrieved": "2026-12-16",
+        "note": "Sofia Airport (SOF), straight line from the centre"
+      },
+      {
+        "metric": "airports_100km",
+        "value": 1,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ourairports",
+        "retrieved": "2026-12-16",
+        "note": "SOF"
+      }
+    ],
+    "washington-us": [
+      {
+        "metric": "airport_km",
+        "value": 5,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ourairports",
+        "retrieved": "2026-12-16",
+        "note": "Ronald Reagan Washington National Airport (DCA), straight line from the centre"
+      },
+      {
+        "metric": "airports_100km",
+        "value": 3,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ourairports",
+        "retrieved": "2026-12-16",
+        "note": "DCA, IAD, BWI"
+      }
+    ],
+    "philadelphia-us": [
+      {
+        "metric": "airport_km",
+        "value": 11,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ourairports",
+        "retrieved": "2026-12-16",
+        "note": "Philadelphia International Airport (PHL), straight line from the centre"
+      },
+      {
+        "metric": "airports_100km",
+        "value": 7,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ourairports",
+        "retrieved": "2026-12-16",
+        "note": "PHL, TTN, ILG, ACY, ABE, DOV, LNS"
+      }
+    ],
+    "atlanta-us": [
+      {
+        "metric": "airport_km",
+        "value": 13,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ourairports",
+        "retrieved": "2026-12-16",
+        "note": "Hartsfield Jackson Atlanta International Airport (ATL), straight line from the centre"
+      },
+      {
+        "metric": "airports_100km",
+        "value": 2,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ourairports",
+        "retrieved": "2026-12-16",
+        "note": "ATL, PDK"
+      }
+    ],
+    "dallas-us": [
+      {
+        "metric": "airport_km",
+        "value": 8,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ourairports",
+        "retrieved": "2026-12-16",
+        "note": "Dallas Love Field (DAL), straight line from the centre"
+      },
+      {
+        "metric": "airports_100km",
+        "value": 3,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ourairports",
+        "retrieved": "2026-12-16",
+        "note": "DAL, DFW, FTW"
+      }
+    ],
+    "houston-us": [
+      {
+        "metric": "airport_km",
+        "value": 16,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ourairports",
+        "retrieved": "2026-12-16",
+        "note": "William P. Hobby Airport (HOU), straight line from the centre"
+      },
+      {
+        "metric": "airports_100km",
+        "value": 2,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ourairports",
+        "retrieved": "2026-12-16",
+        "note": "HOU, IAH"
+      }
+    ],
+    "san-diego-us": [
+      {
+        "metric": "airport_km",
+        "value": 3,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ourairports",
+        "retrieved": "2026-12-16",
+        "note": "San Diego International Airport (SAN), straight line from the centre"
+      },
+      {
+        "metric": "airports_100km",
+        "value": 3,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ourairports",
+        "retrieved": "2026-12-16",
+        "note": "SAN, TIJ, CLD"
+      }
+    ],
+    "san-jose-us": [
+      {
+        "metric": "airport_km",
+        "value": 4,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ourairports",
+        "retrieved": "2026-12-16",
+        "note": "Mineta San Jose International Airport (SJC), straight line from the centre"
+      },
+      {
+        "metric": "airports_100km",
+        "value": 7,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ourairports",
+        "retrieved": "2026-12-16",
+        "note": "SJC, SQL, OAK, SFO, CCR, MRY, SCK"
+      }
+    ],
+    "portland-us": [
+      {
+        "metric": "airport_km",
+        "value": 9,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ourairports",
+        "retrieved": "2026-12-16",
+        "note": "Portland International Airport (PDX), straight line from the centre"
+      },
+      {
+        "metric": "airports_100km",
+        "value": 2,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ourairports",
+        "retrieved": "2026-12-16",
+        "note": "PDX, SLE"
+      }
+    ],
+    "phoenix-us": [
+      {
+        "metric": "airport_km",
+        "value": 6,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ourairports",
+        "retrieved": "2026-12-16",
+        "note": "Phoenix Sky Harbor International Airport (PHX), straight line from the centre"
+      },
+      {
+        "metric": "airports_100km",
+        "value": 2,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ourairports",
+        "retrieved": "2026-12-16",
+        "note": "PHX, AZA"
+      }
+    ],
+    "nashville-us": [
+      {
+        "metric": "airport_km",
+        "value": 11,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ourairports",
+        "retrieved": "2026-12-16",
+        "note": "Nashville International Airport (BNA), straight line from the centre"
+      },
+      {
+        "metric": "airports_100km",
+        "value": 1,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ourairports",
+        "retrieved": "2026-12-16",
+        "note": "BNA"
+      }
+    ],
+    "minneapolis-us": [
+      {
+        "metric": "airport_km",
+        "value": 12,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ourairports",
+        "retrieved": "2026-12-16",
+        "note": "Minneapolis–Saint Paul International Airport / Wold–Chamberlain Field (MSP), straight line from the centre"
+      },
+      {
+        "metric": "airports_100km",
+        "value": 2,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ourairports",
+        "retrieved": "2026-12-16",
+        "note": "MSP, STC"
+      }
+    ],
+    "salt-lake-city-us": [
+      {
+        "metric": "airport_km",
+        "value": 8,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ourairports",
+        "retrieved": "2026-12-16",
+        "note": "Salt Lake City International Airport (SLC), straight line from the centre"
+      },
+      {
+        "metric": "airports_100km",
+        "value": 3,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ourairports",
+        "retrieved": "2026-12-16",
+        "note": "SLC, OGD, PVU"
+      }
+    ],
+    "raleigh-us": [
+      {
+        "metric": "airport_km",
+        "value": 18,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ourairports",
+        "retrieved": "2026-12-16",
+        "note": "Raleigh-Durham International Airport (RDU), straight line from the centre"
+      },
+      {
+        "metric": "airports_100km",
+        "value": 2,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ourairports",
+        "retrieved": "2026-12-16",
+        "note": "RDU, FAY"
+      }
+    ],
+    "honolulu-us": [
+      {
+        "metric": "airport_km",
+        "value": 7,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ourairports",
+        "retrieved": "2026-12-16",
+        "note": "Daniel K. Inouye International Airport (HNL), straight line from the centre"
+      },
+      {
+        "metric": "airports_100km",
+        "value": 2,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ourairports",
+        "retrieved": "2026-12-16",
+        "note": "HNL, MKK"
+      }
+    ],
+    "ottawa-ca": [
+      {
+        "metric": "airport_km",
+        "value": 10,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ourairports",
+        "retrieved": "2026-12-16",
+        "note": "Ottawa Macdonald-Cartier International Airport (YOW), straight line from the centre"
+      },
+      {
+        "metric": "airports_100km",
+        "value": 4,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ourairports",
+        "retrieved": "2026-12-16",
+        "note": "YOW, YND, OGS, MSS"
+      }
+    ],
+    "calgary-ca": [
+      {
+        "metric": "airport_km",
+        "value": 9,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ourairports",
+        "retrieved": "2026-12-16",
+        "note": "Calgary International Airport (YYC), straight line from the centre"
+      },
+      {
+        "metric": "airports_100km",
+        "value": 1,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ourairports",
+        "retrieved": "2026-12-16",
+        "note": "YYC"
+      }
+    ],
+    "edmonton-ca": [
+      {
+        "metric": "airport_km",
+        "value": 28,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ourairports",
+        "retrieved": "2026-12-16",
+        "note": "(Duplicate)YEG, straight line from the centre"
+      },
+      {
+        "metric": "airports_100km",
+        "value": 2,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ourairports",
+        "retrieved": "2026-12-16",
+        "note": "(Duplicate)YEG, YEG"
+      }
+    ],
+    "quebec-city-ca": [
+      {
+        "metric": "airport_km",
+        "value": 14,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ourairports",
+        "retrieved": "2026-12-16",
+        "note": "Quebec Jean Lesage International Airport (YQB), straight line from the centre"
+      },
+      {
+        "metric": "airports_100km",
+        "value": 1,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ourairports",
+        "retrieved": "2026-12-16",
+        "note": "YQB"
+      }
+    ],
+    "victoria-ca": [
+      {
+        "metric": "airport_km",
+        "value": 24,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ourairports",
+        "retrieved": "2026-12-16",
+        "note": "Victoria International Airport (YYJ), straight line from the centre"
+      },
+      {
+        "metric": "airports_100km",
+        "value": 10,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ourairports",
+        "retrieved": "2026-12-16",
+        "note": "YYJ, FRD, ESD, BLI, YCD, YVR, Arlington Municipal Airport, YXX, Pitt Meadows Regional Airport, PAE"
+      }
+    ],
+    "mexico-city-mx": [
+      {
+        "metric": "airport_km",
+        "value": 6,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ourairports",
+        "retrieved": "2026-12-16",
+        "note": "Mexico City Benito Juárez International Airport (MEX), straight line from the centre"
+      },
+      {
+        "metric": "airports_100km",
+        "value": 4,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ourairports",
+        "retrieved": "2026-12-16",
+        "note": "MEX, NLU, TLC, PBC"
+      }
+    ],
+    "monterrey-mx": [
+      {
+        "metric": "airport_km",
+        "value": 24,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ourairports",
+        "retrieved": "2026-12-16",
+        "note": "Monterrey International Airport (MTY), straight line from the centre"
+      },
+      {
+        "metric": "airports_100km",
+        "value": 2,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ourairports",
+        "retrieved": "2026-12-16",
+        "note": "MTY, SLW"
+      }
+    ],
+    "merida-mx": [
+      {
+        "metric": "airport_km",
+        "value": 5,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ourairports",
+        "retrieved": "2026-12-16",
+        "note": "Manuel Crescencio Rejón International Airport (MID), straight line from the centre"
+      },
+      {
+        "metric": "airports_100km",
+        "value": 1,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ourairports",
+        "retrieved": "2026-12-16",
+        "note": "MID"
+      }
+    ],
+    "seoul-kr": [
+      {
+        "metric": "airport_km",
+        "value": 17,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ourairports",
+        "retrieved": "2026-12-16",
+        "note": "Seoul Gimpo International Airport (GMP), straight line from the centre"
+      },
+      {
+        "metric": "airports_100km",
+        "value": 3,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ourairports",
+        "retrieved": "2026-12-16",
+        "note": "GMP, ICN, WJU"
+      }
+    ],
+    "hong-kong-hk": [
+      {
+        "metric": "airport_km",
+        "value": 27,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ourairports",
+        "retrieved": "2026-12-16",
+        "note": "Hong Kong International Airport (HKG), straight line from the centre"
+      },
+      {
+        "metric": "airports_100km",
+        "value": 5,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ourairports",
+        "retrieved": "2026-12-16",
+        "note": "HKG, SZX, MFM, ZUH, HUZ"
+      }
+    ],
+    "kuala-lumpur-my": [
+      {
+        "metric": "airport_km",
+        "value": 15,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ourairports",
+        "retrieved": "2026-12-16",
+        "note": "Sultan Abdul Aziz Shah International Airport (SZB), straight line from the centre"
+      },
+      {
+        "metric": "airports_100km",
+        "value": 2,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ourairports",
+        "retrieved": "2026-12-16",
+        "note": "SZB, KUL"
+      }
+    ],
+    "george-town-my": [
+      {
+        "metric": "airport_km",
+        "value": 14,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ourairports",
+        "retrieved": "2026-12-16",
+        "note": "Penang International Airport (PEN), straight line from the centre"
+      },
+      {
+        "metric": "airports_100km",
+        "value": 2,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ourairports",
+        "retrieved": "2026-12-16",
+        "note": "PEN, AOR"
+      }
+    ],
+    "jakarta-id": [
+      {
+        "metric": "airport_km",
+        "value": 8,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ourairports",
+        "retrieved": "2026-12-16",
+        "note": "Halim Perdanakusuma International Airport (HLP), straight line from the centre"
+      },
+      {
+        "metric": "airports_100km",
+        "value": 2,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ourairports",
+        "retrieved": "2026-12-16",
+        "note": "HLP, CGK"
+      }
+    ],
+    "denpasar-id": [
+      {
+        "metric": "airport_km",
+        "value": 12,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ourairports",
+        "retrieved": "2026-12-16",
+        "note": "Denpasar I Gusti Ngurah Rai International Airport (DPS), straight line from the centre"
+      },
+      {
+        "metric": "airports_100km",
+        "value": 1,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ourairports",
+        "retrieved": "2026-12-16",
+        "note": "DPS"
+      }
+    ],
+    "bangalore-in": [
+      {
+        "metric": "airport_km",
+        "value": 28,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ourairports",
+        "retrieved": "2026-12-16",
+        "note": "Kempegowda International Airport Bengaluru (BLR), straight line from the centre"
+      },
+      {
+        "metric": "airports_100km",
+        "value": 1,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ourairports",
+        "retrieved": "2026-12-16",
+        "note": "BLR"
+      }
+    ],
+    "mumbai-in": [
+      {
+        "metric": "airport_km",
+        "value": 2,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ourairports",
+        "retrieved": "2026-12-16",
+        "note": "Chhatrapati Shivaji Maharaj International Airport (BOM), straight line from the centre"
+      },
+      {
+        "metric": "airports_100km",
+        "value": 2,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ourairports",
+        "retrieved": "2026-12-16",
+        "note": "BOM, NMI"
+      }
+    ],
+    "delhi-in": [
+      {
+        "metric": "airport_km",
+        "value": 17,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ourairports",
+        "retrieved": "2026-12-16",
+        "note": "Indira Gandhi International Airport (DEL), straight line from the centre"
+      },
+      {
+        "metric": "airports_100km",
+        "value": 2,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ourairports",
+        "retrieved": "2026-12-16",
+        "note": "DEL, DXN"
+      }
+    ],
+    "osaka-jp": [
+      {
+        "metric": "airport_km",
+        "value": 11,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ourairports",
+        "retrieved": "2026-12-16",
+        "note": "Osaka Itami International Airport (ITM), straight line from the centre"
+      },
+      {
+        "metric": "airports_100km",
+        "value": 3,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ourairports",
+        "retrieved": "2026-12-16",
+        "note": "ITM, UKB, KIX"
+      }
+    ],
+    "kyoto-jp": [
+      {
+        "metric": "airport_km",
+        "value": 39,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ourairports",
+        "retrieved": "2026-12-16",
+        "note": "Osaka Itami International Airport (ITM), straight line from the centre"
+      },
+      {
+        "metric": "airports_100km",
+        "value": 4,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ourairports",
+        "retrieved": "2026-12-16",
+        "note": "ITM, UKB, KIX, NGO"
+      }
+    ],
+    "fukuoka-jp": [
+      {
+        "metric": "airport_km",
+        "value": 4,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ourairports",
+        "retrieved": "2026-12-16",
+        "note": "Fukuoka Airport (FUK), straight line from the centre"
+      },
+      {
+        "metric": "airports_100km",
+        "value": 7,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ourairports",
+        "retrieved": "2026-12-16",
+        "note": "FUK, HSG, IKI, KKJ, UBJ, NGS, KMJ"
+      }
+    ],
+    "shanghai-cn": [
+      {
+        "metric": "airport_km",
+        "value": 12,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ourairports",
+        "retrieved": "2026-12-16",
+        "note": "Shanghai Hongqiao International Airport (SHA), straight line from the centre"
+      },
+      {
+        "metric": "airports_100km",
+        "value": 3,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ourairports",
+        "retrieved": "2026-12-16",
+        "note": "SHA, PVG, JNH"
+      }
+    ],
+    "beijing-cn": [
+      {
+        "metric": "airport_km",
+        "value": 25,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ourairports",
+        "retrieved": "2026-12-16",
+        "note": "Beijing Capital International Airport (PEK), straight line from the centre"
+      },
+      {
+        "metric": "airports_100km",
+        "value": 2,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ourairports",
+        "retrieved": "2026-12-16",
+        "note": "PEK, PKX"
+      }
+    ],
+    "shenzhen-cn": [
+      {
+        "metric": "airport_km",
+        "value": 29,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ourairports",
+        "retrieved": "2026-12-16",
+        "note": "Shenzhen Bao'an International Airport (SZX), straight line from the centre"
+      },
+      {
+        "metric": "airports_100km",
+        "value": 5,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ourairports",
+        "retrieved": "2026-12-16",
+        "note": "SZX, HKG, MFM, HUZ, ZUH"
+      }
+    ],
+    "auckland-nz": [
+      {
+        "metric": "airport_km",
+        "value": 18,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ourairports",
+        "retrieved": "2026-12-16",
+        "note": "Auckland International Airport (AKL), straight line from the centre"
+      },
+      {
+        "metric": "airports_100km",
+        "value": 1,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ourairports",
+        "retrieved": "2026-12-16",
+        "note": "AKL"
+      }
+    ],
+    "wellington-nz": [
+      {
+        "metric": "airport_km",
+        "value": 5,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ourairports",
+        "retrieved": "2026-12-16",
+        "note": "Wellington International Airport (WLG), straight line from the centre"
+      },
+      {
+        "metric": "airports_100km",
+        "value": 2,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ourairports",
+        "retrieved": "2026-12-16",
+        "note": "WLG, BHE"
+      }
+    ],
+    "brisbane-au": [
+      {
+        "metric": "airport_km",
+        "value": 13,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ourairports",
+        "retrieved": "2026-12-16",
+        "note": "Brisbane International Airport (BNE), straight line from the centre"
+      },
+      {
+        "metric": "airports_100km",
+        "value": 3,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ourairports",
+        "retrieved": "2026-12-16",
+        "note": "BNE, OOL, MCY"
+      }
+    ],
+    "perth-au": [
+      {
+        "metric": "airport_km",
+        "value": 10,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ourairports",
+        "retrieved": "2026-12-16",
+        "note": "Perth International Airport (PER), straight line from the centre"
+      },
+      {
+        "metric": "airports_100km",
+        "value": 1,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ourairports",
+        "retrieved": "2026-12-16",
+        "note": "PER"
+      }
+    ],
+    "adelaide-au": [
+      {
+        "metric": "airport_km",
+        "value": 6,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ourairports",
+        "retrieved": "2026-12-16",
+        "note": "Adelaide International Airport (ADL), straight line from the centre"
+      },
+      {
+        "metric": "airports_100km",
+        "value": 1,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ourairports",
+        "retrieved": "2026-12-16",
+        "note": "ADL"
+      }
+    ],
+    "canberra-au": [
+      {
+        "metric": "airport_km",
+        "value": 213,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ourairports",
+        "retrieved": "2026-12-16",
+        "note": "Western Sydney International (Nancy-Bird Walton) Airport (WSI), straight line from the centre"
+      },
+      {
+        "metric": "airports_100km",
+        "value": 1,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ourairports",
+        "retrieved": "2026-12-16",
+        "note": "CBR"
+      }
+    ],
+    "tel-aviv-il": [
+      {
+        "metric": "airport_km",
+        "value": 13,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ourairports",
+        "retrieved": "2026-12-16",
+        "note": "Ben Gurion International Airport (TLV), straight line from the centre"
+      },
+      {
+        "metric": "airports_100km",
+        "value": 2,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ourairports",
+        "retrieved": "2026-12-16",
+        "note": "TLV, HFA"
+      }
+    ],
+    "abu-dhabi-ae": [
+      {
+        "metric": "airport_km",
+        "value": 26,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ourairports",
+        "retrieved": "2026-12-16",
+        "note": "Zayed International Airport (AUH), straight line from the centre"
+      },
+      {
+        "metric": "airports_100km",
+        "value": 2,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ourairports",
+        "retrieved": "2026-12-16",
+        "note": "AUH, DWC"
+      }
+    ],
+    "doha-qa": [
+      {
+        "metric": "airport_km",
+        "value": 8,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ourairports",
+        "retrieved": "2026-12-16",
+        "note": "Hamad International Airport (DOH), straight line from the centre"
+      },
+      {
+        "metric": "airports_100km",
+        "value": 1,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ourairports",
+        "retrieved": "2026-12-16",
+        "note": "DOH"
+      }
+    ],
+    "riyadh-sa": [
+      {
+        "metric": "airport_km",
+        "value": 30,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ourairports",
+        "retrieved": "2026-12-16",
+        "note": "King Khalid International Airport (RUH), straight line from the centre"
+      },
+      {
+        "metric": "airports_100km",
+        "value": 1,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ourairports",
+        "retrieved": "2026-12-16",
+        "note": "RUH"
+      }
+    ],
+    "cape-town-za": [
+      {
+        "metric": "airport_km",
+        "value": 18,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ourairports",
+        "retrieved": "2026-12-16",
+        "note": "Cape Town International Airport (CPT), straight line from the centre"
+      },
+      {
+        "metric": "airports_100km",
+        "value": 1,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ourairports",
+        "retrieved": "2026-12-16",
+        "note": "CPT"
+      }
+    ],
+    "johannesburg-za": [
+      {
+        "metric": "airport_km",
+        "value": 21,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ourairports",
+        "retrieved": "2026-12-16",
+        "note": "O.R. Tambo International Airport (JNB), straight line from the centre"
+      },
+      {
+        "metric": "airports_100km",
+        "value": 2,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ourairports",
+        "retrieved": "2026-12-16",
+        "note": "JNB, HLA"
+      }
+    ],
+    "sao-paulo-br": [
+      {
+        "metric": "airport_km",
+        "value": 9,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ourairports",
+        "retrieved": "2026-12-16",
+        "note": "Congonhas–Deputado Freitas Nobre Airport (CGH), straight line from the centre"
+      },
+      {
+        "metric": "airports_100km",
+        "value": 4,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ourairports",
+        "retrieved": "2026-12-16",
+        "note": "CGH, GRU, VCP, SJK"
+      }
+    ],
+    "florianopolis-br": [
+      {
+        "metric": "airport_km",
+        "value": 8,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ourairports",
+        "retrieved": "2026-12-16",
+        "note": "Hercílio Luz International Airport (FLN), straight line from the centre"
+      },
+      {
+        "metric": "airports_100km",
+        "value": 2,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ourairports",
+        "retrieved": "2026-12-16",
+        "note": "FLN, NVT"
+      }
+    ],
+    "quito-ec": [
+      {
+        "metric": "airport_km",
+        "value": 22,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ourairports",
+        "retrieved": "2026-12-16",
+        "note": "Mariscal Sucre International Airport (UIO), straight line from the centre"
+      },
+      {
+        "metric": "airports_100km",
+        "value": 2,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ourairports",
+        "retrieved": "2026-12-16",
+        "note": "UIO, LTX"
+      }
+    ],
+    "glasgow-gb": [
+      {
+        "metric": "airport_km",
+        "value": 11,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ourairports",
+        "retrieved": "2026-12-16",
+        "note": "Glasgow Airport (GLA), straight line from the centre"
+      },
+      {
+        "metric": "airports_100km",
+        "value": 3,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ourairports",
+        "retrieved": "2026-12-16",
+        "note": "GLA, PIK, EDI"
+      }
+    ],
+    "birmingham-gb": [
+      {
+        "metric": "airport_km",
+        "value": 11,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ourairports",
+        "retrieved": "2026-12-16",
+        "note": "Birmingham Airport (BHX), straight line from the centre"
+      },
+      {
+        "metric": "airports_100km",
+        "value": 3,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ourairports",
+        "retrieved": "2026-12-16",
+        "note": "BHX, EMA, MAN"
+      }
+    ],
+    "leeds-gb": [
+      {
+        "metric": "airport_km",
+        "value": 11,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ourairports",
+        "retrieved": "2026-12-16",
+        "note": "Leeds Bradford Airport (LBA), straight line from the centre"
+      },
+      {
+        "metric": "airports_100km",
+        "value": 4,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ourairports",
+        "retrieved": "2026-12-16",
+        "note": "LBA, MAN, MME, HUY"
+      }
+    ],
+    "belfast-gb": [
+      {
+        "metric": "airport_km",
+        "value": 20,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ourairports",
+        "retrieved": "2026-12-16",
+        "note": "Belfast International Airport (BFS), straight line from the centre"
+      },
+      {
+        "metric": "airports_100km",
+        "value": 4,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ourairports",
+        "retrieved": "2026-12-16",
+        "note": "BHD, BFS, LDY, CAL"
+      }
+    ],
+    "cardiff-gb": [
+      {
+        "metric": "airport_km",
+        "value": 15,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ourairports",
+        "retrieved": "2026-12-16",
+        "note": "Cardiff International Airport (CWL), straight line from the centre"
+      },
+      {
+        "metric": "airports_100km",
+        "value": 3,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ourairports",
+        "retrieved": "2026-12-16",
+        "note": "CWL, BRS, EXT"
+      }
+    ],
+    "marseille-fr": [
+      {
+        "metric": "airport_km",
+        "value": 21,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ourairports",
+        "retrieved": "2026-12-16",
+        "note": "Marseille Provence Airport (MRS), straight line from the centre"
+      },
+      {
+        "metric": "airports_100km",
+        "value": 4,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ourairports",
+        "retrieved": "2026-12-16",
+        "note": "MRS, TLN, AVN, FNI"
+      }
+    ],
+    "toulouse-fr": [
+      {
+        "metric": "airport_km",
+        "value": 7,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ourairports",
+        "retrieved": "2026-12-16",
+        "note": "Toulouse-Blagnac Airport (TLS), straight line from the centre"
+      },
+      {
+        "metric": "airports_100km",
+        "value": 3,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ourairports",
+        "retrieved": "2026-12-16",
+        "note": "TLS, DCM, CCF"
+      }
+    ],
+    "nice-fr": [
+      {
+        "metric": "airport_km",
+        "value": 6,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ourairports",
+        "retrieved": "2026-12-16",
+        "note": "Nice-Côte d'Azur Airport (NCE), straight line from the centre"
+      },
+      {
+        "metric": "airports_100km",
+        "value": 2,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ourairports",
+        "retrieved": "2026-12-16",
+        "note": "NCE, CUF"
+      }
+    ],
+    "bordeaux-fr": [
+      {
+        "metric": "airport_km",
+        "value": 11,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ourairports",
+        "retrieved": "2026-12-16",
+        "note": "Bordeaux–Mérignac Airport (BOD), straight line from the centre"
+      },
+      {
+        "metric": "airports_100km",
+        "value": 2,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ourairports",
+        "retrieved": "2026-12-16",
+        "note": "BOD, EGC"
+      }
+    ],
+    "frankfurt-de": [
+      {
+        "metric": "airport_km",
+        "value": 13,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ourairports",
+        "retrieved": "2026-12-16",
+        "note": "Frankfurt Main Airport (FRA), straight line from the centre"
+      },
+      {
+        "metric": "airports_100km",
+        "value": 2,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ourairports",
+        "retrieved": "2026-12-16",
+        "note": "FRA, MHG"
+      }
+    ],
+    "cologne-de": [
+      {
+        "metric": "airport_km",
+        "value": 15,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ourairports",
+        "retrieved": "2026-12-16",
+        "note": "Cologne Bonn Airport (CGN), straight line from the centre"
+      },
+      {
+        "metric": "airports_100km",
+        "value": 5,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ourairports",
+        "retrieved": "2026-12-16",
+        "note": "CGN, DUS, DTM, MST, NRN"
+      }
+    ],
+    "stuttgart-de": [
+      {
+        "metric": "airport_km",
+        "value": 11,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ourairports",
+        "retrieved": "2026-12-16",
+        "note": "Stuttgart Airport (STR), straight line from the centre"
+      },
+      {
+        "metric": "airports_100km",
+        "value": 3,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ourairports",
+        "retrieved": "2026-12-16",
+        "note": "STR, FKB, MHG"
+      }
+    ],
+    "dusseldorf-de": [
+      {
+        "metric": "airport_km",
+        "value": 7,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ourairports",
+        "retrieved": "2026-12-16",
+        "note": "Düsseldorf Airport (DUS), straight line from the centre"
+      },
+      {
+        "metric": "airports_100km",
+        "value": 5,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ourairports",
+        "retrieved": "2026-12-16",
+        "note": "DUS, CGN, NRN, DTM, MST"
+      }
+    ],
+    "leipzig-de": [
+      {
+        "metric": "airport_km",
+        "value": 13,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ourairports",
+        "retrieved": "2026-12-16",
+        "note": "Leipzig/Halle Airport (LEJ), straight line from the centre"
+      },
+      {
+        "metric": "airports_100km",
+        "value": 2,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ourairports",
+        "retrieved": "2026-12-16",
+        "note": "LEJ, DRS"
+      }
+    ],
+    "utrecht-nl": [
+      {
+        "metric": "airport_km",
+        "value": 34,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ourairports",
+        "retrieved": "2026-12-16",
+        "note": "Amsterdam Airport Schiphol (AMS), straight line from the centre"
+      },
+      {
+        "metric": "airports_100km",
+        "value": 4,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ourairports",
+        "retrieved": "2026-12-16",
+        "note": "AMS, RTM, EIN, NRN"
+      }
+    ],
+    "the-hague-nl": [
+      {
+        "metric": "airport_km",
+        "value": 16,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ourairports",
+        "retrieved": "2026-12-16",
+        "note": "Rotterdam The Hague Airport (RTM), straight line from the centre"
+      },
+      {
+        "metric": "airports_100km",
+        "value": 3,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ourairports",
+        "retrieved": "2026-12-16",
+        "note": "RTM, AMS, ANR"
+      }
+    ],
+    "antwerp-be": [
+      {
+        "metric": "airport_km",
+        "value": 36,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ourairports",
+        "retrieved": "2026-12-16",
+        "note": "Brussels Airport (BRU), straight line from the centre"
+      },
+      {
+        "metric": "airports_100km",
+        "value": 6,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ourairports",
+        "retrieved": "2026-12-16",
+        "note": "ANR, BRU, EIN, RTM, CRL, LGG"
+      }
+    ],
+    "basel-ch": [
+      {
+        "metric": "airport_km",
+        "value": 6,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ourairports",
+        "retrieved": "2026-12-16",
+        "note": "EuroAirport Basel–Mulhouse–Freiburg (BSL), straight line from the centre"
+      },
+      {
+        "metric": "airports_100km",
+        "value": 3,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ourairports",
+        "retrieved": "2026-12-16",
+        "note": "BSL, BRN, ZRH"
+      }
+    ],
+    "gothenburg-se": [
+      {
+        "metric": "airport_km",
+        "value": 19,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ourairports",
+        "retrieved": "2026-12-16",
+        "note": "Göteborg Landvetter Airport (GOT), straight line from the centre"
+      },
+      {
+        "metric": "airports_100km",
+        "value": 2,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ourairports",
+        "retrieved": "2026-12-16",
+        "note": "GOT, THN"
+      }
+    ],
+    "aarhus-dk": [
+      {
+        "metric": "airport_km",
+        "value": 30,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ourairports",
+        "retrieved": "2026-12-16",
+        "note": "Aarhus Airport (AAR), straight line from the centre"
+      },
+      {
+        "metric": "airports_100km",
+        "value": 4,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ourairports",
+        "retrieved": "2026-12-16",
+        "note": "AAR, KRP, ODE, BLL"
+      }
+    ],
+    "bergen-no": [
+      {
+        "metric": "airport_km",
+        "value": 13,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ourairports",
+        "retrieved": "2026-12-16",
+        "note": "Bergen Airport, Flesland (BGO), straight line from the centre"
+      },
+      {
+        "metric": "airports_100km",
+        "value": 2,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ourairports",
+        "retrieved": "2026-12-16",
+        "note": "BGO, SRP"
+      }
+    ],
+    "genoa-it": [
+      {
+        "metric": "airport_km",
+        "value": 8,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ourairports",
+        "retrieved": "2026-12-16",
+        "note": "Genoa Cristoforo Colombo Airport (GOA), straight line from the centre"
+      },
+      {
+        "metric": "airports_100km",
+        "value": 1,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ourairports",
+        "retrieved": "2026-12-16",
+        "note": "GOA"
+      }
+    ],
+    "palermo-it": [
+      {
+        "metric": "airport_km",
+        "value": 25,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ourairports",
+        "retrieved": "2026-12-16",
+        "note": "Falcone–Borsellino Airport (PMO), straight line from the centre"
+      },
+      {
+        "metric": "airports_100km",
+        "value": 2,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ourairports",
+        "retrieved": "2026-12-16",
+        "note": "PMO, TPS"
+      }
+    ],
+    "seville-es": [
+      {
+        "metric": "airport_km",
+        "value": 8,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ourairports",
+        "retrieved": "2026-12-16",
+        "note": "Seville Airport (SVQ), straight line from the centre"
+      },
+      {
+        "metric": "airports_100km",
+        "value": 2,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ourairports",
+        "retrieved": "2026-12-16",
+        "note": "SVQ, XRY"
+      }
+    ],
+    "bilbao-es": [
+      {
+        "metric": "airport_km",
+        "value": 4,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ourairports",
+        "retrieved": "2026-12-16",
+        "note": "Bilbao Airport (BIO), straight line from the centre"
+      },
+      {
+        "metric": "airports_100km",
+        "value": 4,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ourairports",
+        "retrieved": "2026-12-16",
+        "note": "BIO, VIT, SDR, EAS"
+      }
+    ],
+    "palma-es": [
+      {
+        "metric": "airport_km",
+        "value": 8,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ourairports",
+        "retrieved": "2026-12-16",
+        "note": "Palma de Mallorca Airport (PMI), straight line from the centre"
+      },
+      {
+        "metric": "airports_100km",
+        "value": 1,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ourairports",
+        "retrieved": "2026-12-16",
+        "note": "PMI"
+      }
+    ],
+    "las-palmas-es": [
+      {
+        "metric": "airport_km",
+        "value": 19,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ourairports",
+        "retrieved": "2026-12-16",
+        "note": "Gran Canaria Airport (LPA), straight line from the centre"
+      },
+      {
+        "metric": "airports_100km",
+        "value": 1,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ourairports",
+        "retrieved": "2026-12-16",
+        "note": "LPA"
+      }
+    ],
+    "wroclaw-pl": [
+      {
+        "metric": "airport_km",
+        "value": 10,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ourairports",
+        "retrieved": "2026-12-16",
+        "note": "Copernicus Wrocław Airport (WRO), straight line from the centre"
+      },
+      {
+        "metric": "airports_100km",
+        "value": 1,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ourairports",
+        "retrieved": "2026-12-16",
+        "note": "WRO"
+      }
+    ],
+    "gdansk-pl": [
+      {
+        "metric": "airport_km",
+        "value": 12,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ourairports",
+        "retrieved": "2026-12-16",
+        "note": "Gdańsk Lech Wałęsa Airport (GDN), straight line from the centre"
+      },
+      {
+        "metric": "airports_100km",
+        "value": 1,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ourairports",
+        "retrieved": "2026-12-16",
+        "note": "GDN"
+      }
+    ],
+    "thessaloniki-gr": [
+      {
+        "metric": "airport_km",
+        "value": 14,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ourairports",
+        "retrieved": "2026-12-16",
+        "note": "Thessaloniki Macedonia International Airport (SKG), straight line from the centre"
+      },
+      {
+        "metric": "airports_100km",
+        "value": 1,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ourairports",
+        "retrieved": "2026-12-16",
+        "note": "SKG"
+      }
+    ],
+    "split-hr": [
+      {
+        "metric": "airport_km",
+        "value": 12,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ourairports",
+        "retrieved": "2026-12-16",
+        "note": "Split Saint Jerome Airport (SPU), straight line from the centre"
+      },
+      {
+        "metric": "airports_100km",
+        "value": 2,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ourairports",
+        "retrieved": "2026-12-16",
+        "note": "SPU, BWK"
+      }
+    ],
+    "funchal-pt": [
+      {
+        "metric": "airport_km",
+        "value": 15,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ourairports",
+        "retrieved": "2026-12-16",
+        "note": "Cristiano Ronaldo International Airport (FNC), straight line from the centre"
+      },
+      {
+        "metric": "airports_100km",
+        "value": 2,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ourairports",
+        "retrieved": "2026-12-16",
+        "note": "FNC, PXO"
+      }
+    ],
+    "faro-pt": [
+      {
+        "metric": "airport_km",
+        "value": 4,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ourairports",
+        "retrieved": "2026-12-16",
+        "note": "Faro - Gago Coutinho International Airport (FAO), straight line from the centre"
+      },
+      {
+        "metric": "airports_100km",
+        "value": 2,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ourairports",
+        "retrieved": "2026-12-16",
+        "note": "FAO, PRM"
+      }
+    ],
+    "limassol-cy": [
+      {
+        "metric": "airport_km",
+        "value": 51,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ourairports",
+        "retrieved": "2026-12-16",
+        "note": "Paphos International Airport (PFO), straight line from the centre"
+      },
+      {
+        "metric": "airports_100km",
+        "value": 3,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ourairports",
+        "retrieved": "2026-12-16",
+        "note": "PFO, LCA, ECN"
+      }
+    ],
+    "cluj-napoca-ro": [
+      {
+        "metric": "airport_km",
+        "value": 7,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ourairports",
+        "retrieved": "2026-12-16",
+        "note": "Avram Iancu Cluj International Airport (CLJ), straight line from the centre"
+      },
+      {
+        "metric": "airports_100km",
+        "value": 3,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ourairports",
+        "retrieved": "2026-12-16",
+        "note": "CLJ, TGM, BAY"
+      }
+    ],
+    "lausanne-ch": [
+      {
+        "metric": "airport_km",
+        "value": 51,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ourairports",
+        "retrieved": "2026-12-16",
+        "note": "Geneva International Airport (GVA), straight line from the centre"
+      },
+      {
+        "metric": "airports_100km",
+        "value": 3,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ourairports",
+        "retrieved": "2026-12-16",
+        "note": "GVA, NCY, BRN"
+      }
+    ],
+    "malmo-se": [
+      {
+        "metric": "airport_km",
+        "value": 22,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ourairports",
+        "retrieved": "2026-12-16",
+        "note": "Copenhagen Kastrup Airport (CPH), straight line from the centre"
+      },
+      {
+        "metric": "airports_100km",
+        "value": 4,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ourairports",
+        "retrieved": "2026-12-16",
+        "note": "CPH, MMX, RKE, AGH"
+      }
+    ],
+    "graz-at": [
+      {
+        "metric": "airport_km",
+        "value": 8,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ourairports",
+        "retrieved": "2026-12-16",
+        "note": "Graz Airport (GRZ), straight line from the centre"
+      },
+      {
+        "metric": "airports_100km",
+        "value": 3,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ourairports",
+        "retrieved": "2026-12-16",
+        "note": "GRZ, MBX, KLU"
+      }
+    ],
+    "brno-cz": [
+      {
+        "metric": "airport_km",
+        "value": 111,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ourairports",
+        "retrieved": "2026-12-16",
+        "note": "Pardubice Airport (PED), straight line from the centre"
+      },
+      {
+        "metric": "airports_100km",
+        "value": 1,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ourairports",
+        "retrieved": "2026-12-16",
+        "note": "BRQ"
+      }
+    ],
+    "lille-fr": [
+      {
+        "metric": "airport_km",
+        "value": 8,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ourairports",
+        "retrieved": "2026-12-16",
+        "note": "Lille Airport (LIL), straight line from the centre"
+      },
+      {
+        "metric": "airports_100km",
+        "value": 2,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ourairports",
+        "retrieved": "2026-12-16",
+        "note": "LIL, OST"
+      }
+    ],
+    "bern-ch": [
+      {
+        "metric": "airport_km",
+        "value": 73,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ourairports",
+        "retrieved": "2026-12-16",
+        "note": "EuroAirport Basel–Mulhouse–Freiburg (BSL), straight line from the centre"
+      },
+      {
+        "metric": "airports_100km",
+        "value": 2,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ourairports",
+        "retrieved": "2026-12-16",
+        "note": "BRN, BSL"
+      }
+    ],
+    "bari-it": [
+      {
+        "metric": "airport_km",
+        "value": 9,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ourairports",
+        "retrieved": "2026-12-16",
+        "note": "Bari Karol Wojtyła International Airport (BRI), straight line from the centre"
+      },
+      {
+        "metric": "airports_100km",
+        "value": 1,
+        "period": "2026-12-16",
+        "level": "city",
+        "source": "ourairports",
+        "retrieved": "2026-12-16",
+        "note": "BRI"
+      }
     ]
   }
 }

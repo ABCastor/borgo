@@ -1141,6 +1141,2106 @@
         "retrieved": "2026-10-27",
         "note": "1157 m at 24.74, 56.08; the centre sits at about 27 m"
       }
+    ],
+    "reykjavik-is": [
+      {
+        "metric": "sea_km",
+        "value": 2,
+        "period": "Natural Earth 5.1",
+        "source": "natural-earth",
+        "level": "city",
+        "retrieved": "2026-12-16",
+        "note": "straight line from the centre to the open-sea coastline (lakes excluded)"
+      },
+      {
+        "metric": "mountain_km",
+        "value": 69,
+        "period": "terrain tiles 2017",
+        "source": "terrain-tiles",
+        "level": "city",
+        "retrieved": "2026-12-16",
+        "note": "1039 m at 64.53, -20.79; the centre sits at about 29 m"
+      }
+    ],
+    "riga-lv": [
+      {
+        "metric": "sea_km",
+        "value": 12,
+        "period": "Natural Earth 5.1",
+        "source": "natural-earth",
+        "level": "city",
+        "retrieved": "2026-12-16",
+        "note": "straight line from the centre to the open-sea coastline (lakes excluded)"
+      },
+      {
+        "metric": "mountain_km",
+        "value": 300,
+        "period": "terrain tiles 2017",
+        "source": "terrain-tiles",
+        "level": "city",
+        "retrieved": "2026-12-16",
+        "note": "no ground 1,000 m above the centre (about 9 m) within 300 km"
+      }
+    ],
+    "vilnius-lt": [
+      {
+        "metric": "sea_km",
+        "value": 261,
+        "period": "Natural Earth 5.1",
+        "source": "natural-earth",
+        "level": "city",
+        "retrieved": "2026-12-16",
+        "note": "straight line from the centre to the open-sea coastline (lakes excluded)"
+      },
+      {
+        "metric": "mountain_km",
+        "value": 300,
+        "period": "terrain tiles 2017",
+        "source": "terrain-tiles",
+        "level": "city",
+        "retrieved": "2026-12-16",
+        "note": "no ground 1,000 m above the centre (about 100 m) within 300 km"
+      }
+    ],
+    "ljubljana-si": [
+      {
+        "metric": "sea_km",
+        "value": 71,
+        "period": "Natural Earth 5.1",
+        "source": "natural-earth",
+        "level": "city",
+        "retrieved": "2026-12-16",
+        "note": "straight line from the centre to the open-sea coastline (lakes excluded)"
+      },
+      {
+        "metric": "mountain_km",
+        "value": 26,
+        "period": "terrain tiles 2017",
+        "source": "terrain-tiles",
+        "level": "city",
+        "retrieved": "2026-12-16",
+        "note": "1328 m at 46.28, 14.53; the centre sits at about 305 m"
+      }
+    ],
+    "zagreb-hr": [
+      {
+        "metric": "sea_km",
+        "value": 118,
+        "period": "Natural Earth 5.1",
+        "source": "natural-earth",
+        "level": "city",
+        "retrieved": "2026-12-16",
+        "note": "straight line from the centre to the open-sea coastline (lakes excluded)"
+      },
+      {
+        "metric": "mountain_km",
+        "value": 80,
+        "period": "terrain tiles 2017",
+        "source": "terrain-tiles",
+        "level": "city",
+        "retrieved": "2026-12-16",
+        "note": "1186 m at 46.44, 15.46; the centre sits at about 139 m"
+      }
+    ],
+    "bratislava-sk": [
+      {
+        "metric": "sea_km",
+        "value": 367,
+        "period": "Natural Earth 5.1",
+        "source": "natural-earth",
+        "level": "city",
+        "retrieved": "2026-12-16",
+        "note": "straight line from the centre to the open-sea coastline (lakes excluded)"
+      },
+      {
+        "metric": "mountain_km",
+        "value": 98,
+        "period": "terrain tiles 2017",
+        "source": "terrain-tiles",
+        "level": "city",
+        "retrieved": "2026-12-16",
+        "note": "1260 m at 47.94, 15.82; the centre sits at about 157 m"
+      }
+    ],
+    "bucharest-ro": [
+      {
+        "metric": "sea_km",
+        "value": 197,
+        "period": "Natural Earth 5.1",
+        "source": "natural-earth",
+        "level": "city",
+        "retrieved": "2026-12-16",
+        "note": "straight line from the centre to the open-sea coastline (lakes excluded)"
+      },
+      {
+        "metric": "mountain_km",
+        "value": 97,
+        "period": "terrain tiles 2017",
+        "source": "terrain-tiles",
+        "level": "city",
+        "retrieved": "2026-12-16",
+        "note": "1205 m at 45.28, 25.80; the centre sits at about 81 m"
+      }
+    ],
+    "luxembourg-lu": [
+      {
+        "metric": "sea_km",
+        "value": 249,
+        "period": "Natural Earth 5.1",
+        "source": "natural-earth",
+        "level": "city",
+        "retrieved": "2026-12-16",
+        "note": "straight line from the centre to the open-sea coastline (lakes excluded)"
+      },
+      {
+        "metric": "mountain_km",
+        "value": 236,
+        "period": "terrain tiles 2017",
+        "source": "terrain-tiles",
+        "level": "city",
+        "retrieved": "2026-12-16",
+        "note": "1365 m at 47.87, 7.97; the centre sits at about 303 m"
+      }
+    ],
+    "nicosia-cy": [
+      {
+        "metric": "sea_km",
+        "value": 18,
+        "period": "Natural Earth 5.1",
+        "source": "natural-earth",
+        "level": "city",
+        "retrieved": "2026-12-16",
+        "note": "straight line from the centre to the open-sea coastline (lakes excluded)"
+      },
+      {
+        "metric": "mountain_km",
+        "value": 31,
+        "period": "terrain tiles 2017",
+        "source": "terrain-tiles",
+        "level": "city",
+        "retrieved": "2026-12-16",
+        "note": "1241 m at 34.92, 33.20; the centre sits at about 156 m"
+      }
+    ],
+    "istanbul-tr": [
+      {
+        "metric": "sea_km",
+        "value": 1,
+        "period": "Natural Earth 5.1",
+        "source": "natural-earth",
+        "level": "city",
+        "retrieved": "2026-12-16",
+        "note": "straight line from the centre to the open-sea coastline (lakes excluded)"
+      },
+      {
+        "metric": "mountain_km",
+        "value": 76,
+        "period": "terrain tiles 2017",
+        "source": "terrain-tiles",
+        "level": "city",
+        "retrieved": "2026-12-16",
+        "note": "1069 m at 40.39, 29.29; the centre sits at about 45 m"
+      }
+    ],
+    "sofia-bg": [
+      {
+        "metric": "sea_km",
+        "value": 213,
+        "period": "Natural Earth 5.1",
+        "source": "natural-earth",
+        "level": "city",
+        "retrieved": "2026-12-16",
+        "note": "straight line from the centre to the open-sea coastline (lakes excluded)"
+      },
+      {
+        "metric": "mountain_km",
+        "value": 10,
+        "period": "terrain tiles 2017",
+        "source": "terrain-tiles",
+        "level": "city",
+        "retrieved": "2026-12-16",
+        "note": "1574 m at 42.62, 23.27; the centre sits at about 554 m"
+      }
+    ],
+    "washington-us": [
+      {
+        "metric": "sea_km",
+        "value": 1,
+        "period": "Natural Earth 5.1",
+        "source": "natural-earth",
+        "level": "city",
+        "retrieved": "2026-12-16",
+        "note": "straight line from the centre to the open-sea coastline (lakes excluded)"
+      },
+      {
+        "metric": "mountain_km",
+        "value": 116,
+        "period": "terrain tiles 2017",
+        "source": "terrain-tiles",
+        "level": "city",
+        "retrieved": "2026-12-16",
+        "note": "1116 m at 38.63, -78.33; the centre sits at about 10 m"
+      }
+    ],
+    "philadelphia-us": [
+      {
+        "metric": "sea_km",
+        "value": 2,
+        "period": "Natural Earth 5.1",
+        "source": "natural-earth",
+        "level": "city",
+        "retrieved": "2026-12-16",
+        "note": "straight line from the centre to the open-sea coastline (lakes excluded)"
+      },
+      {
+        "metric": "mountain_km",
+        "value": 232,
+        "period": "terrain tiles 2017",
+        "source": "terrain-tiles",
+        "level": "city",
+        "retrieved": "2026-12-16",
+        "note": "1127 m at 41.96, -74.40; the centre sits at about 41 m"
+      }
+    ],
+    "atlanta-us": [
+      {
+        "metric": "sea_km",
+        "value": 353,
+        "period": "Natural Earth 5.1",
+        "source": "natural-earth",
+        "level": "city",
+        "retrieved": "2026-12-16",
+        "note": "straight line from the centre to the open-sea coastline (lakes excluded)"
+      },
+      {
+        "metric": "mountain_km",
+        "value": 159,
+        "period": "terrain tiles 2017",
+        "source": "terrain-tiles",
+        "level": "city",
+        "retrieved": "2026-12-16",
+        "note": "1420 m at 35.02, -83.58; the centre sits at about 331 m"
+      }
+    ],
+    "dallas-us": [
+      {
+        "metric": "sea_km",
+        "value": 373,
+        "period": "Natural Earth 5.1",
+        "source": "natural-earth",
+        "level": "city",
+        "retrieved": "2026-12-16",
+        "note": "straight line from the centre to the open-sea coastline (lakes excluded)"
+      },
+      {
+        "metric": "mountain_km",
+        "value": 300,
+        "period": "terrain tiles 2017",
+        "source": "terrain-tiles",
+        "level": "city",
+        "retrieved": "2026-12-16",
+        "note": "no ground 1,000 m above the centre (about 134 m) within 300 km"
+      }
+    ],
+    "houston-us": [
+      {
+        "metric": "sea_km",
+        "value": 29,
+        "period": "Natural Earth 5.1",
+        "source": "natural-earth",
+        "level": "city",
+        "retrieved": "2026-12-16",
+        "note": "straight line from the centre to the open-sea coastline (lakes excluded)"
+      },
+      {
+        "metric": "mountain_km",
+        "value": 300,
+        "period": "terrain tiles 2017",
+        "source": "terrain-tiles",
+        "level": "city",
+        "retrieved": "2026-12-16",
+        "note": "no ground 1,000 m above the centre (about 26 m) within 300 km"
+      }
+    ],
+    "san-diego-us": [
+      {
+        "metric": "sea_km",
+        "value": 1,
+        "period": "Natural Earth 5.1",
+        "source": "natural-earth",
+        "level": "city",
+        "retrieved": "2026-12-16",
+        "note": "straight line from the centre to the open-sea coastline (lakes excluded)"
+      },
+      {
+        "metric": "mountain_km",
+        "value": 43,
+        "period": "terrain tiles 2017",
+        "source": "terrain-tiles",
+        "level": "city",
+        "retrieved": "2026-12-16",
+        "note": "1066 m at 32.85, -116.73; the centre sits at about 27 m"
+      }
+    ],
+    "san-jose-us": [
+      {
+        "metric": "sea_km",
+        "value": 18,
+        "period": "Natural Earth 5.1",
+        "source": "natural-earth",
+        "level": "city",
+        "retrieved": "2026-12-16",
+        "note": "straight line from the centre to the open-sea coastline (lakes excluded)"
+      },
+      {
+        "metric": "mountain_km",
+        "value": 20,
+        "period": "terrain tiles 2017",
+        "source": "terrain-tiles",
+        "level": "city",
+        "retrieved": "2026-12-16",
+        "note": "1059 m at 37.42, -121.70; the centre sits at about 24 m"
+      }
+    ],
+    "portland-us": [
+      {
+        "metric": "sea_km",
+        "value": 81,
+        "period": "Natural Earth 5.1",
+        "source": "natural-earth",
+        "level": "city",
+        "retrieved": "2026-12-16",
+        "note": "straight line from the centre to the open-sea coastline (lakes excluded)"
+      },
+      {
+        "metric": "mountain_km",
+        "value": 41,
+        "period": "terrain tiles 2017",
+        "source": "terrain-tiles",
+        "level": "city",
+        "retrieved": "2026-12-16",
+        "note": "1138 m at 45.74, -122.25; the centre sits at about 17 m"
+      }
+    ],
+    "phoenix-us": [
+      {
+        "metric": "sea_km",
+        "value": 261,
+        "period": "Natural Earth 5.1",
+        "source": "natural-earth",
+        "level": "city",
+        "retrieved": "2026-12-16",
+        "note": "straight line from the centre to the open-sea coastline (lakes excluded)"
+      },
+      {
+        "metric": "mountain_km",
+        "value": 53,
+        "period": "terrain tiles 2017",
+        "source": "terrain-tiles",
+        "level": "city",
+        "retrieved": "2026-12-16",
+        "note": "1379 m at 33.89, -111.85; the centre sits at about 346 m"
+      }
+    ],
+    "nashville-us": [
+      {
+        "metric": "sea_km",
+        "value": 611,
+        "period": "Natural Earth 5.1",
+        "source": "natural-earth",
+        "level": "city",
+        "retrieved": "2026-12-16",
+        "note": "straight line from the centre to the open-sea coastline (lakes excluded)"
+      },
+      {
+        "metric": "mountain_km",
+        "value": 241,
+        "period": "terrain tiles 2017",
+        "source": "terrain-tiles",
+        "level": "city",
+        "retrieved": "2026-12-16",
+        "note": "1222 m at 35.00, -84.53; the centre sits at about 154 m"
+      }
+    ],
+    "minneapolis-us": [
+      {
+        "metric": "sea_km",
+        "value": 1174,
+        "period": "Natural Earth 5.1",
+        "source": "natural-earth",
+        "level": "city",
+        "retrieved": "2026-12-16",
+        "note": "straight line from the centre to the open-sea coastline (lakes excluded)"
+      },
+      {
+        "metric": "mountain_km",
+        "value": 300,
+        "period": "terrain tiles 2017",
+        "source": "terrain-tiles",
+        "level": "city",
+        "retrieved": "2026-12-16",
+        "note": "no ground 1,000 m above the centre (about 269 m) within 300 km"
+      }
+    ],
+    "salt-lake-city-us": [
+      {
+        "metric": "sea_km",
+        "value": 861,
+        "period": "Natural Earth 5.1",
+        "source": "natural-earth",
+        "level": "city",
+        "retrieved": "2026-12-16",
+        "note": "straight line from the centre to the open-sea coastline (lakes excluded)"
+      },
+      {
+        "metric": "mountain_km",
+        "value": 12,
+        "period": "terrain tiles 2017",
+        "source": "terrain-tiles",
+        "level": "city",
+        "retrieved": "2026-12-16",
+        "note": "2387 m at 40.84, -111.79; the centre sits at about 1311 m"
+      }
+    ],
+    "raleigh-us": [
+      {
+        "metric": "sea_km",
+        "value": 146,
+        "period": "Natural Earth 5.1",
+        "source": "natural-earth",
+        "level": "city",
+        "retrieved": "2026-12-16",
+        "note": "straight line from the centre to the open-sea coastline (lakes excluded)"
+      },
+      {
+        "metric": "mountain_km",
+        "value": 208,
+        "period": "terrain tiles 2017",
+        "source": "terrain-tiles",
+        "level": "city",
+        "retrieved": "2026-12-16",
+        "note": "1190 m at 37.18, -80.16; the centre sits at about 95 m"
+      }
+    ],
+    "honolulu-us": [
+      {
+        "metric": "sea_km",
+        "value": 2,
+        "period": "Natural Earth 5.1",
+        "source": "natural-earth",
+        "level": "city",
+        "retrieved": "2026-12-16",
+        "note": "straight line from the centre to the open-sea coastline (lakes excluded)"
+      },
+      {
+        "metric": "mountain_km",
+        "value": 99,
+        "period": "terrain tiles 2017",
+        "source": "terrain-tiles",
+        "level": "city",
+        "retrieved": "2026-12-16",
+        "note": "1078 m at 21.13, -156.93; the centre sits at about 18 m"
+      }
+    ],
+    "ottawa-ca": [
+      {
+        "metric": "sea_km",
+        "value": 463,
+        "period": "Natural Earth 5.1",
+        "source": "natural-earth",
+        "level": "city",
+        "retrieved": "2026-12-16",
+        "note": "straight line from the centre to the open-sea coastline (lakes excluded)"
+      },
+      {
+        "metric": "mountain_km",
+        "value": 164,
+        "period": "terrain tiles 2017",
+        "source": "terrain-tiles",
+        "level": "city",
+        "retrieved": "2026-12-16",
+        "note": "1080 m at 44.70, -73.87; the centre sits at about 73 m"
+      }
+    ],
+    "calgary-ca": [
+      {
+        "metric": "sea_km",
+        "value": 639,
+        "period": "Natural Earth 5.1",
+        "source": "natural-earth",
+        "level": "city",
+        "retrieved": "2026-12-16",
+        "note": "straight line from the centre to the open-sea coastline (lakes excluded)"
+      },
+      {
+        "metric": "mountain_km",
+        "value": 52,
+        "period": "terrain tiles 2017",
+        "source": "terrain-tiles",
+        "level": "city",
+        "retrieved": "2026-12-16",
+        "note": "2074 m at 50.94, -114.81; the centre sits at about 1050 m"
+      }
+    ],
+    "edmonton-ca": [
+      {
+        "metric": "sea_km",
+        "value": 769,
+        "period": "Natural Earth 5.1",
+        "source": "natural-earth",
+        "level": "city",
+        "retrieved": "2026-12-16",
+        "note": "straight line from the centre to the open-sea coastline (lakes excluded)"
+      },
+      {
+        "metric": "mountain_km",
+        "value": 201,
+        "period": "terrain tiles 2017",
+        "source": "terrain-tiles",
+        "level": "city",
+        "retrieved": "2026-12-16",
+        "note": "1638 m at 52.34, -115.69; the centre sits at about 618 m"
+      }
+    ],
+    "quebec-city-ca": [
+      {
+        "metric": "sea_km",
+        "value": 118,
+        "period": "Natural Earth 5.1",
+        "source": "natural-earth",
+        "level": "city",
+        "retrieved": "2026-12-16",
+        "note": "straight line from the centre to the open-sea coastline (lakes excluded)"
+      },
+      {
+        "metric": "mountain_km",
+        "value": 57,
+        "period": "terrain tiles 2017",
+        "source": "terrain-tiles",
+        "level": "city",
+        "retrieved": "2026-12-16",
+        "note": "1085 m at 47.29, -70.92; the centre sits at about 40 m"
+      }
+    ],
+    "victoria-ca": [
+      {
+        "metric": "sea_km",
+        "value": 3,
+        "period": "Natural Earth 5.1",
+        "source": "natural-earth",
+        "level": "city",
+        "retrieved": "2026-12-16",
+        "note": "straight line from the centre to the open-sea coastline (lakes excluded)"
+      },
+      {
+        "metric": "mountain_km",
+        "value": 46,
+        "period": "terrain tiles 2017",
+        "source": "terrain-tiles",
+        "level": "city",
+        "retrieved": "2026-12-16",
+        "note": "1025 m at 48.03, -123.46; the centre sits at about 22 m"
+      }
+    ],
+    "mexico-city-mx": [
+      {
+        "metric": "sea_km",
+        "value": 247,
+        "period": "Natural Earth 5.1",
+        "source": "natural-earth",
+        "level": "city",
+        "retrieved": "2026-12-16",
+        "note": "straight line from the centre to the open-sea coastline (lakes excluded)"
+      },
+      {
+        "metric": "mountain_km",
+        "value": 22,
+        "period": "terrain tiles 2017",
+        "source": "terrain-tiles",
+        "level": "city",
+        "retrieved": "2026-12-16",
+        "note": "3332 m at 19.30, -99.29; the centre sits at about 2238 m"
+      }
+    ],
+    "monterrey-mx": [
+      {
+        "metric": "sea_km",
+        "value": 292,
+        "period": "Natural Earth 5.1",
+        "source": "natural-earth",
+        "level": "city",
+        "retrieved": "2026-12-16",
+        "note": "straight line from the centre to the open-sea coastline (lakes excluded)"
+      },
+      {
+        "metric": "mountain_km",
+        "value": 10,
+        "period": "terrain tiles 2017",
+        "source": "terrain-tiles",
+        "level": "city",
+        "retrieved": "2026-12-16",
+        "note": "1588 m at 25.60, -100.35; the centre sits at about 543 m"
+      }
+    ],
+    "merida-mx": [
+      {
+        "metric": "sea_km",
+        "value": 37,
+        "period": "Natural Earth 5.1",
+        "source": "natural-earth",
+        "level": "city",
+        "retrieved": "2026-12-16",
+        "note": "straight line from the centre to the open-sea coastline (lakes excluded)"
+      },
+      {
+        "metric": "mountain_km",
+        "value": 300,
+        "period": "terrain tiles 2017",
+        "source": "terrain-tiles",
+        "level": "city",
+        "retrieved": "2026-12-16",
+        "note": "no ground 1,000 m above the centre (about 16 m) within 300 km"
+      }
+    ],
+    "seoul-kr": [
+      {
+        "metric": "sea_km",
+        "value": 21,
+        "period": "Natural Earth 5.1",
+        "source": "natural-earth",
+        "level": "city",
+        "retrieved": "2026-12-16",
+        "note": "straight line from the centre to the open-sea coastline (lakes excluded)"
+      },
+      {
+        "metric": "mountain_km",
+        "value": 57,
+        "period": "terrain tiles 2017",
+        "source": "terrain-tiles",
+        "level": "city",
+        "retrieved": "2026-12-16",
+        "note": "1069 m at 37.93, 127.43; the centre sits at about 49 m"
+      }
+    ],
+    "hong-kong-hk": [
+      {
+        "metric": "sea_km",
+        "value": 0,
+        "period": "Natural Earth 5.1",
+        "source": "natural-earth",
+        "level": "city",
+        "retrieved": "2026-12-16",
+        "note": "straight line from the centre to the open-sea coastline (lakes excluded)"
+      },
+      {
+        "metric": "mountain_km",
+        "value": 112,
+        "period": "terrain tiles 2017",
+        "source": "terrain-tiles",
+        "level": "city",
+        "retrieved": "2026-12-16",
+        "note": "1077 m at 23.28, 114.02; the centre sits at about 34 m"
+      }
+    ],
+    "kuala-lumpur-my": [
+      {
+        "metric": "sea_km",
+        "value": 36,
+        "period": "Natural Earth 5.1",
+        "source": "natural-earth",
+        "level": "city",
+        "retrieved": "2026-12-16",
+        "note": "straight line from the centre to the open-sea coastline (lakes excluded)"
+      },
+      {
+        "metric": "mountain_km",
+        "value": 24,
+        "period": "terrain tiles 2017",
+        "source": "terrain-tiles",
+        "level": "city",
+        "retrieved": "2026-12-16",
+        "note": "1207 m at 3.29, 101.85; the centre sits at about 69 m"
+      }
+    ],
+    "george-town-my": [
+      {
+        "metric": "sea_km",
+        "value": 0,
+        "period": "Natural Earth 5.1",
+        "source": "natural-earth",
+        "level": "city",
+        "retrieved": "2026-12-16",
+        "note": "straight line from the centre to the open-sea coastline (lakes excluded)"
+      },
+      {
+        "metric": "mountain_km",
+        "value": 55,
+        "period": "terrain tiles 2017",
+        "source": "terrain-tiles",
+        "level": "city",
+        "retrieved": "2026-12-16",
+        "note": "1177 m at 5.41, 100.83; the centre sits at about 10 m"
+      }
+    ],
+    "jakarta-id": [
+      {
+        "metric": "sea_km",
+        "value": 12,
+        "period": "Natural Earth 5.1",
+        "source": "natural-earth",
+        "level": "city",
+        "retrieved": "2026-12-16",
+        "note": "straight line from the centre to the open-sea coastline (lakes excluded)"
+      },
+      {
+        "metric": "mountain_km",
+        "value": 46,
+        "period": "terrain tiles 2017",
+        "source": "terrain-tiles",
+        "level": "city",
+        "retrieved": "2026-12-16",
+        "note": "1073 m at -6.62, 106.94; the centre sits at about 16 m"
+      }
+    ],
+    "denpasar-id": [
+      {
+        "metric": "sea_km",
+        "value": 7,
+        "period": "Natural Earth 5.1",
+        "source": "natural-earth",
+        "level": "city",
+        "retrieved": "2026-12-16",
+        "note": "straight line from the centre to the open-sea coastline (lakes excluded)"
+      },
+      {
+        "metric": "mountain_km",
+        "value": 35,
+        "period": "terrain tiles 2017",
+        "source": "terrain-tiles",
+        "level": "city",
+        "retrieved": "2026-12-16",
+        "note": "1195 m at -8.36, 115.09; the centre sits at about 34 m"
+      }
+    ],
+    "bangalore-in": [
+      {
+        "metric": "sea_km",
+        "value": 263,
+        "period": "Natural Earth 5.1",
+        "source": "natural-earth",
+        "level": "city",
+        "retrieved": "2026-12-16",
+        "note": "straight line from the centre to the open-sea coastline (lakes excluded)"
+      },
+      {
+        "metric": "mountain_km",
+        "value": 180,
+        "period": "terrain tiles 2017",
+        "source": "terrain-tiles",
+        "level": "city",
+        "retrieved": "2026-12-16",
+        "note": "1972 m at 11.50, 76.90; the centre sits at about 911 m"
+      }
+    ],
+    "mumbai-in": [
+      {
+        "metric": "sea_km",
+        "value": 5,
+        "period": "Natural Earth 5.1",
+        "source": "natural-earth",
+        "level": "city",
+        "retrieved": "2026-12-16",
+        "note": "straight line from the centre to the open-sea coastline (lakes excluded)"
+      },
+      {
+        "metric": "mountain_km",
+        "value": 70,
+        "period": "terrain tiles 2017",
+        "source": "terrain-tiles",
+        "level": "city",
+        "retrieved": "2026-12-16",
+        "note": "1039 m at 18.96, 73.53; the centre sits at about 8 m"
+      }
+    ],
+    "delhi-in": [
+      {
+        "metric": "sea_km",
+        "value": 821,
+        "period": "Natural Earth 5.1",
+        "source": "natural-earth",
+        "level": "city",
+        "retrieved": "2026-12-16",
+        "note": "straight line from the centre to the open-sea coastline (lakes excluded)"
+      },
+      {
+        "metric": "mountain_km",
+        "value": 178,
+        "period": "terrain tiles 2017",
+        "source": "terrain-tiles",
+        "level": "city",
+        "retrieved": "2026-12-16",
+        "note": "1356 m at 29.86, 78.45; the centre sits at about 226 m"
+      }
+    ],
+    "osaka-jp": [
+      {
+        "metric": "sea_km",
+        "value": 8,
+        "period": "Natural Earth 5.1",
+        "source": "natural-earth",
+        "level": "city",
+        "retrieved": "2026-12-16",
+        "note": "straight line from the centre to the open-sea coastline (lakes excluded)"
+      },
+      {
+        "metric": "mountain_km",
+        "value": 56,
+        "period": "terrain tiles 2017",
+        "source": "terrain-tiles",
+        "level": "city",
+        "retrieved": "2026-12-16",
+        "note": "1161 m at 34.32, 135.91; the centre sits at about 12 m"
+      }
+    ],
+    "kyoto-jp": [
+      {
+        "metric": "sea_km",
+        "value": 48,
+        "period": "Natural Earth 5.1",
+        "source": "natural-earth",
+        "level": "city",
+        "retrieved": "2026-12-16",
+        "note": "straight line from the centre to the open-sea coastline (lakes excluded)"
+      },
+      {
+        "metric": "mountain_km",
+        "value": 30,
+        "period": "terrain tiles 2017",
+        "source": "terrain-tiles",
+        "level": "city",
+        "retrieved": "2026-12-16",
+        "note": "1131 m at 35.26, 135.90; the centre sits at about 52 m"
+      }
+    ],
+    "fukuoka-jp": [
+      {
+        "metric": "sea_km",
+        "value": 2,
+        "period": "Natural Earth 5.1",
+        "source": "natural-earth",
+        "level": "city",
+        "retrieved": "2026-12-16",
+        "note": "straight line from the centre to the open-sea coastline (lakes excluded)"
+      },
+      {
+        "metric": "mountain_km",
+        "value": 62,
+        "period": "terrain tiles 2017",
+        "source": "terrain-tiles",
+        "level": "city",
+        "retrieved": "2026-12-16",
+        "note": "1092 m at 33.19, 130.88; the centre sits at about 8 m"
+      }
+    ],
+    "shanghai-cn": [
+      {
+        "metric": "sea_km",
+        "value": 18,
+        "period": "Natural Earth 5.1",
+        "source": "natural-earth",
+        "level": "city",
+        "retrieved": "2026-12-16",
+        "note": "straight line from the centre to the open-sea coastline (lakes excluded)"
+      },
+      {
+        "metric": "mountain_km",
+        "value": 194,
+        "period": "terrain tiles 2017",
+        "source": "terrain-tiles",
+        "level": "city",
+        "retrieved": "2026-12-16",
+        "note": "1138 m at 30.45, 119.64; the centre sits at about 6 m"
+      }
+    ],
+    "beijing-cn": [
+      {
+        "metric": "sea_km",
+        "value": 143,
+        "period": "Natural Earth 5.1",
+        "source": "natural-earth",
+        "level": "city",
+        "retrieved": "2026-12-16",
+        "note": "straight line from the centre to the open-sea coastline (lakes excluded)"
+      },
+      {
+        "metric": "mountain_km",
+        "value": 35,
+        "period": "terrain tiles 2017",
+        "source": "terrain-tiles",
+        "level": "city",
+        "retrieved": "2026-12-16",
+        "note": "1071 m at 40.07, 116.05; the centre sits at about 48 m"
+      }
+    ],
+    "shenzhen-cn": [
+      {
+        "metric": "sea_km",
+        "value": 2,
+        "period": "Natural Earth 5.1",
+        "source": "natural-earth",
+        "level": "city",
+        "retrieved": "2026-12-16",
+        "note": "straight line from the centre to the open-sea coastline (lakes excluded)"
+      },
+      {
+        "metric": "mountain_km",
+        "value": 82,
+        "period": "terrain tiles 2017",
+        "source": "terrain-tiles",
+        "level": "city",
+        "retrieved": "2026-12-16",
+        "note": "1077 m at 23.28, 114.02; the centre sits at about 8 m"
+      }
+    ],
+    "auckland-nz": [
+      {
+        "metric": "sea_km",
+        "value": 1,
+        "period": "Natural Earth 5.1",
+        "source": "natural-earth",
+        "level": "city",
+        "retrieved": "2026-12-16",
+        "note": "straight line from the centre to the open-sea coastline (lakes excluded)"
+      },
+      {
+        "metric": "mountain_km",
+        "value": 203,
+        "period": "terrain tiles 2017",
+        "source": "terrain-tiles",
+        "level": "city",
+        "retrieved": "2026-12-16",
+        "note": "1042 m at -38.55, 175.62; the centre sits at about 40 m"
+      }
+    ],
+    "wellington-nz": [
+      {
+        "metric": "sea_km",
+        "value": 1,
+        "period": "Natural Earth 5.1",
+        "source": "natural-earth",
+        "level": "city",
+        "retrieved": "2026-12-16",
+        "note": "straight line from the centre to the open-sea coastline (lakes excluded)"
+      },
+      {
+        "metric": "mountain_km",
+        "value": 50,
+        "period": "terrain tiles 2017",
+        "source": "terrain-tiles",
+        "level": "city",
+        "retrieved": "2026-12-16",
+        "note": "1133 m at -41.00, 175.24; the centre sits at about 44 m"
+      }
+    ],
+    "brisbane-au": [
+      {
+        "metric": "sea_km",
+        "value": 16,
+        "period": "Natural Earth 5.1",
+        "source": "natural-earth",
+        "level": "city",
+        "retrieved": "2026-12-16",
+        "note": "straight line from the centre to the open-sea coastline (lakes excluded)"
+      },
+      {
+        "metric": "mountain_km",
+        "value": 87,
+        "period": "terrain tiles 2017",
+        "source": "terrain-tiles",
+        "level": "city",
+        "retrieved": "2026-12-16",
+        "note": "1065 m at -28.24, 153.17; the centre sits at about 31 m"
+      }
+    ],
+    "perth-au": [
+      {
+        "metric": "sea_km",
+        "value": 11,
+        "period": "Natural Earth 5.1",
+        "source": "natural-earth",
+        "level": "city",
+        "retrieved": "2026-12-16",
+        "note": "straight line from the centre to the open-sea coastline (lakes excluded)"
+      },
+      {
+        "metric": "mountain_km",
+        "value": 300,
+        "period": "terrain tiles 2017",
+        "source": "terrain-tiles",
+        "level": "city",
+        "retrieved": "2026-12-16",
+        "note": "no ground 1,000 m above the centre (about 40 m) within 300 km"
+      }
+    ],
+    "adelaide-au": [
+      {
+        "metric": "sea_km",
+        "value": 9,
+        "period": "Natural Earth 5.1",
+        "source": "natural-earth",
+        "level": "city",
+        "retrieved": "2026-12-16",
+        "note": "straight line from the centre to the open-sea coastline (lakes excluded)"
+      },
+      {
+        "metric": "mountain_km",
+        "value": 300,
+        "period": "terrain tiles 2017",
+        "source": "terrain-tiles",
+        "level": "city",
+        "retrieved": "2026-12-16",
+        "note": "no ground 1,000 m above the centre (about 61 m) within 300 km"
+      }
+    ],
+    "canberra-au": [
+      {
+        "metric": "sea_km",
+        "value": 108,
+        "period": "Natural Earth 5.1",
+        "source": "natural-earth",
+        "level": "city",
+        "retrieved": "2026-12-16",
+        "note": "straight line from the centre to the open-sea coastline (lakes excluded)"
+      },
+      {
+        "metric": "mountain_km",
+        "value": 40,
+        "period": "terrain tiles 2017",
+        "source": "terrain-tiles",
+        "level": "city",
+        "retrieved": "2026-12-16",
+        "note": "1631 m at -35.52, 148.80; the centre sits at about 566 m"
+      }
+    ],
+    "tel-aviv-il": [
+      {
+        "metric": "sea_km",
+        "value": 2,
+        "period": "Natural Earth 5.1",
+        "source": "natural-earth",
+        "level": "city",
+        "retrieved": "2026-12-16",
+        "note": "straight line from the centre to the open-sea coastline (lakes excluded)"
+      },
+      {
+        "metric": "mountain_km",
+        "value": 86,
+        "period": "terrain tiles 2017",
+        "source": "terrain-tiles",
+        "level": "city",
+        "retrieved": "2026-12-16",
+        "note": "1062 m at 32.06, 35.70; the centre sits at about 19 m"
+      }
+    ],
+    "abu-dhabi-ae": [
+      {
+        "metric": "sea_km",
+        "value": 2,
+        "period": "Natural Earth 5.1",
+        "source": "natural-earth",
+        "level": "city",
+        "retrieved": "2026-12-16",
+        "note": "straight line from the centre to the open-sea coastline (lakes excluded)"
+      },
+      {
+        "metric": "mountain_km",
+        "value": 148,
+        "period": "terrain tiles 2017",
+        "source": "terrain-tiles",
+        "level": "city",
+        "retrieved": "2026-12-16",
+        "note": "1093 m at 24.03, 55.79; the centre sits at about 3 m"
+      }
+    ],
+    "doha-qa": [
+      {
+        "metric": "sea_km",
+        "value": 1,
+        "period": "Natural Earth 5.1",
+        "source": "natural-earth",
+        "level": "city",
+        "retrieved": "2026-12-16",
+        "note": "straight line from the centre to the open-sea coastline (lakes excluded)"
+      },
+      {
+        "metric": "mountain_km",
+        "value": 267,
+        "period": "terrain tiles 2017",
+        "source": "terrain-tiles",
+        "level": "city",
+        "retrieved": "2026-12-16",
+        "note": "1017 m at 27.33, 52.94; the centre sits at about 15 m"
+      }
+    ],
+    "riyadh-sa": [
+      {
+        "metric": "sea_km",
+        "value": 361,
+        "period": "Natural Earth 5.1",
+        "source": "natural-earth",
+        "level": "city",
+        "retrieved": "2026-12-16",
+        "note": "straight line from the centre to the open-sea coastline (lakes excluded)"
+      },
+      {
+        "metric": "mountain_km",
+        "value": 300,
+        "period": "terrain tiles 2017",
+        "source": "terrain-tiles",
+        "level": "city",
+        "retrieved": "2026-12-16",
+        "note": "no ground 1,000 m above the centre (about 610 m) within 300 km"
+      }
+    ],
+    "cape-town-za": [
+      {
+        "metric": "sea_km",
+        "value": 2,
+        "period": "Natural Earth 5.1",
+        "source": "natural-earth",
+        "level": "city",
+        "retrieved": "2026-12-16",
+        "note": "straight line from the centre to the open-sea coastline (lakes excluded)"
+      },
+      {
+        "metric": "mountain_km",
+        "value": 48,
+        "period": "terrain tiles 2017",
+        "source": "terrain-tiles",
+        "level": "city",
+        "retrieved": "2026-12-16",
+        "note": "1087 m at -34.00, 18.93; the centre sits at about 27 m"
+      }
+    ],
+    "johannesburg-za": [
+      {
+        "metric": "sea_km",
+        "value": 443,
+        "period": "Natural Earth 5.1",
+        "source": "natural-earth",
+        "level": "city",
+        "retrieved": "2026-12-16",
+        "note": "straight line from the centre to the open-sea coastline (lakes excluded)"
+      },
+      {
+        "metric": "mountain_km",
+        "value": 279,
+        "period": "terrain tiles 2017",
+        "source": "terrain-tiles",
+        "level": "city",
+        "retrieved": "2026-12-16",
+        "note": "2965 m at -28.64, 28.70; the centre sits at about 1770 m"
+      }
+    ],
+    "sao-paulo-br": [
+      {
+        "metric": "sea_km",
+        "value": 44,
+        "period": "Natural Earth 5.1",
+        "source": "natural-earth",
+        "level": "city",
+        "retrieved": "2026-12-16",
+        "note": "straight line from the centre to the open-sea coastline (lakes excluded)"
+      },
+      {
+        "metric": "mountain_km",
+        "value": 94,
+        "period": "terrain tiles 2017",
+        "source": "terrain-tiles",
+        "level": "city",
+        "retrieved": "2026-12-16",
+        "note": "1942 m at -22.90, -46.05; the centre sits at about 784 m"
+      }
+    ],
+    "florianopolis-br": [
+      {
+        "metric": "sea_km",
+        "value": 1,
+        "period": "Natural Earth 5.1",
+        "source": "natural-earth",
+        "level": "city",
+        "retrieved": "2026-12-16",
+        "note": "straight line from the centre to the open-sea coastline (lakes excluded)"
+      },
+      {
+        "metric": "mountain_km",
+        "value": 26,
+        "period": "terrain tiles 2017",
+        "source": "terrain-tiles",
+        "level": "city",
+        "retrieved": "2026-12-16",
+        "note": "1023 m at -27.78, -48.72; the centre sits at about 9 m"
+      }
+    ],
+    "quito-ec": [
+      {
+        "metric": "sea_km",
+        "value": 158,
+        "period": "Natural Earth 5.1",
+        "source": "natural-earth",
+        "level": "city",
+        "retrieved": "2026-12-16",
+        "note": "straight line from the centre to the open-sea coastline (lakes excluded)"
+      },
+      {
+        "metric": "mountain_km",
+        "value": 6,
+        "period": "terrain tiles 2017",
+        "source": "terrain-tiles",
+        "level": "city",
+        "retrieved": "2026-12-16",
+        "note": "3943 m at -0.18, -78.54; the centre sits at about 2931 m"
+      }
+    ],
+    "glasgow-gb": [
+      {
+        "metric": "sea_km",
+        "value": 16,
+        "period": "Natural Earth 5.1",
+        "source": "natural-earth",
+        "level": "city",
+        "retrieved": "2026-12-16",
+        "note": "straight line from the centre to the open-sea coastline (lakes excluded)"
+      },
+      {
+        "metric": "mountain_km",
+        "value": 76,
+        "period": "terrain tiles 2017",
+        "source": "terrain-tiles",
+        "level": "city",
+        "retrieved": "2026-12-16",
+        "note": "1148 m at 56.55, -4.22; the centre sits at about 43 m"
+      }
+    ],
+    "birmingham-gb": [
+      {
+        "metric": "sea_km",
+        "value": 84,
+        "period": "Natural Earth 5.1",
+        "source": "natural-earth",
+        "level": "city",
+        "retrieved": "2026-12-16",
+        "note": "straight line from the centre to the open-sea coastline (lakes excluded)"
+      },
+      {
+        "metric": "mountain_km",
+        "value": 300,
+        "period": "terrain tiles 2017",
+        "source": "terrain-tiles",
+        "level": "city",
+        "retrieved": "2026-12-16",
+        "note": "no ground 1,000 m above the centre (about 149 m) within 300 km"
+      }
+    ],
+    "leeds-gb": [
+      {
+        "metric": "sea_km",
+        "value": 55,
+        "period": "Natural Earth 5.1",
+        "source": "natural-earth",
+        "level": "city",
+        "retrieved": "2026-12-16",
+        "note": "straight line from the centre to the open-sea coastline (lakes excluded)"
+      },
+      {
+        "metric": "mountain_km",
+        "value": 300,
+        "period": "terrain tiles 2017",
+        "source": "terrain-tiles",
+        "level": "city",
+        "retrieved": "2026-12-16",
+        "note": "no ground 1,000 m above the centre (about 45 m) within 300 km"
+      }
+    ],
+    "belfast-gb": [
+      {
+        "metric": "sea_km",
+        "value": 2,
+        "period": "Natural Earth 5.1",
+        "source": "natural-earth",
+        "level": "city",
+        "retrieved": "2026-12-16",
+        "note": "straight line from the centre to the open-sea coastline (lakes excluded)"
+      },
+      {
+        "metric": "mountain_km",
+        "value": 241,
+        "period": "terrain tiles 2017",
+        "source": "terrain-tiles",
+        "level": "city",
+        "retrieved": "2026-12-16",
+        "note": "1097 m at 56.54, -4.22; the centre sits at about 5 m"
+      }
+    ],
+    "cardiff-gb": [
+      {
+        "metric": "sea_km",
+        "value": 3,
+        "period": "Natural Earth 5.1",
+        "source": "natural-earth",
+        "level": "city",
+        "retrieved": "2026-12-16",
+        "note": "straight line from the centre to the open-sea coastline (lakes excluded)"
+      },
+      {
+        "metric": "mountain_km",
+        "value": 300,
+        "period": "terrain tiles 2017",
+        "source": "terrain-tiles",
+        "level": "city",
+        "retrieved": "2026-12-16",
+        "note": "no ground 1,000 m above the centre (about 19 m) within 300 km"
+      }
+    ],
+    "marseille-fr": [
+      {
+        "metric": "sea_km",
+        "value": 2,
+        "period": "Natural Earth 5.1",
+        "source": "natural-earth",
+        "level": "city",
+        "retrieved": "2026-12-16",
+        "note": "straight line from the centre to the open-sea coastline (lakes excluded)"
+      },
+      {
+        "metric": "mountain_km",
+        "value": 74,
+        "period": "terrain tiles 2017",
+        "source": "terrain-tiles",
+        "level": "city",
+        "retrieved": "2026-12-16",
+        "note": "1049 m at 43.96, 5.48; the centre sits at about 27 m"
+      }
+    ],
+    "toulouse-fr": [
+      {
+        "metric": "sea_km",
+        "value": 145,
+        "period": "Natural Earth 5.1",
+        "source": "natural-earth",
+        "level": "city",
+        "retrieved": "2026-12-16",
+        "note": "straight line from the centre to the open-sea coastline (lakes excluded)"
+      },
+      {
+        "metric": "mountain_km",
+        "value": 73,
+        "period": "terrain tiles 2017",
+        "source": "terrain-tiles",
+        "level": "city",
+        "retrieved": "2026-12-16",
+        "note": "1250 m at 42.95, 1.42; the centre sits at about 157 m"
+      }
+    ],
+    "nice-fr": [
+      {
+        "metric": "sea_km",
+        "value": 1,
+        "period": "Natural Earth 5.1",
+        "source": "natural-earth",
+        "level": "city",
+        "retrieved": "2026-12-16",
+        "note": "straight line from the centre to the open-sea coastline (lakes excluded)"
+      },
+      {
+        "metric": "mountain_km",
+        "value": 15,
+        "period": "terrain tiles 2017",
+        "source": "terrain-tiles",
+        "level": "city",
+        "retrieved": "2026-12-16",
+        "note": "1066 m at 43.77, 7.42; the centre sits at about 18 m"
+      }
+    ],
+    "bordeaux-fr": [
+      {
+        "metric": "sea_km",
+        "value": 7,
+        "period": "Natural Earth 5.1",
+        "source": "natural-earth",
+        "level": "city",
+        "retrieved": "2026-12-16",
+        "note": "straight line from the centre to the open-sea coastline (lakes excluded)"
+      },
+      {
+        "metric": "mountain_km",
+        "value": 193,
+        "period": "terrain tiles 2017",
+        "source": "terrain-tiles",
+        "level": "city",
+        "retrieved": "2026-12-16",
+        "note": "1104 m at 43.14, -0.99; the centre sits at about 25 m"
+      }
+    ],
+    "frankfurt-de": [
+      {
+        "metric": "sea_km",
+        "value": 351,
+        "period": "Natural Earth 5.1",
+        "source": "natural-earth",
+        "level": "city",
+        "retrieved": "2026-12-16",
+        "note": "straight line from the centre to the open-sea coastline (lakes excluded)"
+      },
+      {
+        "metric": "mountain_km",
+        "value": 225,
+        "period": "terrain tiles 2017",
+        "source": "terrain-tiles",
+        "level": "city",
+        "retrieved": "2026-12-16",
+        "note": "1147 m at 48.13, 8.13; the centre sits at about 114 m"
+      }
+    ],
+    "cologne-de": [
+      {
+        "metric": "sea_km",
+        "value": 199,
+        "period": "Natural Earth 5.1",
+        "source": "natural-earth",
+        "level": "city",
+        "retrieved": "2026-12-16",
+        "note": "straight line from the centre to the open-sea coastline (lakes excluded)"
+      },
+      {
+        "metric": "mountain_km",
+        "value": 272,
+        "period": "terrain tiles 2017",
+        "source": "terrain-tiles",
+        "level": "city",
+        "retrieved": "2026-12-16",
+        "note": "1096 m at 51.80, 10.61; the centre sits at about 56 m"
+      }
+    ],
+    "stuttgart-de": [
+      {
+        "metric": "sea_km",
+        "value": 429,
+        "period": "Natural Earth 5.1",
+        "source": "natural-earth",
+        "level": "city",
+        "retrieved": "2026-12-16",
+        "note": "straight line from the centre to the open-sea coastline (lakes excluded)"
+      },
+      {
+        "metric": "mountain_km",
+        "value": 130,
+        "period": "terrain tiles 2017",
+        "source": "terrain-tiles",
+        "level": "city",
+        "retrieved": "2026-12-16",
+        "note": "1262 m at 47.90, 8.03; the centre sits at about 250 m"
+      }
+    ],
+    "dusseldorf-de": [
+      {
+        "metric": "sea_km",
+        "value": 178,
+        "period": "Natural Earth 5.1",
+        "source": "natural-earth",
+        "level": "city",
+        "retrieved": "2026-12-16",
+        "note": "straight line from the centre to the open-sea coastline (lakes excluded)"
+      },
+      {
+        "metric": "mountain_km",
+        "value": 273,
+        "period": "terrain tiles 2017",
+        "source": "terrain-tiles",
+        "level": "city",
+        "retrieved": "2026-12-16",
+        "note": "1064 m at 51.80, 10.61; the centre sits at about 46 m"
+      }
+    ],
+    "leipzig-de": [
+      {
+        "metric": "sea_km",
+        "value": 291,
+        "period": "Natural Earth 5.1",
+        "source": "natural-earth",
+        "level": "city",
+        "retrieved": "2026-12-16",
+        "note": "straight line from the centre to the open-sea coastline (lakes excluded)"
+      },
+      {
+        "metric": "mountain_km",
+        "value": 109,
+        "period": "terrain tiles 2017",
+        "source": "terrain-tiles",
+        "level": "city",
+        "retrieved": "2026-12-16",
+        "note": "1154 m at 50.43, 12.95; the centre sits at about 121 m"
+      }
+    ],
+    "utrecht-nl": [
+      {
+        "metric": "sea_km",
+        "value": 50,
+        "period": "Natural Earth 5.1",
+        "source": "natural-earth",
+        "level": "city",
+        "retrieved": "2026-12-16",
+        "note": "straight line from the centre to the open-sea coastline (lakes excluded)"
+      },
+      {
+        "metric": "mountain_km",
+        "value": 300,
+        "period": "terrain tiles 2017",
+        "source": "terrain-tiles",
+        "level": "city",
+        "retrieved": "2026-12-16",
+        "note": "no ground 1,000 m above the centre (about 10 m) within 300 km"
+      }
+    ],
+    "the-hague-nl": [
+      {
+        "metric": "sea_km",
+        "value": 3,
+        "period": "Natural Earth 5.1",
+        "source": "natural-earth",
+        "level": "city",
+        "retrieved": "2026-12-16",
+        "note": "straight line from the centre to the open-sea coastline (lakes excluded)"
+      },
+      {
+        "metric": "mountain_km",
+        "value": 300,
+        "period": "terrain tiles 2017",
+        "source": "terrain-tiles",
+        "level": "city",
+        "retrieved": "2026-12-16",
+        "note": "no ground 1,000 m above the centre (about 4 m) within 300 km"
+      }
+    ],
+    "antwerp-be": [
+      {
+        "metric": "sea_km",
+        "value": 33,
+        "period": "Natural Earth 5.1",
+        "source": "natural-earth",
+        "level": "city",
+        "retrieved": "2026-12-16",
+        "note": "straight line from the centre to the open-sea coastline (lakes excluded)"
+      },
+      {
+        "metric": "mountain_km",
+        "value": 300,
+        "period": "terrain tiles 2017",
+        "source": "terrain-tiles",
+        "level": "city",
+        "retrieved": "2026-12-16",
+        "note": "no ground 1,000 m above the centre (about 14 m) within 300 km"
+      }
+    ],
+    "basel-ch": [
+      {
+        "metric": "sea_km",
+        "value": 357,
+        "period": "Natural Earth 5.1",
+        "source": "natural-earth",
+        "level": "city",
+        "retrieved": "2026-12-16",
+        "note": "straight line from the centre to the open-sea coastline (lakes excluded)"
+      },
+      {
+        "metric": "mountain_km",
+        "value": 37,
+        "period": "terrain tiles 2017",
+        "source": "terrain-tiles",
+        "level": "city",
+        "retrieved": "2026-12-16",
+        "note": "1372 m at 47.24, 7.43; the centre sits at about 280 m"
+      }
+    ],
+    "gothenburg-se": [
+      {
+        "metric": "sea_km",
+        "value": 3,
+        "period": "Natural Earth 5.1",
+        "source": "natural-earth",
+        "level": "city",
+        "retrieved": "2026-12-16",
+        "note": "straight line from the centre to the open-sea coastline (lakes excluded)"
+      },
+      {
+        "metric": "mountain_km",
+        "value": 263,
+        "period": "terrain tiles 2017",
+        "source": "terrain-tiles",
+        "level": "city",
+        "retrieved": "2026-12-16",
+        "note": "1025 m at 59.49, 8.99; the centre sits at about 11 m"
+      }
+    ],
+    "aarhus-dk": [
+      {
+        "metric": "sea_km",
+        "value": 1,
+        "period": "Natural Earth 5.1",
+        "source": "natural-earth",
+        "level": "city",
+        "retrieved": "2026-12-16",
+        "note": "straight line from the centre to the open-sea coastline (lakes excluded)"
+      },
+      {
+        "metric": "mountain_km",
+        "value": 300,
+        "period": "terrain tiles 2017",
+        "source": "terrain-tiles",
+        "level": "city",
+        "retrieved": "2026-12-16",
+        "note": "no ground 1,000 m above the centre (about 10 m) within 300 km"
+      }
+    ],
+    "bergen-no": [
+      {
+        "metric": "sea_km",
+        "value": 1,
+        "period": "Natural Earth 5.1",
+        "source": "natural-earth",
+        "level": "city",
+        "retrieved": "2026-12-16",
+        "note": "straight line from the centre to the open-sea coastline (lakes excluded)"
+      },
+      {
+        "metric": "mountain_km",
+        "value": 29,
+        "period": "terrain tiles 2017",
+        "source": "terrain-tiles",
+        "level": "city",
+        "retrieved": "2026-12-16",
+        "note": "1054 m at 60.34, 5.85; the centre sits at about 23 m"
+      }
+    ],
+    "genoa-it": [
+      {
+        "metric": "sea_km",
+        "value": 0,
+        "period": "Natural Earth 5.1",
+        "source": "natural-earth",
+        "level": "city",
+        "retrieved": "2026-12-16",
+        "note": "straight line from the centre to the open-sea coastline (lakes excluded)"
+      },
+      {
+        "metric": "mountain_km",
+        "value": 19,
+        "period": "terrain tiles 2017",
+        "source": "terrain-tiles",
+        "level": "city",
+        "retrieved": "2026-12-16",
+        "note": "1084 m at 44.56, 8.84; the centre sits at about 15 m"
+      }
+    ],
+    "palermo-it": [
+      {
+        "metric": "sea_km",
+        "value": 2,
+        "period": "Natural Earth 5.1",
+        "source": "natural-earth",
+        "level": "city",
+        "retrieved": "2026-12-16",
+        "note": "straight line from the centre to the open-sea coastline (lakes excluded)"
+      },
+      {
+        "metric": "mountain_km",
+        "value": 16,
+        "period": "terrain tiles 2017",
+        "source": "terrain-tiles",
+        "level": "city",
+        "retrieved": "2026-12-16",
+        "note": "1045 m at 38.00, 13.26; the centre sits at about 30 m"
+      }
+    ],
+    "seville-es": [
+      {
+        "metric": "sea_km",
+        "value": 54,
+        "period": "Natural Earth 5.1",
+        "source": "natural-earth",
+        "level": "city",
+        "retrieved": "2026-12-16",
+        "note": "straight line from the centre to the open-sea coastline (lakes excluded)"
+      },
+      {
+        "metric": "mountain_km",
+        "value": 82,
+        "period": "terrain tiles 2017",
+        "source": "terrain-tiles",
+        "level": "city",
+        "retrieved": "2026-12-16",
+        "note": "1084 m at 36.79, -5.44; the centre sits at about 15 m"
+      }
+    ],
+    "bilbao-es": [
+      {
+        "metric": "sea_km",
+        "value": 9,
+        "period": "Natural Earth 5.1",
+        "source": "natural-earth",
+        "level": "city",
+        "retrieved": "2026-12-16",
+        "note": "straight line from the centre to the open-sea coastline (lakes excluded)"
+      },
+      {
+        "metric": "mountain_km",
+        "value": 23,
+        "period": "terrain tiles 2017",
+        "source": "terrain-tiles",
+        "level": "city",
+        "retrieved": "2026-12-16",
+        "note": "1047 m at 43.07, -2.82; the centre sits at about 15 m"
+      }
+    ],
+    "palma-es": [
+      {
+        "metric": "sea_km",
+        "value": 1,
+        "period": "Natural Earth 5.1",
+        "source": "natural-earth",
+        "level": "city",
+        "retrieved": "2026-12-16",
+        "note": "straight line from the centre to the open-sea coastline (lakes excluded)"
+      },
+      {
+        "metric": "mountain_km",
+        "value": 28,
+        "period": "terrain tiles 2017",
+        "source": "terrain-tiles",
+        "level": "city",
+        "retrieved": "2026-12-16",
+        "note": "1075 m at 39.80, 2.79; the centre sits at about 31 m"
+      }
+    ],
+    "las-palmas-es": [
+      {
+        "metric": "sea_km",
+        "value": 0,
+        "period": "Natural Earth 5.1",
+        "source": "natural-earth",
+        "level": "city",
+        "retrieved": "2026-12-16",
+        "note": "straight line from the centre to the open-sea coastline (lakes excluded)"
+      },
+      {
+        "metric": "mountain_km",
+        "value": 17,
+        "period": "terrain tiles 2017",
+        "source": "terrain-tiles",
+        "level": "city",
+        "retrieved": "2026-12-16",
+        "note": "1095 m at 28.03, -15.56; the centre sits at about 22 m"
+      }
+    ],
+    "wroclaw-pl": [
+      {
+        "metric": "sea_km",
+        "value": 324,
+        "period": "Natural Earth 5.1",
+        "source": "natural-earth",
+        "level": "city",
+        "retrieved": "2026-12-16",
+        "note": "straight line from the centre to the open-sea coastline (lakes excluded)"
+      },
+      {
+        "metric": "mountain_km",
+        "value": 93,
+        "period": "terrain tiles 2017",
+        "source": "terrain-tiles",
+        "level": "city",
+        "retrieved": "2026-12-16",
+        "note": "1133 m at 50.76, 15.82; the centre sits at about 120 m"
+      }
+    ],
+    "gdansk-pl": [
+      {
+        "metric": "sea_km",
+        "value": 6,
+        "period": "Natural Earth 5.1",
+        "source": "natural-earth",
+        "level": "city",
+        "retrieved": "2026-12-16",
+        "note": "straight line from the centre to the open-sea coastline (lakes excluded)"
+      },
+      {
+        "metric": "mountain_km",
+        "value": 300,
+        "period": "terrain tiles 2017",
+        "source": "terrain-tiles",
+        "level": "city",
+        "retrieved": "2026-12-16",
+        "note": "no ground 1,000 m above the centre (about 7 m) within 300 km"
+      }
+    ],
+    "thessaloniki-gr": [
+      {
+        "metric": "sea_km",
+        "value": 1,
+        "period": "Natural Earth 5.1",
+        "source": "natural-earth",
+        "level": "city",
+        "retrieved": "2026-12-16",
+        "note": "straight line from the centre to the open-sea coastline (lakes excluded)"
+      },
+      {
+        "metric": "mountain_km",
+        "value": 17,
+        "period": "terrain tiles 2017",
+        "source": "terrain-tiles",
+        "level": "city",
+        "retrieved": "2026-12-16",
+        "note": "1048 m at 40.59, 23.12; the centre sits at about 19 m"
+      }
+    ],
+    "split-hr": [
+      {
+        "metric": "sea_km",
+        "value": 0,
+        "period": "Natural Earth 5.1",
+        "source": "natural-earth",
+        "level": "city",
+        "retrieved": "2026-12-16",
+        "note": "straight line from the centre to the open-sea coastline (lakes excluded)"
+      },
+      {
+        "metric": "mountain_km",
+        "value": 14,
+        "period": "terrain tiles 2017",
+        "source": "terrain-tiles",
+        "level": "city",
+        "retrieved": "2026-12-16",
+        "note": "1063 m at 43.54, 16.61; the centre sits at about 12 m"
+      }
+    ],
+    "funchal-pt": [
+      {
+        "metric": "sea_km",
+        "value": 2,
+        "period": "Natural Earth 5.1",
+        "source": "natural-earth",
+        "level": "city",
+        "retrieved": "2026-12-16",
+        "note": "straight line from the centre to the open-sea coastline (lakes excluded)"
+      },
+      {
+        "metric": "mountain_km",
+        "value": 5,
+        "period": "terrain tiles 2017",
+        "source": "terrain-tiles",
+        "level": "city",
+        "retrieved": "2026-12-16",
+        "note": "1266 m at 32.70, -16.90; the centre sits at about 261 m"
+      }
+    ],
+    "faro-pt": [
+      {
+        "metric": "sea_km",
+        "value": 1,
+        "period": "Natural Earth 5.1",
+        "source": "natural-earth",
+        "level": "city",
+        "retrieved": "2026-12-16",
+        "note": "straight line from the centre to the open-sea coastline (lakes excluded)"
+      },
+      {
+        "metric": "mountain_km",
+        "value": 223,
+        "period": "terrain tiles 2017",
+        "source": "terrain-tiles",
+        "level": "city",
+        "retrieved": "2026-12-16",
+        "note": "1084 m at 36.79, -5.44; the centre sits at about 15 m"
+      }
+    ],
+    "limassol-cy": [
+      {
+        "metric": "sea_km",
+        "value": 2,
+        "period": "Natural Earth 5.1",
+        "source": "natural-earth",
+        "level": "city",
+        "retrieved": "2026-12-16",
+        "note": "straight line from the centre to the open-sea coastline (lakes excluded)"
+      },
+      {
+        "metric": "mountain_km",
+        "value": 21,
+        "period": "terrain tiles 2017",
+        "source": "terrain-tiles",
+        "level": "city",
+        "retrieved": "2026-12-16",
+        "note": "1126 m at 34.87, 33.03; the centre sits at about 29 m"
+      }
+    ],
+    "cluj-napoca-ro": [
+      {
+        "metric": "sea_km",
+        "value": 450,
+        "period": "Natural Earth 5.1",
+        "source": "natural-earth",
+        "level": "city",
+        "retrieved": "2026-12-16",
+        "note": "straight line from the centre to the open-sea coastline (lakes excluded)"
+      },
+      {
+        "metric": "mountain_km",
+        "value": 28,
+        "period": "terrain tiles 2017",
+        "source": "terrain-tiles",
+        "level": "city",
+        "retrieved": "2026-12-16",
+        "note": "1357 m at 46.59, 23.33; the centre sits at about 347 m"
+      }
+    ],
+    "lausanne-ch": [
+      {
+        "metric": "sea_km",
+        "value": 281,
+        "period": "Natural Earth 5.1",
+        "source": "natural-earth",
+        "level": "city",
+        "retrieved": "2026-12-16",
+        "note": "straight line from the centre to the open-sea coastline (lakes excluded)"
+      },
+      {
+        "metric": "mountain_km",
+        "value": 16,
+        "period": "terrain tiles 2017",
+        "source": "terrain-tiles",
+        "level": "city",
+        "retrieved": "2026-12-16",
+        "note": "1447 m at 46.38, 6.73; the centre sits at about 447 m"
+      }
+    ],
+    "malmo-se": [
+      {
+        "metric": "sea_km",
+        "value": 1,
+        "period": "Natural Earth 5.1",
+        "source": "natural-earth",
+        "level": "city",
+        "retrieved": "2026-12-16",
+        "note": "straight line from the centre to the open-sea coastline (lakes excluded)"
+      },
+      {
+        "metric": "mountain_km",
+        "value": 300,
+        "period": "terrain tiles 2017",
+        "source": "terrain-tiles",
+        "level": "city",
+        "retrieved": "2026-12-16",
+        "note": "no ground 1,000 m above the centre (about 13 m) within 300 km"
+      }
+    ],
+    "graz-at": [
+      {
+        "metric": "sea_km",
+        "value": 198,
+        "period": "Natural Earth 5.1",
+        "source": "natural-earth",
+        "level": "city",
+        "retrieved": "2026-12-16",
+        "note": "straight line from the centre to the open-sea coastline (lakes excluded)"
+      },
+      {
+        "metric": "mountain_km",
+        "value": 14,
+        "period": "terrain tiles 2017",
+        "source": "terrain-tiles",
+        "level": "city",
+        "retrieved": "2026-12-16",
+        "note": "1391 m at 47.20, 15.47; the centre sits at about 359 m"
+      }
+    ],
+    "brno-cz": [
+      {
+        "metric": "sea_km",
+        "value": 436,
+        "period": "Natural Earth 5.1",
+        "source": "natural-earth",
+        "level": "city",
+        "retrieved": "2026-12-16",
+        "note": "straight line from the centre to the open-sea coastline (lakes excluded)"
+      },
+      {
+        "metric": "mountain_km",
+        "value": 101,
+        "period": "terrain tiles 2017",
+        "source": "terrain-tiles",
+        "level": "city",
+        "retrieved": "2026-12-16",
+        "note": "1298 m at 50.02, 17.18; the centre sits at about 230 m"
+      }
+    ],
+    "lille-fr": [
+      {
+        "metric": "sea_km",
+        "value": 62,
+        "period": "Natural Earth 5.1",
+        "source": "natural-earth",
+        "level": "city",
+        "retrieved": "2026-12-16",
+        "note": "straight line from the centre to the open-sea coastline (lakes excluded)"
+      },
+      {
+        "metric": "mountain_km",
+        "value": 300,
+        "period": "terrain tiles 2017",
+        "source": "terrain-tiles",
+        "level": "city",
+        "retrieved": "2026-12-16",
+        "note": "no ground 1,000 m above the centre (about 27 m) within 300 km"
+      }
+    ],
+    "bern-ch": [
+      {
+        "metric": "sea_km",
+        "value": 295,
+        "period": "Natural Earth 5.1",
+        "source": "natural-earth",
+        "level": "city",
+        "retrieved": "2026-12-16",
+        "note": "straight line from the centre to the open-sea coastline (lakes excluded)"
+      },
+      {
+        "metric": "mountain_km",
+        "value": 23,
+        "period": "terrain tiles 2017",
+        "source": "terrain-tiles",
+        "level": "city",
+        "retrieved": "2026-12-16",
+        "note": "1569 m at 46.74, 7.42; the centre sits at about 557 m"
+      }
+    ],
+    "bari-it": [
+      {
+        "metric": "sea_km",
+        "value": 1,
+        "period": "Natural Earth 5.1",
+        "source": "natural-earth",
+        "level": "city",
+        "retrieved": "2026-12-16",
+        "note": "straight line from the centre to the open-sea coastline (lakes excluded)"
+      },
+      {
+        "metric": "mountain_km",
+        "value": 88,
+        "period": "terrain tiles 2017",
+        "source": "terrain-tiles",
+        "level": "city",
+        "retrieved": "2026-12-16",
+        "note": "1089 m at 40.55, 16.15; the centre sits at about 16 m"
+      }
     ]
   }
 }

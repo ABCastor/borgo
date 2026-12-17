@@ -778,6 +778,1597 @@
         "fetcher": "meteostat@1",
         "note": "Measured at Point Cook, 17 km away at 18 m (WMO definition: direct sunlight of at least 120 W/m²)"
       }
+    ],
+    "vilnius-lt": [
+      {
+        "metric": "sunshine_monthly",
+        "value": [
+          36,
+          58,
+          138,
+          209,
+          255,
+          266,
+          269,
+          245,
+          173,
+          95,
+          34,
+          28
+        ],
+        "period": "1991-2020",
+        "level": "city",
+        "source": "meteostat",
+        "retrieved": "2026-12-16T21:48:34.360Z",
+        "url": "https://bulk.meteostat.net/v2/normals/26730.csv.gz",
+        "fetcher": "meteostat@1",
+        "note": "Measured at Vilnius, 13 km away at 162 m (WMO definition: direct sunlight of at least 120 W/m²)"
+      },
+      {
+        "metric": "sunshine_hours",
+        "value": 1805,
+        "period": "1991-2020",
+        "level": "city",
+        "source": "meteostat",
+        "retrieved": "2026-12-16T21:48:34.360Z",
+        "url": "https://bulk.meteostat.net/v2/normals/26730.csv.gz",
+        "fetcher": "meteostat@1",
+        "note": "Measured at Vilnius, 13 km away at 162 m (WMO definition: direct sunlight of at least 120 W/m²)"
+      }
+    ],
+    "istanbul-tr": [
+      {
+        "metric": "sunshine_monthly",
+        "value": [
+          77,
+          99,
+          156,
+          182,
+          265,
+          293,
+          331,
+          294,
+          224,
+          162,
+          108,
+          65
+        ],
+        "period": "1991-2020",
+        "level": "city",
+        "source": "meteostat",
+        "retrieved": "2026-12-16T21:48:34.632Z",
+        "url": "https://bulk.meteostat.net/v2/normals/17062.csv.gz",
+        "fetcher": "meteostat@1",
+        "note": "Measured at Istanbul / Goztepe, 12 km away at 33 m (WMO definition: direct sunlight of at least 120 W/m²)"
+      },
+      {
+        "metric": "sunshine_hours",
+        "value": 2257,
+        "period": "1991-2020",
+        "level": "city",
+        "source": "meteostat",
+        "retrieved": "2026-12-16T21:48:34.632Z",
+        "url": "https://bulk.meteostat.net/v2/normals/17062.csv.gz",
+        "fetcher": "meteostat@1",
+        "note": "Measured at Istanbul / Goztepe, 12 km away at 33 m (WMO definition: direct sunlight of at least 120 W/m²)"
+      }
+    ],
+    "washington-us": [
+      {
+        "metric": "sunshine_monthly",
+        "value": [
+          135,
+          141,
+          194,
+          221,
+          237,
+          272,
+          265,
+          251,
+          214,
+          202,
+          144,
+          126
+        ],
+        "period": "1981-2010",
+        "level": "city",
+        "source": "meteostat",
+        "retrieved": "2026-12-16T21:48:34.753Z",
+        "url": "https://bulk.meteostat.net/v2/normals/72405.csv.gz",
+        "fetcher": "meteostat@1",
+        "note": "Measured at Washington National Airport, 5 km away at 5 m (WMO definition: direct sunlight of at least 120 W/m²)"
+      },
+      {
+        "metric": "sunshine_hours",
+        "value": 2403,
+        "period": "1981-2010",
+        "level": "city",
+        "source": "meteostat",
+        "retrieved": "2026-12-16T21:48:34.753Z",
+        "url": "https://bulk.meteostat.net/v2/normals/72405.csv.gz",
+        "fetcher": "meteostat@1",
+        "note": "Measured at Washington National Airport, 5 km away at 5 m (WMO definition: direct sunlight of at least 120 W/m²)"
+      }
+    ],
+    "philadelphia-us": [
+      {
+        "metric": "sunshine_monthly",
+        "value": [
+          132,
+          157,
+          188,
+          209,
+          267,
+          265,
+          254,
+          286,
+          210,
+          210,
+          153,
+          150
+        ],
+        "period": "1991-2020",
+        "level": "city",
+        "source": "meteostat",
+        "retrieved": "2026-12-16T21:48:34.888Z",
+        "url": "https://bulk.meteostat.net/v2/normals/72408.csv.gz",
+        "fetcher": "meteostat@1",
+        "note": "Measured at Philadelphia International Airport, 11 km away at 6 m (WMO definition: direct sunlight of at least 120 W/m²)"
+      },
+      {
+        "metric": "sunshine_hours",
+        "value": 2480,
+        "period": "1991-2020",
+        "level": "city",
+        "source": "meteostat",
+        "retrieved": "2026-12-16T21:48:34.888Z",
+        "url": "https://bulk.meteostat.net/v2/normals/72408.csv.gz",
+        "fetcher": "meteostat@1",
+        "note": "Measured at Philadelphia International Airport, 11 km away at 6 m (WMO definition: direct sunlight of at least 120 W/m²)"
+      }
+    ],
+    "atlanta-us": [
+      {
+        "metric": "sunshine_monthly",
+        "value": [
+          163,
+          165,
+          208,
+          259,
+          287,
+          283,
+          282,
+          228,
+          229,
+          210,
+          170,
+          151
+        ],
+        "period": "1981-2010",
+        "level": "city",
+        "source": "meteostat",
+        "retrieved": "2026-12-16T21:48:35.281Z",
+        "url": "https://bulk.meteostat.net/v2/normals/72219.csv.gz",
+        "fetcher": "meteostat@1",
+        "note": "Measured at Hartsfield-Jackson Atlanta, 29 km away at 313 m (WMO definition: direct sunlight of at least 120 W/m²)"
+      },
+      {
+        "metric": "sunshine_hours",
+        "value": 2635,
+        "period": "1981-2010",
+        "level": "city",
+        "source": "meteostat",
+        "retrieved": "2026-12-16T21:48:35.281Z",
+        "url": "https://bulk.meteostat.net/v2/normals/72219.csv.gz",
+        "fetcher": "meteostat@1",
+        "note": "Measured at Hartsfield-Jackson Atlanta, 29 km away at 313 m (WMO definition: direct sunlight of at least 120 W/m²)"
+      }
+    ],
+    "houston-us": [
+      {
+        "metric": "sunshine_monthly",
+        "value": [
+          158,
+          156,
+          217,
+          241,
+          270,
+          288,
+          308,
+          297,
+          264,
+          226,
+          158,
+          131
+        ],
+        "period": "1981-2010",
+        "level": "city",
+        "source": "meteostat",
+        "retrieved": "2026-12-16T21:48:36.119Z",
+        "url": "https://bulk.meteostat.net/v2/normals/72243.csv.gz",
+        "fetcher": "meteostat@1",
+        "note": "Measured at Houston Intercontinental, 26 km away at 30 m (WMO definition: direct sunlight of at least 120 W/m²)"
+      },
+      {
+        "metric": "sunshine_hours",
+        "value": 2714,
+        "period": "1981-2010",
+        "level": "city",
+        "source": "meteostat",
+        "retrieved": "2026-12-16T21:48:36.119Z",
+        "url": "https://bulk.meteostat.net/v2/normals/72243.csv.gz",
+        "fetcher": "meteostat@1",
+        "note": "Measured at Houston Intercontinental, 26 km away at 30 m (WMO definition: direct sunlight of at least 120 W/m²)"
+      }
+    ],
+    "san-diego-us": [
+      {
+        "metric": "sunshine_monthly",
+        "value": [
+          240,
+          188,
+          233,
+          276,
+          225,
+          254,
+          299,
+          281,
+          239,
+          242,
+          241,
+          214
+        ],
+        "period": "1981-2010",
+        "level": "city",
+        "source": "meteostat",
+        "retrieved": "2026-12-16T21:48:36.210Z",
+        "url": "https://bulk.meteostat.net/v2/normals/72290.csv.gz",
+        "fetcher": "meteostat@1",
+        "note": "Measured at San Diego International Airport, 3 km away at 5 m (WMO definition: direct sunlight of at least 120 W/m²)"
+      },
+      {
+        "metric": "sunshine_hours",
+        "value": 2931,
+        "period": "1981-2010",
+        "level": "city",
+        "source": "meteostat",
+        "retrieved": "2026-12-16T21:48:36.210Z",
+        "url": "https://bulk.meteostat.net/v2/normals/72290.csv.gz",
+        "fetcher": "meteostat@1",
+        "note": "Measured at San Diego International Airport, 3 km away at 5 m (WMO definition: direct sunlight of at least 120 W/m²)"
+      }
+    ],
+    "portland-us": [
+      {
+        "metric": "sunshine_monthly",
+        "value": [
+          88,
+          122,
+          187,
+          200,
+          257,
+          285,
+          317,
+          284,
+          244,
+          155,
+          73,
+          72
+        ],
+        "period": "1981-2010",
+        "level": "city",
+        "source": "meteostat",
+        "retrieved": "2026-12-16T21:48:36.745Z",
+        "url": "https://bulk.meteostat.net/v2/normals/72698.csv.gz",
+        "fetcher": "meteostat@1",
+        "note": "Measured at Portland International  Airport, 9 km away at 8 m (WMO definition: direct sunlight of at least 120 W/m²)"
+      },
+      {
+        "metric": "sunshine_hours",
+        "value": 2284,
+        "period": "1981-2010",
+        "level": "city",
+        "source": "meteostat",
+        "retrieved": "2026-12-16T21:48:36.745Z",
+        "url": "https://bulk.meteostat.net/v2/normals/72698.csv.gz",
+        "fetcher": "meteostat@1",
+        "note": "Measured at Portland International  Airport, 9 km away at 8 m (WMO definition: direct sunlight of at least 120 W/m²)"
+      }
+    ],
+    "phoenix-us": [
+      {
+        "metric": "sunshine_monthly",
+        "value": [
+          241,
+          222,
+          324,
+          355,
+          400,
+          405,
+          385,
+          353,
+          307,
+          302,
+          261,
+          242
+        ],
+        "period": "1981-2010",
+        "level": "city",
+        "source": "meteostat",
+        "retrieved": "2026-12-16T21:48:36.838Z",
+        "url": "https://bulk.meteostat.net/v2/normals/72278.csv.gz",
+        "fetcher": "meteostat@1",
+        "note": "Measured at Phoenix Sky Harbor Airport, 3 km away at 345 m (WMO definition: direct sunlight of at least 120 W/m²)"
+      },
+      {
+        "metric": "sunshine_hours",
+        "value": 3797,
+        "period": "1981-2010",
+        "level": "city",
+        "source": "meteostat",
+        "retrieved": "2026-12-16T21:48:36.838Z",
+        "url": "https://bulk.meteostat.net/v2/normals/72278.csv.gz",
+        "fetcher": "meteostat@1",
+        "note": "Measured at Phoenix Sky Harbor Airport, 3 km away at 345 m (WMO definition: direct sunlight of at least 120 W/m²)"
+      }
+    ],
+    "nashville-us": [
+      {
+        "metric": "sunshine_monthly",
+        "value": [
+          132,
+          133,
+          183,
+          219,
+          240,
+          256,
+          261,
+          242,
+          215,
+          201,
+          146,
+          115
+        ],
+        "period": "1981-2010",
+        "level": "city",
+        "source": "meteostat",
+        "retrieved": "2026-12-16T21:48:37.072Z",
+        "url": "https://bulk.meteostat.net/v2/normals/72327.csv.gz",
+        "fetcher": "meteostat@1",
+        "note": "Measured at Nashville Airport, 11 km away at 183 m (WMO definition: direct sunlight of at least 120 W/m²)"
+      },
+      {
+        "metric": "sunshine_hours",
+        "value": 2344,
+        "period": "1981-2010",
+        "level": "city",
+        "source": "meteostat",
+        "retrieved": "2026-12-16T21:48:37.072Z",
+        "url": "https://bulk.meteostat.net/v2/normals/72327.csv.gz",
+        "fetcher": "meteostat@1",
+        "note": "Measured at Nashville Airport, 11 km away at 183 m (WMO definition: direct sunlight of at least 120 W/m²)"
+      }
+    ],
+    "minneapolis-us": [
+      {
+        "metric": "sunshine_monthly",
+        "value": [
+          159,
+          182,
+          241,
+          263,
+          309,
+          336,
+          355,
+          321,
+          241,
+          174,
+          107,
+          122
+        ],
+        "period": "1981-2010",
+        "level": "city",
+        "source": "meteostat",
+        "retrieved": "2026-12-16T21:48:37.338Z",
+        "url": "https://bulk.meteostat.net/v2/normals/72658.csv.gz",
+        "fetcher": "meteostat@1",
+        "note": "Measured at Minneapolis-St Paul International, 21 km away at 256 m (WMO definition: direct sunlight of at least 120 W/m²)"
+      },
+      {
+        "metric": "sunshine_hours",
+        "value": 2810,
+        "period": "1981-2010",
+        "level": "city",
+        "source": "meteostat",
+        "retrieved": "2026-12-16T21:48:37.338Z",
+        "url": "https://bulk.meteostat.net/v2/normals/72658.csv.gz",
+        "fetcher": "meteostat@1",
+        "note": "Measured at Minneapolis-St Paul International, 21 km away at 256 m (WMO definition: direct sunlight of at least 120 W/m²)"
+      }
+    ],
+    "salt-lake-city-us": [
+      {
+        "metric": "sunshine_monthly",
+        "value": [
+          110,
+          150,
+          240,
+          265,
+          304,
+          368,
+          369,
+          346,
+          287,
+          227,
+          138,
+          111
+        ],
+        "period": "1981-2010",
+        "level": "city",
+        "source": "meteostat",
+        "retrieved": "2026-12-16T21:48:37.513Z",
+        "url": "https://bulk.meteostat.net/v2/normals/72572.csv.gz",
+        "fetcher": "meteostat@1",
+        "note": "Measured at Salt Lake City International  Airport, 7 km away at 1288 m (WMO definition: direct sunlight of at least 120 W/m²)"
+      },
+      {
+        "metric": "sunshine_hours",
+        "value": 2915,
+        "period": "1981-2010",
+        "level": "city",
+        "source": "meteostat",
+        "retrieved": "2026-12-16T21:48:37.513Z",
+        "url": "https://bulk.meteostat.net/v2/normals/72572.csv.gz",
+        "fetcher": "meteostat@1",
+        "note": "Measured at Salt Lake City International  Airport, 7 km away at 1288 m (WMO definition: direct sunlight of at least 120 W/m²)"
+      }
+    ],
+    "raleigh-us": [
+      {
+        "metric": "sunshine_monthly",
+        "value": [
+          141,
+          143,
+          206,
+          245,
+          258,
+          260,
+          255,
+          217,
+          207,
+          200,
+          153,
+          143
+        ],
+        "period": "1981-2010",
+        "level": "city",
+        "source": "meteostat",
+        "retrieved": "2026-12-16T21:48:37.620Z",
+        "url": "https://bulk.meteostat.net/v2/normals/72306.csv.gz",
+        "fetcher": "meteostat@1",
+        "note": "Measured at Raleigh-Durham International  Airport, 18 km away at 133 m (WMO definition: direct sunlight of at least 120 W/m²)"
+      },
+      {
+        "metric": "sunshine_hours",
+        "value": 2428,
+        "period": "1981-2010",
+        "level": "city",
+        "source": "meteostat",
+        "retrieved": "2026-12-16T21:48:37.620Z",
+        "url": "https://bulk.meteostat.net/v2/normals/72306.csv.gz",
+        "fetcher": "meteostat@1",
+        "note": "Measured at Raleigh-Durham International  Airport, 18 km away at 133 m (WMO definition: direct sunlight of at least 120 W/m²)"
+      }
+    ],
+    "honolulu-us": [
+      {
+        "metric": "sunshine_monthly",
+        "value": [
+          231,
+          219,
+          289,
+          288,
+          313,
+          321,
+          331,
+          326,
+          284,
+          258,
+          232,
+          221
+        ],
+        "period": "1981-2010",
+        "level": "city",
+        "source": "meteostat",
+        "retrieved": "2026-12-16T21:48:37.800Z",
+        "url": "https://bulk.meteostat.net/v2/normals/91182.csv.gz",
+        "fetcher": "meteostat@1",
+        "note": "Measured at Honolulu International Airport, 10 km away at 4 m (WMO definition: direct sunlight of at least 120 W/m²)"
+      },
+      {
+        "metric": "sunshine_hours",
+        "value": 3314,
+        "period": "1981-2010",
+        "level": "city",
+        "source": "meteostat",
+        "retrieved": "2026-12-16T21:48:37.800Z",
+        "url": "https://bulk.meteostat.net/v2/normals/91182.csv.gz",
+        "fetcher": "meteostat@1",
+        "note": "Measured at Honolulu International Airport, 10 km away at 4 m (WMO definition: direct sunlight of at least 120 W/m²)"
+      }
+    ],
+    "edmonton-ca": [
+      {
+        "metric": "sunshine_monthly",
+        "value": [
+          102,
+          124,
+          177,
+          245,
+          279,
+          277,
+          308,
+          280,
+          194,
+          169,
+          97,
+          85
+        ],
+        "period": "1981-2010",
+        "level": "city",
+        "source": "meteostat",
+        "retrieved": "2026-12-16T21:48:39.044Z",
+        "url": "https://bulk.meteostat.net/v2/normals/71879.csv.gz",
+        "fetcher": "meteostat@1",
+        "note": "Measured at Edmonton City Centre Awos, 4 km away at 671 m (WMO definition: direct sunlight of at least 120 W/m²)"
+      },
+      {
+        "metric": "sunshine_hours",
+        "value": 2337,
+        "period": "1981-2010",
+        "level": "city",
+        "source": "meteostat",
+        "retrieved": "2026-12-16T21:48:39.044Z",
+        "url": "https://bulk.meteostat.net/v2/normals/71879.csv.gz",
+        "fetcher": "meteostat@1",
+        "note": "Measured at Edmonton City Centre Awos, 4 km away at 671 m (WMO definition: direct sunlight of at least 120 W/m²)"
+      }
+    ],
+    "merida-mx": [
+      {
+        "metric": "sunshine_monthly",
+        "value": [
+          222,
+          235,
+          270,
+          282,
+          296,
+          243,
+          268,
+          265,
+          237,
+          231,
+          230,
+          223
+        ],
+        "period": "1991-2020",
+        "level": "city",
+        "source": "meteostat",
+        "retrieved": "2026-12-16T21:48:40.247Z",
+        "url": "https://bulk.meteostat.net/v2/normals/76644.csv.gz",
+        "fetcher": "meteostat@1",
+        "note": "Measured at Merida / lic Manuel Crecencio, 5 km away at 10 m (WMO definition: direct sunlight of at least 120 W/m²)"
+      },
+      {
+        "metric": "sunshine_hours",
+        "value": 3003,
+        "period": "1991-2020",
+        "level": "city",
+        "source": "meteostat",
+        "retrieved": "2026-12-16T21:48:40.247Z",
+        "url": "https://bulk.meteostat.net/v2/normals/76644.csv.gz",
+        "fetcher": "meteostat@1",
+        "note": "Measured at Merida / lic Manuel Crecencio, 5 km away at 10 m (WMO definition: direct sunlight of at least 120 W/m²)"
+      }
+    ],
+    "kuala-lumpur-my": [
+      {
+        "metric": "sunshine_monthly",
+        "value": [
+          180,
+          188,
+          204,
+          193,
+          202,
+          192,
+          197,
+          183,
+          159,
+          162,
+          147,
+          145
+        ],
+        "period": "1981-2010",
+        "level": "city",
+        "source": "meteostat",
+        "retrieved": "2026-12-16T21:48:40.612Z",
+        "url": "https://bulk.meteostat.net/v2/normals/48647.csv.gz",
+        "fetcher": "meteostat@1",
+        "note": "Measured at Sepang/KL International Airport, 45 km away at 21 m (WMO definition: direct sunlight of at least 120 W/m²)"
+      },
+      {
+        "metric": "sunshine_hours",
+        "value": 2152,
+        "period": "1981-2010",
+        "level": "city",
+        "source": "meteostat",
+        "retrieved": "2026-12-16T21:48:40.612Z",
+        "url": "https://bulk.meteostat.net/v2/normals/48647.csv.gz",
+        "fetcher": "meteostat@1",
+        "note": "Measured at Sepang/KL International Airport, 45 km away at 21 m (WMO definition: direct sunlight of at least 120 W/m²)"
+      }
+    ],
+    "george-town-my": [
+      {
+        "metric": "sunshine_monthly",
+        "value": [
+          258,
+          235,
+          244,
+          229,
+          214,
+          213,
+          214,
+          188,
+          160,
+          169,
+          182,
+          206
+        ],
+        "period": "1981-2010",
+        "level": "city",
+        "source": "meteostat",
+        "retrieved": "2026-12-16T21:48:40.705Z",
+        "url": "https://bulk.meteostat.net/v2/normals/48601.csv.gz",
+        "fetcher": "meteostat@1",
+        "note": "Measured at Penang / Bayan Lepas, 15 km away at 3 m (WMO definition: direct sunlight of at least 120 W/m²)"
+      },
+      {
+        "metric": "sunshine_hours",
+        "value": 2510,
+        "period": "1981-2010",
+        "level": "city",
+        "source": "meteostat",
+        "retrieved": "2026-12-16T21:48:40.705Z",
+        "url": "https://bulk.meteostat.net/v2/normals/48601.csv.gz",
+        "fetcher": "meteostat@1",
+        "note": "Measured at Penang / Bayan Lepas, 15 km away at 3 m (WMO definition: direct sunlight of at least 120 W/m²)"
+      }
+    ],
+    "denpasar-id": [
+      {
+        "metric": "sunshine_monthly",
+        "value": [
+          201,
+          189,
+          217,
+          237,
+          261,
+          240,
+          264,
+          281,
+          266,
+          278,
+          251,
+          189
+        ],
+        "period": "1991-2020",
+        "level": "city",
+        "source": "meteostat",
+        "retrieved": "2026-12-16T21:48:40.803Z",
+        "url": "https://bulk.meteostat.net/v2/normals/97230.csv.gz",
+        "fetcher": "meteostat@1",
+        "note": "Measured at Denpasar / Ngurah-Rai, 12 km away at 1 m (WMO definition: direct sunlight of at least 120 W/m²)"
+      },
+      {
+        "metric": "sunshine_hours",
+        "value": 2872,
+        "period": "1991-2020",
+        "level": "city",
+        "source": "meteostat",
+        "retrieved": "2026-12-16T21:48:40.803Z",
+        "url": "https://bulk.meteostat.net/v2/normals/97230.csv.gz",
+        "fetcher": "meteostat@1",
+        "note": "Measured at Denpasar / Ngurah-Rai, 12 km away at 1 m (WMO definition: direct sunlight of at least 120 W/m²)"
+      }
+    ],
+    "bangalore-in": [
+      {
+        "metric": "sunshine_monthly",
+        "value": [
+          234,
+          229,
+          235,
+          210,
+          200,
+          124,
+          80,
+          90,
+          125,
+          135,
+          161,
+          189
+        ],
+        "period": "1991-2020",
+        "level": "city",
+        "source": "meteostat",
+        "retrieved": "2026-12-16T21:48:41.376Z",
+        "url": "https://bulk.meteostat.net/v2/normals/43295.csv.gz",
+        "fetcher": "meteostat@1",
+        "note": "Measured at Bangalore, 1 km away at 920 m (WMO definition: direct sunlight of at least 120 W/m²)"
+      },
+      {
+        "metric": "sunshine_hours",
+        "value": 2012,
+        "period": "1991-2020",
+        "level": "city",
+        "source": "meteostat",
+        "retrieved": "2026-12-16T21:48:41.376Z",
+        "url": "https://bulk.meteostat.net/v2/normals/43295.csv.gz",
+        "fetcher": "meteostat@1",
+        "note": "Measured at Bangalore, 1 km away at 920 m (WMO definition: direct sunlight of at least 120 W/m²)"
+      }
+    ],
+    "mumbai-in": [
+      {
+        "metric": "sunshine_monthly",
+        "value": [
+          243,
+          236,
+          249,
+          248,
+          273,
+          125,
+          61,
+          77,
+          128,
+          208,
+          228,
+          223
+        ],
+        "period": "1991-2020",
+        "level": "city",
+        "source": "meteostat",
+        "retrieved": "2026-12-16T21:48:41.602Z",
+        "url": "https://bulk.meteostat.net/v2/normals/43057.csv.gz",
+        "fetcher": "meteostat@1",
+        "note": "Measured at Bombay / Colaba, 20 km away at 10 m (WMO definition: direct sunlight of at least 120 W/m²)"
+      },
+      {
+        "metric": "sunshine_hours",
+        "value": 2297,
+        "period": "1991-2020",
+        "level": "city",
+        "source": "meteostat",
+        "retrieved": "2026-12-16T21:48:41.602Z",
+        "url": "https://bulk.meteostat.net/v2/normals/43057.csv.gz",
+        "fetcher": "meteostat@1",
+        "note": "Measured at Bombay / Colaba, 20 km away at 10 m (WMO definition: direct sunlight of at least 120 W/m²)"
+      }
+    ],
+    "delhi-in": [
+      {
+        "metric": "sunshine_monthly",
+        "value": [
+          140,
+          183,
+          218,
+          239,
+          231,
+          181,
+          135,
+          148,
+          192,
+          216,
+          163,
+          123
+        ],
+        "period": "1991-2020",
+        "level": "city",
+        "source": "meteostat",
+        "retrieved": "2026-12-16T21:48:41.699Z",
+        "url": "https://bulk.meteostat.net/v2/normals/42182.csv.gz",
+        "fetcher": "meteostat@1",
+        "note": "Measured at New Delhi / Safdarjung, 8 km away at 211 m (WMO definition: direct sunlight of at least 120 W/m²)"
+      },
+      {
+        "metric": "sunshine_hours",
+        "value": 2168,
+        "period": "1991-2020",
+        "level": "city",
+        "source": "meteostat",
+        "retrieved": "2026-12-16T21:48:41.699Z",
+        "url": "https://bulk.meteostat.net/v2/normals/42182.csv.gz",
+        "fetcher": "meteostat@1",
+        "note": "Measured at New Delhi / Safdarjung, 8 km away at 211 m (WMO definition: direct sunlight of at least 120 W/m²)"
+      }
+    ],
+    "auckland-nz": [
+      {
+        "metric": "sunshine_monthly",
+        "value": [
+          234,
+          198,
+          184,
+          160,
+          139,
+          108,
+          136,
+          143,
+          147,
+          190,
+          190,
+          217
+        ],
+        "period": "1981-2010",
+        "level": "city",
+        "source": "meteostat",
+        "retrieved": "2026-12-16T21:48:41.961Z",
+        "url": "https://bulk.meteostat.net/v2/normals/93119.csv.gz",
+        "fetcher": "meteostat@1",
+        "note": "Measured at Auckland Airport, 19 km away at 7 m (WMO definition: direct sunlight of at least 120 W/m²)"
+      },
+      {
+        "metric": "sunshine_hours",
+        "value": 2045,
+        "period": "1981-2010",
+        "level": "city",
+        "source": "meteostat",
+        "retrieved": "2026-12-16T21:48:41.961Z",
+        "url": "https://bulk.meteostat.net/v2/normals/93119.csv.gz",
+        "fetcher": "meteostat@1",
+        "note": "Measured at Auckland Airport, 19 km away at 7 m (WMO definition: direct sunlight of at least 120 W/m²)"
+      }
+    ],
+    "canberra-au": [
+      {
+        "metric": "sunshine_monthly",
+        "value": [
+          293,
+          244,
+          255,
+          228,
+          200,
+          160,
+          182,
+          226,
+          236,
+          268,
+          265,
+          294
+        ],
+        "period": "1991-2020",
+        "level": "city",
+        "source": "meteostat",
+        "retrieved": "2026-12-16T21:48:42.065Z",
+        "url": "https://bulk.meteostat.net/v2/normals/94926.csv.gz",
+        "fetcher": "meteostat@1",
+        "note": "Measured at Canberra, 7 km away at 575 m (WMO definition: direct sunlight of at least 120 W/m²)"
+      },
+      {
+        "metric": "sunshine_hours",
+        "value": 2851,
+        "period": "1991-2020",
+        "level": "city",
+        "source": "meteostat",
+        "retrieved": "2026-12-16T21:48:42.065Z",
+        "url": "https://bulk.meteostat.net/v2/normals/94926.csv.gz",
+        "fetcher": "meteostat@1",
+        "note": "Measured at Canberra, 7 km away at 575 m (WMO definition: direct sunlight of at least 120 W/m²)"
+      }
+    ],
+    "tel-aviv-il": [
+      {
+        "metric": "sunshine_monthly",
+        "value": [
+          192,
+          199,
+          236,
+          270,
+          329,
+          357,
+          369,
+          357,
+          300,
+          279,
+          234,
+          189
+        ],
+        "period": "1961-1990",
+        "level": "city",
+        "source": "meteostat",
+        "retrieved": "2026-12-16T21:48:42.218Z",
+        "url": "https://bulk.meteostat.net/v2/normals/40179.csv.gz",
+        "fetcher": "meteostat@1",
+        "note": "Measured at Bet Dagan, 10 km away at 30 m (WMO definition: direct sunlight of at least 120 W/m²)"
+      },
+      {
+        "metric": "sunshine_hours",
+        "value": 3311,
+        "period": "1961-1990",
+        "level": "city",
+        "source": "meteostat",
+        "retrieved": "2026-12-16T21:48:42.218Z",
+        "url": "https://bulk.meteostat.net/v2/normals/40179.csv.gz",
+        "fetcher": "meteostat@1",
+        "note": "Measured at Bet Dagan, 10 km away at 30 m (WMO definition: direct sunlight of at least 120 W/m²)"
+      }
+    ],
+    "doha-qa": [
+      {
+        "metric": "sunshine_monthly",
+        "value": [
+          258,
+          229,
+          254,
+          270,
+          324,
+          337,
+          330,
+          328,
+          294,
+          309,
+          278,
+          254
+        ],
+        "period": "1981-2010",
+        "level": "city",
+        "source": "meteostat",
+        "retrieved": "2026-12-16T21:48:42.389Z",
+        "url": "https://bulk.meteostat.net/v2/normals/41170.csv.gz",
+        "fetcher": "meteostat@1",
+        "note": "Measured at Doha International Airport, 5 km away at 11 m (WMO definition: direct sunlight of at least 120 W/m²)"
+      },
+      {
+        "metric": "sunshine_hours",
+        "value": 3464,
+        "period": "1981-2010",
+        "level": "city",
+        "source": "meteostat",
+        "retrieved": "2026-12-16T21:48:42.389Z",
+        "url": "https://bulk.meteostat.net/v2/normals/41170.csv.gz",
+        "fetcher": "meteostat@1",
+        "note": "Measured at Doha International Airport, 5 km away at 11 m (WMO definition: direct sunlight of at least 120 W/m²)"
+      }
+    ],
+    "riyadh-sa": [
+      {
+        "metric": "sunshine_monthly",
+        "value": [
+          228,
+          230,
+          241,
+          234,
+          270,
+          314,
+          314,
+          315,
+          294,
+          288,
+          236,
+          236
+        ],
+        "period": "1991-2020",
+        "level": "city",
+        "source": "meteostat",
+        "retrieved": "2026-12-16T21:48:42.484Z",
+        "url": "https://bulk.meteostat.net/v2/normals/40438.csv.gz",
+        "fetcher": "meteostat@1",
+        "note": "Measured at Riyadh, 3 km away at 635 m (WMO definition: direct sunlight of at least 120 W/m²)"
+      },
+      {
+        "metric": "sunshine_hours",
+        "value": 3198,
+        "period": "1991-2020",
+        "level": "city",
+        "source": "meteostat",
+        "retrieved": "2026-12-16T21:48:42.484Z",
+        "url": "https://bulk.meteostat.net/v2/normals/40438.csv.gz",
+        "fetcher": "meteostat@1",
+        "note": "Measured at Riyadh, 3 km away at 635 m (WMO definition: direct sunlight of at least 120 W/m²)"
+      }
+    ],
+    "johannesburg-za": [
+      {
+        "metric": "sunshine_monthly",
+        "value": [
+          234,
+          216,
+          222,
+          241,
+          276,
+          266,
+          282,
+          291,
+          272,
+          262,
+          241,
+          236
+        ],
+        "period": "1991-2020",
+        "level": "city",
+        "source": "meteostat",
+        "retrieved": "2026-12-16T21:48:42.754Z",
+        "url": "https://bulk.meteostat.net/v2/normals/68368.csv.gz",
+        "fetcher": "meteostat@1",
+        "note": "Measured at Johannesburg Airport, 20 km away at 1694 m (WMO definition: direct sunlight of at least 120 W/m²)"
+      },
+      {
+        "metric": "sunshine_hours",
+        "value": 3039,
+        "period": "1991-2020",
+        "level": "city",
+        "source": "meteostat",
+        "retrieved": "2026-12-16T21:48:42.754Z",
+        "url": "https://bulk.meteostat.net/v2/normals/68368.csv.gz",
+        "fetcher": "meteostat@1",
+        "note": "Measured at Johannesburg Airport, 20 km away at 1694 m (WMO definition: direct sunlight of at least 120 W/m²)"
+      }
+    ],
+    "sao-paulo-br": [
+      {
+        "metric": "sunshine_monthly",
+        "value": [
+          135,
+          168,
+          174,
+          162,
+          160,
+          149,
+          172,
+          190,
+          154,
+          171,
+          154,
+          155
+        ],
+        "period": "1991-2020",
+        "level": "city",
+        "source": "meteostat",
+        "retrieved": "2026-12-16T21:48:42.914Z",
+        "url": "https://bulk.meteostat.net/v2/normals/83781.csv.gz",
+        "fetcher": "meteostat@1",
+        "note": "Measured at Sao Paulo, 6 km away at 792 m (WMO definition: direct sunlight of at least 120 W/m²)"
+      },
+      {
+        "metric": "sunshine_hours",
+        "value": 1943,
+        "period": "1991-2020",
+        "level": "city",
+        "source": "meteostat",
+        "retrieved": "2026-12-16T21:48:42.914Z",
+        "url": "https://bulk.meteostat.net/v2/normals/83781.csv.gz",
+        "fetcher": "meteostat@1",
+        "note": "Measured at Sao Paulo, 6 km away at 792 m (WMO definition: direct sunlight of at least 120 W/m²)"
+      }
+    ],
+    "florianopolis-br": [
+      {
+        "metric": "sunshine_monthly",
+        "value": [
+          189,
+          183,
+          197,
+          178,
+          175,
+          153,
+          157,
+          173,
+          146,
+          155,
+          180,
+          190
+        ],
+        "period": "1991-2020",
+        "level": "city",
+        "source": "meteostat",
+        "retrieved": "2026-12-16T21:48:43.408Z",
+        "url": "https://bulk.meteostat.net/v2/normals/83897.csv.gz",
+        "fetcher": "meteostat@1",
+        "note": "Measured at Florianopolis, 2 km away at 2 m (WMO definition: direct sunlight of at least 120 W/m²)"
+      },
+      {
+        "metric": "sunshine_hours",
+        "value": 2077,
+        "period": "1991-2020",
+        "level": "city",
+        "source": "meteostat",
+        "retrieved": "2026-12-16T21:48:43.408Z",
+        "url": "https://bulk.meteostat.net/v2/normals/83897.csv.gz",
+        "fetcher": "meteostat@1",
+        "note": "Measured at Florianopolis, 2 km away at 2 m (WMO definition: direct sunlight of at least 120 W/m²)"
+      }
+    ],
+    "quito-ec": [
+      {
+        "metric": "sunshine_monthly",
+        "value": [
+          161,
+          128,
+          130,
+          125,
+          154,
+          167,
+          200,
+          195,
+          165,
+          155,
+          157,
+          165
+        ],
+        "period": "1961-1990",
+        "level": "city",
+        "source": "meteostat",
+        "retrieved": "2026-12-16T21:48:44.007Z",
+        "url": "https://bulk.meteostat.net/v2/normals/84088.csv.gz",
+        "fetcher": "meteostat@1",
+        "note": "Measured at Izobamba-Santa Catalina, 15 km away at 3058 m (WMO definition: direct sunlight of at least 120 W/m²)"
+      },
+      {
+        "metric": "sunshine_hours",
+        "value": 1902,
+        "period": "1961-1990",
+        "level": "city",
+        "source": "meteostat",
+        "retrieved": "2026-12-16T21:48:44.007Z",
+        "url": "https://bulk.meteostat.net/v2/normals/84088.csv.gz",
+        "fetcher": "meteostat@1",
+        "note": "Measured at Izobamba-Santa Catalina, 15 km away at 3058 m (WMO definition: direct sunlight of at least 120 W/m²)"
+      }
+    ],
+    "glasgow-gb": [
+      {
+        "metric": "sunshine_monthly",
+        "value": [
+          49,
+          65,
+          99,
+          133,
+          172,
+          166,
+          168,
+          151,
+          119,
+          90,
+          64,
+          36
+        ],
+        "period": "1981-2010",
+        "level": "city",
+        "source": "meteostat",
+        "retrieved": "2026-12-16T21:48:44.468Z",
+        "url": "https://bulk.meteostat.net/v2/normals/03160.csv.gz",
+        "fetcher": "meteostat@1",
+        "note": "Measured at Edinburgh Airport, 57 km away at 41 m (WMO definition: direct sunlight of at least 120 W/m²)"
+      },
+      {
+        "metric": "sunshine_hours",
+        "value": 1312,
+        "period": "1981-2010",
+        "level": "city",
+        "source": "meteostat",
+        "retrieved": "2026-12-16T21:48:44.468Z",
+        "url": "https://bulk.meteostat.net/v2/normals/03160.csv.gz",
+        "fetcher": "meteostat@1",
+        "note": "Measured at Edinburgh Airport, 57 km away at 41 m (WMO definition: direct sunlight of at least 120 W/m²)"
+      }
+    ],
+    "birmingham-gb": [
+      {
+        "metric": "sunshine_monthly",
+        "value": [
+          57,
+          71,
+          96,
+          135,
+          178,
+          175,
+          205,
+          192,
+          135,
+          103,
+          56,
+          46
+        ],
+        "period": "1981-2010",
+        "level": "city",
+        "source": "meteostat",
+        "retrieved": "2026-12-16T21:48:44.561Z",
+        "url": "https://bulk.meteostat.net/v2/normals/03534.csv.gz",
+        "fetcher": "meteostat@1",
+        "note": "Measured at Birmingham / Airport, 12 km away at 99 m (WMO definition: direct sunlight of at least 120 W/m²)"
+      },
+      {
+        "metric": "sunshine_hours",
+        "value": 1449,
+        "period": "1981-2010",
+        "level": "city",
+        "source": "meteostat",
+        "retrieved": "2026-12-16T21:48:44.561Z",
+        "url": "https://bulk.meteostat.net/v2/normals/03534.csv.gz",
+        "fetcher": "meteostat@1",
+        "note": "Measured at Birmingham / Airport, 12 km away at 99 m (WMO definition: direct sunlight of at least 120 W/m²)"
+      }
+    ],
+    "cardiff-gb": [
+      {
+        "metric": "sunshine_monthly",
+        "value": [
+          58,
+          75,
+          112,
+          177,
+          208,
+          205,
+          224,
+          200,
+          146,
+          102,
+          66,
+          49
+        ],
+        "period": "1981-2010",
+        "level": "city",
+        "source": "meteostat",
+        "retrieved": "2026-12-16T21:48:45.278Z",
+        "url": "https://bulk.meteostat.net/v2/normals/03715.csv.gz",
+        "fetcher": "meteostat@1",
+        "note": "Measured at Cardiff-Wales Airport, 15 km away at 67 m (WMO definition: direct sunlight of at least 120 W/m²)"
+      },
+      {
+        "metric": "sunshine_hours",
+        "value": 1623,
+        "period": "1981-2010",
+        "level": "city",
+        "source": "meteostat",
+        "retrieved": "2026-12-16T21:48:45.278Z",
+        "url": "https://bulk.meteostat.net/v2/normals/03715.csv.gz",
+        "fetcher": "meteostat@1",
+        "note": "Measured at Cardiff-Wales Airport, 15 km away at 67 m (WMO definition: direct sunlight of at least 120 W/m²)"
+      }
+    ],
+    "palermo-it": [
+      {
+        "metric": "sunshine_monthly",
+        "value": [
+          134,
+          155,
+          200,
+          222,
+          286,
+          304,
+          347,
+          324,
+          242,
+          204,
+          154,
+          125
+        ],
+        "period": "1991-2020",
+        "level": "city",
+        "source": "meteostat",
+        "retrieved": "2026-12-16T21:48:46.907Z",
+        "url": "https://bulk.meteostat.net/v2/normals/16400.csv.gz",
+        "fetcher": "meteostat@1",
+        "note": "Measured at Ustica, 67 km away at 250 m (WMO definition: direct sunlight of at least 120 W/m²)"
+      },
+      {
+        "metric": "sunshine_hours",
+        "value": 2696,
+        "period": "1991-2020",
+        "level": "city",
+        "source": "meteostat",
+        "retrieved": "2026-12-16T21:48:46.907Z",
+        "url": "https://bulk.meteostat.net/v2/normals/16400.csv.gz",
+        "fetcher": "meteostat@1",
+        "note": "Measured at Ustica, 67 km away at 250 m (WMO definition: direct sunlight of at least 120 W/m²)"
+      }
+    ],
+    "wroclaw-pl": [
+      {
+        "metric": "sunshine_monthly",
+        "value": [
+          56,
+          81,
+          138,
+          219,
+          241,
+          260,
+          265,
+          250,
+          182,
+          123,
+          69,
+          52
+        ],
+        "period": "1991-2020",
+        "level": "city",
+        "source": "meteostat",
+        "retrieved": "2026-12-16T21:48:47.112Z",
+        "url": "https://bulk.meteostat.net/v2/normals/12424.csv.gz",
+        "fetcher": "meteostat@1",
+        "note": "Measured at Wroclaw Copernicus Airport, 10 km away at 120 m (WMO definition: direct sunlight of at least 120 W/m²)"
+      },
+      {
+        "metric": "sunshine_hours",
+        "value": 1938,
+        "period": "1991-2020",
+        "level": "city",
+        "source": "meteostat",
+        "retrieved": "2026-12-16T21:48:47.112Z",
+        "url": "https://bulk.meteostat.net/v2/normals/12424.csv.gz",
+        "fetcher": "meteostat@1",
+        "note": "Measured at Wroclaw Copernicus Airport, 10 km away at 120 m (WMO definition: direct sunlight of at least 120 W/m²)"
+      }
+    ],
+    "gdansk-pl": [
+      {
+        "metric": "sunshine_monthly",
+        "value": [
+          39,
+          71,
+          140,
+          221,
+          246,
+          252,
+          252,
+          234,
+          181,
+          108,
+          44,
+          27
+        ],
+        "period": "1991-2020",
+        "level": "city",
+        "source": "meteostat",
+        "retrieved": "2026-12-16T21:48:47.383Z",
+        "url": "https://bulk.meteostat.net/v2/normals/12160.csv.gz",
+        "fetcher": "meteostat@1",
+        "note": "Measured at Elblag, 55 km away at 40 m (WMO definition: direct sunlight of at least 120 W/m²)"
+      },
+      {
+        "metric": "sunshine_hours",
+        "value": 1813,
+        "period": "1991-2020",
+        "level": "city",
+        "source": "meteostat",
+        "retrieved": "2026-12-16T21:48:47.383Z",
+        "url": "https://bulk.meteostat.net/v2/normals/12160.csv.gz",
+        "fetcher": "meteostat@1",
+        "note": "Measured at Elblag, 55 km away at 40 m (WMO definition: direct sunlight of at least 120 W/m²)"
+      }
+    ],
+    "thessaloniki-gr": [
+      {
+        "metric": "sunshine_monthly",
+        "value": [
+          121,
+          131,
+          172,
+          197,
+          262,
+          321,
+          340,
+          317,
+          238,
+          172,
+          116,
+          93
+        ],
+        "period": "1991-2020",
+        "level": "city",
+        "source": "meteostat",
+        "retrieved": "2026-12-16T21:48:47.535Z",
+        "url": "https://bulk.meteostat.net/v2/normals/16622.csv.gz",
+        "fetcher": "meteostat@1",
+        "note": "Measured at Thessaloniki Airport, 14 km away at 8 m (WMO definition: direct sunlight of at least 120 W/m²)"
+      },
+      {
+        "metric": "sunshine_hours",
+        "value": 2478,
+        "period": "1991-2020",
+        "level": "city",
+        "source": "meteostat",
+        "retrieved": "2026-12-16T21:48:47.535Z",
+        "url": "https://bulk.meteostat.net/v2/normals/16622.csv.gz",
+        "fetcher": "meteostat@1",
+        "note": "Measured at Thessaloniki Airport, 14 km away at 8 m (WMO definition: direct sunlight of at least 120 W/m²)"
+      }
+    ],
+    "split-hr": [
+      {
+        "metric": "sunshine_monthly",
+        "value": [
+          128,
+          149,
+          179,
+          217,
+          262,
+          302,
+          344,
+          323,
+          259,
+          193,
+          151,
+          128
+        ],
+        "period": "1971-2000",
+        "level": "city",
+        "source": "meteostat",
+        "retrieved": "2026-12-16T21:48:47.633Z",
+        "url": "https://bulk.meteostat.net/v2/normals/13334.csv.gz",
+        "fetcher": "meteostat@1",
+        "note": "Measured at Split / Marjan, 1 km away at 128 m (WMO definition: direct sunlight of at least 120 W/m²)"
+      },
+      {
+        "metric": "sunshine_hours",
+        "value": 2634,
+        "period": "1971-2000",
+        "level": "city",
+        "source": "meteostat",
+        "retrieved": "2026-12-16T21:48:47.633Z",
+        "url": "https://bulk.meteostat.net/v2/normals/13334.csv.gz",
+        "fetcher": "meteostat@1",
+        "note": "Measured at Split / Marjan, 1 km away at 128 m (WMO definition: direct sunlight of at least 120 W/m²)"
+      }
+    ],
+    "funchal-pt": [
+      {
+        "metric": "sunshine_monthly",
+        "value": [
+          157,
+          161,
+          195,
+          195,
+          210,
+          195,
+          227,
+          232,
+          196,
+          193,
+          164,
+          150
+        ],
+        "period": "1991-2020",
+        "level": "city",
+        "source": "meteostat",
+        "retrieved": "2026-12-16T21:48:47.741Z",
+        "url": "https://bulk.meteostat.net/v2/normals/08522.csv.gz",
+        "fetcher": "meteostat@1",
+        "note": "Measured at Funchal, 4 km away at 58 m (WMO definition: direct sunlight of at least 120 W/m²)"
+      },
+      {
+        "metric": "sunshine_hours",
+        "value": 2275,
+        "period": "1991-2020",
+        "level": "city",
+        "source": "meteostat",
+        "retrieved": "2026-12-16T21:48:47.741Z",
+        "url": "https://bulk.meteostat.net/v2/normals/08522.csv.gz",
+        "fetcher": "meteostat@1",
+        "note": "Measured at Funchal, 4 km away at 58 m (WMO definition: direct sunlight of at least 120 W/m²)"
+      }
+    ],
+    "faro-pt": [
+      {
+        "metric": "sunshine_monthly",
+        "value": [
+          186,
+          193,
+          253,
+          273,
+          310,
+          351,
+          366,
+          340,
+          279,
+          233,
+          192,
+          175
+        ],
+        "period": "1991-2020",
+        "level": "city",
+        "source": "meteostat",
+        "retrieved": "2026-12-16T21:48:47.840Z",
+        "url": "https://bulk.meteostat.net/v2/normals/08554.csv.gz",
+        "fetcher": "meteostat@1",
+        "note": "Measured at Faro / Aeroporto, 4 km away at 7 m (WMO definition: direct sunlight of at least 120 W/m²)"
+      },
+      {
+        "metric": "sunshine_hours",
+        "value": 3153,
+        "period": "1991-2020",
+        "level": "city",
+        "source": "meteostat",
+        "retrieved": "2026-12-16T21:48:47.840Z",
+        "url": "https://bulk.meteostat.net/v2/normals/08554.csv.gz",
+        "fetcher": "meteostat@1",
+        "note": "Measured at Faro / Aeroporto, 4 km away at 7 m (WMO definition: direct sunlight of at least 120 W/m²)"
+      }
+    ],
+    "graz-at": [
+      {
+        "metric": "sunshine_monthly",
+        "value": [
+          100,
+          134,
+          168,
+          191,
+          230,
+          239,
+          256,
+          238,
+          188,
+          144,
+          85,
+          80
+        ],
+        "period": "1991-2020",
+        "level": "city",
+        "source": "meteostat",
+        "retrieved": "2026-12-16T21:48:47.941Z",
+        "url": "https://bulk.meteostat.net/v2/normals/11240.csv.gz",
+        "fetcher": "meteostat@1",
+        "note": "Measured at Graz Airport, 8 km away at 340 m (WMO definition: direct sunlight of at least 120 W/m²)"
+      },
+      {
+        "metric": "sunshine_hours",
+        "value": 2051,
+        "period": "1991-2020",
+        "level": "city",
+        "source": "meteostat",
+        "retrieved": "2026-12-16T21:48:47.941Z",
+        "url": "https://bulk.meteostat.net/v2/normals/11240.csv.gz",
+        "fetcher": "meteostat@1",
+        "note": "Measured at Graz Airport, 8 km away at 340 m (WMO definition: direct sunlight of at least 120 W/m²)"
+      }
+    ],
+    "bari-it": [
+      {
+        "metric": "sunshine_monthly",
+        "value": [
+          118,
+          140,
+          170,
+          208,
+          261,
+          313,
+          356,
+          325,
+          242,
+          188,
+          130,
+          119
+        ],
+        "period": "1961-1990",
+        "level": "city",
+        "source": "meteostat",
+        "retrieved": "2026-12-16T21:48:48.505Z",
+        "url": "https://bulk.meteostat.net/v2/normals/16325.csv.gz",
+        "fetcher": "meteostat@1",
+        "note": "Measured at Marina Di Ginosa, 76 km away at 2 m (WMO definition: direct sunlight of at least 120 W/m²)"
+      },
+      {
+        "metric": "sunshine_hours",
+        "value": 2570,
+        "period": "1961-1990",
+        "level": "city",
+        "source": "meteostat",
+        "retrieved": "2026-12-16T21:48:48.505Z",
+        "url": "https://bulk.meteostat.net/v2/normals/16325.csv.gz",
+        "fetcher": "meteostat@1",
+        "note": "Measured at Marina Di Ginosa, 76 km away at 2 m (WMO definition: direct sunlight of at least 120 W/m²)"
+      }
     ]
   }
 }

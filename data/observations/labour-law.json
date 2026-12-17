@@ -742,6 +742,864 @@
         "fetcher": "labour-law@1",
         "note": "30 calendar days after a year of service, represented as 30 × 5/7 five-day-week equivalent days, not an exact workday entitlement; public holidays within leave count towards it (UAE government: types of leave, Labour Law art. 29)"
       }
+    ],
+    "washington-us": [
+      {
+        "metric": "annual_leave",
+        "value": 0,
+        "period": "2026",
+        "level": "country",
+        "source": "labour-law",
+        "retrieved": "2026-12-16T22:09:36.842Z",
+        "url": "https://www.dol.gov/general/topic/workhours/vacation_leave",
+        "fetcher": "labour-law@1",
+        "note": "No general federal paid vacation requirement under the FLSA; government contracts and state or local paid-leave laws can impose additional obligations (US Department of Labor: vacation leave)"
+      }
+    ],
+    "philadelphia-us": [
+      {
+        "metric": "annual_leave",
+        "value": 0,
+        "period": "2026",
+        "level": "country",
+        "source": "labour-law",
+        "retrieved": "2026-12-16T22:09:36.842Z",
+        "url": "https://www.dol.gov/general/topic/workhours/vacation_leave",
+        "fetcher": "labour-law@1",
+        "note": "No general federal paid vacation requirement under the FLSA; government contracts and state or local paid-leave laws can impose additional obligations (US Department of Labor: vacation leave)"
+      }
+    ],
+    "atlanta-us": [
+      {
+        "metric": "annual_leave",
+        "value": 0,
+        "period": "2026",
+        "level": "country",
+        "source": "labour-law",
+        "retrieved": "2026-12-16T22:09:36.842Z",
+        "url": "https://www.dol.gov/general/topic/workhours/vacation_leave",
+        "fetcher": "labour-law@1",
+        "note": "No general federal paid vacation requirement under the FLSA; government contracts and state or local paid-leave laws can impose additional obligations (US Department of Labor: vacation leave)"
+      }
+    ],
+    "dallas-us": [
+      {
+        "metric": "annual_leave",
+        "value": 0,
+        "period": "2026",
+        "level": "country",
+        "source": "labour-law",
+        "retrieved": "2026-12-16T22:09:36.842Z",
+        "url": "https://www.dol.gov/general/topic/workhours/vacation_leave",
+        "fetcher": "labour-law@1",
+        "note": "No general federal paid vacation requirement under the FLSA; government contracts and state or local paid-leave laws can impose additional obligations (US Department of Labor: vacation leave)"
+      }
+    ],
+    "houston-us": [
+      {
+        "metric": "annual_leave",
+        "value": 0,
+        "period": "2026",
+        "level": "country",
+        "source": "labour-law",
+        "retrieved": "2026-12-16T22:09:36.842Z",
+        "url": "https://www.dol.gov/general/topic/workhours/vacation_leave",
+        "fetcher": "labour-law@1",
+        "note": "No general federal paid vacation requirement under the FLSA; government contracts and state or local paid-leave laws can impose additional obligations (US Department of Labor: vacation leave)"
+      }
+    ],
+    "san-diego-us": [
+      {
+        "metric": "annual_leave",
+        "value": 0,
+        "period": "2026",
+        "level": "country",
+        "source": "labour-law",
+        "retrieved": "2026-12-16T22:09:36.842Z",
+        "url": "https://www.dol.gov/general/topic/workhours/vacation_leave",
+        "fetcher": "labour-law@1",
+        "note": "No general federal paid vacation requirement under the FLSA; government contracts and state or local paid-leave laws can impose additional obligations (US Department of Labor: vacation leave)"
+      }
+    ],
+    "san-jose-us": [
+      {
+        "metric": "annual_leave",
+        "value": 0,
+        "period": "2026",
+        "level": "country",
+        "source": "labour-law",
+        "retrieved": "2026-12-16T22:09:36.842Z",
+        "url": "https://www.dol.gov/general/topic/workhours/vacation_leave",
+        "fetcher": "labour-law@1",
+        "note": "No general federal paid vacation requirement under the FLSA; government contracts and state or local paid-leave laws can impose additional obligations (US Department of Labor: vacation leave)"
+      }
+    ],
+    "portland-us": [
+      {
+        "metric": "annual_leave",
+        "value": 0,
+        "period": "2026",
+        "level": "country",
+        "source": "labour-law",
+        "retrieved": "2026-12-16T22:09:36.842Z",
+        "url": "https://www.dol.gov/general/topic/workhours/vacation_leave",
+        "fetcher": "labour-law@1",
+        "note": "No general federal paid vacation requirement under the FLSA; government contracts and state or local paid-leave laws can impose additional obligations (US Department of Labor: vacation leave)"
+      }
+    ],
+    "phoenix-us": [
+      {
+        "metric": "annual_leave",
+        "value": 0,
+        "period": "2026",
+        "level": "country",
+        "source": "labour-law",
+        "retrieved": "2026-12-16T22:09:36.842Z",
+        "url": "https://www.dol.gov/general/topic/workhours/vacation_leave",
+        "fetcher": "labour-law@1",
+        "note": "No general federal paid vacation requirement under the FLSA; government contracts and state or local paid-leave laws can impose additional obligations (US Department of Labor: vacation leave)"
+      }
+    ],
+    "nashville-us": [
+      {
+        "metric": "annual_leave",
+        "value": 0,
+        "period": "2026",
+        "level": "country",
+        "source": "labour-law",
+        "retrieved": "2026-12-16T22:09:36.842Z",
+        "url": "https://www.dol.gov/general/topic/workhours/vacation_leave",
+        "fetcher": "labour-law@1",
+        "note": "No general federal paid vacation requirement under the FLSA; government contracts and state or local paid-leave laws can impose additional obligations (US Department of Labor: vacation leave)"
+      }
+    ],
+    "minneapolis-us": [
+      {
+        "metric": "annual_leave",
+        "value": 0,
+        "period": "2026",
+        "level": "country",
+        "source": "labour-law",
+        "retrieved": "2026-12-16T22:09:36.842Z",
+        "url": "https://www.dol.gov/general/topic/workhours/vacation_leave",
+        "fetcher": "labour-law@1",
+        "note": "No general federal paid vacation requirement under the FLSA; government contracts and state or local paid-leave laws can impose additional obligations (US Department of Labor: vacation leave)"
+      }
+    ],
+    "salt-lake-city-us": [
+      {
+        "metric": "annual_leave",
+        "value": 0,
+        "period": "2026",
+        "level": "country",
+        "source": "labour-law",
+        "retrieved": "2026-12-16T22:09:36.842Z",
+        "url": "https://www.dol.gov/general/topic/workhours/vacation_leave",
+        "fetcher": "labour-law@1",
+        "note": "No general federal paid vacation requirement under the FLSA; government contracts and state or local paid-leave laws can impose additional obligations (US Department of Labor: vacation leave)"
+      }
+    ],
+    "raleigh-us": [
+      {
+        "metric": "annual_leave",
+        "value": 0,
+        "period": "2026",
+        "level": "country",
+        "source": "labour-law",
+        "retrieved": "2026-12-16T22:09:36.842Z",
+        "url": "https://www.dol.gov/general/topic/workhours/vacation_leave",
+        "fetcher": "labour-law@1",
+        "note": "No general federal paid vacation requirement under the FLSA; government contracts and state or local paid-leave laws can impose additional obligations (US Department of Labor: vacation leave)"
+      }
+    ],
+    "honolulu-us": [
+      {
+        "metric": "annual_leave",
+        "value": 0,
+        "period": "2026",
+        "level": "country",
+        "source": "labour-law",
+        "retrieved": "2026-12-16T22:09:36.842Z",
+        "url": "https://www.dol.gov/general/topic/workhours/vacation_leave",
+        "fetcher": "labour-law@1",
+        "note": "No general federal paid vacation requirement under the FLSA; government contracts and state or local paid-leave laws can impose additional obligations (US Department of Labor: vacation leave)"
+      }
+    ],
+    "ottawa-ca": [
+      {
+        "metric": "annual_leave",
+        "value": 10,
+        "period": "2026",
+        "level": "country",
+        "source": "labour-law",
+        "retrieved": "2026-12-16T22:09:36.842Z",
+        "url": "https://www.canada.ca/en/employment-social-development/corporate/portfolio/labour/bulletin/march-2026.html",
+        "fetcher": "labour-law@1",
+        "note": "Federal baseline: 2 weeks after 1 year, 3 after 5 years and 4 after 10; provincial rules and service entitlements differ (Employment and Social Development Canada: Labour Bulletin, March 2026)"
+      }
+    ],
+    "calgary-ca": [
+      {
+        "metric": "annual_leave",
+        "value": 10,
+        "period": "2026",
+        "level": "country",
+        "source": "labour-law",
+        "retrieved": "2026-12-16T22:09:36.842Z",
+        "url": "https://www.canada.ca/en/employment-social-development/corporate/portfolio/labour/bulletin/march-2026.html",
+        "fetcher": "labour-law@1",
+        "note": "Federal baseline: 2 weeks after 1 year, 3 after 5 years and 4 after 10; provincial rules and service entitlements differ (Employment and Social Development Canada: Labour Bulletin, March 2026)"
+      }
+    ],
+    "edmonton-ca": [
+      {
+        "metric": "annual_leave",
+        "value": 10,
+        "period": "2026",
+        "level": "country",
+        "source": "labour-law",
+        "retrieved": "2026-12-16T22:09:36.842Z",
+        "url": "https://www.canada.ca/en/employment-social-development/corporate/portfolio/labour/bulletin/march-2026.html",
+        "fetcher": "labour-law@1",
+        "note": "Federal baseline: 2 weeks after 1 year, 3 after 5 years and 4 after 10; provincial rules and service entitlements differ (Employment and Social Development Canada: Labour Bulletin, March 2026)"
+      }
+    ],
+    "quebec-city-ca": [
+      {
+        "metric": "annual_leave",
+        "value": 10,
+        "period": "2026",
+        "level": "country",
+        "source": "labour-law",
+        "retrieved": "2026-12-16T22:09:36.842Z",
+        "url": "https://www.canada.ca/en/employment-social-development/corporate/portfolio/labour/bulletin/march-2026.html",
+        "fetcher": "labour-law@1",
+        "note": "Federal baseline: 2 weeks after 1 year, 3 after 5 years and 4 after 10; provincial rules and service entitlements differ (Employment and Social Development Canada: Labour Bulletin, March 2026)"
+      }
+    ],
+    "victoria-ca": [
+      {
+        "metric": "annual_leave",
+        "value": 10,
+        "period": "2026",
+        "level": "country",
+        "source": "labour-law",
+        "retrieved": "2026-12-16T22:09:36.842Z",
+        "url": "https://www.canada.ca/en/employment-social-development/corporate/portfolio/labour/bulletin/march-2026.html",
+        "fetcher": "labour-law@1",
+        "note": "Federal baseline: 2 weeks after 1 year, 3 after 5 years and 4 after 10; provincial rules and service entitlements differ (Employment and Social Development Canada: Labour Bulletin, March 2026)"
+      }
+    ],
+    "osaka-jp": [
+      {
+        "metric": "annual_leave",
+        "value": 10,
+        "period": "2026",
+        "level": "country",
+        "source": "labour-law",
+        "retrieved": "2026-12-16T22:09:36.842Z",
+        "url": "https://www.mhlw.go.jp/content/001762303.pdf",
+        "fetcher": "labour-law@1",
+        "note": "10 days after 6 months of service, rising to 20 after 6½ years (MHLW: Understanding and Utilizing Labor Laws, annual leave under art. 39)"
+      }
+    ],
+    "kyoto-jp": [
+      {
+        "metric": "annual_leave",
+        "value": 10,
+        "period": "2026",
+        "level": "country",
+        "source": "labour-law",
+        "retrieved": "2026-12-16T22:09:36.842Z",
+        "url": "https://www.mhlw.go.jp/content/001762303.pdf",
+        "fetcher": "labour-law@1",
+        "note": "10 days after 6 months of service, rising to 20 after 6½ years (MHLW: Understanding and Utilizing Labor Laws, annual leave under art. 39)"
+      }
+    ],
+    "fukuoka-jp": [
+      {
+        "metric": "annual_leave",
+        "value": 10,
+        "period": "2026",
+        "level": "country",
+        "source": "labour-law",
+        "retrieved": "2026-12-16T22:09:36.842Z",
+        "url": "https://www.mhlw.go.jp/content/001762303.pdf",
+        "fetcher": "labour-law@1",
+        "note": "10 days after 6 months of service, rising to 20 after 6½ years (MHLW: Understanding and Utilizing Labor Laws, annual leave under art. 39)"
+      }
+    ],
+    "brisbane-au": [
+      {
+        "metric": "annual_leave",
+        "value": 20,
+        "period": "2026",
+        "level": "country",
+        "source": "labour-law",
+        "retrieved": "2026-12-16T22:09:36.842Z",
+        "url": "https://www.fairwork.gov.au/leave/annual-leave",
+        "fetcher": "labour-law@1",
+        "note": "4 weeks (Fair Work Ombudsman: annual leave)"
+      }
+    ],
+    "perth-au": [
+      {
+        "metric": "annual_leave",
+        "value": 20,
+        "period": "2026",
+        "level": "country",
+        "source": "labour-law",
+        "retrieved": "2026-12-16T22:09:36.842Z",
+        "url": "https://www.fairwork.gov.au/leave/annual-leave",
+        "fetcher": "labour-law@1",
+        "note": "4 weeks (Fair Work Ombudsman: annual leave)"
+      }
+    ],
+    "adelaide-au": [
+      {
+        "metric": "annual_leave",
+        "value": 20,
+        "period": "2026",
+        "level": "country",
+        "source": "labour-law",
+        "retrieved": "2026-12-16T22:09:36.842Z",
+        "url": "https://www.fairwork.gov.au/leave/annual-leave",
+        "fetcher": "labour-law@1",
+        "note": "4 weeks (Fair Work Ombudsman: annual leave)"
+      }
+    ],
+    "canberra-au": [
+      {
+        "metric": "annual_leave",
+        "value": 20,
+        "period": "2026",
+        "level": "country",
+        "source": "labour-law",
+        "retrieved": "2026-12-16T22:09:36.842Z",
+        "url": "https://www.fairwork.gov.au/leave/annual-leave",
+        "fetcher": "labour-law@1",
+        "note": "4 weeks (Fair Work Ombudsman: annual leave)"
+      }
+    ],
+    "abu-dhabi-ae": [
+      {
+        "metric": "annual_leave",
+        "value": 21.428571428571427,
+        "period": "2026",
+        "level": "country",
+        "source": "labour-law",
+        "retrieved": "2026-12-16T22:09:36.842Z",
+        "url": "https://u.ae/en/information-and-services/jobs/Sector-of-employment/employment-in-the-private-sector/Types-of-leaves",
+        "fetcher": "labour-law@1",
+        "note": "30 calendar days after a year of service, represented as 30 × 5/7 five-day-week equivalent days, not an exact workday entitlement; public holidays within leave count towards it (UAE government: types of leave, Labour Law art. 29)"
+      }
+    ],
+    "glasgow-gb": [
+      {
+        "metric": "annual_leave",
+        "value": 28,
+        "period": "2026",
+        "level": "country",
+        "source": "labour-law",
+        "retrieved": "2026-12-16T22:09:36.842Z",
+        "url": "https://www.gov.uk/holiday-entitlement-rights",
+        "fetcher": "labour-law@1",
+        "note": "5.6 weeks (28 days) a year; bank holidays may be included and are not an additional guaranteed paid entitlement (GOV.UK: holiday entitlement)"
+      }
+    ],
+    "birmingham-gb": [
+      {
+        "metric": "annual_leave",
+        "value": 28,
+        "period": "2026",
+        "level": "country",
+        "source": "labour-law",
+        "retrieved": "2026-12-16T22:09:36.842Z",
+        "url": "https://www.gov.uk/holiday-entitlement-rights",
+        "fetcher": "labour-law@1",
+        "note": "5.6 weeks (28 days) a year; bank holidays may be included and are not an additional guaranteed paid entitlement (GOV.UK: holiday entitlement)"
+      }
+    ],
+    "leeds-gb": [
+      {
+        "metric": "annual_leave",
+        "value": 28,
+        "period": "2026",
+        "level": "country",
+        "source": "labour-law",
+        "retrieved": "2026-12-16T22:09:36.842Z",
+        "url": "https://www.gov.uk/holiday-entitlement-rights",
+        "fetcher": "labour-law@1",
+        "note": "5.6 weeks (28 days) a year; bank holidays may be included and are not an additional guaranteed paid entitlement (GOV.UK: holiday entitlement)"
+      }
+    ],
+    "belfast-gb": [
+      {
+        "metric": "annual_leave",
+        "value": 28,
+        "period": "2026",
+        "level": "country",
+        "source": "labour-law",
+        "retrieved": "2026-12-16T22:09:36.842Z",
+        "url": "https://www.gov.uk/holiday-entitlement-rights",
+        "fetcher": "labour-law@1",
+        "note": "5.6 weeks (28 days) a year; bank holidays may be included and are not an additional guaranteed paid entitlement (GOV.UK: holiday entitlement)"
+      }
+    ],
+    "cardiff-gb": [
+      {
+        "metric": "annual_leave",
+        "value": 28,
+        "period": "2026",
+        "level": "country",
+        "source": "labour-law",
+        "retrieved": "2026-12-16T22:09:36.842Z",
+        "url": "https://www.gov.uk/holiday-entitlement-rights",
+        "fetcher": "labour-law@1",
+        "note": "5.6 weeks (28 days) a year; bank holidays may be included and are not an additional guaranteed paid entitlement (GOV.UK: holiday entitlement)"
+      }
+    ],
+    "marseille-fr": [
+      {
+        "metric": "annual_leave",
+        "value": 25,
+        "period": "2026",
+        "level": "country",
+        "source": "labour-law",
+        "retrieved": "2026-12-16T22:09:36.842Z",
+        "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F2258",
+        "fetcher": "labour-law@1",
+        "note": "5 weeks (30 working days on a six-day count) (Service-Public: congés payés)"
+      }
+    ],
+    "toulouse-fr": [
+      {
+        "metric": "annual_leave",
+        "value": 25,
+        "period": "2026",
+        "level": "country",
+        "source": "labour-law",
+        "retrieved": "2026-12-16T22:09:36.842Z",
+        "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F2258",
+        "fetcher": "labour-law@1",
+        "note": "5 weeks (30 working days on a six-day count) (Service-Public: congés payés)"
+      }
+    ],
+    "nice-fr": [
+      {
+        "metric": "annual_leave",
+        "value": 25,
+        "period": "2026",
+        "level": "country",
+        "source": "labour-law",
+        "retrieved": "2026-12-16T22:09:36.842Z",
+        "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F2258",
+        "fetcher": "labour-law@1",
+        "note": "5 weeks (30 working days on a six-day count) (Service-Public: congés payés)"
+      }
+    ],
+    "bordeaux-fr": [
+      {
+        "metric": "annual_leave",
+        "value": 25,
+        "period": "2026",
+        "level": "country",
+        "source": "labour-law",
+        "retrieved": "2026-12-16T22:09:36.842Z",
+        "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F2258",
+        "fetcher": "labour-law@1",
+        "note": "5 weeks (30 working days on a six-day count) (Service-Public: congés payés)"
+      }
+    ],
+    "frankfurt-de": [
+      {
+        "metric": "annual_leave",
+        "value": 20,
+        "period": "2026",
+        "level": "country",
+        "source": "labour-law",
+        "retrieved": "2026-12-16T22:09:36.842Z",
+        "url": "https://www.gesetze-im-internet.de/burlg/__3.html",
+        "fetcher": "labour-law@1",
+        "note": "24 working days on a six-day count (Bundesurlaubsgesetz § 3)"
+      }
+    ],
+    "cologne-de": [
+      {
+        "metric": "annual_leave",
+        "value": 20,
+        "period": "2026",
+        "level": "country",
+        "source": "labour-law",
+        "retrieved": "2026-12-16T22:09:36.842Z",
+        "url": "https://www.gesetze-im-internet.de/burlg/__3.html",
+        "fetcher": "labour-law@1",
+        "note": "24 working days on a six-day count (Bundesurlaubsgesetz § 3)"
+      }
+    ],
+    "stuttgart-de": [
+      {
+        "metric": "annual_leave",
+        "value": 20,
+        "period": "2026",
+        "level": "country",
+        "source": "labour-law",
+        "retrieved": "2026-12-16T22:09:36.842Z",
+        "url": "https://www.gesetze-im-internet.de/burlg/__3.html",
+        "fetcher": "labour-law@1",
+        "note": "24 working days on a six-day count (Bundesurlaubsgesetz § 3)"
+      }
+    ],
+    "dusseldorf-de": [
+      {
+        "metric": "annual_leave",
+        "value": 20,
+        "period": "2026",
+        "level": "country",
+        "source": "labour-law",
+        "retrieved": "2026-12-16T22:09:36.842Z",
+        "url": "https://www.gesetze-im-internet.de/burlg/__3.html",
+        "fetcher": "labour-law@1",
+        "note": "24 working days on a six-day count (Bundesurlaubsgesetz § 3)"
+      }
+    ],
+    "leipzig-de": [
+      {
+        "metric": "annual_leave",
+        "value": 20,
+        "period": "2026",
+        "level": "country",
+        "source": "labour-law",
+        "retrieved": "2026-12-16T22:09:36.842Z",
+        "url": "https://www.gesetze-im-internet.de/burlg/__3.html",
+        "fetcher": "labour-law@1",
+        "note": "24 working days on a six-day count (Bundesurlaubsgesetz § 3)"
+      }
+    ],
+    "utrecht-nl": [
+      {
+        "metric": "annual_leave",
+        "value": 20,
+        "period": "2026",
+        "level": "country",
+        "source": "labour-law",
+        "retrieved": "2026-12-16T22:09:36.842Z",
+        "url": "https://eures.europa.eu/living-and-working/living-and-working-conditions/living-and-working-conditions-netherlands_en",
+        "fetcher": "labour-law@1",
+        "note": "4 times the weekly working hours (EURES: Netherlands working conditions, statutory annual leave)"
+      }
+    ],
+    "the-hague-nl": [
+      {
+        "metric": "annual_leave",
+        "value": 20,
+        "period": "2026",
+        "level": "country",
+        "source": "labour-law",
+        "retrieved": "2026-12-16T22:09:36.842Z",
+        "url": "https://eures.europa.eu/living-and-working/living-and-working-conditions/living-and-working-conditions-netherlands_en",
+        "fetcher": "labour-law@1",
+        "note": "4 times the weekly working hours (EURES: Netherlands working conditions, statutory annual leave)"
+      }
+    ],
+    "antwerp-be": [
+      {
+        "metric": "annual_leave",
+        "value": 20,
+        "period": "2026",
+        "level": "country",
+        "source": "labour-law",
+        "retrieved": "2026-12-16T22:09:36.842Z",
+        "url": "https://www.onva.fgov.be/fr/ouvriers/duree-de-vacances/calcul-des-jours-de-vacances",
+        "fetcher": "labour-law@1",
+        "note": "4 weeks after a full year of work in the previous year (ONVA, the national annual holiday office)"
+      }
+    ],
+    "basel-ch": [
+      {
+        "metric": "annual_leave",
+        "value": 20,
+        "period": "2026",
+        "level": "country",
+        "source": "labour-law",
+        "retrieved": "2026-12-16T22:09:36.842Z",
+        "url": "https://www.ch.ch/en/work/working-hours/vacation--public-holidays-and-absences-from-work/",
+        "fetcher": "labour-law@1",
+        "note": "4 weeks; 5 weeks under 20 (ch.ch: vacation entitlement, Code of Obligations art. 329a)"
+      }
+    ],
+    "gothenburg-se": [
+      {
+        "metric": "annual_leave",
+        "value": 25,
+        "period": "2026",
+        "level": "country",
+        "source": "labour-law",
+        "retrieved": "2026-12-16T22:09:36.842Z",
+        "url": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/semesterlag-1977480_sfs-1977-480/",
+        "fetcher": "labour-law@1",
+        "note": "25 days (Semesterlag (1977:480) § 4)"
+      }
+    ],
+    "aarhus-dk": [
+      {
+        "metric": "annual_leave",
+        "value": 25,
+        "period": "2026",
+        "level": "country",
+        "source": "labour-law",
+        "retrieved": "2026-12-16T22:09:36.842Z",
+        "url": "https://www.retsinformation.dk/eli/lta/2018/60",
+        "fetcher": "labour-law@1",
+        "note": "2.08 days for each month worked: 5 weeks (Ferieloven)"
+      }
+    ],
+    "bergen-no": [
+      {
+        "metric": "annual_leave",
+        "value": 21,
+        "period": "2026",
+        "level": "country",
+        "source": "labour-law",
+        "retrieved": "2026-12-16T22:09:36.842Z",
+        "url": "https://lovdata.no/dokument/NL/lov/1988-04-29-21",
+        "fetcher": "labour-law@1",
+        "note": "25 working days on a six-day count (4 weeks and 1 day); an extra week from 60 (Ferieloven § 5)"
+      }
+    ],
+    "genoa-it": [
+      {
+        "metric": "annual_leave",
+        "value": 20,
+        "period": "2026",
+        "level": "country",
+        "source": "labour-law",
+        "retrieved": "2026-12-16T22:09:36.842Z",
+        "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2003-04-08;66",
+        "fetcher": "labour-law@1",
+        "note": "4 weeks (D.Lgs. 66/2003, art. 10)"
+      }
+    ],
+    "palermo-it": [
+      {
+        "metric": "annual_leave",
+        "value": 20,
+        "period": "2026",
+        "level": "country",
+        "source": "labour-law",
+        "retrieved": "2026-12-16T22:09:36.842Z",
+        "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2003-04-08;66",
+        "fetcher": "labour-law@1",
+        "note": "4 weeks (D.Lgs. 66/2003, art. 10)"
+      }
+    ],
+    "seville-es": [
+      {
+        "metric": "annual_leave",
+        "value": 21.428571428571427,
+        "period": "2026",
+        "level": "country",
+        "source": "labour-law",
+        "retrieved": "2026-12-16T22:09:36.842Z",
+        "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11430",
+        "fetcher": "labour-law@1",
+        "note": "30 calendar days, represented as 30 × 5/7 five-day-week equivalent days, not an exact workday entitlement (Estatuto de los Trabajadores, art. 38)"
+      }
+    ],
+    "bilbao-es": [
+      {
+        "metric": "annual_leave",
+        "value": 21.428571428571427,
+        "period": "2026",
+        "level": "country",
+        "source": "labour-law",
+        "retrieved": "2026-12-16T22:09:36.842Z",
+        "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11430",
+        "fetcher": "labour-law@1",
+        "note": "30 calendar days, represented as 30 × 5/7 five-day-week equivalent days, not an exact workday entitlement (Estatuto de los Trabajadores, art. 38)"
+      }
+    ],
+    "palma-es": [
+      {
+        "metric": "annual_leave",
+        "value": 21.428571428571427,
+        "period": "2026",
+        "level": "country",
+        "source": "labour-law",
+        "retrieved": "2026-12-16T22:09:36.842Z",
+        "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11430",
+        "fetcher": "labour-law@1",
+        "note": "30 calendar days, represented as 30 × 5/7 five-day-week equivalent days, not an exact workday entitlement (Estatuto de los Trabajadores, art. 38)"
+      }
+    ],
+    "las-palmas-es": [
+      {
+        "metric": "annual_leave",
+        "value": 21.428571428571427,
+        "period": "2026",
+        "level": "country",
+        "source": "labour-law",
+        "retrieved": "2026-12-16T22:09:36.842Z",
+        "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11430",
+        "fetcher": "labour-law@1",
+        "note": "30 calendar days, represented as 30 × 5/7 five-day-week equivalent days, not an exact workday entitlement (Estatuto de los Trabajadores, art. 38)"
+      }
+    ],
+    "wroclaw-pl": [
+      {
+        "metric": "annual_leave",
+        "value": 20,
+        "period": "2026",
+        "level": "country",
+        "source": "labour-law",
+        "retrieved": "2026-12-16T22:09:36.842Z",
+        "url": "https://www.gov.pl/web/family/the-duration-of-annual-leave",
+        "fetcher": "labour-law@1",
+        "note": "20 days, 26 after 10 years of work, which counts up to 8 years of education (Ministry of Family, Labour and Social Policy: duration of annual leave)"
+      }
+    ],
+    "gdansk-pl": [
+      {
+        "metric": "annual_leave",
+        "value": 20,
+        "period": "2026",
+        "level": "country",
+        "source": "labour-law",
+        "retrieved": "2026-12-16T22:09:36.842Z",
+        "url": "https://www.gov.pl/web/family/the-duration-of-annual-leave",
+        "fetcher": "labour-law@1",
+        "note": "20 days, 26 after 10 years of work, which counts up to 8 years of education (Ministry of Family, Labour and Social Policy: duration of annual leave)"
+      }
+    ],
+    "thessaloniki-gr": [
+      {
+        "metric": "annual_leave",
+        "value": 20,
+        "period": "2026",
+        "level": "country",
+        "source": "labour-law",
+        "retrieved": "2026-12-16T22:09:36.842Z",
+        "url": "https://eures.europa.eu/living-and-working/living-and-working-conditions/living-and-working-conditions-greece_en",
+        "fetcher": "labour-law@1",
+        "note": "20 days in the first year on a five-day week, rising with service to 25 (EURES: Greece working conditions, statutory annual leave)"
+      }
+    ],
+    "funchal-pt": [
+      {
+        "metric": "annual_leave",
+        "value": 22,
+        "period": "2026",
+        "level": "country",
+        "source": "labour-law",
+        "retrieved": "2026-12-16T22:09:36.842Z",
+        "url": "https://diariodarepublica.pt/dr/legislacao-consolidada/lei/2009-34546475",
+        "fetcher": "labour-law@1",
+        "note": "22 working days (Código do Trabalho, art. 238)"
+      }
+    ],
+    "faro-pt": [
+      {
+        "metric": "annual_leave",
+        "value": 22,
+        "period": "2026",
+        "level": "country",
+        "source": "labour-law",
+        "retrieved": "2026-12-16T22:09:36.842Z",
+        "url": "https://diariodarepublica.pt/dr/legislacao-consolidada/lei/2009-34546475",
+        "fetcher": "labour-law@1",
+        "note": "22 working days (Código do Trabalho, art. 238)"
+      }
+    ],
+    "lausanne-ch": [
+      {
+        "metric": "annual_leave",
+        "value": 20,
+        "period": "2026",
+        "level": "country",
+        "source": "labour-law",
+        "retrieved": "2026-12-16T22:09:36.842Z",
+        "url": "https://www.ch.ch/en/work/working-hours/vacation--public-holidays-and-absences-from-work/",
+        "fetcher": "labour-law@1",
+        "note": "4 weeks; 5 weeks under 20 (ch.ch: vacation entitlement, Code of Obligations art. 329a)"
+      }
+    ],
+    "malmo-se": [
+      {
+        "metric": "annual_leave",
+        "value": 25,
+        "period": "2026",
+        "level": "country",
+        "source": "labour-law",
+        "retrieved": "2026-12-16T22:09:36.842Z",
+        "url": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/semesterlag-1977480_sfs-1977-480/",
+        "fetcher": "labour-law@1",
+        "note": "25 days (Semesterlag (1977:480) § 4)"
+      }
+    ],
+    "graz-at": [
+      {
+        "metric": "annual_leave",
+        "value": 25,
+        "period": "2026",
+        "level": "country",
+        "source": "labour-law",
+        "retrieved": "2026-12-16T22:09:36.842Z",
+        "url": "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10008376",
+        "fetcher": "labour-law@1",
+        "note": "5 weeks (30 working days on a six-day count); 6 weeks after 25 years of service (Urlaubsgesetz § 2)"
+      }
+    ],
+    "brno-cz": [
+      {
+        "metric": "annual_leave",
+        "value": 20,
+        "period": "2026",
+        "level": "country",
+        "source": "labour-law",
+        "retrieved": "2026-12-16T22:09:36.842Z",
+        "url": "https://eures.europa.eu/living-and-working/living-and-working-conditions/living-and-working-conditions-czechia_en",
+        "fetcher": "labour-law@1",
+        "note": "4 weeks (EURES: Czechia working conditions, Labour Code § 213)"
+      }
+    ],
+    "lille-fr": [
+      {
+        "metric": "annual_leave",
+        "value": 25,
+        "period": "2026",
+        "level": "country",
+        "source": "labour-law",
+        "retrieved": "2026-12-16T22:09:36.842Z",
+        "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F2258",
+        "fetcher": "labour-law@1",
+        "note": "5 weeks (30 working days on a six-day count) (Service-Public: congés payés)"
+      }
+    ],
+    "bern-ch": [
+      {
+        "metric": "annual_leave",
+        "value": 20,
+        "period": "2026",
+        "level": "country",
+        "source": "labour-law",
+        "retrieved": "2026-12-16T22:09:36.842Z",
+        "url": "https://www.ch.ch/en/work/working-hours/vacation--public-holidays-and-absences-from-work/",
+        "fetcher": "labour-law@1",
+        "note": "4 weeks; 5 weeks under 20 (ch.ch: vacation entitlement, Code of Obligations art. 329a)"
+      }
+    ],
+    "bari-it": [
+      {
+        "metric": "annual_leave",
+        "value": 20,
+        "period": "2026",
+        "level": "country",
+        "source": "labour-law",
+        "retrieved": "2026-12-16T22:09:36.842Z",
+        "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2003-04-08;66",
+        "fetcher": "labour-law@1",
+        "note": "4 weeks (D.Lgs. 66/2003, art. 10)"
+      }
     ]
   }
 }

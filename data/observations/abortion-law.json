@@ -673,6 +673,666 @@
         "url": "https://legislation.nsw.gov.au/view/whole/html/inforce/current/act-2019-011",
         "note": "With no ground to show in every state and territory but the Northern Territory, to a limit each sets: 16 weeks in Tasmania, 22 in New South Wales and Queensland, 22 weeks and 6 days in South Australia, 23 in Western Australia, 24 in Victoria, and none in the ACT; in the Northern Territory to 24 weeks when the doctor judges it appropriate in all the circumstances. Later abortions need further conditions; South Australia prohibits sex-selection terminations, except where there is a substantial risk that the child would have a sex-linked medical condition resulting in serious disability (Abortion Law Reform Act 2019 (NSW) s. 5; Abortion Law Reform Act 2008 (Vic) s. 4; Termination of Pregnancy Act 2018 (Qld) s. 5; Termination of Pregnancy Act 2021 (SA) ss. 5 and 12; Public Health Act 2016 (WA) s. 202MC; Reproductive Health (Access to Terminations) Act 2013 (Tas) s. 4; Termination of Pregnancy Law Reform Act 2017 (NT) s. 7; Health Act 1993 (ACT) pt 6; checked against the source linked on 2026-11-09)"
       }
+    ],
+    "dallas-us": [
+      {
+        "metric": "abortion_law",
+        "value": 0,
+        "period": "2026-11-05",
+        "level": "region",
+        "source": "abortion-law",
+        "retrieved": "2026-12-16",
+        "url": "https://capitol.texas.gov/tlodocs/89R/billtext/html/SB00031F.htm",
+        "note": "Prohibited from fertilisation, except when a physician judges that a life-threatening physical condition puts the woman at risk of death or of substantial impairment of a major bodily function (Health and Safety Code s. 170A.002, as amended by S.B. 31 (2025); checked against the source linked on 2026-11-05)"
+      }
+    ],
+    "houston-us": [
+      {
+        "metric": "abortion_law",
+        "value": 0,
+        "period": "2026-11-05",
+        "level": "region",
+        "source": "abortion-law",
+        "retrieved": "2026-12-16",
+        "url": "https://capitol.texas.gov/tlodocs/89R/billtext/html/SB00031F.htm",
+        "note": "Prohibited from fertilisation, except when a physician judges that a life-threatening physical condition puts the woman at risk of death or of substantial impairment of a major bodily function (Health and Safety Code s. 170A.002, as amended by S.B. 31 (2025); checked against the source linked on 2026-11-05)"
+      }
+    ],
+    "san-diego-us": [
+      {
+        "metric": "abortion_law",
+        "value": 4,
+        "period": "2026-11-09",
+        "level": "region",
+        "source": "abortion-law",
+        "retrieved": "2026-12-16",
+        "url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?sectionNum=123466.&lawCode=HSC",
+        "note": "On request until viability, later to protect her life or health; a right in the state constitution since 2022 (California Constitution art. I, s. 1.1; Health and Safety Code s. 123466; checked against the source linked on 2026-11-09)"
+      }
+    ],
+    "san-jose-us": [
+      {
+        "metric": "abortion_law",
+        "value": 4,
+        "period": "2026-11-09",
+        "level": "region",
+        "source": "abortion-law",
+        "retrieved": "2026-12-16",
+        "url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?sectionNum=123466.&lawCode=HSC",
+        "note": "On request until viability, later to protect her life or health; a right in the state constitution since 2022 (California Constitution art. I, s. 1.1; Health and Safety Code s. 123466; checked against the source linked on 2026-11-09)"
+      }
+    ],
+    "ottawa-ca": [
+      {
+        "metric": "abortion_law",
+        "value": 4,
+        "period": "2026-11-09",
+        "level": "country",
+        "source": "abortion-law",
+        "retrieved": "2026-12-16",
+        "url": "https://decisions.scc-csc.ca/scc-csc/scc-csc/en/item/288/index.do",
+        "note": "No abortion-specific criminal law: the Supreme Court struck the Criminal Code provision down in 1988, and that provision, later s. 287, was repealed in 2019 (R v Morgentaler, [1988] 1 SCR 30; the provision, later Criminal Code s. 287, repealed by S.C. 2019, c. 25, s. 111; checked against the source linked on 2026-11-09)"
+      }
+    ],
+    "calgary-ca": [
+      {
+        "metric": "abortion_law",
+        "value": 4,
+        "period": "2026-11-09",
+        "level": "country",
+        "source": "abortion-law",
+        "retrieved": "2026-12-16",
+        "url": "https://decisions.scc-csc.ca/scc-csc/scc-csc/en/item/288/index.do",
+        "note": "No abortion-specific criminal law: the Supreme Court struck the Criminal Code provision down in 1988, and that provision, later s. 287, was repealed in 2019 (R v Morgentaler, [1988] 1 SCR 30; the provision, later Criminal Code s. 287, repealed by S.C. 2019, c. 25, s. 111; checked against the source linked on 2026-11-09)"
+      }
+    ],
+    "edmonton-ca": [
+      {
+        "metric": "abortion_law",
+        "value": 4,
+        "period": "2026-11-09",
+        "level": "country",
+        "source": "abortion-law",
+        "retrieved": "2026-12-16",
+        "url": "https://decisions.scc-csc.ca/scc-csc/scc-csc/en/item/288/index.do",
+        "note": "No abortion-specific criminal law: the Supreme Court struck the Criminal Code provision down in 1988, and that provision, later s. 287, was repealed in 2019 (R v Morgentaler, [1988] 1 SCR 30; the provision, later Criminal Code s. 287, repealed by S.C. 2019, c. 25, s. 111; checked against the source linked on 2026-11-09)"
+      }
+    ],
+    "quebec-city-ca": [
+      {
+        "metric": "abortion_law",
+        "value": 4,
+        "period": "2026-11-09",
+        "level": "country",
+        "source": "abortion-law",
+        "retrieved": "2026-12-16",
+        "url": "https://decisions.scc-csc.ca/scc-csc/scc-csc/en/item/288/index.do",
+        "note": "No abortion-specific criminal law: the Supreme Court struck the Criminal Code provision down in 1988, and that provision, later s. 287, was repealed in 2019 (R v Morgentaler, [1988] 1 SCR 30; the provision, later Criminal Code s. 287, repealed by S.C. 2019, c. 25, s. 111; checked against the source linked on 2026-11-09)"
+      }
+    ],
+    "victoria-ca": [
+      {
+        "metric": "abortion_law",
+        "value": 4,
+        "period": "2026-11-09",
+        "level": "country",
+        "source": "abortion-law",
+        "retrieved": "2026-12-16",
+        "url": "https://decisions.scc-csc.ca/scc-csc/scc-csc/en/item/288/index.do",
+        "note": "No abortion-specific criminal law: the Supreme Court struck the Criminal Code provision down in 1988, and that provision, later s. 287, was repealed in 2019 (R v Morgentaler, [1988] 1 SCR 30; the provision, later Criminal Code s. 287, repealed by S.C. 2019, c. 25, s. 111; checked against the source linked on 2026-11-09)"
+      }
+    ],
+    "osaka-jp": [
+      {
+        "metric": "abortion_law",
+        "value": 2,
+        "period": "2026-11-05",
+        "level": "country",
+        "source": "abortion-law",
+        "retrieved": "2026-12-16",
+        "url": "https://www.mhlw.go.jp/web/t_doc?dataId=80120000&dataType=0&pageNo=1",
+        "note": "Before 22 weeks when continuing or giving birth would seriously harm the woman's health for physical or economic reasons, or after rape; with her and her spouse's consent, hers alone where there is no spouse able to consent (母体保護法 (Maternal Health Act), art. 14; Ministry of Health notice on the 22-week limit; checked against the source linked on 2026-11-05)"
+      }
+    ],
+    "kyoto-jp": [
+      {
+        "metric": "abortion_law",
+        "value": 2,
+        "period": "2026-11-05",
+        "level": "country",
+        "source": "abortion-law",
+        "retrieved": "2026-12-16",
+        "url": "https://www.mhlw.go.jp/web/t_doc?dataId=80120000&dataType=0&pageNo=1",
+        "note": "Before 22 weeks when continuing or giving birth would seriously harm the woman's health for physical or economic reasons, or after rape; with her and her spouse's consent, hers alone where there is no spouse able to consent (母体保護法 (Maternal Health Act), art. 14; Ministry of Health notice on the 22-week limit; checked against the source linked on 2026-11-05)"
+      }
+    ],
+    "fukuoka-jp": [
+      {
+        "metric": "abortion_law",
+        "value": 2,
+        "period": "2026-11-05",
+        "level": "country",
+        "source": "abortion-law",
+        "retrieved": "2026-12-16",
+        "url": "https://www.mhlw.go.jp/web/t_doc?dataId=80120000&dataType=0&pageNo=1",
+        "note": "Before 22 weeks when continuing or giving birth would seriously harm the woman's health for physical or economic reasons, or after rape; with her and her spouse's consent, hers alone where there is no spouse able to consent (母体保護法 (Maternal Health Act), art. 14; Ministry of Health notice on the 22-week limit; checked against the source linked on 2026-11-05)"
+      }
+    ],
+    "brisbane-au": [
+      {
+        "metric": "abortion_law",
+        "value": 4,
+        "period": "2026-11-09",
+        "level": "country",
+        "source": "abortion-law",
+        "retrieved": "2026-12-16",
+        "url": "https://legislation.nsw.gov.au/view/whole/html/inforce/current/act-2019-011",
+        "note": "With no ground to show in every state and territory but the Northern Territory, to a limit each sets: 16 weeks in Tasmania, 22 in New South Wales and Queensland, 22 weeks and 6 days in South Australia, 23 in Western Australia, 24 in Victoria, and none in the ACT; in the Northern Territory to 24 weeks when the doctor judges it appropriate in all the circumstances. Later abortions need further conditions; South Australia prohibits sex-selection terminations, except where there is a substantial risk that the child would have a sex-linked medical condition resulting in serious disability (Abortion Law Reform Act 2019 (NSW) s. 5; Abortion Law Reform Act 2008 (Vic) s. 4; Termination of Pregnancy Act 2018 (Qld) s. 5; Termination of Pregnancy Act 2021 (SA) ss. 5 and 12; Public Health Act 2016 (WA) s. 202MC; Reproductive Health (Access to Terminations) Act 2013 (Tas) s. 4; Termination of Pregnancy Law Reform Act 2017 (NT) s. 7; Health Act 1993 (ACT) pt 6; checked against the source linked on 2026-11-09)"
+      }
+    ],
+    "perth-au": [
+      {
+        "metric": "abortion_law",
+        "value": 4,
+        "period": "2026-11-09",
+        "level": "country",
+        "source": "abortion-law",
+        "retrieved": "2026-12-16",
+        "url": "https://legislation.nsw.gov.au/view/whole/html/inforce/current/act-2019-011",
+        "note": "With no ground to show in every state and territory but the Northern Territory, to a limit each sets: 16 weeks in Tasmania, 22 in New South Wales and Queensland, 22 weeks and 6 days in South Australia, 23 in Western Australia, 24 in Victoria, and none in the ACT; in the Northern Territory to 24 weeks when the doctor judges it appropriate in all the circumstances. Later abortions need further conditions; South Australia prohibits sex-selection terminations, except where there is a substantial risk that the child would have a sex-linked medical condition resulting in serious disability (Abortion Law Reform Act 2019 (NSW) s. 5; Abortion Law Reform Act 2008 (Vic) s. 4; Termination of Pregnancy Act 2018 (Qld) s. 5; Termination of Pregnancy Act 2021 (SA) ss. 5 and 12; Public Health Act 2016 (WA) s. 202MC; Reproductive Health (Access to Terminations) Act 2013 (Tas) s. 4; Termination of Pregnancy Law Reform Act 2017 (NT) s. 7; Health Act 1993 (ACT) pt 6; checked against the source linked on 2026-11-09)"
+      }
+    ],
+    "adelaide-au": [
+      {
+        "metric": "abortion_law",
+        "value": 4,
+        "period": "2026-11-09",
+        "level": "country",
+        "source": "abortion-law",
+        "retrieved": "2026-12-16",
+        "url": "https://legislation.nsw.gov.au/view/whole/html/inforce/current/act-2019-011",
+        "note": "With no ground to show in every state and territory but the Northern Territory, to a limit each sets: 16 weeks in Tasmania, 22 in New South Wales and Queensland, 22 weeks and 6 days in South Australia, 23 in Western Australia, 24 in Victoria, and none in the ACT; in the Northern Territory to 24 weeks when the doctor judges it appropriate in all the circumstances. Later abortions need further conditions; South Australia prohibits sex-selection terminations, except where there is a substantial risk that the child would have a sex-linked medical condition resulting in serious disability (Abortion Law Reform Act 2019 (NSW) s. 5; Abortion Law Reform Act 2008 (Vic) s. 4; Termination of Pregnancy Act 2018 (Qld) s. 5; Termination of Pregnancy Act 2021 (SA) ss. 5 and 12; Public Health Act 2016 (WA) s. 202MC; Reproductive Health (Access to Terminations) Act 2013 (Tas) s. 4; Termination of Pregnancy Law Reform Act 2017 (NT) s. 7; Health Act 1993 (ACT) pt 6; checked against the source linked on 2026-11-09)"
+      }
+    ],
+    "canberra-au": [
+      {
+        "metric": "abortion_law",
+        "value": 4,
+        "period": "2026-11-09",
+        "level": "country",
+        "source": "abortion-law",
+        "retrieved": "2026-12-16",
+        "url": "https://legislation.nsw.gov.au/view/whole/html/inforce/current/act-2019-011",
+        "note": "With no ground to show in every state and territory but the Northern Territory, to a limit each sets: 16 weeks in Tasmania, 22 in New South Wales and Queensland, 22 weeks and 6 days in South Australia, 23 in Western Australia, 24 in Victoria, and none in the ACT; in the Northern Territory to 24 weeks when the doctor judges it appropriate in all the circumstances. Later abortions need further conditions; South Australia prohibits sex-selection terminations, except where there is a substantial risk that the child would have a sex-linked medical condition resulting in serious disability (Abortion Law Reform Act 2019 (NSW) s. 5; Abortion Law Reform Act 2008 (Vic) s. 4; Termination of Pregnancy Act 2018 (Qld) s. 5; Termination of Pregnancy Act 2021 (SA) ss. 5 and 12; Public Health Act 2016 (WA) s. 202MC; Reproductive Health (Access to Terminations) Act 2013 (Tas) s. 4; Termination of Pregnancy Law Reform Act 2017 (NT) s. 7; Health Act 1993 (ACT) pt 6; checked against the source linked on 2026-11-09)"
+      }
+    ],
+    "glasgow-gb": [
+      {
+        "metric": "abortion_law",
+        "value": 2,
+        "period": "2026-11-05",
+        "level": "country",
+        "source": "abortion-law",
+        "retrieved": "2026-12-16",
+        "url": "https://www.legislation.gov.uk/ukpga/1967/87/section/1",
+        "note": "To 24 weeks when two doctors judge that continuing carries a greater risk than ending it to the woman's physical or mental health or her existing children's; later only for her life, grave permanent injury or serious fetal anomaly. Since 29 April 2026 a woman commits no offence in England and Wales for acts concerning her own pregnancy (Abortion Act 1967, s. 1 (England, Wales and Scotland); Crime and Policing Act 2026, s. 241; checked against the source linked on 2026-11-05)"
+      }
+    ],
+    "birmingham-gb": [
+      {
+        "metric": "abortion_law",
+        "value": 2,
+        "period": "2026-11-05",
+        "level": "country",
+        "source": "abortion-law",
+        "retrieved": "2026-12-16",
+        "url": "https://www.legislation.gov.uk/ukpga/1967/87/section/1",
+        "note": "To 24 weeks when two doctors judge that continuing carries a greater risk than ending it to the woman's physical or mental health or her existing children's; later only for her life, grave permanent injury or serious fetal anomaly. Since 29 April 2026 a woman commits no offence in England and Wales for acts concerning her own pregnancy (Abortion Act 1967, s. 1 (England, Wales and Scotland); Crime and Policing Act 2026, s. 241; checked against the source linked on 2026-11-05)"
+      }
+    ],
+    "leeds-gb": [
+      {
+        "metric": "abortion_law",
+        "value": 2,
+        "period": "2026-11-05",
+        "level": "country",
+        "source": "abortion-law",
+        "retrieved": "2026-12-16",
+        "url": "https://www.legislation.gov.uk/ukpga/1967/87/section/1",
+        "note": "To 24 weeks when two doctors judge that continuing carries a greater risk than ending it to the woman's physical or mental health or her existing children's; later only for her life, grave permanent injury or serious fetal anomaly. Since 29 April 2026 a woman commits no offence in England and Wales for acts concerning her own pregnancy (Abortion Act 1967, s. 1 (England, Wales and Scotland); Crime and Policing Act 2026, s. 241; checked against the source linked on 2026-11-05)"
+      }
+    ],
+    "belfast-gb": [
+      {
+        "metric": "abortion_law",
+        "value": 4,
+        "period": "2026-11-05",
+        "level": "region",
+        "source": "abortion-law",
+        "retrieved": "2026-12-16",
+        "url": "https://www.legislation.gov.uk/uksi/2020/503/regulation/3",
+        "note": "On request to 12 weeks (Abortion (Northern Ireland) (No. 2) Regulations 2020, reg. 3; checked against the source linked on 2026-11-05)"
+      }
+    ],
+    "cardiff-gb": [
+      {
+        "metric": "abortion_law",
+        "value": 2,
+        "period": "2026-11-05",
+        "level": "country",
+        "source": "abortion-law",
+        "retrieved": "2026-12-16",
+        "url": "https://www.legislation.gov.uk/ukpga/1967/87/section/1",
+        "note": "To 24 weeks when two doctors judge that continuing carries a greater risk than ending it to the woman's physical or mental health or her existing children's; later only for her life, grave permanent injury or serious fetal anomaly. Since 29 April 2026 a woman commits no offence in England and Wales for acts concerning her own pregnancy (Abortion Act 1967, s. 1 (England, Wales and Scotland); Crime and Policing Act 2026, s. 241; checked against the source linked on 2026-11-05)"
+      }
+    ],
+    "marseille-fr": [
+      {
+        "metric": "abortion_law",
+        "value": 4,
+        "period": "2026-11-05",
+        "level": "country",
+        "source": "abortion-law",
+        "retrieved": "2026-12-16",
+        "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F1551",
+        "note": "On request to the end of the 14th week of pregnancy (16 weeks after the last period), with no waiting period (Code de la santé publique, art. L2212-1; checked against the source linked on 2026-11-05)"
+      }
+    ],
+    "toulouse-fr": [
+      {
+        "metric": "abortion_law",
+        "value": 4,
+        "period": "2026-11-05",
+        "level": "country",
+        "source": "abortion-law",
+        "retrieved": "2026-12-16",
+        "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F1551",
+        "note": "On request to the end of the 14th week of pregnancy (16 weeks after the last period), with no waiting period (Code de la santé publique, art. L2212-1; checked against the source linked on 2026-11-05)"
+      }
+    ],
+    "nice-fr": [
+      {
+        "metric": "abortion_law",
+        "value": 4,
+        "period": "2026-11-05",
+        "level": "country",
+        "source": "abortion-law",
+        "retrieved": "2026-12-16",
+        "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F1551",
+        "note": "On request to the end of the 14th week of pregnancy (16 weeks after the last period), with no waiting period (Code de la santé publique, art. L2212-1; checked against the source linked on 2026-11-05)"
+      }
+    ],
+    "bordeaux-fr": [
+      {
+        "metric": "abortion_law",
+        "value": 4,
+        "period": "2026-11-05",
+        "level": "country",
+        "source": "abortion-law",
+        "retrieved": "2026-12-16",
+        "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F1551",
+        "note": "On request to the end of the 14th week of pregnancy (16 weeks after the last period), with no waiting period (Code de la santé publique, art. L2212-1; checked against the source linked on 2026-11-05)"
+      }
+    ],
+    "frankfurt-de": [
+      {
+        "metric": "abortion_law",
+        "value": 4,
+        "period": "2026-11-05",
+        "level": "country",
+        "source": "abortion-law",
+        "retrieved": "2026-12-16",
+        "url": "https://www.gesetze-im-internet.de/stgb/__218a.html",
+        "note": "Not punished to 12 weeks after conception, on request, after counselling at least 3 days before (Strafgesetzbuch § 218a Abs. 1; checked against the source linked on 2026-11-05)"
+      }
+    ],
+    "cologne-de": [
+      {
+        "metric": "abortion_law",
+        "value": 4,
+        "period": "2026-11-05",
+        "level": "country",
+        "source": "abortion-law",
+        "retrieved": "2026-12-16",
+        "url": "https://www.gesetze-im-internet.de/stgb/__218a.html",
+        "note": "Not punished to 12 weeks after conception, on request, after counselling at least 3 days before (Strafgesetzbuch § 218a Abs. 1; checked against the source linked on 2026-11-05)"
+      }
+    ],
+    "stuttgart-de": [
+      {
+        "metric": "abortion_law",
+        "value": 4,
+        "period": "2026-11-05",
+        "level": "country",
+        "source": "abortion-law",
+        "retrieved": "2026-12-16",
+        "url": "https://www.gesetze-im-internet.de/stgb/__218a.html",
+        "note": "Not punished to 12 weeks after conception, on request, after counselling at least 3 days before (Strafgesetzbuch § 218a Abs. 1; checked against the source linked on 2026-11-05)"
+      }
+    ],
+    "dusseldorf-de": [
+      {
+        "metric": "abortion_law",
+        "value": 4,
+        "period": "2026-11-05",
+        "level": "country",
+        "source": "abortion-law",
+        "retrieved": "2026-12-16",
+        "url": "https://www.gesetze-im-internet.de/stgb/__218a.html",
+        "note": "Not punished to 12 weeks after conception, on request, after counselling at least 3 days before (Strafgesetzbuch § 218a Abs. 1; checked against the source linked on 2026-11-05)"
+      }
+    ],
+    "leipzig-de": [
+      {
+        "metric": "abortion_law",
+        "value": 4,
+        "period": "2026-11-05",
+        "level": "country",
+        "source": "abortion-law",
+        "retrieved": "2026-12-16",
+        "url": "https://www.gesetze-im-internet.de/stgb/__218a.html",
+        "note": "Not punished to 12 weeks after conception, on request, after counselling at least 3 days before (Strafgesetzbuch § 218a Abs. 1; checked against the source linked on 2026-11-05)"
+      }
+    ],
+    "utrecht-nl": [
+      {
+        "metric": "abortion_law",
+        "value": 4,
+        "period": "2026-11-05",
+        "level": "country",
+        "source": "abortion-law",
+        "retrieved": "2026-12-16",
+        "url": "https://wetten.overheid.nl/BWBR0003396/",
+        "note": "Until the fetus could survive outside the womb, when the woman's situation of need makes it unavoidable; the law requires the decision to be taken with care (Wet afbreking zwangerschap, art. 5; checked against the source linked on 2026-11-05)"
+      }
+    ],
+    "the-hague-nl": [
+      {
+        "metric": "abortion_law",
+        "value": 4,
+        "period": "2026-11-05",
+        "level": "country",
+        "source": "abortion-law",
+        "retrieved": "2026-12-16",
+        "url": "https://wetten.overheid.nl/BWBR0003396/",
+        "note": "Until the fetus could survive outside the womb, when the woman's situation of need makes it unavoidable; the law requires the decision to be taken with care (Wet afbreking zwangerschap, art. 5; checked against the source linked on 2026-11-05)"
+      }
+    ],
+    "antwerp-be": [
+      {
+        "metric": "abortion_law",
+        "value": 4,
+        "period": "2026-11-05",
+        "level": "country",
+        "source": "abortion-law",
+        "retrieved": "2026-12-16",
+        "url": "https://www.ejustice.just.fgov.be/cgi_loi/change_lg.pl?language=fr&la=F&cn=2018101503&table_name=loi",
+        "note": "On request to 12 weeks, at least 6 days after the first consultation (Loi du 15 octobre 2018 relative à l'interruption volontaire de grossesse, art. 2; checked against the source linked on 2026-11-05)"
+      }
+    ],
+    "basel-ch": [
+      {
+        "metric": "abortion_law",
+        "value": 4,
+        "period": "2026-11-05",
+        "level": "country",
+        "source": "abortion-law",
+        "retrieved": "2026-12-16",
+        "url": "https://www.fedlex.admin.ch/eli/cc/54/757_781_799/de#art_119",
+        "note": "On written request to 12 weeks after the last period, the woman stating that she is in distress (Strafgesetzbuch Art. 119 Abs. 2; checked against the source linked on 2026-11-05)"
+      }
+    ],
+    "gothenburg-se": [
+      {
+        "metric": "abortion_law",
+        "value": 4,
+        "period": "2026-11-05",
+        "level": "country",
+        "source": "abortion-law",
+        "retrieved": "2026-12-16",
+        "url": "https://rkrattsbaser.gov.se/sfst?bet=1974:595",
+        "note": "On request to the end of week 18 (Abortlag (1974:595), 1 §; checked against the source linked on 2026-11-05)"
+      }
+    ],
+    "aarhus-dk": [
+      {
+        "metric": "abortion_law",
+        "value": 4,
+        "period": "2026-11-05",
+        "level": "country",
+        "source": "abortion-law",
+        "retrieved": "2026-12-16",
+        "url": "https://www.retsinformation.dk/eli/lta/2025/404",
+        "note": "On request to the end of week 18 (Sundhedsloven § 92, as amended by Act no. 404 of 29 April 2025, in force 1 June 2025; checked against the source linked on 2026-11-05)"
+      }
+    ],
+    "bergen-no": [
+      {
+        "metric": "abortion_law",
+        "value": 4,
+        "period": "2026-11-05",
+        "level": "country",
+        "source": "abortion-law",
+        "retrieved": "2026-12-16",
+        "url": "https://lovdata.no/dokument/NL/lov/2024-12-20-96",
+        "note": "On request to the end of week 18 (Abortloven (lov 20. desember 2024 nr. 96), § 3, in force 1 June 2025; checked against the source linked on 2026-11-05)"
+      }
+    ],
+    "genoa-it": [
+      {
+        "metric": "abortion_law",
+        "value": 4,
+        "period": "2026-11-05",
+        "level": "country",
+        "source": "abortion-law",
+        "retrieved": "2026-12-16",
+        "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1978-05-22;194~art4",
+        "note": "In the first 90 days when the woman states that continuing would seriously endanger her physical or mental health, given her health, economic, social or family circumstances, how conception occurred, or a fetal anomaly (Legge 22 maggio 1978, n. 194, art. 4; checked against the source linked on 2026-11-05)"
+      }
+    ],
+    "palermo-it": [
+      {
+        "metric": "abortion_law",
+        "value": 4,
+        "period": "2026-11-05",
+        "level": "country",
+        "source": "abortion-law",
+        "retrieved": "2026-12-16",
+        "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1978-05-22;194~art4",
+        "note": "In the first 90 days when the woman states that continuing would seriously endanger her physical or mental health, given her health, economic, social or family circumstances, how conception occurred, or a fetal anomaly (Legge 22 maggio 1978, n. 194, art. 4; checked against the source linked on 2026-11-05)"
+      }
+    ],
+    "seville-es": [
+      {
+        "metric": "abortion_law",
+        "value": 4,
+        "period": "2026-11-05",
+        "level": "country",
+        "source": "abortion-law",
+        "retrieved": "2026-12-16",
+        "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2010-3514",
+        "note": "On request to 14 weeks (Ley Orgánica 2/2010, art. 14, as amended by Ley Orgánica 1/2023; checked against the source linked on 2026-11-05)"
+      }
+    ],
+    "bilbao-es": [
+      {
+        "metric": "abortion_law",
+        "value": 4,
+        "period": "2026-11-05",
+        "level": "country",
+        "source": "abortion-law",
+        "retrieved": "2026-12-16",
+        "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2010-3514",
+        "note": "On request to 14 weeks (Ley Orgánica 2/2010, art. 14, as amended by Ley Orgánica 1/2023; checked against the source linked on 2026-11-05)"
+      }
+    ],
+    "palma-es": [
+      {
+        "metric": "abortion_law",
+        "value": 4,
+        "period": "2026-11-05",
+        "level": "country",
+        "source": "abortion-law",
+        "retrieved": "2026-12-16",
+        "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2010-3514",
+        "note": "On request to 14 weeks (Ley Orgánica 2/2010, art. 14, as amended by Ley Orgánica 1/2023; checked against the source linked on 2026-11-05)"
+      }
+    ],
+    "las-palmas-es": [
+      {
+        "metric": "abortion_law",
+        "value": 4,
+        "period": "2026-11-05",
+        "level": "country",
+        "source": "abortion-law",
+        "retrieved": "2026-12-16",
+        "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2010-3514",
+        "note": "On request to 14 weeks (Ley Orgánica 2/2010, art. 14, as amended by Ley Orgánica 1/2023; checked against the source linked on 2026-11-05)"
+      }
+    ],
+    "wroclaw-pl": [
+      {
+        "metric": "abortion_law",
+        "value": 1,
+        "period": "2026-11-05",
+        "level": "country",
+        "source": "abortion-law",
+        "retrieved": "2026-12-16",
+        "url": "https://www.gov.pl/web/zdrowie/wytyczne-dla-lekarzy-i-podmiotow-leczniczych-ws-dostepu-do-procedury-przerwania-ciazy",
+        "note": "Only when the pregnancy threatens the woman's life or health, mental health included, or when it may result from a crime (Ustawa z dnia 7 stycznia 1993 r., art. 4a, after the Constitutional Tribunal's judgment K 1/20 of 22 October 2020; Ministry of Health guidance of 2024; checked against the source linked on 2026-11-05)"
+      }
+    ],
+    "gdansk-pl": [
+      {
+        "metric": "abortion_law",
+        "value": 1,
+        "period": "2026-11-05",
+        "level": "country",
+        "source": "abortion-law",
+        "retrieved": "2026-12-16",
+        "url": "https://www.gov.pl/web/zdrowie/wytyczne-dla-lekarzy-i-podmiotow-leczniczych-ws-dostepu-do-procedury-przerwania-ciazy",
+        "note": "Only when the pregnancy threatens the woman's life or health, mental health included, or when it may result from a crime (Ustawa z dnia 7 stycznia 1993 r., art. 4a, after the Constitutional Tribunal's judgment K 1/20 of 22 October 2020; Ministry of Health guidance of 2024; checked against the source linked on 2026-11-05)"
+      }
+    ],
+    "thessaloniki-gr": [
+      {
+        "metric": "abortion_law",
+        "value": 4,
+        "period": "2026-12-07",
+        "level": "country",
+        "source": "abortion-law",
+        "retrieved": "2026-12-16",
+        "url": "https://api.et.gr/apiLAW/1/2019/4619/pdf",
+        "note": "On request before 12 weeks (Ποινικός Κώδικας, Νόμος 4619/2019, άρθρο 304(4)(a); checked against the source linked on 2026-12-07)"
+      }
+    ],
+    "funchal-pt": [
+      {
+        "metric": "abortion_law",
+        "value": 4,
+        "period": "2026-11-05",
+        "level": "country",
+        "source": "abortion-law",
+        "retrieved": "2026-12-16",
+        "url": "https://www.sns24.gov.pt/tema/saude-da-mulher/interrupcao-voluntaria-da-gravidez/",
+        "note": "On request to 10 weeks (10 weeks and 6 days after the last period), after a wait of at least 3 days (Lei n.º 16/2007; Código Penal, art. 142.º; checked against the source linked on 2026-11-05)"
+      }
+    ],
+    "faro-pt": [
+      {
+        "metric": "abortion_law",
+        "value": 4,
+        "period": "2026-11-05",
+        "level": "country",
+        "source": "abortion-law",
+        "retrieved": "2026-12-16",
+        "url": "https://www.sns24.gov.pt/tema/saude-da-mulher/interrupcao-voluntaria-da-gravidez/",
+        "note": "On request to 10 weeks (10 weeks and 6 days after the last period), after a wait of at least 3 days (Lei n.º 16/2007; Código Penal, art. 142.º; checked against the source linked on 2026-11-05)"
+      }
+    ],
+    "lausanne-ch": [
+      {
+        "metric": "abortion_law",
+        "value": 4,
+        "period": "2026-11-05",
+        "level": "country",
+        "source": "abortion-law",
+        "retrieved": "2026-12-16",
+        "url": "https://www.fedlex.admin.ch/eli/cc/54/757_781_799/de#art_119",
+        "note": "On written request to 12 weeks after the last period, the woman stating that she is in distress (Strafgesetzbuch Art. 119 Abs. 2; checked against the source linked on 2026-11-05)"
+      }
+    ],
+    "malmo-se": [
+      {
+        "metric": "abortion_law",
+        "value": 4,
+        "period": "2026-11-05",
+        "level": "country",
+        "source": "abortion-law",
+        "retrieved": "2026-12-16",
+        "url": "https://rkrattsbaser.gov.se/sfst?bet=1974:595",
+        "note": "On request to the end of week 18 (Abortlag (1974:595), 1 §; checked against the source linked on 2026-11-05)"
+      }
+    ],
+    "graz-at": [
+      {
+        "metric": "abortion_law",
+        "value": 4,
+        "period": "2026-11-05",
+        "level": "country",
+        "source": "abortion-law",
+        "retrieved": "2026-12-16",
+        "url": "https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10002296&Paragraf=97",
+        "note": "Not punished in the first three months, after a consultation with a doctor (Strafgesetzbuch § 97 Abs. 1 Z 1; checked against the source linked on 2026-11-05)"
+      }
+    ],
+    "brno-cz": [
+      {
+        "metric": "abortion_law",
+        "value": 4,
+        "period": "2026-11-05",
+        "level": "country",
+        "source": "abortion-law",
+        "retrieved": "2026-12-16",
+        "url": "https://mzd.gov.cz/vykladove-stanovisko-mz-provedeni-umeleho-preruseni-tehotenstvi-na-zadost-cizinek-ukrajina/",
+        "note": "On request to 12 weeks; a foreign woman needs long-term residence in the EU for this, though not for medical grounds (Zákon č. 66/1986 Sb., o umělém přerušení těhotenství, § 4; Ministry of Health guidance; checked against the source linked on 2026-11-05)"
+      }
+    ],
+    "lille-fr": [
+      {
+        "metric": "abortion_law",
+        "value": 4,
+        "period": "2026-11-05",
+        "level": "country",
+        "source": "abortion-law",
+        "retrieved": "2026-12-16",
+        "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F1551",
+        "note": "On request to the end of the 14th week of pregnancy (16 weeks after the last period), with no waiting period (Code de la santé publique, art. L2212-1; checked against the source linked on 2026-11-05)"
+      }
+    ],
+    "bern-ch": [
+      {
+        "metric": "abortion_law",
+        "value": 4,
+        "period": "2026-11-05",
+        "level": "country",
+        "source": "abortion-law",
+        "retrieved": "2026-12-16",
+        "url": "https://www.fedlex.admin.ch/eli/cc/54/757_781_799/de#art_119",
+        "note": "On written request to 12 weeks after the last period, the woman stating that she is in distress (Strafgesetzbuch Art. 119 Abs. 2; checked against the source linked on 2026-11-05)"
+      }
+    ],
+    "bari-it": [
+      {
+        "metric": "abortion_law",
+        "value": 4,
+        "period": "2026-11-05",
+        "level": "country",
+        "source": "abortion-law",
+        "retrieved": "2026-12-16",
+        "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1978-05-22;194~art4",
+        "note": "In the first 90 days when the woman states that continuing would seriously endanger her physical or mental health, given her health, economic, social or family circumstances, how conception occurred, or a fetal anomaly (Legge 22 maggio 1978, n. 194, art. 4; checked against the source linked on 2026-11-05)"
+      }
     ]
   }
 }

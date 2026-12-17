@@ -41,6 +41,46 @@
         "retrieved": "2026-11-15",
         "note": "Rotterdam, median monthly rent paid by households renting homes of 75 to 100 m² from a private landlord in 2024, after any rent benefit (15500 households; CBS 85950NED)"
       }
+    ],
+    "utrecht-nl": [
+      {
+        "metric": "rent_1bed",
+        "value": 989,
+        "period": "2024",
+        "level": "city",
+        "source": "cbs-woonlasten",
+        "retrieved": "2026-12-16",
+        "note": "Utrecht, median monthly rent paid by households renting homes under 75 m² from a private landlord in 2024, after any rent benefit (14900 households; CBS 85950NED)"
+      },
+      {
+        "metric": "rent_3bed",
+        "value": 1050,
+        "period": "2022",
+        "level": "city",
+        "source": "cbs-woonlasten",
+        "retrieved": "2026-12-16",
+        "note": "Utrecht, median monthly rent paid by households renting homes of 75 to 100 m² from a private landlord in 2022, after any rent benefit (7700 households; CBS 85950NED)"
+      }
+    ],
+    "the-hague-nl": [
+      {
+        "metric": "rent_1bed",
+        "value": 731,
+        "period": "2024",
+        "level": "city",
+        "source": "cbs-woonlasten",
+        "retrieved": "2026-12-16",
+        "note": "The Hague, median monthly rent paid by households renting homes under 75 m² from a private landlord in 2024, after any rent benefit (29000 households; CBS 85950NED)"
+      },
+      {
+        "metric": "rent_3bed",
+        "value": 997,
+        "period": "2024",
+        "level": "city",
+        "source": "cbs-woonlasten",
+        "retrieved": "2026-12-16",
+        "note": "The Hague, median monthly rent paid by households renting homes of 75 to 100 m² from a private landlord in 2024, after any rent benefit (14600 households; CBS 85950NED)"
+      }
     ]
   }
 }

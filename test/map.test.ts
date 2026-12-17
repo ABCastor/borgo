@@ -50,7 +50,7 @@ test("map: the committed world map is sound and covers the seed cities' countrie
   const cities = JSON.parse(readFileSync(join(root, "data/cities.json"), "utf8")) as { country: string }[];
   const onMap = new Set(map.countries);
   // Small countries can share a tile with a neighbour; every other seed country has land of its own.
-  const missing = [...new Set(cities.map((c) => c.country))].filter((cc) => !onMap.has(cc) && !["SG", "LU", "MT", "LI", "MC"].includes(cc));
+  const missing = [...new Set(cities.map((c) => c.country))].filter((cc) => !onMap.has(cc) && !["SG", "HK", "LU", "MT", "LI", "MC"].includes(cc));
   assert.deepEqual(missing, []);
   assert.deepEqual(map.sources.map((s) => s.id).sort(), ["nasa-power", "natural-earth"]);
 });

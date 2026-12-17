@@ -81,6 +81,66 @@
         "retrieved": "2026-10-27",
         "note": "Bristol, City of, average of new and existing private tenancies"
       }
+    ],
+    "birmingham-gb": [
+      {
+        "metric": "rent_1bed",
+        "value": 841,
+        "period": "2026-11",
+        "level": "city",
+        "source": "ons-pipr",
+        "retrieved": "2026-12-16",
+        "note": "Birmingham, average of new and existing private tenancies"
+      },
+      {
+        "metric": "rent_3bed",
+        "value": 1154,
+        "period": "2026-11",
+        "level": "city",
+        "source": "ons-pipr",
+        "retrieved": "2026-12-16",
+        "note": "Birmingham, average of new and existing private tenancies"
+      }
+    ],
+    "leeds-gb": [
+      {
+        "metric": "rent_1bed",
+        "value": 786,
+        "period": "2026-11",
+        "level": "city",
+        "source": "ons-pipr",
+        "retrieved": "2026-12-16",
+        "note": "Leeds, average of new and existing private tenancies"
+      },
+      {
+        "metric": "rent_3bed",
+        "value": 1149,
+        "period": "2026-11",
+        "level": "city",
+        "source": "ons-pipr",
+        "retrieved": "2026-12-16",
+        "note": "Leeds, average of new and existing private tenancies"
+      }
+    ],
+    "cardiff-gb": [
+      {
+        "metric": "rent_1bed",
+        "value": 908,
+        "period": "2026-11",
+        "level": "city",
+        "source": "ons-pipr",
+        "retrieved": "2026-12-16",
+        "note": "Cardiff, average of new and existing private tenancies"
+      },
+      {
+        "metric": "rent_3bed",
+        "value": 1211,
+        "period": "2026-11",
+        "level": "city",
+        "source": "ons-pipr",
+        "retrieved": "2026-12-16",
+        "note": "Cardiff, average of new and existing private tenancies"
+      }
     ]
   }
 }
